@@ -56,7 +56,7 @@ alter table public.prayer_entries enable row level security;
 
 create policy "Profiles readable by owner" on public.profiles for select using (auth.uid() = id);
 create policy "Profiles insert own row" on public.profiles for insert with check (auth.uid() = id);
-create policy "Profiles update own row" on public.profiles for update using (auth.uid() = id) with check (auth.uid() = id);
+-- Profile role is not user-editable; administrators are promoted manually in SQL.
 
 create policy "Published content readable by everyone" on public.content_items for select using (published = true or exists (select 1 from public.profiles p where p.id = auth.uid() and p.role = 'admin'));
 create policy "Admins manage content" on public.content_items for all using (exists (select 1 from public.profiles p where p.id = auth.uid() and p.role = 'admin')) with check (exists (select 1 from public.profiles p where p.id = auth.uid() and p.role = 'admin'));
@@ -89,3 +89,38 @@ drop trigger if exists on_auth_user_created on auth.users;
 create trigger on_auth_user_created
   after insert on auth.users
   for each row execute procedure public.handle_new_user();
+
+-- Private lesson-file storage. Only administrators may upload/delete;
+-- authenticated members may download lesson attachments after signing in.
+insert into storage.buckets (id, name, public)
+values ('lesson-files', 'lesson-files', false)
+on conflict (id) do nothing;
+
+create policy "Signed-in members read lesson files"
+on storage.objects for select to authenticated
+using (bucket_id = 'lesson-files');
+
+create policy "Admins upload lesson files"
+on storage.objects for insert to authenticated
+with check (
+  bucket_id = 'lesson-files'
+  and exists (select 1 from public.profiles p where p.id = auth.uid() and p.role = 'admin')
+);
+
+create policy "Admins update lesson files"
+on storage.objects for update to authenticated
+using (
+  bucket_id = 'lesson-files'
+  and exists (select 1 from public.profiles p where p.id = auth.uid() and p.role = 'admin')
+)
+with check (
+  bucket_id = 'lesson-files'
+  and exists (select 1 from public.profiles p where p.id = auth.uid() and p.role = 'admin')
+);
+
+create policy "Admins delete lesson files"
+on storage.objects for delete to authenticated
+using (
+  bucket_id = 'lesson-files'
+  and exists (select 1 from public.profiles p where p.id = auth.uid() and p.role = 'admin')
+);
