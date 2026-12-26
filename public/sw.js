@@ -1,4 +1,4 @@
-const CACHE = 'bible-companion-v3';
+const CACHE = 'bible-companion-v4';
 const BASE = self.registration.scope;
 const CORE = [BASE, BASE + 'manifest.webmanifest', BASE + 'icon-192.png', BASE + 'icon-512.png'];
 
@@ -23,21 +23,31 @@ self.addEventListener('fetch', event => {
   const url = new URL(event.request.url);
   if (url.origin !== self.location.origin) return;
 
+  // Always check the network for app navigation so GitHub Pages updates are visible.
+  if (event.request.mode === 'navigate') {
+    event.respondWith(
+      fetch(event.request)
+        .then(async response => {
+          if (response && response.ok) {
+            const cache = await caches.open(CACHE);
+            await cache.put(BASE, response.clone());
+          }
+          return response;
+        })
+        .catch(async () => (await caches.open(CACHE)).match(BASE) || Response.error())
+    );
+    return;
+  }
+
   event.respondWith(
     caches.open(CACHE).then(async cache => {
       const cached = await cache.match(event.request);
       if (cached) return cached;
-
       try {
         const response = await fetch(event.request);
-        if (response && response.ok) {
-          await cache.put(event.request, response.clone());
-        }
+        if (response && response.ok) await cache.put(event.request, response.clone());
         return response;
       } catch (error) {
-        if (event.request.mode === 'navigate') {
-          return (await cache.match(BASE)) || Response.error();
-        }
         return Response.error();
       }
     })
