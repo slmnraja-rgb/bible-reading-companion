@@ -18,7 +18,9 @@ function AuthScreen() {
   const [email,setEmail]=useState(''); const [password,setPassword]=useState('');
   const [mode,setMode]=useState('login'); const [message,setMessage]=useState(''); const [busy,setBusy]=useState(false);
   async function submit(e){e.preventDefault();setBusy(true);setMessage('');
-    const result=mode==='login'?await supabase.auth.signInWithPassword({email,password}):await supabase.auth.signUp({email,password});
+    const result=mode==='login'
+      ? await supabase.auth.signInWithPassword({email,password})
+      : await supabase.auth.signUp({email,password,options:{emailRedirectTo:`${window.location.origin}/bible-reading-companion/`}});
     setBusy(false);setMessage(result.error?.message || (mode==='login'?'Signed in.':'Account created. Check your email if confirmation is enabled.'));
   }
   return <div className="auth-wrap"><div className="auth-card"><div className="brand-mark auth-mark"><BookOpen/></div><h1>தினமும் வேதாகமம்</h1><p>Bible Reading Companion</p><h2>{mode==='login'?'Welcome back':'Create your account'}</h2><form onSubmit={submit}><label>Email address</label><input type="email" required value={email} onChange={e=>setEmail(e.target.value)} placeholder="you@example.com"/><label>Password</label><input type="password" required minLength="6" value={password} onChange={e=>setPassword(e.target.value)} placeholder="At least 6 characters"/><button className="primary-btn" disabled={busy}>{busy?'Please wait…':mode==='login'?'Sign in':'Create account'}</button></form>{message&&<p className="auth-message">{message}</p>}<button className="text-btn" onClick={()=>{setMode(mode==='login'?'signup':'login');setMessage('')}}>{mode==='login'?'New here? Create an account':'Already registered? Sign in'}</button></div></div>
