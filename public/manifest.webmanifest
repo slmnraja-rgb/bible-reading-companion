@@ -1,0 +1,10 @@
+{
+  "name": "தினமும் வேதாகமம் – Bible Reading Companion",
+  "short_name": "Bible Companion",
+  "description": "Tamil and English Bible reading companion",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f6f8f5",
+  "theme_color": "#315c45",
+  "lang": "en"
+}
