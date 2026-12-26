@@ -70,3 +70,22 @@ create policy "Users manage own prayer entries" on public.prayer_entries for all
 
 -- Create a private Storage bucket named 'lesson-files' in Supabase Dashboard.
 -- Keep uploaded lesson documents private; grant access through authenticated policies as required.
+
+-- Automatically create a member profile whenever a new user registers.
+create or replace function public.handle_new_user()
+returns trigger
+language plpgsql
+security definer set search_path = ''
+as $$
+begin
+  insert into public.profiles (id, display_name, role)
+  values (new.id, coalesce(new.raw_user_meta_data ->> 'name', ''), 'member')
+  on conflict (id) do nothing;
+  return new;
+end;
+$$;
+
+drop trigger if exists on_auth_user_created on auth.users;
+create trigger on_auth_user_created
+  after insert on auth.users
+  for each row execute procedure public.handle_new_user();
