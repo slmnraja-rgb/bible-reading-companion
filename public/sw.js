@@ -1,4 +1,4 @@
-const CACHE = 'bible-companion-v2';
+const CACHE = 'bible-companion-v3';
 const BASE = self.registration.scope;
 const CORE = [BASE, BASE + 'manifest.webmanifest', BASE + 'icon-192.png', BASE + 'icon-512.png'];
 
