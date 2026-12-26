@@ -12,7 +12,7 @@ const sections = [
   { id:'admin', en:'Manage Content', ta:'உள்ளடக்க நிர்வாகம்', icon:Settings }
 ];
 const today = new Date();
-const dayOfYear = Math.floor((Date.UTC(today.getFullYear(),today.getMonth(),today.getDate())-Date.UTC(today.getFullYear(),0,0))/86400000);
+const dayOfYear = Math.min(365, Math.floor((Date.UTC(today.getFullYear(),today.getMonth(),today.getDate())-Date.UTC(today.getFullYear(),0,0))/86400000));
 
 function AuthScreen() {
   const [email,setEmail]=useState(''); const [password,setPassword]=useState('');
