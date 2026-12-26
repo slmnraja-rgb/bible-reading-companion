@@ -1,40 +1,59 @@
-import { useState } from 'react';
-import { BookOpen, CalendarDays, Sun, Users, Heart, Settings, Menu, Globe2, BookMarked, Bell, ChevronRight } from 'lucide-react';
+import { useEffect, useMemo, useState } from 'react';
+import { BookOpen, CalendarDays, Sun, Users, Heart, Settings, Menu, Globe2, BookMarked, Bell, ChevronRight, LogOut, CheckCircle2, Plus, Trash2, LockKeyhole } from 'lucide-react';
+import { supabase, supabaseConfigured } from './lib/supabase';
+import { readingsForDay } from './data/biblePlan';
 
 const sections = [
-  { id: 'today', en: 'Today', ta: 'இன்று', icon: Sun },
-  { id: 'plan', en: 'Reading Plan', ta: 'வேதாகம வாசிப்புத் திட்டம்', icon: CalendarDays },
-  { id: 'devotional', en: 'Morning Devotional', ta: 'காலை தியானம்', icon: BookMarked },
-  { id: 'sabbath', en: 'Sabbath School', ta: 'ஓய்வுநாள் பாடம்', icon: Users },
-  { id: 'prayer', en: 'Prayer Journal', ta: 'ஜெபக் குறிப்பேடு', icon: Heart },
-  { id: 'admin', en: 'Manage Content', ta: 'உள்ளடக்க நிர்வாகம்', icon: Settings }
+  { id:'today', en:'Today', ta:'இன்று', icon:Sun },
+  { id:'plan', en:'Reading Plan', ta:'வேதாகம வாசிப்புத் திட்டம்', icon:CalendarDays },
+  { id:'devotional', en:'Morning Devotional', ta:'காலை தியானம்', icon:BookMarked },
+  { id:'sabbath', en:'Sabbath School', ta:'ஓய்வுநாள் பாடம்', icon:Users },
+  { id:'prayer', en:'Prayer Journal', ta:'ஜெபக் குறிப்பேடு', icon:Heart },
+  { id:'admin', en:'Manage Content', ta:'உள்ளடக்க நிர்வாகம்', icon:Settings }
 ];
+const today = new Date();
+const dayOfYear = Math.floor((Date.UTC(today.getFullYear(),today.getMonth(),today.getDate())-Date.UTC(today.getFullYear(),0,0))/86400000);
+
+function AuthScreen() {
+  const [email,setEmail]=useState(''); const [password,setPassword]=useState('');
+  const [mode,setMode]=useState('login'); const [message,setMessage]=useState(''); const [busy,setBusy]=useState(false);
+  async function submit(e){e.preventDefault();setBusy(true);setMessage('');
+    const result=mode==='login'?await supabase.auth.signInWithPassword({email,password}):await supabase.auth.signUp({email,password});
+    setBusy(false);setMessage(result.error?.message || (mode==='login'?'Signed in.':'Account created. Check your email if confirmation is enabled.'));
+  }
+  return <div className="auth-wrap"><div className="auth-card"><div className="brand-mark auth-mark"><BookOpen/></div><h1>தினமும் வேதாகமம்</h1><p>Bible Reading Companion</p><h2>{mode==='login'?'Welcome back':'Create your account'}</h2><form onSubmit={submit}><label>Email address</label><input type="email" required value={email} onChange={e=>setEmail(e.target.value)} placeholder="you@example.com"/><label>Password</label><input type="password" required minLength="6" value={password} onChange={e=>setPassword(e.target.value)} placeholder="At least 6 characters"/><button className="primary-btn" disabled={busy}>{busy?'Please wait…':mode==='login'?'Sign in':'Create account'}</button></form>{message&&<p className="auth-message">{message}</p>}<button className="text-btn" onClick={()=>{setMode(mode==='login'?'signup':'login');setMessage('')}}>{mode==='login'?'New here? Create an account':'Already registered? Sign in'}</button></div></div>
+}
 
 export default function App() {
-  const [language, setLanguage] = useState('en');
-  const [active, setActive] = useState('today');
-  const [mobileMenu, setMobileMenu] = useState(false);
-  const tamil = language === 'ta';
-  const selected = sections.find(s => s.id === active);
-  const title = tamil ? selected.ta : selected.en;
+  const [language,setLanguage]=useState('en'); const [active,setActive]=useState('today');
+  const [mobileMenu,setMobileMenu]=useState(false); const [session,setSession]=useState(null);
+  const [profile,setProfile]=useState(null); const [content,setContent]=useState([]);
+  const [prayers,setPrayers]=useState([]); const [prayerText,setPrayerText]=useState('');
+  const [completed,setCompleted]=useState([]); const [adminTitle,setAdminTitle]=useState('');
+  const [adminBody,setAdminBody]=useState(''); const [adminType,setAdminType]=useState('devotional');
+  const [notice,setNotice]=useState(''); const tamil=language==='ta';
+  const selected=sections.find(s=>s.id===active); const title=tamil?selected.ta:selected.en;
 
-  return <div className="app-shell">
-    <aside className={mobileMenu ? 'sidebar open' : 'sidebar'}>
-      <div className="brand"><div className="brand-mark"><BookOpen size={24}/></div><div><strong>தினமும் வேதாகமம்</strong><span>Bible Reading Companion</span></div></div>
-      <div className="nav-label">{tamil ? 'மெனு' : 'MENU'}</div>
-      <nav>{sections.map(({id,en,ta,icon:Icon}) => <button key={id} className={active===id?'nav-item active':'nav-item'} onClick={()=>{setActive(id);setMobileMenu(false)}}><Icon size={19}/><span>{tamil?ta:en}</span></button>)}</nav>
-      <div className="sidebar-bottom"><span className="online-dot"/> {tamil?'ஆவிக்குரிய பயணத்தில் தினமும்':'Grow in the Word, every day'}</div>
-    </aside>
-    <main className="main-area">
-      <header className="topbar"><button className="icon-btn menu-btn" onClick={()=>setMobileMenu(!mobileMenu)} aria-label="Menu"><Menu/></button><div className="breadcrumb">Bible Reading Companion <ChevronRight size={15}/> <b>{title}</b></div><div className="top-actions"><button className="language-btn" onClick={()=>setLanguage(tamil?'en':'ta')}><Globe2 size={17}/>{tamil?'English':'தமிழ்'}</button><button className="icon-btn" aria-label="Notifications"><Bell size={19}/></button><div className="avatar">S</div></div></header>
-      <section className="content">
-        <div className="welcome-row"><div><p className="eyebrow">{tamil?'உங்கள் தினசரி ஆவிக்குரிய பயணம்':'YOUR DAILY WALK WITH GOD'}</p><h1>{active==='today'?(tamil?'இன்றைய வேதாகம வாசிப்பு':'Your daily time with God'):title}</h1><p className="subheading">{tamil?'தேவனுடைய வார்த்தையில் தினமும் வளருங்கள்.':'Build a daily habit of reading, reflecting and praying.'}</p></div><div className="date-chip"><CalendarDays size={17}/>{new Date().toLocaleDateString(tamil?'ta-IN':'en-IN',{weekday:'short',day:'numeric',month:'short',year:'numeric'})}</div></div>
-        {active==='today' ? <><div className="hero-card"><div className="hero-copy"><span className="tag">{tamil?'இன்றைய வாக்குத்தத்தம்':'DAILY PROMISE'}</span><h2>{tamil?'உம்முடைய வசனம் என் கால்களுக்குத் தீபமும், என் பாதைக்கு வெளிச்சமுமாயிருக்கிறது.':'Your word is a lamp unto my feet, and a light unto my path.'}</h2><p>Psalm 119:105 · KJV</p><button className="light-button" onClick={()=>setActive('plan')}>{tamil?'இன்றைய வாசிப்பைத் தொடங்கு':'Start today’s reading'} <ChevronRight size={17}/></button></div><div className="hero-art"><div className="sun-disc"/><div className="hill hill-one"/><div className="hill hill-two"/></div></div>
-        <div className="section-heading"><div><h2>{tamil?'தொடரவும்':'Continue your journey'}</h2><p>{tamil?'உங்கள் தினசரி பயணம்':'Your spiritual growth at a glance'}</p></div></div>
-        <div className="quick-grid"><button className="quick-card" onClick={()=>setActive('plan')}><span className="quick-icon green"><CalendarDays/></span><b>{tamil?'365 நாள் வாசிப்புத் திட்டம்':'365-Day Reading Plan'}</b><small>{tamil?'வேதாகமத்தை முழுவதும் வாசிக்க':'Read through the whole Bible'}</small><ChevronRight className="quick-arrow"/></button><button className="quick-card" onClick={()=>setActive('devotional')}><span className="quick-icon gold"><Sun/></span><b>{tamil?'காலை தியானம்':'Morning Devotional'}</b><small>{tamil?'தமிழ் மற்றும் ஆங்கிலம்':'Tamil and English readings'}</small><ChevronRight className="quick-arrow"/></button><button className="quick-card" onClick={()=>setActive('sabbath')}><span className="quick-icon blue"><Users/></span><b>{tamil?'ஓய்வுநாள் பாடம்':'Sabbath School'}</b><small>{tamil?'வாராந்திர பாடங்கள்':'Weekly study materials'}</small><ChevronRight className="quick-arrow"/></button><button className="quick-card" onClick={()=>setActive('prayer')}><span className="quick-icon rose"><Heart/></span><b>{tamil?'ஜெபக் குறிப்பேடு':'Prayer Journal'}</b><small>{tamil?'ஜெபங்களையும் பதில்களையும் பதிவு':'Record prayers and answers'}</small><ChevronRight className="quick-arrow"/></button></div>
-        </> : <div className="placeholder-panel"><div className="placeholder-icon"><selected.icon size={30}/></div><h2>{title}</h2><p>{tamil?'இந்தப் பகுதி உருவாக்கப்பட்டுக் கொண்டிருக்கிறது.':'This section is being prepared. Its features will be added step by step.'}</p><p className="muted">{active==='admin'?'Administrator access and content publishing will be connected after authentication is configured.':'Your personal data will be stored securely after the database is connected.'}</p></div>}
-        <footer>“Thy word is a lamp unto my feet.” <span>Psalm 119:105</span></footer>
-      </section>
-    </main>
-  </div>;
+  useEffect(()=>{if(!supabaseConfigured)return;supabase.auth.getSession().then(({data})=>setSession(data.session));const {data:{subscription}}=supabase.auth.onAuthStateChange((_e,s)=>setSession(s));return()=>subscription.unsubscribe()},[]);
+  useEffect(()=>{if(!session||!supabase)return;supabase.from('profiles').select('*').eq('id',session.user.id).maybeSingle().then(({data})=>setProfile(data||{role:'member'}));loadContent();loadPrayers();loadProgress()},[session]);
+  async function loadContent(){if(!supabase)return;const {data}=await supabase.from('content_items').select('*').eq('published',true).order('content_date',{ascending:false});setContent(data||[])}
+  async function loadPrayers(){if(!supabase||!session)return;const {data}=await supabase.from('prayer_entries').select('*').order('created_at',{ascending:false});setPrayers(data||[])}
+  async function loadProgress(){if(!supabase||!session)return;const {data}=await supabase.from('reading_progress').select('day_number').eq('plan_year',today.getFullYear());setCompleted((data||[]).map(x=>x.day_number))}
+  async function addPrayer(e){e.preventDefault();if(!prayerText.trim())return;const {error}=await supabase.from('prayer_entries').insert({user_id:session.user.id,prayer_text:prayerText.trim()});if(error)setNotice(error.message);else{setPrayerText('');setNotice('Prayer saved.');loadPrayers()}}
+  async function toggleDay(day){const done=completed.includes(day);const q=done?supabase.from('reading_progress').delete().eq('user_id',session.user.id).eq('plan_year',today.getFullYear()).eq('day_number',day):supabase.from('reading_progress').insert({user_id:session.user.id,plan_year:today.getFullYear(),day_number:day});const {error}=await q;if(error)setNotice(error.message);else setCompleted(prev=>done?prev.filter(x=>x!==day):[...prev,day])}
+  async function publish(e){e.preventDefault();const {error}=await supabase.from('content_items').insert({content_type:adminType,title_en:adminTitle,title_ta:adminTitle,body_en:adminBody,body_ta:adminBody,published:true,created_by:session.user.id,content_date:today.toISOString().slice(0,10)});setNotice(error?.message||'Content published.');if(!error){setAdminTitle('');setAdminBody('');loadContent()}}
+  const devotional=useMemo(()=>content.filter(x=>x.content_type==='devotional'||x.content_type==='promise'),[content]);
+  if(!supabaseConfigured)return <div className="setup-screen"><div className="setup-card"><div className="brand-mark auth-mark"><BookOpen/></div><h1>தினமும் வேதாகமம்</h1><h2>Connect your app database</h2><p>The GitHub app foundation is ready. To activate accounts, prayer journals, saved reading progress and lesson uploads, we need a separate Supabase project for this Bible app.</p><p><b>Next:</b> Create a Supabase project, then add its Project URL and anon/publishable key as GitHub repository Actions/Pages environment configuration. Never put a service-role key in the app.</p><a className="primary-btn link-btn" href="https://supabase.com/dashboard" target="_blank" rel="noreferrer">Open Supabase</a></div></div>;
+  if(!session)return <AuthScreen/>;
+  const isAdmin=profile?.role==='admin';
+  return <div className="app-shell"><aside className={mobileMenu?'sidebar open':'sidebar'}><div className="brand"><div className="brand-mark"><BookOpen size={24}/></div><div><strong>தினமும் வேதாகமம்</strong><span>Bible Reading Companion</span></div></div><div className="nav-label">{tamil?'மெனு':'MENU'}</div><nav>{sections.filter(s=>s.id!=='admin'||isAdmin).map(({id,en,ta,icon:Icon})=><button key={id} className={active===id?'nav-item active':'nav-item'} onClick={()=>{setActive(id);setMobileMenu(false)}}><Icon size={19}/><span>{tamil?ta:en}</span></button>)}</nav><div className="sidebar-bottom"><span className="online-dot"/> {session.user.email}<button className="logout-btn" onClick={()=>supabase.auth.signOut()}><LogOut size={15}/> Sign out</button></div></aside>
+  <main className="main-area"><header className="topbar"><button className="icon-btn menu-btn" onClick={()=>setMobileMenu(!mobileMenu)}><Menu/></button><div className="breadcrumb">Bible Reading Companion <ChevronRight size={15}/><b>{title}</b></div><div className="top-actions"><button className="language-btn" onClick={()=>setLanguage(tamil?'en':'ta')}><Globe2 size={17}/>{tamil?'English':'தமிழ்'}</button><div className="avatar">{(session.user.email||'U')[0].toUpperCase()}</div></div></header>
+  <section className="content"><div className="welcome-row"><div><p className="eyebrow">{tamil?'உங்கள் தினசரி ஆவிக்குரிய பயணம்':'YOUR DAILY WALK WITH GOD'}</p><h1>{active==='today'?(tamil?'இன்றைய வேதாகம வாசிப்பு':'Your daily time with God'):title}</h1><p className="subheading">{tamil?'தேவனுடைய வார்த்தையில் தினமும் வளருங்கள்.':'Build a daily habit of reading, reflecting and praying.'}</p></div><div className="date-chip"><CalendarDays size={17}/>{today.toLocaleDateString(tamil?'ta-IN':'en-IN',{weekday:'short',day:'numeric',month:'short',year:'numeric'})}</div></div>
+  {notice&&<div className="notice">{notice}<button onClick={()=>setNotice('')}>×</button></div>}
+  {active==='today'&&<><div className="hero-card"><div className="hero-copy"><span className="tag">{tamil?'இன்றைய வாக்குத்தத்தம்':'DAILY PROMISE'}</span><h2>{tamil?'உம்முடைய வசனம் என் கால்களுக்குத் தீபமும், என் பாதைக்கு வெளிச்சமுமாயிருக்கிறது.':'Your word is a lamp unto my feet, and a light unto my path.'}</h2><p>Psalm 119:105 · KJV</p><button className="light-button" onClick={()=>setActive('plan')}>{tamil?'இன்றைய வாசிப்பைத் தொடங்கு':'Start today’s reading'} <ChevronRight size={17}/></button></div><div className="hero-art"><div className="sun-disc"/><div className="hill hill-one"/><div className="hill hill-two"/></div></div><div className="section-heading"><div><h2>{tamil?'தொடரவும்':'Continue your journey'}</h2><p>{completed.length} / 365 {tamil?'நாட்கள் முடிக்கப்பட்டன':'days completed this year'}</p></div></div><div className="quick-grid">{[['plan',CalendarDays,'365-Day Reading Plan','Read through the whole Bible'],['devotional',Sun,'Morning Devotional','Tamil and English readings'],['sabbath',Users,'Sabbath School','Weekly study materials'],['prayer',Heart,'Prayer Journal','Record prayers and answers']].map(([id,Icon,name,desc])=><button className="quick-card" key={id} onClick={()=>setActive(id)}><span className="quick-icon green"><Icon/></span><b>{name}</b><small>{desc}</small><ChevronRight className="quick-arrow"/></button>)}</div></>}
+  {active==='plan'&&<div className="data-panel"><h2>365-Day Bible Reading Plan</h2><p>Day {dayOfYear} · {readingsForDay(dayOfYear).join(' · ')}</p><button className="primary-btn compact" onClick={()=>toggleDay(dayOfYear)}>{completed.includes(dayOfYear)?'Undo completion':'Mark today complete'}</button><div className="day-grid">{Array.from({length:365},(_,i)=>i+1).map(day=><button key={day} className={(completed.includes(day)?'day done':'day')+(day===dayOfYear?' current':'')} onClick={()=>toggleDay(day)} title={'Day '+day}>{day}</button>)}</div></div>}
+  {(active==='devotional'||active==='sabbath')&&<div className="data-panel"><h2>{title}</h2>{(active==='devotional'?devotional:content.filter(x=>x.content_type==='sabbath_school')).length===0?<p className="muted">No published materials yet. Your administrator will add readings and lesson files here.</p>:(active==='devotional'?devotional:content.filter(x=>x.content_type==='sabbath_school')).map(item=><article className="content-entry" key={item.id}><h3>{tamil?item.title_ta:item.title_en}</h3><p>{tamil?item.body_ta:item.body_en}</p><small>{item.content_date||''}</small></article>)}</div>}
+  {active==='prayer'&&<div className="data-panel"><h2>{title}</h2><form onSubmit={addPrayer} className="prayer-form"><textarea value={prayerText} onChange={e=>setPrayerText(e.target.value)} placeholder="Write your prayer here…" required/><button className="primary-btn compact"><Plus size={16}/> Save prayer</button></form>{prayers.map(p=><article className="content-entry" key={p.id}><p>{p.prayer_text}</p><small>{new Date(p.created_at).toLocaleDateString()}</small></article>)}</div>}
+  {active==='admin'&&isAdmin&&<div className="data-panel"><h2>Publish devotional or Sabbath School text</h2><form className="admin-form" onSubmit={publish}><select value={adminType} onChange={e=>setAdminType(e.target.value)}><option value="devotional">Morning devotional</option><option value="sabbath_school">Sabbath School</option><option value="promise">Bible promise</option></select><input value={adminTitle} onChange={e=>setAdminTitle(e.target.value)} placeholder="Title (Tamil or English)" required/><textarea value={adminBody} onChange={e=>setAdminBody(e.target.value)} placeholder="Content text" required/><button className="primary-btn compact">Publish content</button></form></div>}
+  <footer>“Thy word is a lamp unto my feet.” <span>Psalm 119:105</span></footer></section></main></div>;
 }
