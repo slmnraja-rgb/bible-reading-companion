@@ -12,14 +12,14 @@ export default function DailyPromiseAdmin({ supabase, session, currentDay, onSav
 
   useEffect(() => { loadRows(); }, []);
 
-  async function loadRows() {
+  async function loadRows(preferredDay = currentDay) {
     const { data, error } = await supabase
       .from('daily_promises')
       .select('day_number,reference,verse_en,verse_ta,published')
       .order('day_number');
     if (error) { setMessage('Could not load promises: ' + error.message); return; }
     setRows(data || []);
-    loadDay(currentDay, data || []);
+    loadDay(preferredDay, data || []);
   }
 
   function loadDay(value, source = rows) {
@@ -53,7 +53,7 @@ export default function DailyPromiseAdmin({ supabase, session, currentDay, onSav
     setBusy(false);
     if (error) { setMessage('Save failed: ' + error.message); return; }
     setMessage('Daily Promise for day ' + day + ' saved successfully.');
-    await loadRows();
+    await loadRows(day);
     if (day === currentDay && published && onSaved) onSaved();
   }
 
