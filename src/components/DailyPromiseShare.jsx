@@ -77,7 +77,7 @@ function makePromiseImage({ verse, reference, language, dayNumber }) {
   ctx.fillText(language==='ta'?'இன்றைய வேதாகம வாக்குத்தத்தம்':'TODAY’S BIBLE PROMISE',540,165,950);
   ctx.letterSpacing='0px';
 
-  const family=language==='ta'?'"Noto Sans Tamil","Latha",sans-serif:'Georgia,serif';
+  const family=language==='ta' ? '"Noto Sans Tamil","Latha",sans-serif' : 'Georgia,serif';
   let fontSize=language==='ta'?53:62;
   const maxWidth=850,maxLines=10;
   const wrap=(size)=>{
