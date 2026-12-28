@@ -34,3 +34,7 @@
 
 /* Shared prayer fellowship feed */
 .shared-prayer-entry{background:#fbfdfb;border:1px solid #e6eee6;border-radius:12px;padding:15px;margin:12px 0}.shared-prayer-entry>p{margin:0 0 10px}.prayer-entry-actions{align-items:center}.prayed-btn{border:1px solid #b9d6bd;background:#eaf5eb;color:#315c45;border-radius:8px;padding:8px 11px;font:inherit;font-size:12px;font-weight:700;cursor:pointer}.prayer-count{font-size:11px;color:#829087}.shared-prayer-entry .text-btn{margin:5px 0}
+
+
+/* Answered prayer status */
+.prayer-status{display:inline-flex;align-items:center;margin:5px 0 0;padding:4px 9px;border-radius:999px;background:#edf5ee;color:#315c45;font-size:10px;font-weight:700}
