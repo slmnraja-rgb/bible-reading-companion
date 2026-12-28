@@ -54,7 +54,7 @@ export default function DailyPromiseAdmin({ supabase, session, currentDay, onSav
     if (error) { setMessage('Save failed: ' + error.message); return; }
     setMessage('Daily Promise for day ' + day + ' saved successfully.');
     await loadRows(day);
-    if (day === currentDay && published && onSaved) onSaved();
+    if (day === currentDay && onSaved) onSaved();
   }
 
   const filledCount = rows.filter(row => row.published).length;
