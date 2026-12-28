@@ -14,3 +14,16 @@
 .reminder-secondary{background:#edf4ee;color:#315c45}.reminder-disable{margin:0!important;justify-self:start}.admin-form button:disabled{opacity:.55;cursor:not-allowed}
 
 .daily-promise-admin{margin-bottom:4px}.daily-promise-admin .promise-count{font-size:12px;color:#477452;font-weight:700;margin:12px 0}.promise-publish-toggle{display:flex;align-items:center;gap:9px;font-size:12px;color:#53645a}.promise-publish-toggle input{width:17px;height:17px;accent-color:#315c45}.daily-promise-admin .admin-form textarea{min-height:95px}
+
+
+/* Daily Promise sharing */
+.promise-share-panel{display:flex;align-items:center;justify-content:space-between;gap:22px;margin:22px 0;padding:22px 24px;background:linear-gradient(135deg,#fffdf7,#f2f6ef);border:1px solid #e3e9df;border-radius:18px;box-shadow:0 8px 24px rgba(36,65,48,.06)}
+.promise-share-copy{display:flex;align-items:center;gap:15px;min-width:0}
+.promise-share-icon{width:46px;height:46px;flex:0 0 46px;display:grid;place-items:center;border-radius:14px;background:#e5efe4;color:#315b46}
+.promise-share-copy h3{margin:0 0 6px;font-size:1.05rem;color:#243d31}
+.promise-share-copy p{margin:0;color:#65746b;font-size:.9rem;line-height:1.5}
+.promise-share-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.promise-share-actions .primary-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;white-space:nowrap}
+.promise-share-actions .text-btn{display:inline-flex;align-items:center;gap:7px;white-space:nowrap}
+.promise-share-message{flex-basis:100%;margin:0;color:#315b46;font-size:.88rem}
+@media(max-width:700px){.promise-share-panel{align-items:flex-start;flex-direction:column;padding:18px}.promise-share-actions{width:100%}.promise-share-actions .primary-btn{flex:1}}
