@@ -1,7 +1,24 @@
 import { useState } from 'react';
 import { Share2, Download, Image as ImageIcon } from 'lucide-react';
 
-function makePromiseImage({ verse, reference, language, dayNumber }) {
+const scenicPhotos = [
+  'https://images.unsplash.com/photo-1762054050903-15f8bc828720?auto=format&fit=crop&w=1600&q=85',
+  'https://images.unsplash.com/photo-1765749296887-bc68c0d2b96c?auto=format&fit=crop&w=1600&q=85',
+  'https://images.unsplash.com/photo-1791370499325-304e2c29a7c5?auto=format&fit=crop&w=1600&q=85',
+  'https://images.unsplash.com/photo-1787339398797-d4e37dd48249?auto=format&fit=crop&w=1600&q=85',
+  'https://images.unsplash.com/photo-1758545893345-a0f995f2a809?auto=format&fit=crop&w=1600&q=85',
+  'https://images.unsplash.com/photo-1754778805581-3d96b2cb18b9?auto=format&fit=crop&w=1600&q=85',
+];
+const photoCredits = [
+  'Photo: Garry RY / Unsplash',
+  'Photo: Andrea Caramello / Unsplash',
+  'Photo: Zoshua Colah / Unsplash',
+  'Photo: Mariola Grobelska / Unsplash',
+  'Photo: Mark Ramirez / Unsplash',
+  'Photo: Mario Amé / Unsplash',
+];
+
+async function makePromiseImage({ verse, reference, language, dayNumber }) {
   const canvas = document.createElement('canvas');
   canvas.width = 1080;
   canvas.height = 1350;
@@ -66,6 +83,20 @@ function makePromiseImage({ verse, reference, language, dayNumber }) {
     for(let i=0;i<9;i++){ctx.strokeStyle='rgba(225,250,245,.35)';ctx.lineWidth=5;ctx.beginPath();ctx.moveTo(500+i*12,970);ctx.lineTo(490+i*15,1150);ctx.stroke();}
   }
 
+  // Use real landscape photos when online; keep the illustrated scene above as an offline fallback.
+  try {
+    const photo = new Image();
+    photo.crossOrigin = 'anonymous';
+    photo.src = scenicPhotos[scene];
+    await photo.decode();
+    const scale = Math.max(w / photo.width, h / photo.height);
+    const drawWidth = photo.width * scale;
+    const drawHeight = photo.height * scale;
+    ctx.drawImage(photo, (w - drawWidth) / 2, (h - drawHeight) / 2, drawWidth, drawHeight);
+  } catch {
+    // Keep the locally drawn scenery if the device is offline or the photo fails.
+  }
+
   // Dark translucent veil keeps both English and Tamil text readable.
   const veil=ctx.createLinearGradient(0,0,0,h);
   veil.addColorStop(0,'rgba(9,28,36,.48)');veil.addColorStop(.42,'rgba(9,28,36,.36)');veil.addColorStop(1,'rgba(9,28,36,.72)');
@@ -99,6 +130,7 @@ function makePromiseImage({ verse, reference, language, dayNumber }) {
   ctx.fillStyle='rgba(255,250,240,.9)';ctx.fillRect(260,1110,560,2);
   ctx.fillStyle='#fff8e9';ctx.font='600 28px Arial,sans-serif';ctx.fillText('BIBLE READING COMPANION',540,1180);
   ctx.font='24px Arial,sans-serif';ctx.fillStyle='#f8e8d1';ctx.fillText('Share God’s promise today',540,1230);
+  ctx.font='16px Arial,sans-serif';ctx.fillStyle='rgba(255,248,233,.72)';ctx.fillText(photoCredits[scene],540,1280,900);
   return new Promise((resolve,reject)=>canvas.toBlob(blob=>blob?resolve(blob):reject(new Error('Could not create the image.')),'image/png'));
 }
 
