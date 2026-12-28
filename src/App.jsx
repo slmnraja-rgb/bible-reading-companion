@@ -54,6 +54,7 @@ export default function App() {
   const [language,setLanguage]=useState('en'); const [active,setActive]=useState('today');
   const [mobileMenu,setMobileMenu]=useState(false); const [session,setSession]=useState(null); const [recoveryMode,setRecoveryMode]=useState(false);
   const [profile,setProfile]=useState(null); const [content,setContent]=useState([]); const [dailyPromise,setDailyPromise]=useState(null);
+  // Shared prayer response marks loaded for the Prayer Journal feed.
   const [prayers,setPrayers]=useState([]); const [prayerMarks,setPrayerMarks]=useState([]); const [prayerText,setPrayerText]=useState(''); const [sharePrayer,setSharePrayer]=useState(false);
   const [completed,setCompleted]=useState([]); const [completedChapters,setCompletedChapters]=useState([]); const [adminTitleEn,setAdminTitleEn]=useState(''); const [adminTitleTa,setAdminTitleTa]=useState('');
   const [adminBodyEn,setAdminBodyEn]=useState(''); const [adminBodyTa,setAdminBodyTa]=useState(''); const [editingContentId,setEditingContentId]=useState(null); const [adminContentDate,setAdminContentDate]=useState(()=>localDateString(new Date())); const [adminType,setAdminType]=useState('devotional'); const [lessonFile,setLessonFile]=useState(null); const [uploadBusy,setUploadBusy]=useState(false);
