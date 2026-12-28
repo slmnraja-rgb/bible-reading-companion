@@ -12,3 +12,5 @@
 @media(max-width:520px){.chapter-row{align-items:flex-start;flex-direction:column}.chapter-check{padding-left:29px}}
 
 .reminder-secondary{background:#edf4ee;color:#315c45}.reminder-disable{margin:0!important;justify-self:start}.admin-form button:disabled{opacity:.55;cursor:not-allowed}
+
+.daily-promise-admin{margin-bottom:4px}.daily-promise-admin .promise-count{font-size:12px;color:#477452;font-weight:700;margin:12px 0}.promise-publish-toggle{display:flex;align-items:center;gap:9px;font-size:12px;color:#53645a}.promise-publish-toggle input{width:17px;height:17px;accent-color:#315c45}.daily-promise-admin .admin-form textarea{min-height:95px}
