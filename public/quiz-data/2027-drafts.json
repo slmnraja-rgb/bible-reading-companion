@@ -4618,5 +4618,775 @@
     "correct_option": "B",
     "explanation_en": "They were commanded to remain at the entrance of the tabernacle for seven days and keep the LORD's charge.",
     "explanation_ta": "ஏழு நாட்கள் வாசஸ்தல வாசலில் தங்கி கர்த்தருடைய கட்டளையைக் கைக்கொள்ளும்படி அவர்களுக்குக் கட்டளையிடப்பட்டது."
+  },
+  {
+    "quiz_date": "2027-02-19",
+    "sort_order": 1,
+    "question_en": "What did Jesus say makes a person unclean?",
+    "question_ta": "ஒரு மனிதனை அசுத்தப்படுத்துவது எது என்று இயேசு கூறினார்?",
+    "options_en": [
+      "What comes from within the heart",
+      "Food eaten with unwashed hands",
+      "Contact with ordinary household objects",
+      "Walking outside the city"
+    ],
+    "options_ta": [
+      "இருதயத்திலிருந்து புறப்படுவது",
+      "கழுவாத கைகளால் உண்ணும் உணவு",
+      "வீட்டுப் பொருட்களைத் தொடுவது",
+      "நகரத்திற்கு வெளியே நடப்பது"
+    ],
+    "bible_reference": "Mark 7:14–23",
+    "correct_option": "A",
+    "explanation_en": "Jesus taught that evil thoughts and actions come from within and defile a person.",
+    "explanation_ta": "தீய எண்ணங்களும் செயல்களும் உள்ளத்திலிருந்து புறப்பட்டு மனிதனை அசுத்தப்படுத்துகின்றன என்று இயேசு போதித்தார்."
+  },
+  {
+    "quiz_date": "2027-02-19",
+    "sort_order": 2,
+    "question_en": "What did Jesus do for the Syrophoenician woman’s daughter?",
+    "question_ta": "சீரோபேனிக்கேயப் பெண்ணின் மகளுக்காக இயேசு என்ன செய்தார்?",
+    "options_en": [
+      "He healed her from a distance",
+      "He sent her to Jerusalem",
+      "He gave her food",
+      "He asked her to return after a year"
+    ],
+    "options_ta": [
+      "தூரத்திலிருந்தே அவளை குணமாக்கினார்",
+      "அவளை எருசலேமுக்கு அனுப்பினார்",
+      "அவளுக்கு உணவு கொடுத்தார்",
+      "ஒரு வருடம் கழித்து வரச் சொன்னார்"
+    ],
+    "bible_reference": "Mark 7:24–30",
+    "correct_option": "A",
+    "explanation_en": "Jesus responded to the mother’s faith and delivered her daughter from the unclean spirit.",
+    "explanation_ta": "தாயின் விசுவாசத்திற்குப் பதிலளித்து, அவளுடைய மகளை அசுத்த ஆவியிலிருந்து இயேசு விடுவித்தார்."
+  },
+  {
+    "quiz_date": "2027-02-19",
+    "sort_order": 3,
+    "question_en": "Which two actions did Jesus perform for the man who was deaf and had a speech difficulty?",
+    "question_ta": "கேளாதவரும் பேச்சில் குறைபாடுடையவருமான மனிதருக்கு இயேசு செய்த இரண்டு செயல்கள் எவை?",
+    "options_en": [
+      "He opened his ears and loosened his tongue",
+      "He restored his sight and strengthened his legs",
+      "He cleansed his skin and healed his hand",
+      "He gave him bread and water"
+    ],
+    "options_ta": [
+      "அவருடைய காதுகளைத் திறந்து நாவைத் தளர்த்தினார்",
+      "பார்வையைத் திருப்பி கால்களைப் பலப்படுத்தினார்",
+      "தோலைச் சுத்தமாக்கி கையை குணமாக்கினார்",
+      "அவருக்கு அப்பமும் தண்ணீரும் கொடுத்தார்"
+    ],
+    "bible_reference": "Mark 7:31–37",
+    "correct_option": "A",
+    "explanation_en": "Jesus healed the man so that he could hear and speak plainly.",
+    "explanation_ta": "அந்த மனிதன் கேட்கவும் தெளிவாகப் பேசவும் இயேசு குணமாக்கினார்."
+  },
+  {
+    "quiz_date": "2027-02-19",
+    "sort_order": 4,
+    "question_en": "On the Day of Atonement, what was done with the blood of the bull and the goat?",
+    "question_ta": "பாவநிவிர்த்தி நாளில் காளை மற்றும் வெள்ளாட்டுக்கடாவின் இரத்தம் எதற்குப் பயன்படுத்தப்பட்டது?",
+    "options_en": [
+      "It was sprinkled before and upon the mercy seat",
+      "It was poured into the camp’s water supply",
+      "It was kept as food for the priests",
+      "It was placed on the altar of incense only"
+    ],
+    "options_ta": [
+      "கிருபாசனத்தின் முன்பாகவும் அதன் மீதும் தெளிக்கப்பட்டது",
+      "பாளயத்தின் குடிநீரில் ஊற்றப்பட்டது",
+      "ஆசாரியர்களின் உணவாக வைக்கப்பட்டது",
+      "தூபபீடத்தின் மேல் மட்டுமே வைக்கப்பட்டது"
+    ],
+    "bible_reference": "Leviticus 16:14–15",
+    "correct_option": "A",
+    "explanation_en": "The high priest sprinkled the blood in the Most Holy Place as part of the atonement ritual.",
+    "explanation_ta": "பாவநிவிர்த்திச் சடங்கின் ஒரு பகுதியாக பிரதான ஆசாரியன் மகா பரிசுத்த ஸ்தலத்தில் இரத்தத்தைத் தெளித்தான்."
+  },
+  {
+    "quiz_date": "2027-02-19",
+    "sort_order": 5,
+    "question_en": "What happened to the live goat after the high priest confessed Israel’s sins over it?",
+    "question_ta": "பிரதான ஆசாரியன் இஸ்ரவேலின் பாவங்களை உயிருள்ள வெள்ளாட்டுக்கடாவின் மேல் அறிக்கையிட்டபின் அது என்ன செய்யப்பட்டது?",
+    "options_en": [
+      "It was sent into the wilderness",
+      "It was offered on the altar",
+      "It was kept inside the sanctuary",
+      "It was given to the congregation"
+    ],
+    "options_ta": [
+      "அது வனாந்தரத்திற்கு அனுப்பப்பட்டது",
+      "அது பலிபீடத்தில் பலியிடப்பட்டது",
+      "அது பரிசுத்த ஸ்தலத்திற்குள் வைக்கப்பட்டது",
+      "அது சபையாருக்குக் கொடுக்கப்பட்டது"
+    ],
+    "bible_reference": "Leviticus 16:20–22",
+    "correct_option": "A",
+    "explanation_en": "The goat carried the confessed sins away into an uninhabited land.",
+    "explanation_ta": "அறிக்கையிடப்பட்ட பாவங்களைச் சுமந்துகொண்டு அந்த ஆடு குடியில்லாத வனாந்தரத்திற்குச் சென்றது."
+  },
+  {
+    "quiz_date": "2027-02-20",
+    "sort_order": 1,
+    "question_en": "When Jesus asked the disciples who He was, what did Peter answer?",
+    "question_ta": "தாம் யார் என்று இயேசு சீடர்களைக் கேட்டபோது பேதுரு என்ன பதிலளித்தார்?",
+    "options_en": [
+      "You are the Christ",
+      "You are Elijah",
+      "You are John the Baptist",
+      "You are one of the prophets"
+    ],
+    "options_ta": [
+      "நீர் கிறிஸ்து",
+      "நீர் எலியா",
+      "நீர் ஸ்நானகன் யோவான்",
+      "நீர் தீர்க்கதரிசிகளில் ஒருவர்"
+    ],
+    "bible_reference": "Mark 8:27–30",
+    "correct_option": "A",
+    "explanation_en": "Peter confessed that Jesus is the Christ.",
+    "explanation_ta": "இயேசுவே கிறிஸ்து என்று பேதுரு அறிக்கையிட்டார்."
+  },
+  {
+    "quiz_date": "2027-02-20",
+    "sort_order": 2,
+    "question_en": "What did Jesus say a person must do to follow Him?",
+    "question_ta": "தம்மைப் பின்பற்ற ஒருவர் என்ன செய்ய வேண்டும் என்று இயேசு கூறினார்?",
+    "options_en": [
+      "Deny himself, take up his cross, and follow",
+      "Seek earthly honour first",
+      "Avoid every responsibility",
+      "Become wealthy before serving"
+    ],
+    "options_ta": [
+      "தன்னைத் தானே வெறுத்து, தன் சிலுவையை எடுத்துக்கொண்டு பின்பற்ற வேண்டும்",
+      "முதலில் உலகப் புகழைத் தேட வேண்டும்",
+      "எல்லாப் பொறுப்புகளையும் தவிர்க்க வேண்டும்",
+      "ஊழியம் செய்வதற்கு முன் செல்வந்தராக வேண்டும்"
+    ],
+    "bible_reference": "Mark 8:34",
+    "correct_option": "A",
+    "explanation_en": "Discipleship requires self-denial and willingness to follow Jesus faithfully.",
+    "explanation_ta": "சீடத்துவம் என்பது சுயத்தை மறுத்து இயேசுவை உண்மையுடன் பின்பற்றத் தயாராக இருப்பதாகும்."
+  },
+  {
+    "quiz_date": "2027-02-20",
+    "sort_order": 3,
+    "question_en": "Which animals were identified as unclean for eating in Leviticus 11?",
+    "question_ta": "லேவியராகமம் 11-ல் உண்ணக்கூடாத அசுத்தமான விலங்குகளாக எவை குறிப்பிடப்பட்டன?",
+    "options_en": [
+      "Animals that do not have both a divided hoof and chew the cud",
+      "All animals that live on land",
+      "Every animal that has four legs",
+      "Only animals that live in cold regions"
+    ],
+    "options_ta": [
+      "குளம்பு பிளவாகவும் அசைபோடுகிறதுமாகிய இரண்டு அடையாளங்களும் இல்லாதவை",
+      "நிலத்தில் வாழும் எல்லா விலங்குகளும்",
+      "நான்கு கால்களுள்ள எல்லா விலங்குகளும்",
+      "குளிரான பகுதிகளில் வாழும் விலங்குகள் மட்டுமே"
+    ],
+    "bible_reference": "Leviticus 11:3–8",
+    "correct_option": "A",
+    "explanation_en": "For land animals, the text gives the two signs of a divided hoof and chewing the cud.",
+    "explanation_ta": "நிலத்தில் வாழும் விலங்குகளுக்கு பிளவான குளம்பும் அசைபோடுதலும் என்ற இரண்டு அடையாளங்களை வேதம் கூறுகிறது."
+  },
+  {
+    "quiz_date": "2027-02-20",
+    "sort_order": 4,
+    "question_en": "How many days was a woman to remain in the purification period after giving birth to a son, before the additional thirty-three days?",
+    "question_ta": "ஆண் குழந்தையைப் பெற்றெடுத்த பெண், அடுத்த முப்பத்துமூன்று நாட்களுக்கு முன் சுத்திகரிப்பு காலத்தில் எத்தனை நாட்கள் இருக்க வேண்டும்?",
+    "options_en": [
+      "Seven days",
+      "Three days",
+      "Fourteen days",
+      "Forty days"
+    ],
+    "options_ta": [
+      "ஏழு நாட்கள்",
+      "மூன்று நாட்கள்",
+      "பதினான்கு நாட்கள்",
+      "நாற்பது நாட்கள்"
+    ],
+    "bible_reference": "Leviticus 12:2–4",
+    "correct_option": "A",
+    "explanation_en": "Leviticus describes seven days followed by thirty-three additional days.",
+    "explanation_ta": "லேவியராகமம் ஏழு நாட்களையும் அதன் பின் கூடுதலாக முப்பத்துமூன்று நாட்களையும் குறிப்பிடுகிறது."
+  },
+  {
+    "quiz_date": "2027-02-20",
+    "sort_order": 5,
+    "question_en": "Why did Jesus warn that gaining the whole world cannot compensate for losing one’s soul?",
+    "question_ta": "உலகம் முழுவதையும் ஆதாயப்படுத்தினாலும் ஆத்துமாவை இழப்பதற்கு ஈடாகாது என்று இயேசு ஏன் எச்சரித்தார்?",
+    "options_en": [
+      "The soul is more valuable than worldly gain",
+      "Worldly possessions last forever",
+      "Money can purchase eternal life",
+      "The world belongs only to the disciples"
+    ],
+    "options_ta": [
+      "உலக ஆதாயத்தைவிட ஆத்துமா அதிக மதிப்புள்ளது",
+      "உலகச் செல்வங்கள் என்றென்றும் நிலைத்திருக்கும்",
+      "பணத்தால் நித்திய ஜீவனை வாங்கலாம்",
+      "உலகம் சீடர்களுக்கு மட்டுமே சொந்தமானது"
+    ],
+    "bible_reference": "Mark 8:35–37",
+    "correct_option": "A",
+    "explanation_en": "Jesus emphasized the incomparable value of a person’s life before God.",
+    "explanation_ta": "தேவனுக்கு முன்பாக மனித வாழ்வின் ஒப்பற்ற மதிப்பை இயேசு வலியுறுத்தினார்."
+  },
+  {
+    "quiz_date": "2027-02-21",
+    "sort_order": 1,
+    "question_en": "At the transfiguration, which three disciples were with Jesus?",
+    "question_ta": "மறுரூபமாதலின்போது இயேசுவுடன் இருந்த மூன்று சீடர்கள் யார்?",
+    "options_en": [
+      "Peter, James, and John",
+      "Peter, Andrew, and Matthew",
+      "James, John, and Thomas",
+      "Andrew, Philip, and Peter"
+    ],
+    "options_ta": [
+      "பேதுரு, யாக்கோபு, யோவான்",
+      "பேதுரு, அந்திரேயா, மத்தேயு",
+      "யாக்கோபு, யோவான், தோமா",
+      "அந்திரேயா, பிலிப்பு, பேதுரு"
+    ],
+    "bible_reference": "Mark 9:2",
+    "correct_option": "A",
+    "explanation_en": "Jesus took Peter, James, and John up a high mountain.",
+    "explanation_ta": "இயேசு பேதுரு, யாக்கோபு, யோவான் ஆகியோரை உயர்ந்த மலையில் அழைத்துச் சென்றார்."
+  },
+  {
+    "quiz_date": "2027-02-21",
+    "sort_order": 2,
+    "question_en": "What did the voice from the cloud command the disciples to do?",
+    "question_ta": "மேகத்திலிருந்து வந்த சத்தம் சீடர்களுக்கு என்ன கட்டளையிட்டது?",
+    "options_en": [
+      "Hear Jesus",
+      "Build three tabernacles",
+      "Return to the village",
+      "Offer a sacrifice"
+    ],
+    "options_ta": [
+      "அவருக்குச் செவிகொடுங்கள்",
+      "மூன்று கூடாரங்களைக் கட்டுங்கள்",
+      "கிராமத்திற்குத் திரும்புங்கள்",
+      "ஒரு பலியைச் செலுத்துங்கள்"
+    ],
+    "bible_reference": "Mark 9:7",
+    "correct_option": "A",
+    "explanation_en": "The voice declared Jesus to be the beloved Son and told the disciples to hear Him.",
+    "explanation_ta": "இயேசு அன்பான குமாரன் என்று சத்தம் அறிவித்து, அவருக்குச் செவிகொடுக்கும்படி கூறியது."
+  },
+  {
+    "quiz_date": "2027-02-21",
+    "sort_order": 3,
+    "question_en": "What did Jesus teach about greatness among His followers?",
+    "question_ta": "தம்மைப் பின்பற்றுகிறவர்களிடையே பெரியவனாக இருப்பதைப் பற்றி இயேசு என்ன போதித்தார்?",
+    "options_en": [
+      "Whoever wants to be first must be servant of all",
+      "The greatest must always sit first",
+      "Greatness comes from having many possessions",
+      "Only the oldest disciple can lead"
+    ],
+    "options_ta": [
+      "முதன்மையானவனாக விரும்புகிறவன் எல்லாருக்கும் ஊழியக்காரனாக இருக்க வேண்டும்",
+      "பெரியவன் எப்போதும் முதலில் அமர வேண்டும்",
+      "அதிக உடைமைகள் வைத்திருப்பதால் பெரியவன் ஆகலாம்",
+      "மூத்த சீடன் மட்டுமே தலைமை தாங்கலாம்"
+    ],
+    "bible_reference": "Mark 9:33–35",
+    "correct_option": "A",
+    "explanation_en": "Jesus redefined greatness through humble service.",
+    "explanation_ta": "தாழ்மையான ஊழியத்தின் மூலம் பெரியவராக இருப்பதை இயேசு விளக்கினார்."
+  },
+  {
+    "quiz_date": "2027-02-21",
+    "sort_order": 4,
+    "question_en": "What was the priest instructed to examine when someone had a suspicious skin swelling or spot?",
+    "question_ta": "ஒருவருக்கு சந்தேகத்திற்கிடமான தோல் வீக்கம் அல்லது தழும்பு இருந்தால் ஆசாரியன் எதைப் பரிசோதிக்க வேண்டும்?",
+    "options_en": [
+      "The affected skin and its signs",
+      "The person’s family wealth",
+      "The person’s occupation",
+      "The person’s place of birth"
+    ],
+    "options_ta": [
+      "பாதிக்கப்பட்ட தோலையும் அதன் அடையாளங்களையும்",
+      "அந்த மனிதரின் குடும்பச் செல்வத்தையும்",
+      "அந்த மனிதரின் தொழிலையும்",
+      "அந்த மனிதரின் பிறந்த இடத்தையும்"
+    ],
+    "bible_reference": "Leviticus 13:1–8",
+    "correct_option": "A",
+    "explanation_en": "The priest examined the skin signs and followed the prescribed procedure to determine uncleanness.",
+    "explanation_ta": "தோலின் அடையாளங்களை ஆசாரியன் பரிசோதித்து, அசுத்தத்தைத் தீர்மானிக்கக் கூறப்பட்ட முறையைப் பின்பற்றினான்."
+  },
+  {
+    "quiz_date": "2027-02-21",
+    "sort_order": 5,
+    "question_en": "In Psalm 27, what does David say the Lord is to him?",
+    "question_ta": "சங்கீதம் 27-ல் கர்த்தர் தமக்கு என்னவாக இருக்கிறார் என்று தாவீது கூறுகிறார்?",
+    "options_en": [
+      "His light and salvation",
+      "His earthly kingdom",
+      "His military strength alone",
+      "His storehouse of wealth"
+    ],
+    "options_ta": [
+      "தமது வெளிச்சமும் இரட்சிப்புமாக",
+      "தமது பூமிக்குரிய ராஜ்யமாக",
+      "தமது இராணுவ வலிமை மட்டுமாக",
+      "தமது செல்வக் களஞ்சியமாக"
+    ],
+    "bible_reference": "Psalm 27:1",
+    "correct_option": "A",
+    "explanation_en": "David declares the Lord to be his light, salvation, and the strength of his life.",
+    "explanation_ta": "கர்த்தர் தமது வெளிச்சமும் இரட்சிப்பும் ஜீவனின் பெலனுமாயிருக்கிறார் என்று தாவீது அறிவிக்கிறார்."
+  },
+  {
+    "quiz_date": "2027-02-22",
+    "sort_order": 1,
+    "question_en": "What was the purpose of the purification regulations described in Leviticus 15?",
+    "question_ta": "லேவியராகமம் 15-ல் கூறப்பட்ட சுத்திகரிப்பு விதிகளின் நோக்கம் என்ன?",
+    "options_en": [
+      "To teach how to deal with bodily discharges and ritual uncleanness",
+      "To establish the tribes’ land boundaries",
+      "To appoint kings over Israel",
+      "To describe the construction of the ark"
+    ],
+    "options_ta": [
+      "உடல் சுரப்புகளையும் சடங்கு அசுத்தத்தையும் எவ்வாறு கையாள வேண்டும் என்று கற்பிப்பது",
+      "கோத்திரங்களின் நில எல்லைகளை நிர்ணயிப்பது",
+      "இஸ்ரவேலுக்கு ராஜாக்களை நியமிப்பது",
+      "பேழை கட்டப்பட்ட விதத்தை விவரிப்பது"
+    ],
+    "bible_reference": "Leviticus 15:1–33",
+    "correct_option": "A",
+    "explanation_en": "The chapter gives instructions concerning bodily discharges, washing, and purification.",
+    "explanation_ta": "உடல் சுரப்புகள், கழுவுதல், சுத்திகரிப்பு ஆகியவற்றைக் குறித்து இந்த அதிகாரம் வழிமுறைகளை வழங்குகிறது."
+  },
+  {
+    "quiz_date": "2027-02-22",
+    "sort_order": 2,
+    "question_en": "How often did the high priest enter the Most Holy Place on the Day of Atonement in the described ritual?",
+    "question_ta": "விவரிக்கப்பட்ட பாவநிவிர்த்தி சடங்கில் பிரதான ஆசாரியன் மகா பரிசுத்த ஸ்தலத்திற்குள் எத்தனை முறை சென்றான்?",
+    "options_en": [
+      "Several times as the ritual required",
+      "Only once in his lifetime",
+      "Every morning of the year",
+      "Only after the feast of booths"
+    ],
+    "options_ta": [
+      "சடங்கின் தேவைக்கேற்ப பல முறை",
+      "தன் வாழ்நாளில் ஒரே முறை",
+      "ஆண்டின் ஒவ்வொரு காலையிலும்",
+      "கூடாரப்பண்டிகைக்குப் பிறகு மட்டுமே"
+    ],
+    "bible_reference": "Leviticus 16:12–15",
+    "correct_option": "A",
+    "explanation_en": "The instructions describe separate entries connected with incense and the blood offerings.",
+    "explanation_ta": "தூபத்துடனும் இரத்தப் பலிகளுடனும் தொடர்புடைய தனித்தனி பிரவேசங்களை இந்த வழிமுறைகள் விவரிக்கின்றன."
+  },
+  {
+    "quiz_date": "2027-02-22",
+    "sort_order": 3,
+    "question_en": "What did the Lord promise to do for His people in Psalm 28?",
+    "question_ta": "சங்கீதம் 28-ல் தமது ஜனங்களுக்கு என்ன செய்வதாக கர்த்தர் வாக்குத்தத்தம் செய்கிறார்?",
+    "options_en": [
+      "He is their strength and saving refuge",
+      "He will make them rulers of every nation",
+      "He will remove every responsibility",
+      "He will give them no trials"
+    ],
+    "options_ta": [
+      "அவர் அவர்களுடைய பெலனும் இரட்சிப்பின் அடைக்கலமுமாயிருக்கிறார்",
+      "அவர்களை எல்லா ஜாதிகளுக்கும் ஆட்சியாளர்களாக்குவார்",
+      "எல்லாப் பொறுப்புகளையும் நீக்குவார்",
+      "அவர்களுக்கு எந்தச் சோதனையும் வராது"
+    ],
+    "bible_reference": "Psalm 28:7–9",
+    "correct_option": "A",
+    "explanation_en": "The psalm praises the Lord as strength, shield, and shepherd of His people.",
+    "explanation_ta": "கர்த்தர் தமது ஜனங்களின் பெலனும் கேடகமும் மேய்ப்பருமாயிருக்கிறார் என்று சங்கீதம் துதிக்கிறது."
+  },
+  {
+    "quiz_date": "2027-02-22",
+    "sort_order": 4,
+    "question_en": "What did the high priest do with the blood of the bull offered for himself and his household?",
+    "question_ta": "தனக்காகவும் தன் வீட்டாருக்காகவும் செலுத்தப்பட்ட காளையின் இரத்தத்தை பிரதான ஆசாரியன் என்ன செய்தான்?",
+    "options_en": [
+      "He sprinkled it on and before the mercy seat",
+      "He poured it at the entrance of the camp",
+      "He carried it outside and buried it",
+      "He mixed it with the grain offering"
+    ],
+    "options_ta": [
+      "அதை கிருபாசனத்தின் மேலும் அதற்கு முன்பாகவும் தெளித்தான்",
+      "பாளயத்தின் வாசலில் ஊற்றினான்",
+      "வெளியே எடுத்துச் சென்று புதைத்தான்",
+      "தானியக் காணிக்கையுடன் கலந்தான்"
+    ],
+    "bible_reference": "Leviticus 16:11–14",
+    "correct_option": "A",
+    "explanation_en": "The blood was brought into the Most Holy Place and sprinkled as instructed.",
+    "explanation_ta": "கட்டளையிட்டபடி இரத்தம் மகா பரிசுத்த ஸ்தலத்திற்குள் கொண்டுவரப்பட்டு தெளிக்கப்பட்டது."
+  },
+  {
+    "quiz_date": "2027-02-22",
+    "sort_order": 5,
+    "question_en": "Which statement best summarizes the call in Leviticus 16:30?",
+    "question_ta": "லேவியராகமம் 16:30-ல் உள்ள அழைப்பைச் சிறப்பாகச் சுருக்குவது எது?",
+    "options_en": [
+      "The people were to be cleansed from their sins before the Lord",
+      "The people were to build another altar",
+      "The people were to leave the promised land",
+      "The people were to appoint a new priesthood"
+    ],
+    "options_ta": [
+      "ஜனங்கள் கர்த்தருக்கு முன்பாகத் தங்கள் பாவங்களிலிருந்து சுத்திகரிக்கப்பட வேண்டும்",
+      "ஜனங்கள் இன்னொரு பலிபீடத்தைக் கட்ட வேண்டும்",
+      "ஜனங்கள் வாக்குத்தத்த தேசத்தை விட்டுச் செல்ல வேண்டும்",
+      "ஜனங்கள் புதிய ஆசாரியத்துவத்தை நியமிக்க வேண்டும்"
+    ],
+    "bible_reference": "Leviticus 16:29–30",
+    "correct_option": "A",
+    "explanation_en": "The Day of Atonement was appointed for cleansing from all sins before the Lord.",
+    "explanation_ta": "கர்த்தருக்கு முன்பாக எல்லாப் பாவங்களிலிருந்தும் சுத்திகரிக்கப்படுவதற்காகப் பாவநிவிர்த்தி நாள் நியமிக்கப்பட்டது."
+  },
+  {
+    "quiz_date": "2027-02-23",
+    "sort_order": 1,
+    "question_en": "What did Jesus say about the kingdom of God and receiving it like a little child?",
+    "question_ta": "தேவனுடைய ராஜ்யத்தை ஒரு சிறு பிள்ளையைப்போல் ஏற்றுக்கொள்வதைப் பற்றி இயேசு என்ன கூறினார்?",
+    "options_en": [
+      "One must receive it with childlike trust",
+      "Only children may enter it",
+      "It is earned by impressive achievements",
+      "It belongs to the wealthy"
+    ],
+    "options_ta": [
+      "சிறுபிள்ளையின் நம்பிக்கையுடன் அதை ஏற்றுக்கொள்ள வேண்டும்",
+      "பிள்ளைகள் மட்டுமே அதில் பிரவேசிக்கலாம்",
+      "சிறந்த சாதனைகளால் அதைச் சம்பாதிக்கலாம்",
+      "அது செல்வந்தர்களுக்குரியது"
+    ],
+    "bible_reference": "Mark 10:13–16",
+    "correct_option": "A",
+    "explanation_en": "Jesus welcomed children and taught that the kingdom must be received like a child.",
+    "explanation_ta": "இயேசு பிள்ளைகளை ஏற்றுக்கொண்டு, தேவனுடைய ராஜ்யத்தைப் பிள்ளையைப்போல் ஏற்றுக்கொள்ள வேண்டும் என்று கற்பித்தார்."
+  },
+  {
+    "quiz_date": "2027-02-23",
+    "sort_order": 2,
+    "question_en": "What did Jesus tell the rich man he lacked?",
+    "question_ta": "ஐசுவரியமுள்ள மனிதனிடம் தனக்குக் குறைவாயிருப்பது என்ன என்று இயேசு கூறினார்?",
+    "options_en": [
+      "He should sell what he had, give to the poor, and follow Jesus",
+      "He should become a ruler",
+      "He should travel to Egypt",
+      "He should offer a thousand animals"
+    ],
+    "options_ta": [
+      "தன்னிடம் உள்ளதை விற்று ஏழைகளுக்குக் கொடுத்து இயேசுவைப் பின்பற்ற வேண்டும்",
+      "அவன் ஆட்சியாளனாக வேண்டும்",
+      "அவன் எகிப்துக்குப் பயணம் செய்ய வேண்டும்",
+      "ஆயிரம் மிருகங்களைப் பலியிட வேண்டும்"
+    ],
+    "bible_reference": "Mark 10:21",
+    "correct_option": "A",
+    "explanation_en": "Jesus exposed the man’s attachment to possessions and invited him to follow Him.",
+    "explanation_ta": "அந்த மனிதனின் செல்வப்பற்றை இயேசு வெளிப்படுத்தி, தம்மைப் பின்பற்ற அழைத்தார்."
+  },
+  {
+    "quiz_date": "2027-02-23",
+    "sort_order": 3,
+    "question_en": "According to Leviticus 17, where were the Israelites to bring their sacrifices?",
+    "question_ta": "லேவியராகமம் 17-ன்படி இஸ்ரவேலர் தங்கள் பலிகளை எங்கே கொண்டுவர வேண்டும்?",
+    "options_en": [
+      "To the entrance of the tent of meeting before the Lord",
+      "To any private place they selected",
+      "To the nearest foreign shrine",
+      "To the king’s palace"
+    ],
+    "options_ta": [
+      "கர்த்தருடைய சந்நிதியில் ஆசரிப்புக் கூடாரத்தின் வாசலுக்கு",
+      "அவர்கள் விரும்பிய எந்தத் தனியிடத்திற்கும்",
+      "அருகிலுள்ள அந்நிய ஆலயத்திற்கும்",
+      "ராஜாவின் அரண்மனைக்கும்"
+    ],
+    "bible_reference": "Leviticus 17:3–6",
+    "correct_option": "A",
+    "explanation_en": "The instruction centralized the prescribed sacrifices at the tent of meeting.",
+    "explanation_ta": "கட்டளையிடப்பட்ட பலிகள் ஆசரிப்புக் கூடாரத்தில் செலுத்தப்பட வேண்டும் என்று இந்தக் கட்டளை கூறியது."
+  },
+  {
+    "quiz_date": "2027-02-23",
+    "sort_order": 4,
+    "question_en": "What reason does Leviticus 17 give for not eating blood?",
+    "question_ta": "இரத்தத்தைப் புசிக்கக்கூடாது என்பதற்கு லேவியராகமம் 17 என்ன காரணம் கூறுகிறது?",
+    "options_en": [
+      "The life of the flesh is in the blood",
+      "Blood was considered ordinary water",
+      "Blood belonged to the king",
+      "Blood could not be stored"
+    ],
+    "options_ta": [
+      "மாம்சத்தின் உயிர் இரத்தத்தில் இருக்கிறது",
+      "இரத்தம் சாதாரண தண்ணீராகக் கருதப்பட்டது",
+      "இரத்தம் ராஜாவுக்குச் சொந்தமானது",
+      "இரத்தத்தைச் சேமிக்க முடியாது"
+    ],
+    "bible_reference": "Leviticus 17:10–14",
+    "correct_option": "A",
+    "explanation_en": "The passage connects blood with life and assigns it a sacred role in atonement.",
+    "explanation_ta": "இரத்தம் உயிருடன் தொடர்புடையது என்றும் பாவநிவிர்த்தியில் அதற்கு பரிசுத்தமான பங்கு உண்டு என்றும் இப்பகுதி கூறுகிறது."
+  },
+  {
+    "quiz_date": "2027-02-23",
+    "sort_order": 5,
+    "question_en": "What central principle is emphasized in Leviticus 18 concerning Israel’s conduct?",
+    "question_ta": "இஸ்ரவேலரின் நடத்தையைப் பற்றி லேவியராகமம் 18 வலியுறுத்தும் முக்கியக் கொள்கை எது?",
+    "options_en": [
+      "They must not follow the practices of Egypt or Canaan but obey God",
+      "They must copy the customs of surrounding nations",
+      "They must avoid all family relationships",
+      "They must live without any laws"
+    ],
+    "options_ta": [
+      "எகிப்து, கானான் தேசங்களின் வழக்கங்களைப் பின்பற்றாமல் தேவனுக்குக் கீழ்ப்படிய வேண்டும்",
+      "சுற்றியுள்ள ஜாதிகளின் பழக்கங்களைப் பின்பற்ற வேண்டும்",
+      "எல்லா குடும்ப உறவுகளையும் தவிர்க்க வேண்டும்",
+      "எந்தச் சட்டமும் இல்லாமல் வாழ வேண்டும்"
+    ],
+    "bible_reference": "Leviticus 18:1–5",
+    "correct_option": "A",
+    "explanation_en": "God called Israel to live differently from the nations and keep His statutes.",
+    "explanation_ta": "ஜாதிகளிலிருந்து வேறுபட்ட வாழ்க்கை வாழ்ந்து தேவனுடைய கட்டளைகளைக் கைக்கொள்ளும்படி தேவன் இஸ்ரவேலை அழைத்தார்."
+  },
+  {
+    "quiz_date": "2027-02-24",
+    "sort_order": 1,
+    "question_en": "What did Jesus do when James and John asked for places of honour?",
+    "question_ta": "கௌரவமான இடங்களைக் கேட்ட யாக்கோபு யோவானுக்கு இயேசு என்ன போதித்தார்?",
+    "options_en": [
+      "Greatness means becoming a servant",
+      "Greatness means ruling harshly",
+      "Greatness means receiving praise",
+      "Greatness means avoiding suffering"
+    ],
+    "options_ta": [
+      "பெருமை என்பது ஊழியக்காரனாக இருப்பதாகும்",
+      "பெருமை என்பது கடுமையாக ஆட்சி செய்வதாகும்",
+      "பெருமை என்பது புகழைப் பெறுவதாகும்",
+      "பெருமை என்பது பாடுகளைத் தவிர்ப்பதாகும்"
+    ],
+    "bible_reference": "Mark 10:35–45",
+    "correct_option": "A",
+    "explanation_en": "Jesus taught that the Son of Man came to serve and give His life as a ransom for many.",
+    "explanation_ta": "மனுஷகுமாரன் ஊழியம் பெற அல்ல, ஊழியம் செய்யவும் அநேகருக்காகத் தம்முடைய ஜீவனை மீட்கும் பொருளாகக் கொடுக்கவும் வந்தார் என்று இயேசு போதித்தார்."
+  },
+  {
+    "quiz_date": "2027-02-24",
+    "sort_order": 2,
+    "question_en": "What did blind Bartimaeus call Jesus?",
+    "question_ta": "குருடனான பர்திமேயு இயேசுவை எவ்வாறு அழைத்தான்?",
+    "options_en": [
+      "Son of David",
+      "Son of Joseph",
+      "King of Rome",
+      "Teacher of Galilee"
+    ],
+    "options_ta": [
+      "தாவீதின் குமாரன்",
+      "யோசேப்பின் குமாரன்",
+      "ரோமாவின் ராஜா",
+      "கலிலேயாவின் போதகர்"
+    ],
+    "bible_reference": "Mark 10:46–48",
+    "correct_option": "A",
+    "explanation_en": "Bartimaeus cried out to Jesus as the Son of David and asked for mercy.",
+    "explanation_ta": "தாவீதின் குமாரனே என்று கூப்பிட்டு பர்திமேயு இயேசுவிடம் இரக்கம் கேட்டான்."
+  },
+  {
+    "quiz_date": "2027-02-24",
+    "sort_order": 3,
+    "question_en": "What command about loving one’s neighbour appears in Leviticus 19?",
+    "question_ta": "லேவியராகமம் 19-ல் அயலானை நேசிப்பதைப் பற்றிய கட்டளை எது?",
+    "options_en": [
+      "Love your neighbour as yourself",
+      "Love only those who are wealthy",
+      "Ignore the needs of strangers",
+      "Repay every offence immediately"
+    ],
+    "options_ta": [
+      "உன்னிடத்தில் நீ அன்புகூருவதுபோல் உன் அயலானிடத்திலும் அன்புகூர வேண்டும்",
+      "செல்வந்தர்களை மட்டுமே நேசிக்க வேண்டும்",
+      "அந்நியரின் தேவைகளைப் புறக்கணிக்க வேண்டும்",
+      "ஒவ்வொரு குற்றத்திற்கும் உடனே பழிவாங்க வேண்டும்"
+    ],
+    "bible_reference": "Leviticus 19:18",
+    "correct_option": "A",
+    "explanation_en": "Leviticus commands love for one’s neighbour as oneself.",
+    "explanation_ta": "தன்னைப்போல் அயலானிடத்திலும் அன்புகூரும்படி லேவியராகமம் கட்டளையிடுகிறது."
+  },
+  {
+    "quiz_date": "2027-02-24",
+    "sort_order": 4,
+    "question_en": "What does Psalm 29 say the voice of the Lord is upon the waters?",
+    "question_ta": "சங்கீதம் 29-ல் கர்த்தருடைய சத்தம் தண்ணீர்களின்மேல் எப்படியிருக்கிறது என்று கூறப்படுகிறது?",
+    "options_en": [
+      "Powerful and full of majesty",
+      "Weak and uncertain",
+      "Silent and distant",
+      "Gentle like a whisper only"
+    ],
+    "options_ta": [
+      "வல்லமையும் மகத்துவமும் நிறைந்தது",
+      "பலவீனமும் நிச்சயமற்றதுமாக",
+      "மௌனமாகவும் தொலைவாகவும்",
+      "மெல்லிய கிசுகிசுப்பாக மட்டுமே"
+    ],
+    "bible_reference": "Psalm 29:3–4",
+    "correct_option": "A",
+    "explanation_en": "The psalm describes the Lord’s voice as powerful and majestic.",
+    "explanation_ta": "கர்த்தருடைய சத்தம் வல்லமையும் மகத்துவமும் உடையது என்று சங்கீதம் விவரிக்கிறது."
+  },
+  {
+    "quiz_date": "2027-02-24",
+    "sort_order": 5,
+    "question_en": "Which instruction in Leviticus 20 summarizes God’s call to His people?",
+    "question_ta": "லேவியராகமம் 20-ல் தேவன் தமது ஜனங்களுக்கு விடுக்கும் அழைப்பைச் சுருக்குவது எது?",
+    "options_en": [
+      "Be holy, for the Lord is holy",
+      "Become like the nations around you",
+      "Seek power above obedience",
+      "Trust in idols for protection"
+    ],
+    "options_ta": [
+      "கர்த்தர் பரிசுத்தர்; ஆகையால் பரிசுத்தராயிருங்கள்",
+      "சுற்றியுள்ள ஜாதிகளைப்போல் ஆகுங்கள்",
+      "கீழ்ப்படிதலைவிட அதிகாரத்தைத் தேடுங்கள்",
+      "பாதுகாப்பிற்காக விக்கிரகங்களை நம்புங்கள்"
+    ],
+    "bible_reference": "Leviticus 20:7–8, 26",
+    "correct_option": "A",
+    "explanation_en": "God called Israel to be set apart for Him and to keep His statutes.",
+    "explanation_ta": "தமக்கென்று பிரித்தெடுக்கப்பட்டு தமது கட்டளைகளைக் கைக்கொள்ளும்படி தேவன் இஸ்ரவேலை அழைத்தார்."
+  },
+  {
+    "quiz_date": "2027-02-25",
+    "sort_order": 1,
+    "question_en": "How did Jesus enter Jerusalem at the beginning of Mark 11?",
+    "question_ta": "மாற்கு 11-ன் தொடக்கத்தில் இயேசு எவ்வாறு எருசலேமுக்குள் பிரவேசித்தார்?",
+    "options_en": [
+      "Riding on a colt",
+      "Riding on a war horse",
+      "Walking with Roman soldiers",
+      "Sailing across the sea"
+    ],
+    "options_ta": [
+      "கழுதைக்குட்டியின் மேல் ஏறி",
+      "போர்க்குதிரையின் மேல் ஏறி",
+      "ரோமப் படைவீரர்களுடன் நடந்து",
+      "கடல் வழியாகப் படகில்"
+    ],
+    "bible_reference": "Mark 11:1–7",
+    "correct_option": "A",
+    "explanation_en": "Jesus entered Jerusalem riding on a colt, fulfilling the prophetic picture of the humble King.",
+    "explanation_ta": "தாழ்மையான ராஜாவைக் குறிக்கும் தீர்க்கதரிசனக் காட்சியை நிறைவேற்றி இயேசு கழுதைக்குட்டியின் மேல் எருசலேமுக்குள் வந்தார்."
+  },
+  {
+    "quiz_date": "2027-02-25",
+    "sort_order": 2,
+    "question_en": "What did the crowd shout as Jesus entered Jerusalem?",
+    "question_ta": "இயேசு எருசலேமுக்குள் வந்தபோது கூட்டத்தினர் என்ன ஆர்ப்பரித்தனர்?",
+    "options_en": [
+      "Hosanna; blessed is He who comes in the name of the Lord",
+      "Long live Caesar",
+      "Let the temple be destroyed",
+      "Peace to the Roman army"
+    ],
+    "options_ta": [
+      "ஓசன்னா; கர்த்தருடைய நாமத்தினாலே வருகிறவர் ஸ்தோத்திரிக்கப்பட்டவர்",
+      "இராயன் நீடூழி வாழ்க",
+      "ஆலயம் அழிக்கப்படட்டும்",
+      "ரோமப் படைக்கு சமாதானம்"
+    ],
+    "bible_reference": "Mark 11:9–10",
+    "correct_option": "A",
+    "explanation_en": "The crowd welcomed Jesus with words of praise and blessing.",
+    "explanation_ta": "துதிக்கும் ஸ்தோத்திர வார்த்தைகளால் கூட்டத்தினர் இயேசுவை வரவேற்றனர்."
+  },
+  {
+    "quiz_date": "2027-02-25",
+    "sort_order": 3,
+    "question_en": "What did Jesus do to the fig tree that had leaves but no fruit?",
+    "question_ta": "இலைகள் இருந்தும் கனியில்லாத அத்திமரத்திற்கு இயேசு என்ன செய்தார்?",
+    "options_en": [
+      "He pronounced that no one would eat fruit from it again",
+      "He planted it beside the temple",
+      "He ordered the disciples to water it",
+      "He gathered its leaves"
+    ],
+    "options_ta": [
+      "இனி ஒருவனும் அதின் கனியைப் புசிக்காதிருப்பான் என்று கூறினார்",
+      "அதை ஆலயத்தின் அருகில் நட்டார்",
+      "சீடர்களை அதற்குத் தண்ணீர் ஊற்றச் சொன்னார்",
+      "அதன் இலைகளைப் பறித்தார்"
+    ],
+    "bible_reference": "Mark 11:12–14",
+    "correct_option": "A",
+    "explanation_en": "Jesus spoke judgment over the fruitless tree; the disciples later saw it withered.",
+    "explanation_ta": "கனியற்ற மரத்தின் மீது இயேசு நியாயத்தீர்ப்பை அறிவித்தார்; பின்னர் அது பட்டுப்போனதைச் சீடர்கள் கண்டார்கள்."
+  },
+  {
+    "quiz_date": "2027-02-25",
+    "sort_order": 4,
+    "question_en": "What does Leviticus 21 teach about the holiness expected of priests?",
+    "question_ta": "ஆசாரியர்களிடம் எதிர்பார்க்கப்படும் பரிசுத்தத்தைப் பற்றி லேவியராகமம் 21 என்ன கற்பிக்கிறது?",
+    "options_en": [
+      "They were to observe special holiness requirements in their service",
+      "They could ignore all ceremonial instructions",
+      "They were exempt from honouring God",
+      "They could serve idols when travelling"
+    ],
+    "options_ta": [
+      "தங்கள் ஊழியத்தில் விசேஷ பரிசுத்த விதிகளைக் கடைப்பிடிக்க வேண்டும்",
+      "எல்லாச் சடங்கு கட்டளைகளையும் புறக்கணிக்கலாம்",
+      "தேவனை மதிப்பதிலிருந்து விலக்கு பெற்றவர்கள்",
+      "பயணம் செய்யும்போது விக்கிரகங்களை வணங்கலாம்"
+    ],
+    "bible_reference": "Leviticus 21:1–8",
+    "correct_option": "A",
+    "explanation_en": "The chapter sets apart the priests for holy service and gives instructions for their conduct.",
+    "explanation_ta": "பரிசுத்த ஊழியத்திற்காக ஆசாரியர்கள் பிரித்தெடுக்கப்பட்டு, அவர்களுடைய நடத்தைக்கான வழிமுறைகள் இந்த அதிகாரத்தில் கொடுக்கப்பட்டுள்ளன."
+  },
+  {
+    "quiz_date": "2027-02-25",
+    "sort_order": 5,
+    "question_en": "Who was permitted to eat the holy food according to Leviticus 22?",
+    "question_ta": "லேவியராகமம் 22-ன்படி பரிசுத்தமான உணவை யார் புசிக்க அனுமதிக்கப்பட்டார்கள்?",
+    "options_en": [
+      "Those who belonged to the priest’s household and met the stated conditions",
+      "Every visitor to the camp",
+      "Any foreign merchant",
+      "Only the king and his officers"
+    ],
+    "options_ta": [
+      "கூறப்பட்ட நிபந்தனைகளைப் பூர்த்திசெய்த ஆசாரியனுடைய வீட்டாரில் உள்ளவர்கள்",
+      "பாளயத்திற்கு வரும் ஒவ்வொரு பார்வையாளரும்",
+      "எந்த அந்நிய வியாபாரியும்",
+      "ராஜாவும் அவருடைய அதிகாரிகளும் மட்டுமே"
+    ],
+    "bible_reference": "Leviticus 22:10–13",
+    "correct_option": "A",
+    "explanation_en": "The chapter restricts holy food to eligible members of the priest’s household, with stated exceptions.",
+    "explanation_ta": "ஆசாரியனுடைய வீட்டாரில் தகுதியுள்ளவர்களுக்கே பரிசுத்த உணவு அனுமதிக்கப்பட்டது; சில குறிப்பிட்ட விதிவிலக்குகளும் கூறப்பட்டன."
   }
 ]
