@@ -10232,68 +10232,68 @@
   {
     "quiz_date": "2027-04-11",
     "sort_order": 1,
-    "question_en": "What did Joshua and Israel do after discovering Achan's sin?",
-    "question_ta": "ஆகானின் பாவத்தைக் கண்டுபிடித்தபின் யோசுவாவும் இஸ்ரவேலரும் என்ன செய்தார்கள்?",
+    "question_en": "What did Achsah ask her father Caleb to give her in addition to the land he had given her?",
+    "question_ta": "தன் தகப்பனாகிய காலேப் கொடுத்த நிலத்துடன் கூடுதலாக எதைத் தரும்படி அக்சாள் கேட்டாள்?",
     "options_en": [
-      "They ignored the matter",
-      "They crowned Achan king",
-      "They left the land",
-      "They dealt with the sin according to the Lord's command"
+      "A city wall",
+      "A royal palace",
+      "A herd of horses",
+      "Springs of water"
     ],
     "options_ta": [
-      "அந்தக் காரியத்தைப் பொருட்படுத்தவில்லை",
-      "ஆகானுக்கு முடிசூட்டினார்கள்",
-      "தேசத்தைவிட்டுச் சென்றார்கள்",
-      "கர்த்தருடைய கட்டளையின்படி அந்தப் பாவத்தைக் கையாண்டார்கள்"
+      "பட்டண மதில்",
+      "ராஜ அரண்மனை",
+      "குதிரைகளின் மந்தை",
+      "நீரூற்றுகள்"
     ],
-    "bible_reference": "Joshua 7:24–26",
+    "bible_reference": "Joshua 15:18–19",
     "correct_option": "D",
-    "explanation_en": "Achan and what belonged to him were judged, and the place was named the Valley of Achor.",
-    "explanation_ta": "ஆகானும் அவனுக்குரியவைகளும் நியாயந்தீர்க்கப்பட்டன; அந்த இடம் ஆகோர் பள்ளத்தாக்கு என்று அழைக்கப்பட்டது."
+    "explanation_en": "Achsah asked for springs of water, and Caleb gave her the upper and lower springs.",
+    "explanation_ta": "நீரூற்றுகளைக் கேட்ட அக்சாளுக்கு காலேப் மேல் நீரூற்றுகளையும் கீழ் நீரூற்றுகளையும் கொடுத்தான்."
   },
   {
     "quiz_date": "2027-04-11",
     "sort_order": 2,
-    "question_en": "What did the Lord tell Joshua to do after Israel's sin had been dealt with?",
-    "question_ta": "இஸ்ரவேலரின் பாவம் கையாளப்பட்டபின் யோசுவா என்ன செய்யும்படி கர்த்தர் கூறினார்?",
+    "question_en": "Which tribe received its inheritance in the hill country of Ephraim?",
+    "question_ta": "எப்பிராயீமின் மலைநாட்டில் தங்கள் சுதந்தரத்தைப் பெற்ற கோத்திரம் எது?",
     "options_en": [
-      "Go up and attack Ai",
-      "Return to Egypt",
-      "Destroy the ark",
-      "Stop the conquest"
+      "The children of Joseph",
+      "The tribe of Reuben",
+      "The tribe of Gad",
+      "The tribe of Simeon"
     ],
     "options_ta": [
-      "புறப்பட்டு ஆயியைத் தாக்க",
-      "எகிப்துக்குத் திரும்ப",
-      "உடன்படிக்கைப் பெட்டியை அழிக்க",
-      "தேசத்தைக் கைப்பற்றுவதை நிறுத்த"
+      "யோசேப்பின் பிள்ளைகள்",
+      "ரூபன் கோத்திரம்",
+      "காத் கோத்திரம்",
+      "சிமியோன் கோத்திரம்"
     ],
-    "bible_reference": "Joshua 8:1",
+    "bible_reference": "Joshua 16:1, 5",
     "correct_option": "A",
-    "explanation_en": "The Lord encouraged Joshua not to fear and commanded him to go against Ai.",
-    "explanation_ta": "பயப்படாமல் ஆயிக்கு விரோதமாகப் போகும்படி கர்த்தர் யோசுவாவை ஊக்கப்படுத்திக் கட்டளையிட்டார்."
+    "explanation_en": "Joshua 16 describes the inheritance allotted to the children of Joseph, including the territory of Ephraim.",
+    "explanation_ta": "எப்பிராயீமின் பிரதேசம் உட்பட யோசேப்பின் பிள்ளைகளுக்குக் கொடுக்கப்பட்ட சுதந்தரத்தை யோசுவா 16 விவரிக்கிறது."
   },
   {
     "quiz_date": "2027-04-11",
     "sort_order": 3,
-    "question_en": "What did Israel do after the victory at Ai, according to Joshua 8?",
-    "question_ta": "யோசுவா 8-ன்படி ஆயியில் வெற்றிபெற்றபின் இஸ்ரவேலர் என்ன செய்தார்கள்?",
+    "question_en": "What did the children of Joseph say because they were a great people?",
+    "question_ta": "தாங்கள் பெரிய ஜனமாக இருப்பதால் யோசேப்பின் பிள்ளைகள் என்ன கூறினார்கள்?",
     "options_en": [
-      "They returned to the wilderness",
-      "They made a treaty with Egypt",
-      "They built an altar and read the law",
-      "They abandoned Mount Ebal"
+      "We do not want any inheritance",
+      "We will return to Egypt",
+      "The hill country is not enough for us",
+      "Give our land to Judah"
     ],
     "options_ta": [
-      "வனாந்தரத்திற்குத் திரும்பினார்கள்",
-      "எகிப்துடன் உடன்படிக்கை செய்தார்கள்",
-      "பலிபீடம் கட்டி நியாயப்பிரமாணத்தை வாசித்தார்கள்",
-      "ஏபால் மலையைக் கைவிட்டார்கள்"
+      "எங்களுக்கு எந்தச் சுதந்தரமும் வேண்டாம்",
+      "நாங்கள் எகிப்துக்குத் திரும்புவோம்",
+      "மலைநாடு எங்களுக்குப் போதாது",
+      "எங்கள் நிலத்தை யூதாவுக்குக் கொடுங்கள்"
     ],
-    "bible_reference": "Joshua 8:30–35",
+    "bible_reference": "Joshua 17:14",
     "correct_option": "C",
-    "explanation_en": "Joshua built an altar on Mount Ebal, and the law was read before the people.",
-    "explanation_ta": "யோசுவா ஏபால் மலையில் பலிபீடம் கட்டி ஜனங்களுக்கு முன்பாக நியாயப்பிரமாணத்தை வாசித்தான்."
+    "explanation_en": "The children of Joseph asked for more land because they were numerous.",
+    "explanation_ta": "தாங்கள் பெருகியிருந்ததால் இன்னும் அதிக நிலம் வேண்டும் என்று யோசேப்பின் பிள்ளைகள் கேட்டார்கள்."
   },
   {
     "quiz_date": "2027-04-11",
@@ -10320,24 +10320,24 @@
   {
     "quiz_date": "2027-04-11",
     "sort_order": 5,
-    "question_en": "What did Joshua write on the stones at Mount Ebal?",
-    "question_ta": "ஏபால் மலையில் இருந்த கற்களின்மேல் யோசுவா எதை எழுதினான்?",
+    "question_en": "What did the Ephraimites fail to do to the Canaanites who lived in Gezer?",
+    "question_ta": "கேசேரில் வாழ்ந்த கானானியருக்கு எப்பிராயீமியர் என்ன செய்யத் தவறினார்கள்?",
     "options_en": [
-      "A copy of the law of Moses",
-      "The names of the twelve spies",
-      "The history of Egypt",
-      "The list of Canaanite kings"
+      "Drive them out",
+      "Make them priests",
+      "Give them the tabernacle",
+      "Send them to Egypt"
     ],
     "options_ta": [
-      "மோசேயின் நியாயப்பிரமாணத்தின் பிரதியை",
-      "பன்னிரண்டு வேவுகாரரின் பெயர்களை",
-      "எகிப்தின் சரித்திரத்தை",
-      "கானானிய ராஜாக்களின் பட்டியலை"
+      "அவர்களைத் துரத்திவிட",
+      "அவர்களை ஆசாரியர்களாக்க",
+      "அவர்களுக்கு ஆசரிப்புக் கூடாரத்தைக் கொடுக்க",
+      "அவர்களை எகிப்துக்கு அனுப்ப"
     ],
-    "bible_reference": "Joshua 8:32",
+    "bible_reference": "Joshua 16:10",
     "correct_option": "A",
-    "explanation_en": "Joshua wrote on the stones a copy of the law of Moses.",
-    "explanation_ta": "மோசேயின் நியாயப்பிரமாணத்தின் பிரதியை யோசுவா கற்களின்மேல் எழுதினான்."
+    "explanation_en": "The Ephraimites did not drive out the Canaanites who lived in Gezer; they remained among them.",
+    "explanation_ta": "கேசேரில் வாழ்ந்த கானானியரை எப்பிராயீமியர் துரத்திவிடவில்லை; அவர்கள் அவர்களுக்குள் குடியிருந்தார்கள்."
   },
   {
     "quiz_date": "2027-04-12",
@@ -10518,24 +10518,24 @@
   {
     "quiz_date": "2027-04-13",
     "sort_order": 4,
-    "question_en": "What did the Levites receive instead of one large tribal territory?",
-    "question_ta": "ஒரு பெரிய கோத்திரப் பிரதேசத்திற்குப் பதிலாக லேவியர் எதைப் பெற்றார்கள்?",
+    "question_en": "Which tribe received its inheritance by lot as the seventh portion?",
+    "question_ta": "சீட்டுப்போட்டு ஏழாம் பங்காகத் தங்கள் சுதந்தரத்தைப் பெற்ற கோத்திரம் எது?",
     "options_en": [
-      "The throne of Israel",
-      "The land of Egypt",
-      "The city of Jericho alone",
-      "Cities to dwell in with surrounding pasturelands"
+      "The tribe of Judah",
+      "The tribe of Benjamin",
+      "The tribe of Issachar",
+      "The tribe of Dan"
     ],
     "options_ta": [
-      "இஸ்ரவேலின் சிங்காசனம்",
-      "எகிப்தின் தேசம்",
-      "எரிகோ பட்டணம் மட்டும்",
-      "சுற்றியுள்ள மேய்ச்சல் நிலங்களுடன் குடியிருக்கப் பட்டணங்கள்"
+      "யூதா கோத்திரம்",
+      "பென்யமீன் கோத்திரம்",
+      "இசக்கார் கோத்திரம்",
+      "தாண் கோத்திரம்"
     ],
-    "bible_reference": "Joshua 21:1–3",
+    "bible_reference": "Joshua 19:40–48",
     "correct_option": "D",
-    "explanation_en": "The Levites received cities and pasturelands among the other tribes.",
-    "explanation_ta": "மற்ற கோத்திரங்களுக்குள் லேவியர் குடியிருக்கப் பட்டணங்களையும் மேய்ச்சல் நிலங்களையும் பெற்றார்கள்."
+    "explanation_en": "The seventh lot came out for the tribe of Dan, whose inheritance is described in this passage.",
+    "explanation_ta": "ஏழாம் சீட்டு தாண் கோத்திரத்திற்குக் கிடைத்தது; அவர்களுடைய சுதந்தரம் இந்தப் பகுதியில் விவரிக்கப்படுகிறது."
   },
   {
     "quiz_date": "2027-04-13",
