@@ -8054,24 +8054,24 @@
   {
     "quiz_date": "2027-03-29",
     "sort_order": 2,
-    "question_en": "What did Zacchaeus promise to do with his possessions after meeting Jesus?",
-    "question_ta": "இயேசுவைச் சந்தித்தபின் சகேயு தன் ஆஸ்திகளைக் குறித்து என்ன செய்வதாக வாக்குக் கொடுத்தான்?",
+    "question_en": "In the parable of the Pharisee and the tax collector, who went down to his house justified?",
+    "question_ta": "பரிசேயனும் ஆயக்காரனும் பற்றிய உவமையில் யார் நீதிமானாக்கப்பட்டவராகத் தன் வீட்டிற்குத் திரும்பினான்?",
     "options_en": [
-      "Keep everything and leave town",
-      "Give all his possessions to the soldiers",
-      "Build a synagogue for the rich",
-      "Give half to the poor and repay those he had cheated fourfold"
+      "The Pharisee who praised his own goodness",
+      "The man who gave the largest offering",
+      "The tax collector who humbled himself",
+      "The man who held a public office"
     ],
     "options_ta": [
-      "எல்லாவற்றையும் வைத்துக்கொண்டு ஊரைவிட்டுச் செல்ல",
-      "தன் ஆஸ்திகளையெல்லாம் சேவகருக்குக் கொடுக்க",
-      "செல்வந்தருக்காக ஜெபஆலயம் கட்ட",
-      "பாதியை ஏழைகளுக்குக் கொடுத்து அபகரித்தவர்களுக்கு நான்கு மடங்காகத் திரும்பச் செலுத்த"
+      "தன் நன்மைகளைப் புகழ்ந்த பரிசேயன்",
+      "மிகப்பெரிய காணிக்கை கொடுத்தவன்",
+      "தன்னைத் தாழ்த்தின ஆயக்காரன்",
+      "பொது பதவியில் இருந்தவன்"
     ],
-    "bible_reference": "Luke 19:8",
-    "correct_option": "D",
-    "explanation_en": "A",
-    "explanation_ta": "Zacchaeus showed repentance through generous giving and restitution."
+    "bible_reference": "Luke 18:13–14",
+    "correct_option": "C",
+    "explanation_en": "Jesus said the humble tax collector, rather than the self-exalting Pharisee, went home justified.",
+    "explanation_ta": "தன்னை உயர்த்தின பரிசேயனைவிடத் தன்னைத் தாழ்த்தின ஆயக்காரனே நீதிமானாக்கப்பட்டவனாகத் திரும்பினான் என்று இயேசு கூறினார்."
   },
   {
     "quiz_date": "2027-03-29",
@@ -8142,46 +8142,46 @@
   {
     "quiz_date": "2027-03-30",
     "sort_order": 1,
-    "question_en": "What did Jesus say the chief priests and scribes wanted to do to Him after hearing the parable of the wicked tenants?",
-    "question_ta": "துன்மார்க்கமான குடியானவர்களின் உவமையைக் கேட்டபின் பிரதான ஆசாரியரும் வேதபாரகரும் இயேசுவுக்கு என்ன செய்ய விரும்பினர்?",
+    "question_en": "In the parable of the ten minas, what did the nobleman give his servants before travelling to a far country?",
+    "question_ta": "பத்து மினாவின் உவமையில், தூரதேசத்திற்குப் புறப்படுவதற்கு முன் பிரபு தன் ஊழியர்களிடம் எதைக் கொடுத்தான்?",
     "options_en": [
-      "Lay hands on Him",
-      "Invite Him to rule",
-      "Ask Him to build the temple",
-      "Make Him their high priest"
+      "A book of the law",
+      "A field to cultivate",
+      "Ten minas to be put to use",
+      "A flock of sheep"
     ],
     "options_ta": [
-      "அவரைப் பிடிக்க",
-      "அவரை ஆளும்படி அழைக்க",
-      "ஆலயத்தைக் கட்டும்படி கேட்க",
-      "தங்கள் பிரதான ஆசாரியராக்க"
+      "நியாயப்பிரமாணப் புத்தகம்",
+      "பயிரிடுவதற்கான வயல்",
+      "பயன்படுத்தும்படி பத்து மினாக்கள்",
+      "ஆடுகளின் மந்தை"
     ],
-    "bible_reference": "Luke 20:19",
-    "correct_option": "A",
-    "explanation_en": "A",
-    "explanation_ta": "They understood that the parable was spoken against them and sought to seize Jesus."
+    "bible_reference": "Luke 19:12–13",
+    "correct_option": "C",
+    "explanation_en": "The nobleman entrusted his servants with minas and instructed them to do business until he returned.",
+    "explanation_ta": "திரும்பிவரும்வரையில் வியாபாரம் செய்யும்படி பிரபு தன் ஊழியர்களிடம் மினாக்களை ஒப்படைத்தான்."
   },
   {
     "quiz_date": "2027-03-30",
     "sort_order": 2,
-    "question_en": "What did Jesus say should be given to Caesar?",
-    "question_ta": "இராயனுக்குக் கொடுக்கவேண்டியது எது என்று இயேசு கூறினார்?",
+    "question_en": "What question did the Sadducees ask Jesus about the resurrection?",
+    "question_ta": "உயிர்த்தெழுதலைக் குறித்து சதுசேயர்கள் இயேசுவிடம் என்ன கேள்வி கேட்டார்கள்?",
     "options_en": [
-      "The things that belong to God",
-      "The things that are Caesar's",
-      "The temple vessels",
-      "The firstfruits of the land"
+      "Who would be the greatest in the kingdom?",
+      "When would the temple be rebuilt?",
+      "Whose wife would a woman be after marrying seven brothers in succession?",
+      "How many times should a person forgive? "
     ],
     "options_ta": [
-      "தேவனுக்குரியவைகளை",
-      "இராயனுடையவைகளை இராயனுக்கு",
-      "ஆலயப் பாத்திரங்களை",
-      "தேசத்தின் முதற்பலன்களை"
+      "ராஜ்யத்தில் பெரியவன் யார்?",
+      "ஆலயம் எப்போது மீண்டும் கட்டப்படும்?",
+      "ஏழு சகோதரர்களைத் தொடர்ந்து மணந்த பெண் உயிர்த்தெழுதலில் யாருடைய மனைவியாக இருப்பாள்?",
+      "ஒருவன் எத்தனை முறை மன்னிக்க வேண்டும்?"
     ],
-    "bible_reference": "Luke 20:25",
-    "correct_option": "B",
-    "explanation_en": "A",
-    "explanation_ta": "Jesus distinguished civil obligations from what belongs to God."
+    "bible_reference": "Luke 20:27–33",
+    "correct_option": "C",
+    "explanation_en": "The Sadducees presented a hypothetical case involving seven brothers to challenge belief in the resurrection.",
+    "explanation_ta": "உயிர்த்தெழுதலை மறுத்த சதுசேயர்கள் ஏழு சகோதரர்களைக் குறித்த ஒரு கற்பனையான நிகழ்வை முன்வைத்து இயேசுவைக் கேட்டார்கள்."
   },
   {
     "quiz_date": "2027-03-30",
@@ -8274,24 +8274,24 @@
   {
     "quiz_date": "2027-03-31",
     "sort_order": 2,
-    "question_en": "Whom did Jesus observe giving two small coins into the temple treasury?",
-    "question_ta": "ஆலயக் காணிக்கைப் பெட்டியில் இரண்டு சிறிய காசுகளைப் போட்டது யார் என்று இயேசு கவனித்தார்?",
+    "question_en": "What did Jesus teach about the God of Abraham, Isaac, and Jacob?",
+    "question_ta": "ஆபிரகாமின் தேவனும் ஈசாக்கின் தேவனும் யாக்கோபின் தேவனுமாகிய தேவனைக் குறித்து இயேசு என்ன கற்பித்தார்?",
     "options_en": [
-      "A wealthy ruler",
-      "A Roman soldier",
-      "A priest",
-      "A poor widow"
+      "He rules only over Israel",
+      "He forgets those who have died",
+      "He is not the God of the dead, but of the living",
+      "He has no power over death"
     ],
     "options_ta": [
-      "செல்வந்த ஆட்சியாளர்",
-      "ரோமப் படைவீரன்",
-      "ஆசாரியன்",
-      "ஏழையான விதவை"
+      "அவர் இஸ்ரவேலின்மேல் மட்டுமே ஆளுகிறார்",
+      "மரித்தவர்களை அவர் மறந்துவிடுகிறார்",
+      "அவர் மரித்தோருக்குத் தேவனல்ல, ஜீவனுள்ளோருக்கே தேவன்",
+      "மரணத்தின்மேல் அவருக்கு அதிகாரமில்லை"
     ],
-    "bible_reference": "Luke 21:1–2",
-    "correct_option": "D",
-    "explanation_en": "A",
-    "explanation_ta": "Jesus noticed a poor widow giving two small coins."
+    "bible_reference": "Luke 20:37–38",
+    "correct_option": "C",
+    "explanation_en": "Jesus used God's words to Moses to show that God is the God of the living.",
+    "explanation_ta": "ஜீவனுள்ளோரின் தேவன் தேவனே என்பதை மோசேயிடம் தேவன் கூறிய வார்த்தைகளால் இயேசு விளக்கினார்."
   },
   {
     "quiz_date": "2027-03-31",
