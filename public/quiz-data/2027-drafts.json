@@ -13858,5 +13858,775 @@
     "bible_reference": "Psalm 70:1",
     "explanation_en": "David asks God to make haste to deliver him and come quickly to his help.",
     "explanation_ta": "தன்னை விடுவித்து உதவுவதற்கு தேவன் விரைவாக வரும்படி தாவீது வேண்டுகிறார்."
+  },
+  {
+    "quiz_date": "2027-05-14",
+    "sort_order": 1,
+    "question_en": "What did the apostles ask the believers to choose in Acts 6?",
+    "question_ta": "ஊழியத்திற்காக விசுவாசிகள் எதைத் தேர்ந்தெடுக்கும்படி அப்போஸ்தலர்கள் கேட்டார்கள்?",
+    "options_en": [
+      "Seven men of good reputation",
+      "Twelve soldiers",
+      "Three priests",
+      "Five rulers"
+    ],
+    "options_ta": [
+      "ஏழு நற்சாட்சி பெற்ற மனிதர்கள்",
+      "பன்னிரண்டு வீரர்கள்",
+      "மூன்று ஆசாரியர்கள்",
+      "ஐந்து ஆட்சியாளர்கள்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Acts 6:3",
+    "explanation_en": "The seven were chosen to help with the daily distribution so the apostles could focus on prayer and the ministry of the word.",
+    "explanation_ta": "தினசரி உணவு பகிர்ந்தளிக்கும் பணியை ஏழுபேர் கவனிக்கவும், அப்போஸ்தலர்கள் ஜெபத்திலும் வசன ஊழியத்திலும் கவனம் செலுத்தவும் அவர்கள் தேர்ந்தெடுக்கப்பட்டார்கள்."
+  },
+  {
+    "quiz_date": "2027-05-14",
+    "sort_order": 2,
+    "question_en": "Who was chosen among the seven and was described as full of faith and the Holy Spirit?",
+    "question_ta": "ஏழு பேரில் விசுவாசத்தாலும் பரிசுத்த ஆவியாலும் நிறைந்தவர் என்று குறிப்பிடப்பட்டவர் யார்?",
+    "options_en": [
+      "Philip",
+      "Stephen",
+      "Nicolas",
+      "Prochorus"
+    ],
+    "options_ta": [
+      "பிலிப்பு",
+      "ஸ்தேவான்",
+      "நிக்கொலாவு",
+      "புரொகொரு"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Acts 6:5",
+    "explanation_en": "Stephen was among those chosen, and the passage specially describes him as full of faith and the Holy Spirit.",
+    "explanation_ta": "தேர்ந்தெடுக்கப்பட்டவர்களில் ஸ்தேவானும் ஒருவர்; அவர் விசுவாசத்தாலும் பரிசுத்த ஆவியாலும் நிறைந்தவர் என்று வேதம் சிறப்பாகக் கூறுகிறது."
+  },
+  {
+    "quiz_date": "2027-05-14",
+    "sort_order": 3,
+    "question_en": "Who became king of Judah after Saul's death, according to 2 Samuel 2?",
+    "question_ta": "சவுலின் மரணத்திற்குப் பிறகு யூதாவின் ராஜாவானவர் யார்?",
+    "options_en": [
+      "Ish-bosheth",
+      "Abner",
+      "David",
+      "Joab"
+    ],
+    "options_ta": [
+      "ஈஸ்போசேத்",
+      "அப்னேர்",
+      "தாவீது",
+      "யோவாப்"
+    ],
+    "correct_option": "C",
+    "bible_reference": "2 Samuel 2:4",
+    "explanation_en": "The men of Judah anointed David king over the house of Judah at Hebron.",
+    "explanation_ta": "யூதா கோத்திரத்தார் எபிரோனில் தாவீதை யூதா வீட்டின்மேல் ராஜாவாக அபிஷேகம் செய்தார்கள்."
+  },
+  {
+    "quiz_date": "2027-05-14",
+    "sort_order": 4,
+    "question_en": "Which commander supported Ish-bosheth, Saul's son?",
+    "question_ta": "சவுலின் மகனான ஈஸ்போசேத்தை ஆதரித்த படைத்தலைவன் யார்?",
+    "options_en": [
+      "Joab",
+      "Abner",
+      "Benaiah",
+      "Abishai"
+    ],
+    "options_ta": [
+      "யோவாப்",
+      "அப்னேர்",
+      "பெனாயா",
+      "அபிசாய்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "2 Samuel 2:8-9",
+    "explanation_en": "Abner took Ish-bosheth and made him king over Israel.",
+    "explanation_ta": "அப்னேர் ஈஸ்போசேத்தை இஸ்ரவேலின்மேல் ராஜாவாக்கினான்."
+  },
+  {
+    "quiz_date": "2027-05-14",
+    "sort_order": 5,
+    "question_en": "What did David do when he heard that the men of Jabesh-gilead had buried Saul?",
+    "question_ta": "சவுலை யாபேஷ்கீலேயாத் மக்கள் அடக்கம் செய்ததை தாவீது கேட்டபோது என்ன செய்தார்?",
+    "options_en": [
+      "He sent messengers to bless and thank them",
+      "He rebuked them",
+      "He ignored the news",
+      "He ordered them to leave"
+    ],
+    "options_ta": [
+      "அவர்களை வாழ்த்தி நன்றி தெரிவிக்க தூதர்களை அனுப்பினார்",
+      "அவர்களைக் கடிந்துகொண்டார்",
+      "அந்தச் செய்தியைப் பொருட்படுத்தவில்லை",
+      "அவர்களை வெளியேறும்படி கட்டளையிட்டார்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "2 Samuel 2:5-6",
+    "explanation_en": "David commended their kindness and prayed that the Lord would show them kindness and faithfulness.",
+    "explanation_ta": "அவர்கள் செய்த நன்மையை தாவீது பாராட்டி, கர்த்தர் அவர்களுக்கு கிருபையும் உண்மையும் காண்பிக்கும்படி வேண்டினார்."
+  },
+  {
+    "quiz_date": "2027-05-15",
+    "sort_order": 1,
+    "question_en": "What did Stephen see when he looked steadfastly into heaven?",
+    "question_ta": "ஸ்தேவான் வானத்தை உற்றுப்பார்த்தபோது என்ன கண்டார்?",
+    "options_en": [
+      "An angel holding a crown",
+      "The heavens opened and the Son of Man standing at God's right hand",
+      "A fiery mountain",
+      "A golden altar"
+    ],
+    "options_ta": [
+      "கிரீடம் ஏந்திய தூதன்",
+      "வானங்கள் திறந்திருக்கவும் மனுஷகுமாரன் தேவனுடைய வலதுபாரிசத்தில் நிற்கவும்",
+      "அக்கினி மலையொன்று",
+      "பொன் பலிபீடம்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Acts 7:55-56",
+    "explanation_en": "Stephen saw God's glory and Jesus standing at the right hand of God.",
+    "explanation_ta": "ஸ்தேவான் தேவனுடைய மகிமையையும், இயேசு தேவனுடைய வலதுபாரிசத்தில் நிற்பதையும் கண்டார்."
+  },
+  {
+    "quiz_date": "2027-05-15",
+    "sort_order": 2,
+    "question_en": "Who was present and consented to Stephen's death?",
+    "question_ta": "ஸ்தேவானின் மரணத்திற்கு சம்மதித்திருந்தவர் யார்?",
+    "options_en": [
+      "Barnabas",
+      "Peter",
+      "Saul",
+      "Philip"
+    ],
+    "options_ta": [
+      "பர்னபா",
+      "பேதுரு",
+      "சவுல்",
+      "பிலிப்பு"
+    ],
+    "correct_option": "C",
+    "bible_reference": "Acts 7:58; 8:1",
+    "explanation_en": "The witnesses laid their clothes at the feet of a young man named Saul, who consented to Stephen's death.",
+    "explanation_ta": "சாட்சிகள் தங்கள் வஸ்திரங்களை சவுல் என்னும் வாலிபனுடைய பாதத்தருகே வைத்தார்கள்; சவுல் ஸ்தேவானின் கொலைக்கு சம்மதித்திருந்தான்."
+  },
+  {
+    "quiz_date": "2027-05-15",
+    "sort_order": 3,
+    "question_en": "What name did David give to the place where he brought the ark?",
+    "question_ta": "பேழையைக் கொண்டுவந்த இடத்திற்கு தாவீது என்ன பெயர் கொடுத்தார்?",
+    "options_en": [
+      "The City of David",
+      "The House of the Lord",
+      "The Valley of Elah",
+      "The City of Saul"
+    ],
+    "options_ta": [
+      "தாவீதின் நகரம்",
+      "கர்த்தருடைய வீடு",
+      "ஏலா பள்ளத்தாக்கு",
+      "சவுலின் நகரம்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "2 Samuel 6:10-12",
+    "explanation_en": "David brought the ark to the City of David with gladness.",
+    "explanation_ta": "தாவீது மகிழ்ச்சியோடு கர்த்தருடைய பெட்டியை தாவீதின் நகரத்திற்குக் கொண்டுவந்தார்."
+  },
+  {
+    "quiz_date": "2027-05-15",
+    "sort_order": 4,
+    "question_en": "What did David desire to build for the Lord?",
+    "question_ta": "கர்த்தருக்காக எதைக் கட்ட தாவீது விரும்பினார்?",
+    "options_en": [
+      "A palace for the priests",
+      "A temple or house",
+      "A fortified city",
+      "A new army camp"
+    ],
+    "options_ta": [
+      "ஆசாரியர்களுக்கான அரண்மனை",
+      "ஆலயம் அல்லது வீடு",
+      "அரணான நகரம்",
+      "புதிய படைத்தளம்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "2 Samuel 7:2",
+    "explanation_en": "David was troubled that he lived in a house of cedar while the ark of God remained in a tent.",
+    "explanation_ta": "தான் கேதுருமர வீட்டில் வாழும்போது தேவனுடைய பெட்டி கூடாரத்தில் இருக்கிறதே என்று தாவீது எண்ணினார்."
+  },
+  {
+    "quiz_date": "2027-05-15",
+    "sort_order": 5,
+    "question_en": "What promise did God make concerning David's house and kingdom?",
+    "question_ta": "தாவீதின் வீட்டையும் ராஜ்யத்தையும் குறித்து தேவன் என்ன வாக்குத்தத்தம் செய்தார்?",
+    "options_en": [
+      "It would end that year",
+      "It would belong to Saul's family",
+      "His throne would be established forever",
+      "It would move to Egypt"
+    ],
+    "options_ta": [
+      "அது அந்த ஆண்டிலேயே முடியும்",
+      "அது சவுலின் குடும்பத்திற்குச் சொந்தமாகும்",
+      "அவனுடைய சிங்காசனம் என்றென்றைக்கும் நிலைநிறுத்தப்படும்",
+      "அது எகிப்துக்குச் செல்லும்"
+    ],
+    "correct_option": "C",
+    "bible_reference": "2 Samuel 7:12-16",
+    "explanation_en": "God promised to establish David's throne and kingdom, pointing to an enduring royal promise.",
+    "explanation_ta": "தாவீதின் ராஜ்யத்தையும் சிங்காசனத்தையும் நிலைநிறுத்துவதாக தேவன் வாக்குத்தத்தம் செய்தார்."
+  },
+  {
+    "quiz_date": "2027-05-16",
+    "sort_order": 1,
+    "question_en": "What did David do when the ark of the Lord was brought into the City of David?",
+    "question_ta": "கர்த்தருடைய பெட்டி தாவீதின் நகரத்திற்குக் கொண்டுவரப்பட்டபோது தாவீது என்ன செய்தார்?",
+    "options_en": [
+      "He danced before the Lord with all his might",
+      "He hid inside the palace",
+      "He left the city",
+      "He offered no worship"
+    ],
+    "options_ta": [
+      "கர்த்தருக்கு முன்பாக முழுப் பலத்தோடும் நடனமாடினார்",
+      "அரண்மனையில் ஒளிந்துகொண்டார்",
+      "நகரத்தைவிட்டு வெளியேறினார்",
+      "ஆராதனை செய்யவில்லை"
+    ],
+    "correct_option": "A",
+    "bible_reference": "2 Samuel 6:14",
+    "explanation_en": "David celebrated before the Lord with all his might.",
+    "explanation_ta": "தாவீது கர்த்தருக்கு முன்பாகத் தன் முழுப் பலத்தோடும் களிகூரினார்."
+  },
+  {
+    "quiz_date": "2027-05-16",
+    "sort_order": 2,
+    "question_en": "Why was Michal displeased with David?",
+    "question_ta": "தாவீதின்மேல் மீகாள் ஏன் அதிருப்தியடைந்தாள்?",
+    "options_en": [
+      "He refused to speak to her",
+      "She despised his public celebration before the Lord",
+      "He gave away the palace",
+      "He appointed new soldiers"
+    ],
+    "options_ta": [
+      "அவளிடம் பேச மறுத்ததால்",
+      "கர்த்தருக்கு முன்பாக அவர் வெளிப்படுத்திய மகிழ்ச்சியை அவள் இகழ்ந்ததால்",
+      "அரண்மனையை அவர் கொடுத்ததால்",
+      "புதிய வீரர்களை நியமித்ததால்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "2 Samuel 6:16, 20",
+    "explanation_en": "Michal despised David in her heart when she saw him leaping and dancing before the Lord.",
+    "explanation_ta": "கர்த்தருக்கு முன்பாகத் துள்ளி நடனமாடிய தாவீதைக் கண்டபோது மீகாள் தன் இருதயத்தில் அவரை இகழ்ந்தாள்."
+  },
+  {
+    "quiz_date": "2027-05-16",
+    "sort_order": 3,
+    "question_en": "To whom did God say that He would be a Father, and he would be a son?",
+    "question_ta": "தாம் தகப்பனாக இருப்பார், அவன் குமாரனாக இருப்பான் என்று தேவன் யாரைக் குறித்து கூறினார்?",
+    "options_en": [
+      "Abner",
+      "Joab",
+      "David's promised descendant",
+      "Ish-bosheth"
+    ],
+    "options_ta": [
+      "அப்னேர்",
+      "யோவாப்",
+      "தாவீதுக்கு வாக்குத்தத்தம் செய்யப்பட்ட சந்ததி",
+      "ஈஸ்போசேத்"
+    ],
+    "correct_option": "C",
+    "bible_reference": "2 Samuel 7:14",
+    "explanation_en": "God spoke of a son in David's royal line and promised a father-son relationship.",
+    "explanation_ta": "தாவீதின் ராஜவம்சத்தில் வரப்போகும் குமாரனைக் குறித்து தேவன் தகப்பன்-குமாரன் உறவை வாக்குத்தத்தம் செய்தார்."
+  },
+  {
+    "quiz_date": "2027-05-16",
+    "sort_order": 4,
+    "question_en": "How did David respond to God's promise through Nathan?",
+    "question_ta": "நாத்தான் மூலம் தேவன் கொடுத்த வாக்குத்தத்தத்திற்கு தாவீது எவ்வாறு பதிலளித்தார்?",
+    "options_en": [
+      "He prayed with humility and thanksgiving",
+      "He demanded more land",
+      "He became angry",
+      "He left Jerusalem"
+    ],
+    "options_ta": [
+      "தாழ்மையுடனும் நன்றியுடனும் ஜெபித்தார்",
+      "மேலும் நிலம் கேட்டார்",
+      "கோபமடைந்தார்",
+      "எருசலேமை விட்டுச் சென்றார்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "2 Samuel 7:18-22",
+    "explanation_en": "David sat before the Lord and expressed humble gratitude for God's grace and promise.",
+    "explanation_ta": "தாவீது கர்த்தருடைய சந்நிதியில் உட்கார்ந்து, தேவனுடைய கிருபைக்கும் வாக்குத்தத்தத்திற்கும் தாழ்மையுடன் நன்றி கூறினார்."
+  },
+  {
+    "quiz_date": "2027-05-16",
+    "sort_order": 5,
+    "question_en": "What was David's central desire in his prayer in 2 Samuel 7?",
+    "question_ta": "2 சாமுவேல் 7-ல் தாவீதின் ஜெபத்தின் மைய விருப்பம் என்ன?",
+    "options_en": [
+      "That his own name become famous",
+      "That God's name be magnified forever",
+      "That Israel conquer every nation",
+      "That he never grow old"
+    ],
+    "options_ta": [
+      "தன் பெயர் புகழ்பெற வேண்டும்",
+      "தேவனுடைய நாமம் என்றென்றைக்கும் மகிமைப்பட வேண்டும்",
+      "இஸ்ரவேல் எல்லா ஜாதிகளையும் வெல்ல வேண்டும்",
+      "தான் ஒருபோதும் முதிராதிருக்க வேண்டும்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "2 Samuel 7:25-26",
+    "explanation_en": "David asked God to establish His word so that God's name would be magnified forever.",
+    "explanation_ta": "தேவனுடைய நாமம் என்றென்றைக்கும் மகிமைப்படும்படி தமது வார்த்தையை நிலைநிறுத்துமாறு தாவீது வேண்டினார்."
+  },
+  {
+    "quiz_date": "2027-05-17",
+    "sort_order": 1,
+    "question_en": "Who was the Ethiopian official whom Philip met on the road?",
+    "question_ta": "வழியில் பிலிப்பு சந்தித்த எத்தியோப்பிய அதிகாரி யார்?",
+    "options_en": [
+      "A soldier",
+      "A royal treasurer or court official",
+      "A fisherman",
+      "A temple musician"
+    ],
+    "options_ta": [
+      "ஒரு படைவீரன்",
+      "அரச பொக்கிஷ அதிகாரி",
+      "ஒரு மீனவர்",
+      "ஆலய இசைக்கலைஞர்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Acts 8:27",
+    "explanation_en": "The man was an important official in charge of the treasury of Candace, queen of the Ethiopians.",
+    "explanation_ta": "அவர் எத்தியோப்பியருடைய ராஜஸ்திரீயாகிய கந்தாகேயின் பொக்கிஷ அதிகாரியாக இருந்தார்."
+  },
+  {
+    "quiz_date": "2027-05-17",
+    "sort_order": 2,
+    "question_en": "Which Scripture was the Ethiopian reading when Philip approached him?",
+    "question_ta": "பிலிப்பு அவரை அணுகியபோது எத்தியோப்பியர் எந்த வேதப்பகுதியை வாசித்துக்கொண்டிருந்தார்?",
+    "options_en": [
+      "Isaiah",
+      "Jeremiah",
+      "Daniel",
+      "Psalms"
+    ],
+    "options_ta": [
+      "ஏசாயா",
+      "எரேமியா",
+      "தானியேல்",
+      "சங்கீதம்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Acts 8:28-32",
+    "explanation_en": "He was reading from the prophet Isaiah, including the passage about the suffering servant.",
+    "explanation_ta": "அவர் ஏசாயா தீர்க்கதரிசியின் புத்தகத்திலிருந்து, பாடுபடும் ஊழியக்காரனைப் பற்றிய பகுதியை வாசித்துக்கொண்டிருந்தார்."
+  },
+  {
+    "quiz_date": "2027-05-17",
+    "sort_order": 3,
+    "question_en": "What happened after Philip explained the good news to the Ethiopian?",
+    "question_ta": "பிலிப்பு எத்தியோப்பியருக்கு சுவிசேஷத்தை விளக்கியபின் என்ன நடந்தது?",
+    "options_en": [
+      "The man returned without believing",
+      "They went to Jerusalem",
+      "The man was baptized",
+      "Philip became a king"
+    ],
+    "options_ta": [
+      "அவர் விசுவாசிக்காமல் திரும்பினார்",
+      "அவர்கள் எருசலேமுக்குச் சென்றார்கள்",
+      "அந்த மனிதன் ஞானஸ்நானம் பெற்றார்",
+      "பிலிப்பு ராஜாவானார்"
+    ],
+    "correct_option": "C",
+    "bible_reference": "Acts 8:36-38",
+    "explanation_en": "The Ethiopian asked to be baptized, and Philip baptized him when they came to water.",
+    "explanation_ta": "எத்தியோப்பியர் ஞானஸ்நானம் பெற விரும்பினார்; தண்ணீரை அடைந்தபோது பிலிப்பு அவருக்கு ஞானஸ்நானம் கொடுத்தார்."
+  },
+  {
+    "quiz_date": "2027-05-17",
+    "sort_order": 4,
+    "question_en": "What did David do for Mephibosheth because of his covenant with Jonathan?",
+    "question_ta": "யோனத்தானுடனான உடன்படிக்கையின் காரணமாக தாவீது மேவிபோசேத்துக்கு என்ன செய்தார்?",
+    "options_en": [
+      "He restored Saul's land to him and gave him a place at the king's table",
+      "He sent him away",
+      "He made him a soldier",
+      "He took his property"
+    ],
+    "options_ta": [
+      "சவுலின் நிலத்தைத் திருப்பிக் கொடுத்து ராஜாவின் பந்தியில் இடமளித்தார்",
+      "அவரை அனுப்பிவிட்டார்",
+      "அவரைப் படைவீரனாக்கினார்",
+      "அவருடைய சொத்தை எடுத்துக்கொண்டார்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "2 Samuel 9:7, 13",
+    "explanation_en": "David showed kindness to Mephibosheth for Jonathan's sake and let him eat continually at the king's table.",
+    "explanation_ta": "யோனத்தானுக்காக தாவீது மேவிபோசேத்துக்கு கிருபை செய்து, அவன் எப்போதும் ராஜாவின் பந்தியில் போஜனம் செய்யும்படி செய்தார்."
+  },
+  {
+    "quiz_date": "2027-05-17",
+    "sort_order": 5,
+    "question_en": "What did David want to show Mephibosheth?",
+    "question_ta": "மேவிபோசேத்துக்கு தாவீது எதை காண்பிக்க விரும்பினார்?",
+    "options_en": [
+      "Military strength",
+      "Punishment",
+      "The kindness of God",
+      "A warning"
+    ],
+    "options_ta": [
+      "இராணுவ வலிமை",
+      "தண்டனை",
+      "தேவனுடைய தயவு",
+      "எச்சரிக்கை"
+    ],
+    "correct_option": "C",
+    "bible_reference": "2 Samuel 9:3",
+    "explanation_en": "David sought to show the kindness of God to someone from Jonathan's family.",
+    "explanation_ta": "யோனத்தானின் குடும்பத்தைச் சேர்ந்த ஒருவருக்கு தேவனுடைய தயவை காண்பிக்க தாவீது விரும்பினார்."
+  },
+  {
+    "quiz_date": "2027-05-18",
+    "sort_order": 1,
+    "question_en": "What happened to Saul when he approached Damascus?",
+    "question_ta": "தமஸ்குவை அணுகியபோது சவுலுக்கு என்ன நடந்தது?",
+    "options_en": [
+      "He heard a trumpet and continued",
+      "A light from heaven flashed around him and he fell to the ground",
+      "He met Peter",
+      "He entered the temple"
+    ],
+    "options_ta": [
+      "எக்காளம் கேட்டு தொடர்ந்து சென்றார்",
+      "வானத்திலிருந்து ஒளி அவரைச் சுற்றிப் பிரகாசித்தது; அவர் தரையில் விழுந்தார்",
+      "பேதுருவைச் சந்தித்தார்",
+      "ஆலயத்திற்குள் சென்றார்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Acts 9:3-4",
+    "explanation_en": "A heavenly light surrounded Saul, and he heard Jesus speak to him.",
+    "explanation_ta": "வானத்திலிருந்து வந்த ஒளி சவுலைச் சுற்றிப் பிரகாசித்தது; இயேசு அவருடன் பேசினார்."
+  },
+  {
+    "quiz_date": "2027-05-18",
+    "sort_order": 2,
+    "question_en": "What was Saul told to do after the encounter?",
+    "question_ta": "அந்தச் சந்திப்புக்குப் பிறகு சவுலிடம் என்ன செய்யும்படி கூறப்பட்டது?",
+    "options_en": [
+      "Return to Jerusalem immediately",
+      "Go into the city and wait for instructions",
+      "Travel to Rome",
+      "Build an altar"
+    ],
+    "options_ta": [
+      "உடனே எருசலேமுக்குத் திரும்பு",
+      "பட்டணத்திற்குள் சென்று அறிவுறுத்தலுக்காகக் காத்திரு",
+      "ரோமுக்குப் பயணம் செய்",
+      "ஒரு பலிபீடம் கட்டு"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Acts 9:6",
+    "explanation_en": "Jesus instructed Saul to enter the city, where he would be told what he must do.",
+    "explanation_ta": "பட்டணத்திற்குள் செல்லும்படி இயேசு சவுலுக்குக் கட்டளையிட்டார்; அங்கே அவர் செய்யவேண்டியது அறிவிக்கப்படும்."
+  },
+  {
+    "quiz_date": "2027-05-18",
+    "sort_order": 3,
+    "question_en": "Who was sent by the Lord to lay hands on Saul?",
+    "question_ta": "சவுல்மேல் கைகளை வைக்க கர்த்தரால் அனுப்பப்பட்டவர் யார்?",
+    "options_en": [
+      "Ananias",
+      "Barnabas",
+      "Philip",
+      "Silas"
+    ],
+    "options_ta": [
+      "அனனியா",
+      "பர்னபா",
+      "பிலிப்பு",
+      "சீலா"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Acts 9:10-17",
+    "explanation_en": "The Lord sent Ananias to Saul so that he might regain his sight and be filled with the Holy Spirit.",
+    "explanation_ta": "சவுல் பார்வைபெற்று பரிசுத்த ஆவியால் நிரப்பப்படும்படி கர்த்தர் அனனியாவை அவரிடம் அனுப்பினார்."
+  },
+  {
+    "quiz_date": "2027-05-18",
+    "sort_order": 4,
+    "question_en": "Why did David's messengers visit Hanun, king of Ammon?",
+    "question_ta": "அம்மோனியரின் ராஜாவாகிய ஆனூனிடம் தாவீதின் தூதர்கள் ஏன் சென்றார்கள்?",
+    "options_en": [
+      "To demand tribute",
+      "To comfort him after his father's death",
+      "To declare war",
+      "To buy horses"
+    ],
+    "options_ta": [
+      "கப்பம் கேட்க",
+      "அவருடைய தகப்பன் மரித்ததற்காக ஆறுதல் கூற",
+      "யுத்தத்தை அறிவிக்க",
+      "குதிரைகள் வாங்க"
+    ],
+    "correct_option": "B",
+    "bible_reference": "2 Samuel 10:1-2",
+    "explanation_en": "David sent messengers to comfort Hanun because his father had shown kindness to David.",
+    "explanation_ta": "ஆனூனின் தகப்பன் தாவீதுக்கு நன்மை செய்திருந்ததால், அவருக்கு ஆறுதல் கூற தாவீது தூதர்களை அனுப்பினார்."
+  },
+  {
+    "quiz_date": "2027-05-18",
+    "sort_order": 5,
+    "question_en": "How did Hanun's officials treat David's messengers?",
+    "question_ta": "ஆனூனின் அதிகாரிகள் தாவீதின் தூதர்களை எவ்வாறு நடத்தினார்கள்?",
+    "options_en": [
+      "They welcomed them warmly",
+      "They gave them gifts",
+      "They humiliated them by shaving and cutting their garments",
+      "They sent them to Jerusalem"
+    ],
+    "options_ta": [
+      "அன்புடன் வரவேற்றார்கள்",
+      "பரிசுகள் கொடுத்தார்கள்",
+      "அவர்களின் தாடியைச் சிரைத்து ஆடைகளை வெட்டி அவமானப்படுத்தினார்கள்",
+      "எருசலேமுக்கு அனுப்பினார்கள்"
+    ],
+    "correct_option": "C",
+    "bible_reference": "2 Samuel 10:4",
+    "explanation_en": "Hanun shaved half their beards and cut their garments, humiliating them.",
+    "explanation_ta": "ஆனூன் அவர்களின் தாடியின் பாதியைச் சிரைத்து, ஆடைகளையும் வெட்டி அவர்களை அவமானப்படுத்தினான்."
+  },
+  {
+    "quiz_date": "2027-05-19",
+    "sort_order": 1,
+    "question_en": "What did Peter learn from the vision of the sheet in Acts 10?",
+    "question_ta": "அப்போஸ்தலர் 10-ல் துணியின் தரிசனத்திலிருந்து பேதுரு என்ன கற்றுக்கொண்டார்?",
+    "options_en": [
+      "God shows no partiality and welcomes those who fear Him and do right",
+      "Only Jews can receive salvation",
+      "Food laws are the only subject of the vision",
+      "Gentiles must become soldiers"
+    ],
+    "options_ta": [
+      "தேவன் பட்சபாதம் காட்டாமல் அவருக்குப் பயந்து நீதிசெய்கிறவர்களை ஏற்றுக்கொள்கிறார்",
+      "யூதர்கள் மட்டுமே இரட்சிப்பைப் பெற முடியும்",
+      "உணவுச் சட்டங்களே தரிசனத்தின் ஒரே பொருள்",
+      "புறஜாதியார் படைவீரர்களாக வேண்டும்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Acts 10:28, 34-35",
+    "explanation_en": "Peter understood that he should not call any person common or unclean, and that God accepts people from every nation who fear Him and do what is right.",
+    "explanation_ta": "எந்த மனிதனையும் தீட்டானவன் என்று எண்ணக்கூடாது என்றும், எல்லா ஜாதிகளிலும் தேவனுக்குப் பயந்து நீதிசெய்கிறவர்களை அவர் ஏற்றுக்கொள்கிறார் என்றும் பேதுரு உணர்ந்தார்."
+  },
+  {
+    "quiz_date": "2027-05-19",
+    "sort_order": 2,
+    "question_en": "Who was Cornelius?",
+    "question_ta": "கொர்நேலியு யார்?",
+    "options_en": [
+      "A Jewish high priest",
+      "A Roman centurion who feared God",
+      "A fisherman from Galilee",
+      "A ruler in Jerusalem"
+    ],
+    "options_ta": [
+      "யூத பிரதான ஆசாரியன்",
+      "தேவனுக்குப் பயந்த ரோம நூற்றுக்கதிபதி",
+      "கலிலேயாவைச் சேர்ந்த மீனவர்",
+      "எருசலேமின் ஆட்சியாளர்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Acts 10:1-2",
+    "explanation_en": "Cornelius was a centurion of the Italian band, devout and one who feared God.",
+    "explanation_ta": "கொர்நேலியு இத்தாலியப் படைப்பிரிவைச் சேர்ந்த நூற்றுக்கதிபதியும் தேவபக்தியுள்ளவரும் தேவனுக்குப் பயந்தவருமாயிருந்தார்."
+  },
+  {
+    "quiz_date": "2027-05-19",
+    "sort_order": 3,
+    "question_en": "What happened while Peter was speaking to Cornelius and his household?",
+    "question_ta": "கொர்நேலியுவின் வீட்டாரிடம் பேதுரு பேசிக்கொண்டிருந்தபோது என்ன நடந்தது?",
+    "options_en": [
+      "The house shook",
+      "An angel closed the door",
+      "The Holy Spirit fell on all who heard the word",
+      "They all left"
+    ],
+    "options_ta": [
+      "வீடு அதிர்ந்தது",
+      "ஒரு தூதன் கதவை மூடினான்",
+      "வசனத்தைக் கேட்ட அனைவர்மேலும் பரிசுத்த ஆவி இறங்கினார்",
+      "அவர்கள் அனைவரும் வெளியேறினார்கள்"
+    ],
+    "correct_option": "C",
+    "bible_reference": "Acts 10:44",
+    "explanation_en": "The Holy Spirit came upon all who heard Peter's message.",
+    "explanation_ta": "பேதுருவின் செய்தியைக் கேட்ட அனைவர்மேலும் பரிசுத்த ஆவி இறங்கினார்."
+  },
+  {
+    "quiz_date": "2027-05-19",
+    "sort_order": 4,
+    "question_en": "What did Nathan tell David through the parable of the poor man's lamb?",
+    "question_ta": "ஏழையின் ஆட்டுக்குட்டி பற்றிய உவமையின் மூலம் நாத்தான் தாவீதிடம் என்ன சொன்னார்?",
+    "options_en": [
+      "You are the man",
+      "You are innocent",
+      "Your kingdom is finished",
+      "Build another altar"
+    ],
+    "options_ta": [
+      "நீயே அந்த மனிதன்",
+      "நீ குற்றமற்றவன்",
+      "உன் ராஜ்யம் முடிந்தது",
+      "மற்றொரு பலிபீடம் கட்டு"
+    ],
+    "correct_option": "A",
+    "bible_reference": "2 Samuel 12:7",
+    "explanation_en": "Nathan confronted David with the truth that he was the rich man in the parable who took the poor man's lamb.",
+    "explanation_ta": "உவமையில் ஏழையின் ஆட்டுக்குட்டியை எடுத்துக்கொண்ட செல்வந்தன் தாவீதுதான் என்று நாத்தான் அவரை எதிர்கொண்டார்."
+  },
+  {
+    "quiz_date": "2027-05-19",
+    "sort_order": 5,
+    "question_en": "How did David respond when Nathan confronted him?",
+    "question_ta": "நாத்தான் தாவீதை எதிர்கொண்டபோது அவர் எவ்வாறு பதிலளித்தார்?",
+    "options_en": [
+      "He denied everything",
+      "He blamed Joab",
+      "He confessed, 'I have sinned against the Lord'",
+      "He left the throne"
+    ],
+    "options_ta": [
+      "எல்லாவற்றையும் மறுத்தார்",
+      "யோவாபைக் குற்றம் சாட்டினார்",
+      "'கர்த்தருக்கு விரோதமாகப் பாவஞ்செய்தேன்' என்று அறிக்கையிட்டார்",
+      "சிங்காசனத்தை விட்டுவிட்டார்"
+    ],
+    "correct_option": "C",
+    "bible_reference": "2 Samuel 12:13",
+    "explanation_en": "David acknowledged his sin, and Nathan told him that the Lord had put away his sin.",
+    "explanation_ta": "தாவீது தன் பாவத்தை ஒப்புக்கொண்டார்; கர்த்தர் அவருடைய பாவத்தை நீக்கிவிட்டார் என்று நாத்தான் கூறினார்."
+  },
+  {
+    "quiz_date": "2027-05-20",
+    "sort_order": 1,
+    "question_en": "What did Absalom do to win the hearts of the people?",
+    "question_ta": "மக்களின் இருதயங்களை வெல்ல அப்சலோம் என்ன செய்தான்?",
+    "options_en": [
+      "He stood by the city gate and promised justice to those who came to him",
+      "He built a temple",
+      "He distributed land to the priests",
+      "He left the country"
+    ],
+    "options_ta": [
+      "நகரவாசலில் நின்று தன்னிடம் வருகிறவர்களுக்கு நியாயம் செய்வதாக வாக்குறுதி அளித்தான்",
+      "ஒரு ஆலயம் கட்டினான்",
+      "ஆசாரியர்களுக்கு நிலம் பகிர்ந்தான்",
+      "நாட்டைவிட்டு வெளியேறினான்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "2 Samuel 15:2-6",
+    "explanation_en": "Absalom presented himself as a better judge and stole the hearts of Israel.",
+    "explanation_ta": "அப்சலோம் தன்னைச் சிறந்த நியாயாதிபதிபோல் காட்டி இஸ்ரவேலரின் இருதயங்களைக் கவர்ந்தான்."
+  },
+  {
+    "quiz_date": "2027-05-20",
+    "sort_order": 2,
+    "question_en": "What did David do when he heard that Absalom had won the hearts of Israel?",
+    "question_ta": "இஸ்ரவேலரின் இருதயங்களை அப்சலோம் கவர்ந்தான் என்று கேட்டபோது தாவீது என்ன செய்தார்?",
+    "options_en": [
+      "He marched against Jerusalem",
+      "He fled from Jerusalem",
+      "He crowned Absalom",
+      "He surrendered to the Philistines"
+    ],
+    "options_ta": [
+      "எருசலேமுக்கு எதிராகப் படையெடுத்தார்",
+      "எருசலேமிலிருந்து தப்பிச் சென்றார்",
+      "அப்சலோமை முடிசூட்டினார்",
+      "பெலிஸ்தரிடம் சரணடைந்தார்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "2 Samuel 15:13-14",
+    "explanation_en": "David left Jerusalem to protect the city from the coming attack.",
+    "explanation_ta": "வரப்போகும் தாக்குதலிலிருந்து நகரத்தைப் பாதுகாக்க தாவீது எருசலேமிலிருந்து வெளியேறினார்."
+  },
+  {
+    "quiz_date": "2027-05-20",
+    "sort_order": 3,
+    "question_en": "What did David ask Hushai to do?",
+    "question_ta": "ஊசாயிடம் தாவீது என்ன செய்யும்படி கேட்டார்?",
+    "options_en": [
+      "Join Absalom's counsel and frustrate Ahithophel's advice",
+      "Return to Gath",
+      "Take the ark away",
+      "Become king"
+    ],
+    "options_ta": [
+      "அப்சலோமின் ஆலோசனையில் சேர்ந்து அகித்தோப்பேலின் ஆலோசனையை முறியடிக்க",
+      "காத்துக்குத் திரும்ப",
+      "பேழையை எடுத்துச் செல்ல",
+      "ராஜாவாக"
+    ],
+    "correct_option": "A",
+    "bible_reference": "2 Samuel 15:32-34",
+    "explanation_en": "David asked Hushai to return to the city and act as a counter to Ahithophel's counsel.",
+    "explanation_ta": "அகித்தோப்பேலின் ஆலோசனையை முறியடிக்க ஊசாய் நகரத்திற்குத் திரும்பும்படி தாவீது கேட்டார்."
+  },
+  {
+    "quiz_date": "2027-05-20",
+    "sort_order": 4,
+    "question_en": "In Psalm 74, what does the psalmist ask God to remember?",
+    "question_ta": "சங்கீதம் 74-ல் சங்கீதக்காரன் தேவன் எதை நினைவுகூரும்படி கேட்கிறார்?",
+    "options_en": [
+      "The enemy's victories only",
+      "His own wealth",
+      "His congregation and the people He redeemed",
+      "The kings of Egypt"
+    ],
+    "options_ta": [
+      "சத்துருவின் வெற்றிகளை மட்டும்",
+      "தன் செல்வத்தை",
+      "தமது சபையையும் மீட்டுக்கொண்ட ஜனங்களையும்",
+      "எகிப்தின் ராஜாக்களை"
+    ],
+    "correct_option": "C",
+    "bible_reference": "Psalm 74:2",
+    "explanation_en": "The psalmist asks God to remember the congregation He purchased and redeemed.",
+    "explanation_ta": "தாம் சம்பாதித்து மீட்டுக்கொண்ட சபையை நினைவுகூரும்படி சங்கீதக்காரன் தேவனிடம் வேண்டுகிறார்."
+  },
+  {
+    "quiz_date": "2027-05-20",
+    "sort_order": 5,
+    "question_en": "What assurance about God is expressed in Psalm 74?",
+    "question_ta": "சங்கீதம் 74-ல் தேவனைப்பற்றி என்ன உறுதி வெளிப்படுத்தப்படுகிறது?",
+    "options_en": [
+      "God is King from of old, working salvation in the earth",
+      "God has no power over creation",
+      "God has forgotten His people forever",
+      "God cannot hear prayer"
+    ],
+    "options_ta": [
+      "தேவன் பூர்வகாலத்திலிருந்து ராஜாவாக இருந்து பூமியில் இரட்சிப்பைச் செய்கிறார்",
+      "சிருஷ்டிப்பின்மேல் தேவனுக்கு அதிகாரமில்லை",
+      "தேவன் தமது ஜனங்களை என்றென்றைக்கும் மறந்துவிட்டார்",
+      "தேவன் ஜெபத்தைக் கேட்க முடியாது"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Psalm 74:12",
+    "explanation_en": "The psalmist declares that God is his King of old, working salvation in the midst of the earth.",
+    "explanation_ta": "தேவன் பூர்வகாலத்திலிருந்து தமது ராஜாவாக இருந்து பூமியின் நடுவே இரட்சிப்பைச் செய்கிறார் என்று சங்கீதக்காரன் அறிவிக்கிறார்."
   }
 ]
