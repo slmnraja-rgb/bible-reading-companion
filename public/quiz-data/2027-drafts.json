@@ -7698,5 +7698,775 @@
     "correct_option": "B",
     "explanation_en": "Moses urged Israel to remember that the Lord Himself would fight for them.",
     "explanation_ta": "கர்த்தரே அவர்களுக்காகப் போராடுவார் என்பதை நினைவுகூர்ந்து பயப்படாதிருக்கும்படி மோசே இஸ்ரவேலை ஊக்குவித்தார்."
+  },
+  {
+    "quiz_date": "2027-03-26",
+    "sort_order": 1,
+    "question_en": "In the parable of the shrewd manager, what did the manager do when he learned he would lose his position?",
+    "question_ta": "தன் பதவியை இழக்கப்போகிறான் என்று அறிந்த உக்கிராணக்காரன் என்ன செய்தான்?",
+    "options_en": [
+      "He called his master's debtors and reduced their bills",
+      "He hid all the master's money",
+      "He left the country",
+      "He asked the debtors to pay twice"
+    ],
+    "options_ta": [
+      "தன் எஜமானுடைய கடனாளிகளை அழைத்து அவர்களுடைய கடன் தொகையைக் குறைத்தான்",
+      "எஜமானுடைய பணத்தையெல்லாம் மறைத்தான்",
+      "தேசத்தைவிட்டு வெளியேறினான்",
+      "கடனாளிகளிடம் இருமடங்கு செலுத்தச் சொன்னான்"
+    ],
+    "bible_reference": "Luke 16:1–7",
+    "correct_option": "A",
+    "explanation_en": "A",
+    "explanation_ta": "The manager changed the debt records to prepare for his future after dismissal."
+  },
+  {
+    "quiz_date": "2027-03-26",
+    "sort_order": 2,
+    "question_en": "What did Jesus say no servant can do?",
+    "question_ta": "எந்த ஊழியனாலும் என்ன செய்ய முடியாது என்று இயேசு கூறினார்?",
+    "options_en": [
+      "Serve faithfully",
+      "Serve two masters",
+      "Help the poor",
+      "Pray to God"
+    ],
+    "options_ta": [
+      "உண்மையுடன் சேவிக்க",
+      "இரண்டு எஜமான்களுக்கு ஊழியஞ்செய்ய",
+      "ஏழைகளுக்கு உதவ",
+      "தேவனிடம் ஜெபிக்க"
+    ],
+    "bible_reference": "Luke 16:13",
+    "correct_option": "B",
+    "explanation_en": "A",
+    "explanation_ta": "A person cannot serve both God and mammon as masters."
+  },
+  {
+    "quiz_date": "2027-03-26",
+    "sort_order": 3,
+    "question_en": "What was the name of the poor man at the rich man's gate?",
+    "question_ta": "ஐசுவரியவானுடைய வாசலருகே கிடந்த ஏழையின் பெயர் என்ன?",
+    "options_en": [
+      "Bartimaeus",
+      "Zacchaeus",
+      "Lazarus",
+      "Jairus"
+    ],
+    "options_ta": [
+      "பர்த்திமேயு",
+      "சகேயு",
+      "லாசரு",
+      "யவீரு"
+    ],
+    "bible_reference": "Luke 16:20",
+    "correct_option": "C",
+    "explanation_en": "A",
+    "explanation_ta": "The poor man was named Lazarus and was covered with sores."
+  },
+  {
+    "quiz_date": "2027-03-26",
+    "sort_order": 4,
+    "question_en": "What was the king of Israel instructed to do with a copy of the law?",
+    "question_ta": "நியாயப்பிரமாணத்தின் பிரதியை வைத்து இஸ்ரவேலின் ராஜா என்ன செய்யவேண்டும் என்று கட்டளையிடப்பட்டது?",
+    "options_en": [
+      "Keep it hidden in the palace",
+      "Read it only once a year",
+      "Give it to foreign kings",
+      "Read it all the days of his life"
+    ],
+    "options_ta": [
+      "அரண்மனையில் அதை மறைத்து வைக்க",
+      "ஆண்டுக்கு ஒருமுறை மட்டும் வாசிக்க",
+      "அந்நிய ராஜாக்களிடம் கொடுக்க",
+      "தன் வாழ்நாளெல்லாம் அதை வாசிக்க"
+    ],
+    "bible_reference": "Deuteronomy 17:18–19",
+    "correct_option": "D",
+    "explanation_en": "A",
+    "explanation_ta": "The king was to read the law continually so that he would learn to fear the Lord and obey it."
+  },
+  {
+    "quiz_date": "2027-03-26",
+    "sort_order": 5,
+    "question_en": "What did God promise to raise up for Israel from among their brethren?",
+    "question_ta": "தங்கள் சகோதரருக்குள்ளிருந்து இஸ்ரவேலருக்காக யாரை எழும்பப்பண்ணுவதாக தேவன் வாக்குத்தத்தம் செய்தார்?",
+    "options_en": [
+      "A foreign emperor",
+      "A prophet like Moses",
+      "A mighty merchant",
+      "A new priestly tribe"
+    ],
+    "options_ta": [
+      "அந்நிய சக்கரவர்த்தி",
+      "மோசேயைப்போன்ற ஒரு தீர்க்கதரிசி",
+      "வல்லமையுள்ள வியாபாரி",
+      "புதிய ஆசாரியக் கோத்திரம்"
+    ],
+    "bible_reference": "Deuteronomy 18:15",
+    "correct_option": "B",
+    "explanation_en": "A",
+    "explanation_ta": "Moses said the Lord would raise up a prophet like him, whom the people must hear."
+  },
+  {
+    "quiz_date": "2027-03-27",
+    "sort_order": 1,
+    "question_en": "What did Jesus say the coming of the Son of Man would be like?",
+    "question_ta": "மனுஷகுமாரனுடைய வருகை எதைப்போலிருக்கும் என்று இயேசு கூறினார்?",
+    "options_en": [
+      "A secret message sent to one village",
+      "A slow procession through the streets",
+      "Lightning that flashes across the sky",
+      "A hidden event in one house"
+    ],
+    "options_ta": [
+      "ஒரு கிராமத்திற்குச் செல்லும் இரகசியச் செய்தியைப்போல",
+      "வீதிகளில் மெதுவாகச் செல்லும் ஊர்வலத்தைப்போல",
+      "வானத்தின் ஒரு பக்கத்திலிருந்து மறுபக்கம்வரை மின்னும் மின்னலைப்போல",
+      "ஒரு வீட்டில் மறைவாக நடக்கும் நிகழ்ச்சியைப்போல"
+    ],
+    "bible_reference": "Luke 17:24",
+    "correct_option": "C",
+    "explanation_en": "A",
+    "explanation_ta": "Jesus described the day of the Son of Man as unmistakable, like lightning across the sky."
+  },
+  {
+    "quiz_date": "2027-03-27",
+    "sort_order": 2,
+    "question_en": "How many lepers returned to thank Jesus after being healed?",
+    "question_ta": "குணமாக்கப்பட்டபின் இயேசுவுக்கு நன்றி செலுத்தத் திரும்பிவந்த குஷ்டரோகிகள் எத்தனை பேர்?",
+    "options_en": [
+      "Three",
+      "Five",
+      "Ten",
+      "One"
+    ],
+    "options_ta": [
+      "மூன்று பேர்",
+      "ஐந்து பேர்",
+      "பத்து பேர்",
+      "ஒருவன்"
+    ],
+    "bible_reference": "Luke 17:15–16",
+    "correct_option": "D",
+    "explanation_en": "A",
+    "explanation_ta": "Only one of the ten returned, glorified God, and thanked Jesus."
+  },
+  {
+    "quiz_date": "2027-03-27",
+    "sort_order": 3,
+    "question_en": "What was Israel told to do when approaching a city before battle?",
+    "question_ta": "யுத்தத்திற்கு முன் ஒரு பட்டணத்தை அணுகும்போது இஸ்ரவேலர் என்ன செய்யவேண்டும் என்று கூறப்பட்டது?",
+    "options_en": [
+      "Offer it terms of peace first",
+      "Destroy every building immediately",
+      "Ask Egypt for permission",
+      "Abandon the promised land"
+    ],
+    "options_ta": [
+      "முதலில் சமாதான நிபந்தனைகளை முன்வைக்க",
+      "உடனே எல்லாக் கட்டிடங்களையும் அழிக்க",
+      "எகிப்திடம் அனுமதி கேட்க",
+      "வாக்குத்தத்த தேசத்தை விட்டுவிட"
+    ],
+    "bible_reference": "Deuteronomy 20:10",
+    "correct_option": "A",
+    "explanation_en": "A",
+    "explanation_ta": "The instruction was to offer peace to a city before engaging it in battle."
+  },
+  {
+    "quiz_date": "2027-03-27",
+    "sort_order": 4,
+    "question_en": "Which cities were appointed as cities of refuge for someone who killed another unintentionally?",
+    "question_ta": "அறியாமல் ஒருவரைக் கொன்றவனுக்காக அடைக்கலப் பட்டணங்களாக எவை நியமிக்கப்பட்டன?",
+    "options_en": [
+      "Cities where he would immediately be executed",
+      "Cities where he could flee and receive a fair hearing",
+      "Only the capital city",
+      "Cities outside Israel"
+    ],
+    "options_ta": [
+      "உடனே அவனுக்குக் கொலைத்தண்டனை வழங்கும் பட்டணங்கள்",
+      "அவன் ஓடிப்போய் நியாயமான விசாரணை பெறக்கூடிய பட்டணங்கள்",
+      "தலைநகரம் மட்டும்",
+      "இஸ்ரவேலுக்கு வெளியேயுள்ள பட்டணங்கள்"
+    ],
+    "bible_reference": "Deuteronomy 19:2–6",
+    "correct_option": "B",
+    "explanation_en": "A",
+    "explanation_ta": "The refuge cities protected the person who caused a death unintentionally until a fair judgment."
+  },
+  {
+    "quiz_date": "2027-03-27",
+    "sort_order": 5,
+    "question_en": "What does Psalm 45 describe as the sceptre of the King's kingdom?",
+    "question_ta": "ராஜாவின் ராஜ்யத்தின் செங்கோல் எதுவாக இருக்கிறது என்று சங்கீதம் 45 விவரிக்கிறது?",
+    "options_en": [
+      "A sceptre of wealth",
+      "A sceptre of military strength",
+      "A sceptre of righteousness",
+      "A sceptre of fear"
+    ],
+    "options_ta": [
+      "செல்வத்தின் செங்கோல்",
+      "இராணுவ வல்லமையின் செங்கோல்",
+      "செம்மையான செங்கோல்",
+      "பயத்தின் செங்கோல்"
+    ],
+    "bible_reference": "Psalm 45:6",
+    "correct_option": "C",
+    "explanation_en": "A",
+    "explanation_ta": "The psalm describes the King's throne as everlasting and His sceptre as righteous."
+  },
+  {
+    "quiz_date": "2027-03-28",
+    "sort_order": 1,
+    "question_en": "What did Jesus say the kingdom of God is like in Luke 18?",
+    "question_ta": "லூக்கா 18-ல் தேவனுடைய ராஜ்யம் எதைப்போலிருக்கிறது என்று இயேசு கூறினார்?",
+    "options_en": [
+      "It belongs only to the wealthy",
+      "It is gained through public honour",
+      "It is entered by military strength",
+      "It must be received like a little child"
+    ],
+    "options_ta": [
+      "அது செல்வந்தருக்கு மட்டுமே உரியது",
+      "பொது மதிப்பினால் பெறப்படுகிறது",
+      "இராணுவ வல்லமையால் பிரவேசிக்கப்படுகிறது",
+      "சிறுபிள்ளையைப்போல ஏற்றுக்கொள்ளப்பட வேண்டும்"
+    ],
+    "bible_reference": "Luke 18:16–17",
+    "correct_option": "D",
+    "explanation_en": "A",
+    "explanation_ta": "Jesus taught that God's kingdom must be received with childlike trust."
+  },
+  {
+    "quiz_date": "2027-03-28",
+    "sort_order": 2,
+    "question_en": "What did the blind man near Jericho call Jesus?",
+    "question_ta": "எரிகோவுக்கருகே இருந்த குருடன் இயேசுவை என்னவென்று அழைத்தான்?",
+    "options_en": [
+      "Son of David",
+      "Son of Joseph",
+      "King of Rome",
+      "Teacher of the law"
+    ],
+    "options_ta": [
+      "தாவீதின் குமாரன்",
+      "யோசேப்பின் குமாரன்",
+      "ரோமாவின் ராஜா",
+      "நியாயப்பிரமாண போதகர்"
+    ],
+    "bible_reference": "Luke 18:38",
+    "correct_option": "A",
+    "explanation_en": "A",
+    "explanation_ta": "The blind man cried out to Jesus as the Son of David and asked for mercy."
+  },
+  {
+    "quiz_date": "2027-03-28",
+    "sort_order": 3,
+    "question_en": "What was Israel commanded not to take as a pledge from a poor neighbour?",
+    "question_ta": "ஏழையான அயலானிடமிருந்து அடமானமாக எதை வாங்கக்கூடாது என்று இஸ்ரவேலருக்குக் கட்டளையிடப்பட்டது?",
+    "options_en": [
+      "A foreign weapon",
+      "A royal garment",
+      "The millstone needed to prepare food",
+      "A herd of cattle"
+    ],
+    "options_ta": [
+      "அந்நிய ஆயுதத்தை",
+      "ராஜ உடையை",
+      "உணவு தயாரிக்கத் தேவையான மாவாட்டும் கல்லை",
+      "மாடுகளின் மந்தையை"
+    ],
+    "bible_reference": "Deuteronomy 24:6",
+    "correct_option": "C",
+    "explanation_en": "A",
+    "explanation_ta": "A millstone was essential for daily food preparation and was not to be taken as security."
+  },
+  {
+    "quiz_date": "2027-03-28",
+    "sort_order": 4,
+    "question_en": "What did Deuteronomy 22 require a person to do if they saw a neighbour's animal straying?",
+    "question_ta": "அயலானுடைய மிருகம் வழிதப்பிச் செல்வதைக் கண்டால் என்ன செய்யவேண்டும் என்று உபாகமம் 22 கட்டளையிடுகிறது?",
+    "options_en": [
+      "Ignore it",
+      "Sell it at the market",
+      "Keep it as a gift",
+      "Return it to the neighbour"
+    ],
+    "options_ta": [
+      "அதைப் பொருட்படுத்தாமல் இருக்க",
+      "சந்தையில் விற்க",
+      "அன்பளிப்பாக வைத்துக்கொள்ள",
+      "அதை அயலானிடம் திரும்பக் கொண்டுபோக"
+    ],
+    "bible_reference": "Deuteronomy 22:1–3",
+    "correct_option": "D",
+    "explanation_en": "A",
+    "explanation_ta": "Israelites were instructed not to ignore a neighbour's lost animal but to return it."
+  },
+  {
+    "quiz_date": "2027-03-28",
+    "sort_order": 5,
+    "question_en": "According to Psalm 46, what is God to His people?",
+    "question_ta": "சங்கீதம் 46-ன்படி தேவன் தம் ஜனங்களுக்கு எப்படிப்பட்டவராக இருக்கிறார்?",
+    "options_en": [
+      "A refuge and strength, a very present help in trouble",
+      "A distant ruler who does not hear",
+      "A source of earthly riches only",
+      "A judge without compassion"
+    ],
+    "options_ta": [
+      "அடைக்கலமும் பெலனும் ஆபத்துக்காலத்தில் அனுகூலமான துணையும்",
+      "கேட்காத தூரத்து ஆட்சியாளர்",
+      "பூமிக்குரிய செல்வத்தின் ஊற்று மட்டும்",
+      "இரக்கமற்ற நியாயாதிபதி"
+    ],
+    "bible_reference": "Psalm 46:1",
+    "correct_option": "A",
+    "explanation_en": "A",
+    "explanation_ta": "The psalm declares that God is a present help when trouble comes."
+  },
+  {
+    "quiz_date": "2027-03-29",
+    "sort_order": 1,
+    "question_en": "In the parable of the persistent widow, what did the widow repeatedly ask the judge to do?",
+    "question_ta": "விடாமுயற்சியுள்ள விதவையின் உவமையில் விதவை நியாயாதிபதியிடம் திரும்பத்திரும்ப என்ன கேட்டாள்?",
+    "options_en": [
+      "Give her a house",
+      "Give her justice against her adversary",
+      "Make her a ruler",
+      "Forgive the judge's debts"
+    ],
+    "options_ta": [
+      "தனக்கு வீடு கொடுக்க",
+      "தன் எதிராளியிடத்தில் தனக்கு நியாயம் செய்ய",
+      "தன்னை ஆட்சியாளராக்க",
+      "நியாயாதிபதியின் கடன்களை மன்னிக்க"
+    ],
+    "bible_reference": "Luke 18:3",
+    "correct_option": "B",
+    "explanation_en": "A",
+    "explanation_ta": "The widow kept asking for justice, illustrating the need to pray and not lose heart."
+  },
+  {
+    "quiz_date": "2027-03-29",
+    "sort_order": 2,
+    "question_en": "What did Zacchaeus promise to do with his possessions after meeting Jesus?",
+    "question_ta": "இயேசுவைச் சந்தித்தபின் சகேயு தன் ஆஸ்திகளைக் குறித்து என்ன செய்வதாக வாக்குக் கொடுத்தான்?",
+    "options_en": [
+      "Keep everything and leave town",
+      "Give all his possessions to the soldiers",
+      "Build a synagogue for the rich",
+      "Give half to the poor and repay those he had cheated fourfold"
+    ],
+    "options_ta": [
+      "எல்லாவற்றையும் வைத்துக்கொண்டு ஊரைவிட்டுச் செல்ல",
+      "தன் ஆஸ்திகளையெல்லாம் சேவகருக்குக் கொடுக்க",
+      "செல்வந்தருக்காக ஜெபஆலயம் கட்ட",
+      "பாதியை ஏழைகளுக்குக் கொடுத்து அபகரித்தவர்களுக்கு நான்கு மடங்காகத் திரும்பச் செலுத்த"
+    ],
+    "bible_reference": "Luke 19:8",
+    "correct_option": "D",
+    "explanation_en": "A",
+    "explanation_ta": "Zacchaeus showed repentance through generous giving and restitution."
+  },
+  {
+    "quiz_date": "2027-03-29",
+    "sort_order": 3,
+    "question_en": "What did Deuteronomy 25 say should not remain in a person's house?",
+    "question_ta": "ஒருவனுடைய வீட்டில் எது இருக்கக்கூடாது என்று உபாகமம் 25 கூறுகிறது?",
+    "options_en": [
+      "Different weights, one large and one small",
+      "A lamp and a table",
+      "A basket of grain",
+      "A tool for farming"
+    ],
+    "options_ta": [
+      "பெரியதும் சிறியதுமான வேறுபட்ட படிக்கற்கள்",
+      "விளக்கும் மேசையும்",
+      "தானியக் கூடை",
+      "விவசாயக் கருவி"
+    ],
+    "bible_reference": "Deuteronomy 25:13–15",
+    "correct_option": "A",
+    "explanation_en": "A",
+    "explanation_ta": "God required honest weights and measures in business dealings."
+  },
+  {
+    "quiz_date": "2027-03-29",
+    "sort_order": 4,
+    "question_en": "What were the Israelites to confess when bringing the firstfruits?",
+    "question_ta": "முதற்பலன்களைக் கொண்டுவரும்போது இஸ்ரவேலர் எதை அறிக்கையிட வேண்டும்?",
+    "options_en": [
+      "That they gained the land by their own power",
+      "That the Lord brought them out of Egypt and gave them the land",
+      "That Egypt had given them their inheritance",
+      "That Moses was their king"
+    ],
+    "options_ta": [
+      "தங்கள் சொந்த வல்லமையால் தேசத்தைப் பெற்றார்கள் என்பதை",
+      "கர்த்தர் அவர்களை எகிப்திலிருந்து வெளியே கொண்டுவந்து தேசத்தைக் கொடுத்தார் என்பதை",
+      "எகிப்து அவர்களுக்குச் சுதந்தரம் கொடுத்தது என்பதை",
+      "மோசே அவர்களுடைய ராஜாவாக இருந்தார் என்பதை"
+    ],
+    "bible_reference": "Deuteronomy 26:5–10",
+    "correct_option": "B",
+    "explanation_en": "A",
+    "explanation_ta": "The firstfruits confession remembered God's deliverance and gift of the promised land."
+  },
+  {
+    "quiz_date": "2027-03-29",
+    "sort_order": 5,
+    "question_en": "What does Psalm 47 call God?",
+    "question_ta": "சங்கீதம் 47 தேவனை எப்படிப்பட்டவராக அழைக்கிறது?",
+    "options_en": [
+      "The ruler of one city only",
+      "The servant of earthly kings",
+      "The great King over all the earth",
+      "The judge of one tribe"
+    ],
+    "options_ta": [
+      "ஒரு பட்டணத்தின் ஆட்சியாளர் மட்டும்",
+      "பூமிக்குரிய ராஜாக்களின் ஊழியன்",
+      "பூமியனைத்திற்கும் பெரிய ராஜா",
+      "ஒரு கோத்திரத்தின் நியாயாதிபதி"
+    ],
+    "bible_reference": "Psalm 47:2",
+    "correct_option": "C",
+    "explanation_en": "A",
+    "explanation_ta": "The psalm proclaims the Lord as the great and awesome King over all the earth."
+  },
+  {
+    "quiz_date": "2027-03-30",
+    "sort_order": 1,
+    "question_en": "What did Jesus say the chief priests and scribes wanted to do to Him after hearing the parable of the wicked tenants?",
+    "question_ta": "துன்மார்க்கமான குடியானவர்களின் உவமையைக் கேட்டபின் பிரதான ஆசாரியரும் வேதபாரகரும் இயேசுவுக்கு என்ன செய்ய விரும்பினர்?",
+    "options_en": [
+      "Lay hands on Him",
+      "Invite Him to rule",
+      "Ask Him to build the temple",
+      "Make Him their high priest"
+    ],
+    "options_ta": [
+      "அவரைப் பிடிக்க",
+      "அவரை ஆளும்படி அழைக்க",
+      "ஆலயத்தைக் கட்டும்படி கேட்க",
+      "தங்கள் பிரதான ஆசாரியராக்க"
+    ],
+    "bible_reference": "Luke 20:19",
+    "correct_option": "A",
+    "explanation_en": "A",
+    "explanation_ta": "They understood that the parable was spoken against them and sought to seize Jesus."
+  },
+  {
+    "quiz_date": "2027-03-30",
+    "sort_order": 2,
+    "question_en": "What did Jesus say should be given to Caesar?",
+    "question_ta": "இராயனுக்குக் கொடுக்கவேண்டியது எது என்று இயேசு கூறினார்?",
+    "options_en": [
+      "The things that belong to God",
+      "The things that are Caesar's",
+      "The temple vessels",
+      "The firstfruits of the land"
+    ],
+    "options_ta": [
+      "தேவனுக்குரியவைகளை",
+      "இராயனுடையவைகளை இராயனுக்கு",
+      "ஆலயப் பாத்திரங்களை",
+      "தேசத்தின் முதற்பலன்களை"
+    ],
+    "bible_reference": "Luke 20:25",
+    "correct_option": "B",
+    "explanation_en": "A",
+    "explanation_ta": "Jesus distinguished civil obligations from what belongs to God."
+  },
+  {
+    "quiz_date": "2027-03-30",
+    "sort_order": 3,
+    "question_en": "What did Moses say Israel should write on stones after crossing the Jordan?",
+    "question_ta": "யோர்தானைக் கடந்தபின் கற்களின்மேல் எதை எழுதவேண்டும் என்று மோசே கூறினார்?",
+    "options_en": [
+      "The names of foreign kings",
+      "The number of their soldiers",
+      "All the words of the law",
+      "The history of Egypt"
+    ],
+    "options_ta": [
+      "அந்நிய ராஜாக்களின் பெயர்களை",
+      "தங்கள் படைவீரர்களின் எண்ணிக்கையை",
+      "நியாயப்பிரமாணத்தின் வார்த்தைகளையெல்லாம்",
+      "எகிப்தின் சரித்திரத்தை"
+    ],
+    "bible_reference": "Deuteronomy 27:2–3",
+    "correct_option": "C",
+    "explanation_en": "A",
+    "explanation_ta": "Israel was to set up stones and write the words of the law on them."
+  },
+  {
+    "quiz_date": "2027-03-30",
+    "sort_order": 4,
+    "question_en": "What did Moses say would happen if Israel diligently obeyed the Lord?",
+    "question_ta": "இஸ்ரவேலர் கர்த்தருக்குக் கருத்தாய்க் கீழ்ப்படிந்தால் என்ன நடக்கும் என்று மோசே கூறினார்?",
+    "options_en": [
+      "They would never need to work",
+      "They would rule every nation forever",
+      "They would no longer need God",
+      "The blessings would come upon them"
+    ],
+    "options_ta": [
+      "அவர்கள் இனி உழைக்கத் தேவையில்லை",
+      "எல்லா ஜாதிகளையும் என்றென்றும் ஆள்வார்கள்",
+      "அவர்களுக்கு இனி தேவன் தேவைப்படமாட்டார்",
+      "ஆசீர்வாதங்கள் அவர்கள்மேல் வரும்"
+    ],
+    "bible_reference": "Deuteronomy 28:1–2",
+    "correct_option": "D",
+    "explanation_en": "A",
+    "explanation_ta": "Moses promised that blessings would overtake Israel if they obeyed God's voice."
+  },
+  {
+    "quiz_date": "2027-03-30",
+    "sort_order": 5,
+    "question_en": "What did Psalm 47 invite all peoples to do?",
+    "question_ta": "சங்கீதம் 47 எல்லா ஜனங்களையும் என்ன செய்யும்படி அழைக்கிறது?",
+    "options_en": [
+      "Remain silent before every king",
+      "Clap their hands and shout to God with a voice of triumph",
+      "Build walls around Jerusalem",
+      "Bring gifts to earthly rulers"
+    ],
+    "options_ta": [
+      "ஒவ்வொரு ராஜாவுக்கு முன்பும் மௌனமாக இருக்க",
+      "கைகளைத் தட்டி ஜெயகெம்பீர சத்தத்தோடே தேவனை ஆர்ப்பரிக்க",
+      "எருசலேமைச் சுற்றி மதில்களைக் கட்ட",
+      "பூமிக்குரிய ஆட்சியாளருக்குக் காணிக்கை கொண்டுவர"
+    ],
+    "bible_reference": "Psalm 47:1",
+    "correct_option": "B",
+    "explanation_en": "A",
+    "explanation_ta": "The psalm calls all nations to celebrate God with joyful praise."
+  },
+  {
+    "quiz_date": "2027-03-31",
+    "sort_order": 1,
+    "question_en": "What did Jesus say the scribes liked to receive in the marketplaces?",
+    "question_ta": "வேதபாரகர் சந்தைவெளிகளில் எதைப் பெற விரும்பினார்கள் என்று இயேசு கூறினார்?",
+    "options_en": [
+      "Food for the poor",
+      "Books of the law",
+      "Greetings",
+      "Money for the temple"
+    ],
+    "options_ta": [
+      "ஏழைகளுக்கான உணவை",
+      "நியாயப்பிரமாணப் புத்தகங்களை",
+      "வாழ்த்துதல்களை",
+      "ஆலயத்திற்கான பணத்தை"
+    ],
+    "bible_reference": "Luke 20:46",
+    "correct_option": "C",
+    "explanation_en": "A",
+    "explanation_ta": "Jesus warned against religious leaders who loved public recognition and honour."
+  },
+  {
+    "quiz_date": "2027-03-31",
+    "sort_order": 2,
+    "question_en": "Whom did Jesus observe giving two small coins into the temple treasury?",
+    "question_ta": "ஆலயக் காணிக்கைப் பெட்டியில் இரண்டு சிறிய காசுகளைப் போட்டது யார் என்று இயேசு கவனித்தார்?",
+    "options_en": [
+      "A wealthy ruler",
+      "A Roman soldier",
+      "A priest",
+      "A poor widow"
+    ],
+    "options_ta": [
+      "செல்வந்த ஆட்சியாளர்",
+      "ரோமப் படைவீரன்",
+      "ஆசாரியன்",
+      "ஏழையான விதவை"
+    ],
+    "bible_reference": "Luke 21:1–2",
+    "correct_option": "D",
+    "explanation_en": "A",
+    "explanation_ta": "Jesus noticed a poor widow giving two small coins."
+  },
+  {
+    "quiz_date": "2027-03-31",
+    "sort_order": 3,
+    "question_en": "What was Israel commanded to do with the words of God's covenant in Deuteronomy 29?",
+    "question_ta": "உபாகமம் 29-ல் தேவனுடைய உடன்படிக்கையின் வார்த்தைகளைக் குறித்து இஸ்ரவேலர் என்ன செய்யவேண்டும் என்று கட்டளையிடப்பட்டது?",
+    "options_en": [
+      "Keep them and do them",
+      "Change them to suit the nations",
+      "Forget them after entering the land",
+      "Give them only to the priests"
+    ],
+    "options_ta": [
+      "அவற்றைக் கைக்கொண்டு செய்ய",
+      "ஜாதிகளுக்கேற்ப அவற்றை மாற்ற",
+      "தேசத்தில் பிரவேசித்தபின் அவற்றை மறக்க",
+      "ஆசாரியருக்கு மட்டும் கொடுக்க"
+    ],
+    "bible_reference": "Deuteronomy 29:9",
+    "correct_option": "A",
+    "explanation_en": "A",
+    "explanation_ta": "Moses called the people to keep the covenant words so that they might prosper in what they did."
+  },
+  {
+    "quiz_date": "2027-03-31",
+    "sort_order": 4,
+    "question_en": "According to Deuteronomy 28, what would happen if Israel turned away from the Lord and disobeyed?",
+    "question_ta": "உபாகமம் 28-ன்படி இஸ்ரவேலர் கர்த்தரை விட்டு விலகிக் கீழ்ப்படியாவிட்டால் என்ன நடக்கும்?",
+    "options_en": [
+      "They would become stronger than every nation",
+      "They would never face hardship",
+      "Curses would come upon them",
+      "Their enemies would serve them"
+    ],
+    "options_ta": [
+      "அவர்கள் எல்லா ஜாதிகளையும்விட வலிமையாவார்கள்",
+      "அவர்கள் ஒருபோதும் துன்பத்தைச் சந்திக்கமாட்டார்கள்",
+      "சாபங்கள் அவர்கள்மேல் வரும்",
+      "அவர்களுடைய சத்துருக்கள் அவர்களுக்கு ஊழியம் செய்வார்கள்"
+    ],
+    "bible_reference": "Deuteronomy 28:15",
+    "correct_option": "C",
+    "explanation_en": "A",
+    "explanation_ta": "The chapter warns that disobedience would bring the stated curses upon Israel."
+  },
+  {
+    "quiz_date": "2027-03-31",
+    "sort_order": 5,
+    "question_en": "What does Psalm 48 say God will be to His people forever?",
+    "question_ta": "சங்கீதம் 48-ன்படி தேவன் தம் ஜனங்களுக்கு என்றென்றைக்கும் எப்படிப்பட்டவராக இருப்பார்?",
+    "options_en": [
+      "Their earthly king for one year",
+      "Their judge only in battle",
+      "Their source of riches alone",
+      "Their guide even unto death"
+    ],
+    "options_ta": [
+      "ஒரு வருடத்திற்கு பூமிக்குரிய ராஜா",
+      "யுத்தத்தில் மட்டும் நியாயாதிபதி",
+      "செல்வத்தின் ஊற்று மட்டும்",
+      "மரணபரியந்தமும் அவர்களுடைய வழிகாட்டி"
+    ],
+    "bible_reference": "Psalm 48:14",
+    "correct_option": "D",
+    "explanation_en": "A",
+    "explanation_ta": "The psalm declares that God will guide His people forever."
+  },
+  {
+    "quiz_date": "2027-04-01",
+    "sort_order": 1,
+    "question_en": "What did Moses say was not too difficult or far away for Israel?",
+    "question_ta": "இஸ்ரவேலருக்குக் கடினமானதாயும் தூரமானதாயும் இல்லாதது எது என்று மோசே கூறினார்?",
+    "options_en": [
+      "God's commandment",
+      "The throne of Egypt",
+      "The wealth of Canaan",
+      "The wisdom of foreign nations"
+    ],
+    "options_ta": [
+      "தேவனுடைய கட்டளை",
+      "எகிப்தின் சிங்காசனம்",
+      "கானானின் செல்வம்",
+      "அந்நிய ஜாதிகளின் ஞானம்"
+    ],
+    "bible_reference": "Deuteronomy 30:11–14",
+    "correct_option": "A",
+    "explanation_en": "A",
+    "explanation_ta": "Moses said God's word was near them, in their mouth and heart, so they could obey it."
+  },
+  {
+    "quiz_date": "2027-04-01",
+    "sort_order": 2,
+    "question_en": "What choice did Moses set before Israel?",
+    "question_ta": "மோசே இஸ்ரவேலருக்கு முன்பாக வைத்த தெரிவு எது?",
+    "options_en": [
+      "Riches or poverty only",
+      "Life and good, or death and evil",
+      "War or peace with Egypt",
+      "A king or a judge"
+    ],
+    "options_ta": [
+      "செல்வம் அல்லது வறுமை மட்டும்",
+      "ஜீவனும் நன்மையும் அல்லது மரணமும் தீமையும்",
+      "எகிப்துடன் யுத்தம் அல்லது சமாதானம்",
+      "ஒரு ராஜா அல்லது நியாயாதிபதி"
+    ],
+    "bible_reference": "Deuteronomy 30:15",
+    "correct_option": "B",
+    "explanation_en": "A",
+    "explanation_ta": "Moses called Israel to choose life and good by loving and obeying the Lord."
+  },
+  {
+    "quiz_date": "2027-04-01",
+    "sort_order": 3,
+    "question_en": "What did Moses tell Israel to choose?",
+    "question_ta": "இஸ்ரவேலர் எதைத் தெரிந்துகொள்ளும்படி மோசே கூறினார்?",
+    "options_en": [
+      "Death",
+      "Exile",
+      "Earthly power",
+      "Life"
+    ],
+    "options_ta": [
+      "மரணம்",
+      "சிறையிருப்பு",
+      "பூமிக்குரிய அதிகாரம்",
+      "ஜீவன்"
+    ],
+    "bible_reference": "Deuteronomy 30:19–20",
+    "correct_option": "D",
+    "explanation_en": "A",
+    "explanation_ta": "Moses urged the people to choose life by loving the Lord and holding fast to Him."
+  },
+  {
+    "quiz_date": "2027-04-01",
+    "sort_order": 4,
+    "question_en": "What did Jesus say would happen to the temple buildings?",
+    "question_ta": "ஆலயக் கட்டிடங்களுக்கு என்ன சம்பவிக்கும் என்று இயேசு கூறினார்?",
+    "options_en": [
+      "Not one stone would be left upon another",
+      "They would be made of gold",
+      "They would never be destroyed",
+      "They would be moved to Galilee"
+    ],
+    "options_ta": [
+      "ஒரு கல்லின்மேல் ஒரு கல்லிராதபடி இடிக்கப்படும்",
+      "அவை பொன்னால் செய்யப்படும்",
+      "அவை ஒருபோதும் அழிக்கப்படமாட்டா",
+      "அவை கலிலேயாவுக்கு மாற்றப்படும்"
+    ],
+    "bible_reference": "Luke 21:5–6",
+    "correct_option": "A",
+    "explanation_en": "A",
+    "explanation_ta": "Jesus foretold the destruction of the temple buildings."
+  },
+  {
+    "quiz_date": "2027-04-01",
+    "sort_order": 5,
+    "question_en": "What does Psalm 48 celebrate about Mount Zion?",
+    "question_ta": "சங்கீதம் 48 சீயோன் மலையைக் குறித்து எதைக் கொண்டாடுகிறது?",
+    "options_en": [
+      "It is the home of foreign idols",
+      "It is the city of the great King",
+      "It is the place where no one worships",
+      "It is the strongest city by human power"
+    ],
+    "options_ta": [
+      "அது அந்நிய விக்கிரகங்களின் இருப்பிடம்",
+      "அது மகா ராஜாவின் நகரம்",
+      "அங்கே யாரும் ஆராதிப்பதில்லை",
+      "மனித வல்லமையால் மிக வலிமையான நகரம்"
+    ],
+    "bible_reference": "Psalm 48:1–2",
+    "correct_option": "B",
+    "explanation_en": "A",
+    "explanation_ta": "The psalm praises Mount Zion as the city of the great King."
   }
 ]
