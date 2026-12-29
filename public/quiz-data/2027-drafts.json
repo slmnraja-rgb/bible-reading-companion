@@ -25628,5 +25628,775 @@
     "correct_option": "A",
     "explanation_en": "The opening verses celebrate affectionate love and the joy of relationship.",
     "explanation_ta": "தொடக்க வசனங்கள் பாசமுள்ள அன்பையும் உறவின் மகிழ்ச்சியையும் கொண்டாடுகின்றன."
+  },
+  {
+    "quiz_date": "2027-08-27",
+    "sort_order": 1,
+    "question_en": "According to Ephesians 2, how are people saved?",
+    "question_ta": "எபேசியர் 2-ன்படி மனிதர்கள் எவ்வாறு இரட்சிக்கப்படுகிறார்கள்?",
+    "options_en": [
+      "By grace through faith",
+      "By good works alone",
+      "By family heritage",
+      "By keeping human traditions"
+    ],
+    "options_ta": [
+      "கிருபையினாலே விசுவாசத்தைக்கொண்டு",
+      "நற்கிரியைகளினால் மட்டுமே",
+      "குடும்ப பாரம்பரியத்தினால்",
+      "மனித மரபுகளைக் கைக்கொள்வதினால்"
+    ],
+    "bible_reference": "Ephesians 2:8-9",
+    "correct_option": "A",
+    "explanation_en": "Salvation is God's gift, not something earned by human works.",
+    "explanation_ta": "இரட்சிப்பு தேவனுடைய ஈவு; மனித நற்கிரியைகளால் சம்பாதிக்கப்படுவதல்ல."
+  },
+  {
+    "quiz_date": "2027-08-27",
+    "sort_order": 2,
+    "question_en": "What does Ephesians 2 say Christ has made between divided peoples?",
+    "question_ta": "பிரிந்திருந்த மக்களுக்கிடையில் கிறிஸ்து எதை உண்டாக்கினார் என்று எபேசியர் 2 கூறுகிறது?",
+    "options_en": [
+      "A stronger wall",
+      "Peace and one new humanity",
+      "A new earthly kingdom",
+      "A reason for pride"
+    ],
+    "options_ta": [
+      "பலமான மதிலையும்",
+      "சமாதானத்தையும் ஒரே புதிய மனிதகுலத்தையும்",
+      "புதிய பூமிக்குரிய ராஜ்யத்தையும்",
+      "பெருமைப்படுவதற்கான காரணத்தையும்"
+    ],
+    "bible_reference": "Ephesians 2:14-16",
+    "correct_option": "B",
+    "explanation_en": "Christ breaks down hostility and brings people together in Himself.",
+    "explanation_ta": "கிறிஸ்து பகைமையை அகற்றி மக்களைத் தமக்குள் ஒன்றாக்குகிறார்."
+  },
+  {
+    "quiz_date": "2027-08-27",
+    "sort_order": 3,
+    "question_en": "In Song of Solomon 2, what image describes the beloved's voice?",
+    "question_ta": "உன்னதப்பாட்டு 2-ல் நேசரின் குரல் எதற்கு ஒப்பிடப்படுகிறது?",
+    "options_en": [
+      "The sound of thunder",
+      "The cry of a trumpet",
+      "The voice of the beloved calling",
+      "The roar of the sea"
+    ],
+    "options_ta": [
+      "இடியின் சத்தத்திற்கு",
+      "எக்காளத்தின் சத்தத்திற்கு",
+      "நேசர் அழைக்கும் சத்தத்திற்கு",
+      "கடலின் இரைச்சலுக்கு"
+    ],
+    "bible_reference": "Song of Solomon 2:8-10",
+    "correct_option": "C",
+    "explanation_en": "The poetic passage celebrates the joyful arrival and call of the beloved.",
+    "explanation_ta": "இந்தக் கவிதைப் பகுதி நேசரின் மகிழ்ச்சியான வருகையையும் அழைப்பையும் கொண்டாடுகிறது."
+  },
+  {
+    "quiz_date": "2027-08-27",
+    "sort_order": 4,
+    "question_en": "What does Psalm 126 say about those who sow in tears?",
+    "question_ta": "கண்ணீரோடே விதைக்கிறவர்களைக்குறித்து சங்கீதம் 126 என்ன கூறுகிறது?",
+    "options_en": [
+      "They will never see a harvest",
+      "They must abandon hope",
+      "They will reap only sorrow",
+      "They will reap with joy"
+    ],
+    "options_ta": [
+      "அறுவடையைக் காணமாட்டார்கள்",
+      "நம்பிக்கையைக் கைவிட வேண்டும்",
+      "துக்கத்தை மட்டுமே அறுப்பார்கள்",
+      "சந்தோஷத்தோடே அறுப்பார்கள்"
+    ],
+    "bible_reference": "Psalm 126:5-6",
+    "correct_option": "D",
+    "explanation_en": "The psalm promises joyful restoration after a season of sorrowful labour.",
+    "explanation_ta": "துக்கத்தோடு உழைத்த காலத்திற்குப் பின் மகிழ்ச்சியான மீட்பை இந்தச் சங்கீதம் வாக்குத்தத்தம் செய்கிறது."
+  },
+  {
+    "quiz_date": "2027-08-27",
+    "sort_order": 5,
+    "question_en": "According to Ephesians 2, what are believers created in Christ Jesus to do?",
+    "question_ta": "எபேசியர் 2-ன்படி விசுவாசிகள் கிறிஸ்து இயேசுவுக்குள் எதற்காகச் சிருஷ்டிக்கப்பட்டார்கள்?",
+    "options_en": [
+      "For good works",
+      "To boast about themselves",
+      "To earn God's grace",
+      "To judge every neighbour"
+    ],
+    "options_ta": [
+      "நற்கிரியைகளைச் செய்வதற்காக",
+      "தங்களைப்பற்றி பெருமைபாராட்ட",
+      "தேவனுடைய கிருபையைச் சம்பாதிக்க",
+      "ஒவ்வொரு அயலானையும் நியாயந்தீர்க்க"
+    ],
+    "bible_reference": "Ephesians 2:10",
+    "correct_option": "A",
+    "explanation_en": "Good works are the result of God's saving work in us, not its purchase price.",
+    "explanation_ta": "நற்கிரியைகள் நம்மில் தேவன் செய்த இரட்சிப்பின் விளைவு; இரட்சிப்புக்கான விலை அல்ல."
+  },
+  {
+    "quiz_date": "2027-08-28",
+    "sort_order": 1,
+    "question_en": "In Song of Solomon 4, what does the beloved praise?",
+    "question_ta": "உன்னதப்பாட்டு 4-ல் நேசர் எதைப் புகழ்கிறார்?",
+    "options_en": [
+      "The beauty of the one he loves",
+      "Her wealth",
+      "Her political influence",
+      "Her military strength"
+    ],
+    "options_ta": [
+      "தான் நேசிக்கிறவளின் அழகை",
+      "அவளுடைய செல்வத்தை",
+      "அவளுடைய அரசியல் செல்வாக்கை",
+      "அவளுடைய இராணுவ வல்லமையை"
+    ],
+    "bible_reference": "Song of Solomon 4:1-7",
+    "correct_option": "A",
+    "explanation_en": "The poem uses affectionate imagery to express admiration and love.",
+    "explanation_ta": "அன்பையும் பாராட்டுதலையும் வெளிப்படுத்த இந்தக் கவிதை பாசமுள்ள உருவகங்களைப் பயன்படுத்துகிறது."
+  },
+  {
+    "quiz_date": "2027-08-28",
+    "sort_order": 2,
+    "question_en": "What invitation is given in Song of Solomon 4?",
+    "question_ta": "உன்னதப்பாட்டு 4-ல் என்ன அழைப்பு கொடுக்கப்படுகிறது?",
+    "options_en": [
+      "Go away forever",
+      "Come with me",
+      "Build a city",
+      "Hide from the beloved"
+    ],
+    "options_ta": [
+      "என்றென்றும் போய்விடு",
+      "என்னோடே வா",
+      "ஒரு பட்டணத்தைக் கட்டு",
+      "நேசரிடமிருந்து மறைந்துகொள்"
+    ],
+    "bible_reference": "Song of Solomon 4:8",
+    "correct_option": "B",
+    "explanation_en": "The beloved invites the one he loves to come with him.",
+    "explanation_ta": "தான் நேசிக்கிறவளைத் தன்னோடு வரும்படி நேசர் அழைக்கிறார்."
+  },
+  {
+    "quiz_date": "2027-08-28",
+    "sort_order": 3,
+    "question_en": "In Song of Solomon 5, what does the beloved do when the door is opened?",
+    "question_ta": "உன்னதப்பாட்டு 5-ல் கதவு திறக்கப்பட்டபோது நேசர் என்ன செய்தார்?",
+    "options_en": [
+      "He entered with an army",
+      "He brought a royal crown",
+      "He had withdrawn and was gone",
+      "He began a quarrel"
+    ],
+    "options_ta": [
+      "சேனையோடு உள்ளே வந்தார்",
+      "ராஜகிரீடத்தைக் கொண்டுவந்தார்",
+      "அவர் விலகிப்போயிருந்தார்",
+      "சண்டையைத் தொடங்கினார்"
+    ],
+    "bible_reference": "Song of Solomon 5:6",
+    "correct_option": "C",
+    "explanation_en": "The scene expresses the sorrow of a missed opportunity to welcome the beloved.",
+    "explanation_ta": "நேசரை வரவேற்கும் வாய்ப்பைத் தவறவிட்டதன் துக்கத்தை இந்தக் காட்சி வெளிப்படுத்துகிறது."
+  },
+  {
+    "quiz_date": "2027-08-28",
+    "sort_order": 4,
+    "question_en": "What does Song of Solomon 5 say makes the beloved stand out?",
+    "question_ta": "நேசர் எவ்வாறு சிறந்து விளங்குகிறார் என்று உன்னதப்பாட்டு 5 கூறுகிறது?",
+    "options_en": [
+      "He is the richest ruler",
+      "He is feared by every nation",
+      "He owns the largest army",
+      "He is distinguished and altogether lovely"
+    ],
+    "options_ta": [
+      "மிகச் செல்வந்த ஆளுநர்",
+      "ஒவ்வொரு தேசமும் அவருக்குப் பயப்படுகிறது",
+      "மிகப்பெரிய சேனையை உடையவர்",
+      "அவர் சிறந்தவரும் முற்றிலும் அழகுள்ளவருமாயிருக்கிறார்"
+    ],
+    "bible_reference": "Song of Solomon 5:10, 16",
+    "correct_option": "D",
+    "explanation_en": "The speaker describes the beloved with admiration and deep affection.",
+    "explanation_ta": "பேசுகிறவர் நேசரைப் பாராட்டுதலோடும் ஆழ்ந்த பாசத்தோடும் வருணிக்கிறார்."
+  },
+  {
+    "quiz_date": "2027-08-28",
+    "sort_order": 5,
+    "question_en": "What does Song of Solomon 5 teach about love?",
+    "question_ta": "அன்பைப்பற்றி உன்னதப்பாட்டு 5 என்ன கற்பிக்கிறது?",
+    "options_en": [
+      "Love values and delights in the beloved",
+      "Love is measured by possessions",
+      "Love requires public status",
+      "Love is the same as jealousy"
+    ],
+    "options_ta": [
+      "அன்பு நேசிக்கப்படுகிறவரை மதித்து மகிழ்கிறது",
+      "அன்பு உடைமைகளால் அளக்கப்படுகிறது",
+      "அன்புக்கு பொதுமதிப்பு அவசியம்",
+      "அன்பு பொறாமைக்குச் சமம்"
+    ],
+    "bible_reference": "Song of Solomon 5:9-16",
+    "correct_option": "A",
+    "explanation_en": "The chapter portrays sincere admiration and affection for the beloved.",
+    "explanation_ta": "இந்த அதிகாரம் நேசர்மேல் உண்மையான பாராட்டுதலையும் பாசத்தையும் காட்டுகிறது."
+  },
+  {
+    "quiz_date": "2027-08-29",
+    "sort_order": 1,
+    "question_en": "According to Ephesians 3, what mystery was made known through the gospel?",
+    "question_ta": "எபேசியர் 3-ன்படி சுவிசேஷத்தின் மூலம் வெளிப்படுத்தப்பட்ட இரகசியம் என்ன?",
+    "options_en": [
+      "Gentiles are fellow heirs and members of one body in Christ",
+      "Only Israel can receive salvation",
+      "The church must remain divided",
+      "Angels replace human believers"
+    ],
+    "options_ta": [
+      "புறஜாதியார் கிறிஸ்துவுக்குள் உடன் சுதந்தரவாளிகளும் ஒரே சரீரத்தின் அங்கத்தினருமாயிருக்கிறார்கள்",
+      "இஸ்ரவேலர் மட்டுமே இரட்சிப்பைப் பெறலாம்",
+      "சபை பிரிந்திருக்க வேண்டும்",
+      "மனித விசுவாசிகளுக்குப் பதிலாக தூதர்கள் வருகிறார்கள்"
+    ],
+    "bible_reference": "Ephesians 3:4-6",
+    "correct_option": "A",
+    "explanation_en": "In Christ, Gentiles share equally in God's promise through the gospel.",
+    "explanation_ta": "கிறிஸ்துவுக்குள் புறஜாதியாரும் சுவிசேஷத்தின் மூலம் தேவனுடைய வாக்குத்தத்தத்தில் சமமாகப் பங்குபெறுகிறார்கள்."
+  },
+  {
+    "quiz_date": "2027-08-29",
+    "sort_order": 2,
+    "question_en": "What does Paul pray believers will be strengthened with?",
+    "question_ta": "விசுவாசிகள் எதினால் பலப்படுத்தப்பட வேண்டும் என்று பவுல் ஜெபிக்கிறார்?",
+    "options_en": [
+      "Earthly authority",
+      "Might through God's Spirit in the inner person",
+      "Human praise",
+      "Material wealth"
+    ],
+    "options_ta": [
+      "பூமிக்குரிய அதிகாரம்",
+      "உள்ளான மனிதனில் தேவனுடைய ஆவியினால் வல்லமை",
+      "மனிதப் புகழ்ச்சி",
+      "பொருள் செல்வம்"
+    ],
+    "bible_reference": "Ephesians 3:16",
+    "correct_option": "B",
+    "explanation_en": "Paul asks God to strengthen believers inwardly through His Spirit.",
+    "explanation_ta": "தம்முடைய ஆவியினால் விசுவாசிகள் உள்ளான மனிதனில் பலப்படும்படி பவுல் தேவனிடம் கேட்கிறார்."
+  },
+  {
+    "quiz_date": "2027-08-29",
+    "sort_order": 3,
+    "question_en": "What does Psalm 127 say about building a house?",
+    "question_ta": "வீட்டைக் கட்டுவதைக்குறித்து சங்கீதம் 127 என்ன கூறுகிறது?",
+    "options_en": [
+      "Skill alone guarantees success",
+      "Wealth makes every home secure",
+      "Unless the Lord builds it, the builders labour in vain",
+      "A large family needs no help"
+    ],
+    "options_ta": [
+      "திறமை மட்டுமே வெற்றியை உறுதிசெய்கிறது",
+      "செல்வம் ஒவ்வொரு வீட்டையும் பாதுகாக்கிறது",
+      "ஆண்டவர் வீட்டைக் கட்டாவிட்டால் கட்டுகிறவர்கள் வீணாய் உழைக்கிறார்கள்",
+      "பெரிய குடும்பத்திற்கு உதவி தேவையில்லை"
+    ],
+    "bible_reference": "Psalm 127:1",
+    "correct_option": "C",
+    "explanation_en": "The psalm teaches dependence on the Lord in every important endeavour.",
+    "explanation_ta": "முக்கியமான ஒவ்வொரு முயற்சியிலும் ஆண்டவரைச் சார்ந்திருக்க வேண்டும் என்று இந்தச் சங்கீதம் கற்பிக்கிறது."
+  },
+  {
+    "quiz_date": "2027-08-29",
+    "sort_order": 4,
+    "question_en": "What does Song of Solomon 7 celebrate?",
+    "question_ta": "உன்னதப்பாட்டு 7 எதைக் கொண்டாடுகிறது?",
+    "options_en": [
+      "The defeat of an enemy",
+      "A royal tax",
+      "A journey through the desert",
+      "The beauty and affection of the beloved"
+    ],
+    "options_ta": [
+      "சத்துருவின் தோல்வியை",
+      "ராஜாவின் வரியை",
+      "வனாந்தரப் பயணத்தை",
+      "நேசரின் அழகையும் பாசத்தையும்"
+    ],
+    "bible_reference": "Song of Solomon 7:1-10",
+    "correct_option": "D",
+    "explanation_en": "The chapter continues the poetic celebration of love and admiration.",
+    "explanation_ta": "இந்த அதிகாரம் அன்பையும் பாராட்டுதலையும் கவிதைநயத்துடன் தொடர்ந்து கொண்டாடுகிறது."
+  },
+  {
+    "quiz_date": "2027-08-29",
+    "sort_order": 5,
+    "question_en": "What does Ephesians 3 say God can do beyond what we ask or think?",
+    "question_ta": "நாம் வேண்டிக்கொள்வதற்கும் நினைப்பதற்கும் மேலாக தேவன் என்ன செய்ய வல்லவர் என்று எபேசியர் 3 கூறுகிறது?",
+    "options_en": [
+      "Do exceedingly abundantly through His power at work in us",
+      "Only what we can achieve ourselves",
+      "Nothing beyond our plans",
+      "Only visible earthly things"
+    ],
+    "options_ta": [
+      "நம்மில் கிரியைசெய்கிற தமது வல்லமையின்படி மிகவும் அதிகமாய்ச் செய்ய",
+      "நாம் சுயமாகச் செய்யக்கூடியதை மட்டுமே",
+      "நமது திட்டங்களுக்கு அப்பால் ஒன்றுமில்லை",
+      "கண்ணுக்குத் தெரியும் பூமிக்குரியவற்றை மட்டுமே"
+    ],
+    "bible_reference": "Ephesians 3:20",
+    "correct_option": "A",
+    "explanation_en": "God's power at work in believers exceeds human requests and imagination.",
+    "explanation_ta": "விசுவாசிகளில் கிரியைசெய்கிற தேவனுடைய வல்லமை மனித வேண்டுதல்களையும் கற்பனையையும் மிஞ்சுகிறது."
+  },
+  {
+    "quiz_date": "2027-08-30",
+    "sort_order": 1,
+    "question_en": "According to Ephesians 4, what should believers endeavour to keep?",
+    "question_ta": "எபேசியர் 4-ன்படி விசுவாசிகள் எதைக் காத்துக்கொள்ளப் பிரயாசப்பட வேண்டும்?",
+    "options_en": [
+      "The unity of the Spirit in the bond of peace",
+      "Personal popularity",
+      "Uniform opinions on every matter",
+      "Earthly wealth"
+    ],
+    "options_ta": [
+      "சமாதானக்கட்டினால் ஆவியின் ஒருமைப்பாட்டை",
+      "தனிப்பட்ட புகழை",
+      "எல்லா விஷயங்களிலும் ஒரே கருத்தை",
+      "பூமிக்குரிய செல்வத்தை"
+    ],
+    "bible_reference": "Ephesians 4:1-3",
+    "correct_option": "A",
+    "explanation_en": "Believers are called to preserve Spirit-given unity with humility and patience.",
+    "explanation_ta": "தாழ்மையோடும் பொறுமையோடும் ஆவியானவர் தரும் ஒருமைப்பாட்டைக் காத்துக்கொள்ள விசுவாசிகள் அழைக்கப்படுகிறார்கள்."
+  },
+  {
+    "quiz_date": "2027-08-30",
+    "sort_order": 2,
+    "question_en": "What does Ephesians 4 say about speaking the truth?",
+    "question_ta": "சத்தியத்தைப் பேசுவதைப்பற்றி எபேசியர் 4 என்ன கூறுகிறது?",
+    "options_en": [
+      "Speak harshly to win arguments",
+      "Speak the truth in love",
+      "Hide truth to gain approval",
+      "Use words to humiliate others"
+    ],
+    "options_ta": [
+      "வாதத்தில் வெல்லக் கடுமையாகப் பேசுங்கள்",
+      "அன்போடு சத்தியத்தைப் பேசுங்கள்",
+      "அங்கீகாரம் பெற சத்தியத்தை மறையுங்கள்",
+      "மற்றவர்களை அவமானப்படுத்த வார்த்தைகளைப் பயன்படுத்துங்கள்"
+    ],
+    "bible_reference": "Ephesians 4:15",
+    "correct_option": "B",
+    "explanation_en": "Truth and love belong together as believers grow toward Christ.",
+    "explanation_ta": "விசுவாசிகள் கிறிஸ்துவுக்குள் வளரும்போது சத்தியமும் அன்பும் ஒன்றாக இருக்க வேண்டும்."
+  },
+  {
+    "quiz_date": "2027-08-30",
+    "sort_order": 3,
+    "question_en": "In Song of Solomon 8, how is love described as strong?",
+    "question_ta": "உன்னதப்பாட்டு 8-ல் அன்பு எவ்வாறு வலிமையுள்ளது என்று வருணிக்கப்படுகிறது?",
+    "options_en": [
+      "As weak as grass",
+      "As brief as a shadow",
+      "As strong as death",
+      "As changeable as the weather"
+    ],
+    "options_ta": [
+      "புல்லைப்போல் பலவீனமானது",
+      "நிழலைப்போல் குறுகியது",
+      "மரணத்தைப்போல் வலிமையுள்ளது",
+      "வானிலையைப்போல் மாறக்கூடியது"
+    ],
+    "bible_reference": "Song of Solomon 8:6-7",
+    "correct_option": "C",
+    "explanation_en": "The poem portrays love as powerful and not something wealth can purchase.",
+    "explanation_ta": "அன்பு வல்லமையுள்ளது; செல்வத்தால் அதை வாங்க முடியாது என்று இந்தக் கவிதை காட்டுகிறது."
+  },
+  {
+    "quiz_date": "2027-08-30",
+    "sort_order": 4,
+    "question_en": "What does Isaiah 1 call the people to do?",
+    "question_ta": "ஏசாயா 1 ஜனங்களை என்ன செய்ய அழைக்கிறது?",
+    "options_en": [
+      "Trust in idols",
+      "Ignore the oppressed",
+      "Boast about outward worship alone",
+      "Learn to do good and seek justice"
+    ],
+    "options_ta": [
+      "விக்கிரகங்களை நம்புங்கள்",
+      "ஒடுக்கப்பட்டவர்களைப் புறக்கணியுங்கள்",
+      "வெளிப்புற ஆராதனையைப்பற்றி மட்டுமே பெருமைபாராட்டுங்கள்",
+      "நன்மைசெய்யக் கற்றுக்கொண்டு நியாயத்தைத் தேடுங்கள்"
+    ],
+    "bible_reference": "Isaiah 1:16-17",
+    "correct_option": "D",
+    "explanation_en": "God calls His people to repentance expressed through justice and care for others.",
+    "explanation_ta": "நியாயத்திலும் பிறர்மேல் அக்கறையிலும் வெளிப்படும் மனந்திரும்புதலுக்கு தேவன் தம் ஜனங்களை அழைக்கிறார்."
+  },
+  {
+    "quiz_date": "2027-08-30",
+    "sort_order": 5,
+    "question_en": "What gracious invitation appears in Isaiah 1?",
+    "question_ta": "ஏசாயா 1-ல் காணப்படும் கிருபையுள்ள அழைப்பு என்ன?",
+    "options_en": [
+      "Though sins are scarlet, they can become white as snow",
+      "Sin cannot be forgiven",
+      "Only the powerful can be cleansed",
+      "Forgiveness depends on wealth"
+    ],
+    "options_ta": [
+      "பாவங்கள் சிவப்பாயிருந்தாலும் உறைந்த மழையைப்போல் வெண்மையாகலாம்",
+      "பாவம் மன்னிக்கப்பட முடியாது",
+      "வல்லமையுள்ளவர்கள் மட்டுமே சுத்திகரிக்கப்படலாம்",
+      "மன்னிப்பு செல்வத்தைச் சார்ந்தது"
+    ],
+    "bible_reference": "Isaiah 1:18",
+    "correct_option": "A",
+    "explanation_en": "God invites His people to reason with Him and promises cleansing from sin.",
+    "explanation_ta": "தம்மோடு வழக்காடும்படி தேவன் அழைத்து, பாவத்திலிருந்து சுத்திகரிப்பதாக வாக்குத்தத்தம் செய்கிறார்."
+  },
+  {
+    "quiz_date": "2027-08-31",
+    "sort_order": 1,
+    "question_en": "According to Ephesians 5, how should believers walk?",
+    "question_ta": "எபேசியர் 5-ன்படி விசுவாசிகள் எவ்வாறு நடக்க வேண்டும்?",
+    "options_en": [
+      "In love, as Christ loved us",
+      "In pride",
+      "In selfish ambition",
+      "In darkness"
+    ],
+    "options_ta": [
+      "கிறிஸ்து நம்மில் அன்புகூர்ந்ததுபோல அன்பிலே",
+      "பெருமையில்",
+      "சுயநல ஆசையில்",
+      "இருளில்"
+    ],
+    "bible_reference": "Ephesians 5:1-2",
+    "correct_option": "A",
+    "explanation_en": "Christ's self-giving love is the pattern for Christian living.",
+    "explanation_ta": "கிறிஸ்துவின் தம்மையே ஒப்புக்கொடுத்த அன்பே கிறிஸ்தவ வாழ்க்கையின் முன்மாதிரி."
+  },
+  {
+    "quiz_date": "2027-08-31",
+    "sort_order": 2,
+    "question_en": "What does Isaiah 2 say will happen to the mountain of the Lord's house?",
+    "question_ta": "ஆண்டவருடைய ஆலயத்தின் மலையைப்பற்றி ஏசாயா 2 என்ன கூறுகிறது?",
+    "options_en": [
+      "It will be forgotten",
+      "It will be established and nations will come to it",
+      "It will be covered by the sea",
+      "It will become a military fortress"
+    ],
+    "options_ta": [
+      "அது மறக்கப்படும்",
+      "அது ஸ்தாபிக்கப்படும்; ஜாதிகள் அதினிடத்திற்கு வருவார்கள்",
+      "கடலால் மூடப்படும்",
+      "இராணுவக் கோட்டையாகும்"
+    ],
+    "bible_reference": "Isaiah 2:2-3",
+    "correct_option": "B",
+    "explanation_en": "Isaiah pictures nations coming to learn the Lord's ways.",
+    "explanation_ta": "ஆண்டவருடைய வழிகளைக் கற்றுக்கொள்ள ஜாதிகள் வருவதை ஏசாயா காட்சிப்படுத்துகிறார்."
+  },
+  {
+    "quiz_date": "2027-08-31",
+    "sort_order": 3,
+    "question_en": "What does Isaiah 2 say people will turn their weapons into?",
+    "question_ta": "ஏசாயா 2-ன்படி மக்கள் தங்கள் ஆயுதங்களை எவையாக மாற்றுவார்கள்?",
+    "options_en": [
+      "Crowns and sceptres",
+      "Ships and chariots",
+      "Plowshares and pruning hooks",
+      "Walls and gates"
+    ],
+    "options_ta": [
+      "கிரீடங்களாகவும் செங்கோல்களாகவும்",
+      "கப்பல்களாகவும் இரதங்களாகவும்",
+      "மண்வெட்டிகளாகவும் அரிவாள்களாகவும்",
+      "மதில்களாகவும் வாசல்களாகவும்"
+    ],
+    "bible_reference": "Isaiah 2:4",
+    "correct_option": "C",
+    "explanation_en": "The prophecy pictures nations learning peace instead of war.",
+    "explanation_ta": "யுத்தத்திற்குப் பதிலாக சமாதானத்தைக் கற்றுக்கொள்ளும் ஜாதிகளை இந்தத் தீர்க்கதரிசனம் சித்தரிக்கிறது."
+  },
+  {
+    "quiz_date": "2027-08-31",
+    "sort_order": 4,
+    "question_en": "What does Psalm 128 describe as a blessing?",
+    "question_ta": "சங்கீதம் 128 எதை ஆசீர்வாதமாக வருணிக்கிறது?",
+    "options_en": [
+      "A household built on fame",
+      "A family with no responsibilities",
+      "A home that trusts only riches",
+      "A family that fears the Lord and walks in His ways"
+    ],
+    "options_ta": [
+      "புகழை அடிப்படையாகக் கொண்ட வீடு",
+      "பொறுப்புகளற்ற குடும்பம்",
+      "செல்வத்தை மட்டுமே நம்பும் வீடு",
+      "ஆண்டவருக்குப் பயந்து அவருடைய வழிகளில் நடக்கும் குடும்பம்"
+    ],
+    "bible_reference": "Psalm 128:1-4",
+    "correct_option": "D",
+    "explanation_en": "The psalm connects reverence for God with blessing in family life.",
+    "explanation_ta": "தேவபயத்தையும் குடும்ப வாழ்க்கையின் ஆசீர்வாதத்தையும் இந்தச் சங்கீதம் இணைக்கிறது."
+  },
+  {
+    "quiz_date": "2027-08-31",
+    "sort_order": 5,
+    "question_en": "According to Ephesians 5, what should believers do with the days?",
+    "question_ta": "எபேசியர் 5-ன்படி விசுவாசிகள் நாட்களை எவ்வாறு பயன்படுத்த வேண்டும்?",
+    "options_en": [
+      "Make the best use of the time",
+      "Waste them in foolishness",
+      "Wait for others to decide",
+      "Use them only for pleasure"
+    ],
+    "options_ta": [
+      "காலத்தைப் பிரயோஜனப்படுத்திக்கொள்ளுங்கள்",
+      "மூடத்தனத்தில் வீணாக்குங்கள்",
+      "மற்றவர்கள் தீர்மானிக்கும் வரை காத்திருங்கள்",
+      "சிற்றின்பத்திற்காக மட்டுமே பயன்படுத்துங்கள்"
+    ],
+    "bible_reference": "Ephesians 5:15-16",
+    "correct_option": "A",
+    "explanation_en": "Because the days are evil, believers are urged to live wisely and use time well.",
+    "explanation_ta": "நாட்கள் பொல்லாதவைகளாயிருப்பதால் ஞானமாய் வாழ்ந்து காலத்தை நன்றாகப் பயன்படுத்தும்படி விசுவாசிகள் அறிவுறுத்தப்படுகிறார்கள்."
+  },
+  {
+    "quiz_date": "2027-09-01",
+    "sort_order": 1,
+    "question_en": "In Isaiah 4, what will the Branch of the Lord be to the survivors of Israel?",
+    "question_ta": "ஏசாயா 4-ல் இஸ்ரவேலில் தப்பியிருப்பவர்களுக்கு ஆண்டவருடைய கிளை எப்படியிருக்கும்?",
+    "options_en": [
+      "Beautiful and glorious",
+      "A sign of defeat",
+      "A source of fear",
+      "A symbol of exile"
+    ],
+    "options_ta": [
+      "அழகும் மகிமையுமாயிருக்கும்",
+      "தோல்வியின் அடையாளம்",
+      "பயத்தின் ஊற்று",
+      "சிறையிருப்பின் சின்னம்"
+    ],
+    "bible_reference": "Isaiah 4:2",
+    "correct_option": "A",
+    "explanation_en": "Isaiah points to the Lord's promised restoration and glory.",
+    "explanation_ta": "ஆண்டவர் வாக்குத்தத்தம்பண்ணிய மீட்பையும் மகிமையையும் ஏசாயா சுட்டிக்காட்டுகிறார்."
+  },
+  {
+    "quiz_date": "2027-09-01",
+    "sort_order": 2,
+    "question_en": "What does Isaiah 5 compare God's people to?",
+    "question_ta": "ஏசாயா 5 தேவனுடைய ஜனங்களை எதற்கு ஒப்பிடுகிறது?",
+    "options_en": [
+      "A ship lost at sea",
+      "A vineyard carefully planted by its owner",
+      "A city without walls",
+      "A field of wild animals"
+    ],
+    "options_ta": [
+      "கடலில் தொலைந்த கப்பலுக்கு",
+      "உரிமையாளர் கவனமாக நட்ட திராட்சத்தோட்டத்திற்கு",
+      "மதிலில்லாத பட்டணத்திற்கு",
+      "காட்டு மிருகங்கள் நிறைந்த வயலுக்கு"
+    ],
+    "bible_reference": "Isaiah 5:1-7",
+    "correct_option": "B",
+    "explanation_en": "The vineyard song shows God's care and the people's failure to produce justice.",
+    "explanation_ta": "திராட்சத்தோட்டப் பாடல் தேவனுடைய பராமரிப்பையும் ஜனங்கள் நீதியை விளைவிக்கத் தவறியதையும் காட்டுகிறது."
+  },
+  {
+    "quiz_date": "2027-09-01",
+    "sort_order": 3,
+    "question_en": "What did Isaiah see in his vision in Isaiah 6?",
+    "question_ta": "ஏசாயா 6-ல் ஏசாயா தன் தரிசனத்தில் எதைக் கண்டான்?",
+    "options_en": [
+      "A golden calf",
+      "A great army",
+      "The Lord seated on a high and lofty throne",
+      "A burning city"
+    ],
+    "options_ta": [
+      "ஒரு பொற்கன்றுக்குட்டியை",
+      "ஒரு பெரிய சேனையை",
+      "உயரமும் உன்னதமுமான சிங்காசனத்தில் வீற்றிருந்த ஆண்டவரை",
+      "எரிகிற பட்டணத்தை"
+    ],
+    "bible_reference": "Isaiah 6:1",
+    "correct_option": "C",
+    "explanation_en": "Isaiah's vision begins with the holiness and majesty of the Lord.",
+    "explanation_ta": "ஆண்டவருடைய பரிசுத்தத்தையும் மகத்துவத்தையும் கொண்டு ஏசாயாவின் தரிசனம் தொடங்குகிறது."
+  },
+  {
+    "quiz_date": "2027-09-01",
+    "sort_order": 4,
+    "question_en": "What did the seraph touch Isaiah's lips with?",
+    "question_ta": "சேராபீன் ஏசாயாவின் உதடுகளை எதினால் தொட்டான்?",
+    "options_en": [
+      "A branch from a tree",
+      "A scroll of the law",
+      "A drop of water",
+      "A live coal from the altar"
+    ],
+    "options_ta": [
+      "ஒரு மரக்கிளையால்",
+      "நியாயப்பிரமாணச் சுருளால்",
+      "ஒரு துளி தண்ணீரால்",
+      "பலிபீடத்திலிருந்து எடுத்த தழலால்"
+    ],
+    "bible_reference": "Isaiah 6:6-7",
+    "correct_option": "D",
+    "explanation_en": "The coal symbolized the removal of Isaiah's guilt and the cleansing of his sin.",
+    "explanation_ta": "ஏசாயாவின் அக்கிரமம் நீங்கிச் சுத்திகரிக்கப்படுவதை அந்தத் தழல் அடையாளப்படுத்தியது."
+  },
+  {
+    "quiz_date": "2027-09-01",
+    "sort_order": 5,
+    "question_en": "What was Isaiah's response when the Lord asked whom He should send?",
+    "question_ta": "யாரை அனுப்புவேன் என்று ஆண்டவர் கேட்டபோது ஏசாயா எவ்வாறு பதிலளித்தான்?",
+    "options_en": [
+      "Here am I; send me",
+      "I am too busy",
+      "Send someone else",
+      "I do not want to listen"
+    ],
+    "options_ta": [
+      "இதோ, அடியேன் இருக்கிறேன்; என்னை அனுப்பும்",
+      "நான் மிகவும் வேலையாயிருக்கிறேன்",
+      "வேறொருவரை அனுப்பும்",
+      "நான் கேட்க விரும்பவில்லை"
+    ],
+    "bible_reference": "Isaiah 6:8",
+    "correct_option": "A",
+    "explanation_en": "After being cleansed, Isaiah willingly offered himself for God's mission.",
+    "explanation_ta": "சுத்திகரிக்கப்பட்டபின் ஏசாயா தேவனுடைய பணிக்காகத் தன்னை மனமுவந்து ஒப்புக்கொடுத்தான்."
+  },
+  {
+    "quiz_date": "2027-09-02",
+    "sort_order": 1,
+    "question_en": "According to Ephesians 6, what should believers put on?",
+    "question_ta": "எபேசியர் 6-ன்படி விசுவாசிகள் எதைத் தரித்துக்கொள்ள வேண்டும்?",
+    "options_en": [
+      "The whole armour of God",
+      "The armour of worldly pride",
+      "A crown of earthly power",
+      "A shield of wealth"
+    ],
+    "options_ta": [
+      "தேவனுடைய சர்வாயுதவர்க்கத்தை",
+      "உலகப் பெருமையின் ஆயுதத்தை",
+      "பூமிக்குரிய அதிகாரக் கிரீடத்தை",
+      "செல்வத்தின் கேடகத்தை"
+    ],
+    "bible_reference": "Ephesians 6:10-13",
+    "correct_option": "A",
+    "explanation_en": "God provides spiritual armour so believers can stand against evil.",
+    "explanation_ta": "தீமைக்கு எதிராக நிலைநிற்கும்படி தேவன் ஆவிக்குரிய ஆயுதவர்க்கத்தை அளிக்கிறார்."
+  },
+  {
+    "quiz_date": "2027-09-02",
+    "sort_order": 2,
+    "question_en": "What is the sword of the Spirit?",
+    "question_ta": "ஆவியின் பட்டயம் எது?",
+    "options_en": [
+      "Human wisdom",
+      "The word of God",
+      "Political authority",
+      "Personal reputation"
+    ],
+    "options_ta": [
+      "மனித ஞானம்",
+      "தேவனுடைய வார்த்தை",
+      "அரசியல் அதிகாரம்",
+      "தனிப்பட்ட புகழ்"
+    ],
+    "bible_reference": "Ephesians 6:17",
+    "correct_option": "B",
+    "explanation_en": "God's word is given as the Spirit's sword in the believer's spiritual armour.",
+    "explanation_ta": "விசுவாசியின் ஆவிக்குரிய ஆயுதவர்க்கத்தில் தேவனுடைய வார்த்தை ஆவியின் பட்டயமாகக் கொடுக்கப்பட்டுள்ளது."
+  },
+  {
+    "quiz_date": "2027-09-02",
+    "sort_order": 3,
+    "question_en": "What sign does Isaiah 7 offer to the house of David?",
+    "question_ta": "ஏசாயா 7 தாவீதின் வீட்டாருக்கு என்ன அடையாளத்தைக் கொடுக்கிறது?",
+    "options_en": [
+      "A new temple will be built",
+      "A king will live forever",
+      "A virgin shall conceive and bear a son",
+      "The river will run dry"
+    ],
+    "options_ta": [
+      "ஒரு புதிய ஆலயம் கட்டப்படும்",
+      "ஒரு ராஜா என்றென்றும் வாழ்வான்",
+      "ஒரு கன்னிகை கர்ப்பவதியாகி ஒரு குமாரனைப் பெறுவாள்",
+      "நதி வற்றிப்போகும்"
+    ],
+    "bible_reference": "Isaiah 7:14",
+    "correct_option": "C",
+    "explanation_en": "The promised sign points to Immanuel, meaning God with us.",
+    "explanation_ta": "வாக்குத்தத்தம்பண்ணப்பட்ட அடையாளம் 'தேவன் நம்மோடு இருக்கிறார்' என்று பொருள்படும் இம்மானுவேலைச் சுட்டிக்காட்டுகிறது."
+  },
+  {
+    "quiz_date": "2027-09-02",
+    "sort_order": 4,
+    "question_en": "What does Isaiah 8 say about the Lord to those who trust Him?",
+    "question_ta": "அவரை நம்புகிறவர்களுக்கு ஆண்டவர் எப்படியிருப்பார் என்று ஏசாயா 8 கூறுகிறது?",
+    "options_en": [
+      "A distant stranger",
+      "A powerless ruler",
+      "A source of confusion",
+      "A sanctuary"
+    ],
+    "options_ta": [
+      "தூரத்திலுள்ள அந்நியராக",
+      "வல்லமையற்ற ஆளுநராக",
+      "குழப்பத்தின் ஊற்றாக",
+      "பரிசுத்த ஸ்தலமாக"
+    ],
+    "bible_reference": "Isaiah 8:13-14",
+    "correct_option": "D",
+    "explanation_en": "The Lord is to be honoured as holy and becomes a sanctuary to those who trust Him.",
+    "explanation_ta": "ஆண்டவரைப் பரிசுத்தராகக் கனம்பண்ண வேண்டும்; அவரை நம்புகிறவர்களுக்கு அவர் பரிசுத்த ஸ்தலமாயிருக்கிறார்."
+  },
+  {
+    "quiz_date": "2027-09-02",
+    "sort_order": 5,
+    "question_en": "What does Ephesians 6 urge believers to do continually?",
+    "question_ta": "எபேசியர் 6 விசுவாசிகளைத் தொடர்ந்து என்ன செய்யும்படி ஊக்குவிக்கிறது?",
+    "options_en": [
+      "Pray in the Spirit with perseverance",
+      "Depend only on their own strength",
+      "Avoid praying for others",
+      "Trust in weapons of the world"
+    ],
+    "options_ta": [
+      "ஆவிக்குள்ளாக விடாமுயற்சியோடு ஜெபிக்க",
+      "தங்கள் சொந்த வல்லமையை மட்டுமே சார்ந்திருக்க",
+      "மற்றவர்களுக்காக ஜெபிப்பதைத் தவிர்க்க",
+      "உலகத்தின் ஆயுதங்களை நம்ப"
+    ],
+    "bible_reference": "Ephesians 6:18",
+    "correct_option": "A",
+    "explanation_en": "Paul calls believers to remain watchful and pray for all the saints.",
+    "explanation_ta": "எல்லாப் பரிசுத்தவான்களுக்காகவும் விழிப்புடன் இருந்து ஜெபிக்கும்படி பவுல் விசுவாசிகளை அழைக்கிறார்."
   }
 ]
