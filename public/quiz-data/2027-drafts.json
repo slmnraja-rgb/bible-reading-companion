@@ -2308,5 +2308,775 @@
     "correct_option": "A",
     "explanation_en": "The officers blamed Moses and Aaron because Pharaoh's oppression had increased.",
     "explanation_ta": "பார்வோனின் ஒடுக்குதல் அதிகரித்ததால் அதிகாரிகள் மோசேயையும் ஆரோனையும் குற்றஞ்சாட்டினார்கள்."
+  },
+  {
+    "quiz_date": "2027-01-29",
+    "sort_order": 1,
+    "question_en": "In Matthew 20, what did Jesus say the Son of Man came to do?",
+    "question_ta": "மத்தேயு 20-ல், மனுஷகுமாரன் எதற்காக வந்தார் என்று இயேசு கூறினார்?",
+    "options_en": [
+      "To be served by everyone",
+      "To serve and give His life as a ransom for many",
+      "To become an earthly king",
+      "To avoid suffering"
+    ],
+    "options_ta": [
+      "எல்லாராலும் ஊழியம் செய்யப்படுவதற்கு",
+      "ஊழியம் செய்யவும் அநேகரை மீட்கத் தமது ஜீவனைக் கொடுக்கவும்",
+      "பூமிக்குரிய ராஜாவாகுவதற்கு",
+      "பாடுகளைத் தவிர்ப்பதற்கு"
+    ],
+    "bible_reference": "Matthew 20:28",
+    "correct_option": "B",
+    "explanation_en": "Jesus described His mission as humble service and sacrificial giving.",
+    "explanation_ta": "தாழ்மையுடன் ஊழியம் செய்து தம்மையே பலியாகக் கொடுப்பதே தமது ஊழியம் என்று இயேசு விளக்கினார்."
+  },
+  {
+    "quiz_date": "2027-01-29",
+    "sort_order": 2,
+    "question_en": "What did the landowner give to the workers who began at the eleventh hour?",
+    "question_ta": "பதினோராம் மணிநேரத்தில் வேலைக்கு வந்தவர்களுக்கும் திராட்சைத்தோட்டக்காரன் என்ன கொடுத்தான்?",
+    "options_en": [
+      "Nothing",
+      "Half a denarius",
+      "One denarius",
+      "A larger payment than everyone else"
+    ],
+    "options_ta": [
+      "ஒன்றுமில்லை",
+      "அரை பணம்",
+      "ஒரு பணம்",
+      "மற்றவர்களைவிட அதிகமான கூலி"
+    ],
+    "bible_reference": "Matthew 20:9-10",
+    "correct_option": "C",
+    "explanation_en": "The landowner paid the late workers the same agreed daily wage, illustrating God's generosity.",
+    "explanation_ta": "தாமதமாக வந்தவர்களுக்கும் ஒரே நாளுக்குரிய கூலியைக் கொடுத்தான்; இது தேவனுடைய தாராள குணத்தை விளக்குகிறது."
+  },
+  {
+    "quiz_date": "2027-01-29",
+    "sort_order": 3,
+    "question_en": "Which two disciples asked for places of honor beside Jesus?",
+    "question_ta": "இயேசுவின் அருகில் மகிமையான இடங்களைக் கேட்ட இரண்டு சீஷர்கள் யார்?",
+    "options_en": [
+      "Peter and Andrew",
+      "James and John",
+      "Philip and Thomas",
+      "Matthew and Judas"
+    ],
+    "options_ta": [
+      "பேதுருவும் அந்திரேயாவும்",
+      "யாக்கோபும் யோவானும்",
+      "பிலிப்பும் தோமாவும்",
+      "மத்தேயுவும் யூதாசும்"
+    ],
+    "bible_reference": "Matthew 20:20-21",
+    "correct_option": "B",
+    "explanation_en": "The mother of James and John presented this request on their behalf.",
+    "explanation_ta": "யாக்கோபு யோவான் ஆகியோருக்காக அவர்களுடைய தாய் இந்த வேண்டுகோளை முன்வைத்தாள்."
+  },
+  {
+    "quiz_date": "2027-01-29",
+    "sort_order": 4,
+    "question_en": "What did the two blind men near Jericho cry out to Jesus?",
+    "question_ta": "எரிகோவின் அருகிலிருந்த இரண்டு குருடர்கள் இயேசுவை நோக்கி என்ன கூப்பிட்டார்கள்?",
+    "options_en": [
+      "Son of David, have mercy on us",
+      "Teacher, give us bread",
+      "King, remember our town",
+      "Lord, send us away"
+    ],
+    "options_ta": [
+      "தாவீதின் குமாரனே, எங்களுக்கு இரங்கும்",
+      "போதகரே, எங்களுக்கு அப்பம் கொடும்",
+      "ராஜாவே, எங்கள் ஊரை நினையும்",
+      "ஆண்டவரே, எங்களை அனுப்பிவிடும்"
+    ],
+    "bible_reference": "Matthew 20:30",
+    "correct_option": "A",
+    "explanation_en": "They recognized Jesus as the Son of David and pleaded for mercy.",
+    "explanation_ta": "இயேசுவைத் தாவீதின் குமாரனாக அறிந்து இரக்கத்திற்காக வேண்டினார்கள்."
+  },
+  {
+    "quiz_date": "2027-01-29",
+    "sort_order": 5,
+    "question_en": "What principle about greatness did Jesus teach His disciples?",
+    "question_ta": "பெரியவனாக இருப்பதைப்பற்றி இயேசு சீஷர்களுக்கு என்ன போதித்தார்?",
+    "options_en": [
+      "Greatness comes from controlling others",
+      "The greatest must become a servant",
+      "Greatness is measured by wealth",
+      "The first place belongs to the oldest"
+    ],
+    "options_ta": [
+      "மற்றவர்களை ஆளுவதால் பெரியவனாகலாம்",
+      "பெரியவனாக விரும்புகிறவன் ஊழியக்காரனாக இருக்க வேண்டும்",
+      "செல்வத்தினால் பெருமை அளக்கப்படுகிறது",
+      "முதலிடம் வயதில் மூத்தவருக்கே"
+    ],
+    "bible_reference": "Matthew 20:26-27",
+    "correct_option": "B",
+    "explanation_en": "Jesus turned worldly ideas of greatness upside down by teaching servant leadership.",
+    "explanation_ta": "ஊழியக்கார மனப்பான்மையே உண்மையான மேன்மை என்று இயேசு உலகத்தின் எண்ணத்தை மாற்றிப் போதித்தார்."
+  },
+  {
+    "quiz_date": "2027-01-30",
+    "sort_order": 1,
+    "question_en": "In Matthew 21, what did Jesus ride when He entered Jerusalem?",
+    "question_ta": "மத்தேயு 21-ல் இயேசு எதின்மேல் ஏறி எருசலேமுக்குள் பிரவேசித்தார்?",
+    "options_en": [
+      "A war horse",
+      "A donkey",
+      "A chariot",
+      "A camel"
+    ],
+    "options_ta": [
+      "போர்க்குதிரை",
+      "கழுதை",
+      "இரதம்",
+      "ஒட்டகம்"
+    ],
+    "bible_reference": "Matthew 21:6-7",
+    "correct_option": "B",
+    "explanation_en": "Jesus entered in humility, fulfilling the prophetic picture of the gentle King.",
+    "explanation_ta": "சாந்தமுள்ள ராஜாவாகிய மேசியாவைப் பற்றிய தீர்க்கதரிசனத்தை நிறைவேற்றி இயேசு தாழ்மையுடன் வந்தார்."
+  },
+  {
+    "quiz_date": "2027-01-30",
+    "sort_order": 2,
+    "question_en": "What did the crowds spread on the road before Jesus?",
+    "question_ta": "இயேசுவுக்கு முன்பாக ஜனங்கள் வழியில் எவற்றைப் பரப்பினார்கள்?",
+    "options_en": [
+      "Their garments and branches",
+      "Gold coins",
+      "Fishing nets",
+      "Scrolls"
+    ],
+    "options_ta": [
+      "தங்கள் வஸ்திரங்களையும் மரக்கிளைகளையும்",
+      "பொற்காசுகளை",
+      "மீன்பிடி வலைகளை",
+      "சுருள்களை"
+    ],
+    "bible_reference": "Matthew 21:8",
+    "correct_option": "A",
+    "explanation_en": "The crowd honored Jesus by spreading garments and branches along the road.",
+    "explanation_ta": "வழியில் வஸ்திரங்களையும் மரக்கிளைகளையும் பரப்பி ஜனங்கள் இயேசுவைக் கனப்படுத்தினார்கள்."
+  },
+  {
+    "quiz_date": "2027-01-30",
+    "sort_order": 3,
+    "question_en": "What did Jesus do to the fig tree that had leaves but no fruit?",
+    "question_ta": "இலைகள் இருந்தும் கனியில்லாத அத்திமரத்திற்கு இயேசு என்ன செய்தார்?",
+    "options_en": [
+      "He watered it",
+      "He cursed it, and it withered",
+      "He planted it elsewhere",
+      "He praised it"
+    ],
+    "options_ta": [
+      "அதற்குத் தண்ணீர் ஊற்றினார்",
+      "அதைச் சபித்தார்; அது பட்டுப்போயிற்று",
+      "வேறிடத்தில் நட்டார்",
+      "அதைப் பாராட்டினார்"
+    ],
+    "bible_reference": "Matthew 21:19",
+    "correct_option": "B",
+    "explanation_en": "The fruitless tree became a sign of outward appearance without spiritual fruit.",
+    "explanation_ta": "கனி இல்லாத மரம் வெளிப்புறத் தோற்றம் இருந்தும் ஆவிக்குரிய கனி இல்லாத நிலையைச் சுட்டியது."
+  },
+  {
+    "quiz_date": "2027-01-30",
+    "sort_order": 4,
+    "question_en": "In the parable of the two sons, which son finally did his father's will?",
+    "question_ta": "இரண்டு குமாரர்களின் உவமையில், கடைசியில் தகப்பனுடைய சித்தத்தின்படி செய்தவன் யார்?",
+    "options_en": [
+      "The son who said yes but did not go",
+      "The son who first refused but later went",
+      "Neither son",
+      "Both sons equally"
+    ],
+    "options_ta": [
+      "ஆம் என்று சொல்லிவிட்டு போகாதவன்",
+      "முதலில் மறுத்து, பின்னர் போனவன்",
+      "இருவரும் இல்லை",
+      "இருவரும் ஒரேபோல்"
+    ],
+    "bible_reference": "Matthew 21:28-31",
+    "correct_option": "B",
+    "explanation_en": "Doing the father's will mattered more than merely saying the right words.",
+    "explanation_ta": "சரியான வார்த்தைகளைச் சொல்வதைவிட தகப்பனுடைய சித்தத்தின்படி நடப்பதே முக்கியம்."
+  },
+  {
+    "quiz_date": "2027-01-30",
+    "sort_order": 5,
+    "question_en": "According to Matthew 21, what did the rejected stone become?",
+    "question_ta": "மத்தேயு 21-ன்படி, புறக்கணிக்கப்பட்ட கல் எதுவாயிற்று?",
+    "options_en": [
+      "A stumbling block only",
+      "The chief cornerstone",
+      "A temple curtain",
+      "A foundation of sand"
+    ],
+    "options_ta": [
+      "இடறலுக்குக் காரணமானது மட்டுமே",
+      "மூலைக்குத் தலைக்கல்லானது",
+      "ஆலயத்திரையானது",
+      "மணலின் அஸ்திபாரமானது"
+    ],
+    "bible_reference": "Matthew 21:42",
+    "correct_option": "B",
+    "explanation_en": "Jesus applied the rejected-stone prophecy to Himself, the cornerstone of God's work.",
+    "explanation_ta": "புறக்கணிக்கப்பட்ட கல்லைப் பற்றிய தீர்க்கதரிசனத்தைத் தமக்குப் பொருத்தி, தேவனுடைய கிரியையின் மூலைக்கல்லாகத் தம்மைக் காட்டினார்."
+  },
+  {
+    "quiz_date": "2027-01-31",
+    "sort_order": 1,
+    "question_en": "In the parable of the wedding feast, what did the king provide for the invited guests?",
+    "question_ta": "கலியாண விருந்தின் உவமையில் அழைக்கப்பட்டவர்களுக்காக ராஜா என்ன ஏற்பாடு செய்தான்?",
+    "options_en": [
+      "A wedding garment",
+      "A new house",
+      "A field",
+      "A fishing boat"
+    ],
+    "options_ta": [
+      "கலியாண வஸ்திரம்",
+      "புதிய வீடு",
+      "வயல்",
+      "மீன்பிடிப் படகு"
+    ],
+    "bible_reference": "Matthew 22:11-12",
+    "correct_option": "A",
+    "explanation_en": "The wedding garment highlights the need to accept the provision made by the king.",
+    "explanation_ta": "ராஜா செய்த ஏற்பாட்டை ஏற்றுக்கொள்ள வேண்டியதன் அவசியத்தை கலியாண வஸ்திரம் உணர்த்துகிறது."
+  },
+  {
+    "quiz_date": "2027-01-31",
+    "sort_order": 2,
+    "question_en": "What did Jesus say should be given to Caesar?",
+    "question_ta": "இராயனுக்குக் கொடுக்க வேண்டியது என்ன என்று இயேசு கூறினார்?",
+    "options_en": [
+      "The things that are Caesar's",
+      "Everything a person owns",
+      "The temple offerings",
+      "Nothing at all"
+    ],
+    "options_ta": [
+      "இராயனுடையவைகளை",
+      "ஒருவனுக்குச் சொந்தமான எல்லாவற்றையும்",
+      "ஆலயக் காணிக்கைகளை",
+      "ஒன்றுமே இல்லை"
+    ],
+    "bible_reference": "Matthew 22:21",
+    "correct_option": "A",
+    "explanation_en": "Jesus distinguished civic obligations from what belongs to God.",
+    "explanation_ta": "குடிமை கடமைகளையும் தேவனுக்குரியவற்றையும் இயேசு வேறுபடுத்திக் காட்டினார்."
+  },
+  {
+    "quiz_date": "2027-01-31",
+    "sort_order": 3,
+    "question_en": "Which commandment did Jesus call the first and great commandment?",
+    "question_ta": "முதலாம் பெரிய கற்பனை எது என்று இயேசு கூறினார்?",
+    "options_en": [
+      "Love your neighbor as yourself",
+      "Love the Lord your God with all your heart, soul, and mind",
+      "Keep every festival",
+      "Give all possessions to the poor"
+    ],
+    "options_ta": [
+      "உன்னைப்போல் பிறனையும் நேசி",
+      "உன் முழு இருதயத்தோடும் ஆத்துமாவோடும் மனதோடும் தேவனிடத்தில் அன்புகூரு",
+      "எல்லாப் பண்டிகைகளையும் ஆசரி",
+      "உன் உடைமைகளையெல்லாம் ஏழைகளுக்குக் கொடு"
+    ],
+    "bible_reference": "Matthew 22:37-38",
+    "correct_option": "B",
+    "explanation_en": "Wholehearted love for God is the first and great commandment.",
+    "explanation_ta": "முழு இருதயத்தோடும் தேவனிடத்தில் அன்புகூருவதே முதலாம் பெரிய கற்பனை."
+  },
+  {
+    "quiz_date": "2027-01-31",
+    "sort_order": 4,
+    "question_en": "What is the second commandment Jesus placed alongside the first?",
+    "question_ta": "முதலாம் கற்பனைக்குச் சமமாக இயேசு கூறிய இரண்டாம் கற்பனை எது?",
+    "options_en": [
+      "Honor the emperor",
+      "Love your neighbor as yourself",
+      "Build a larger synagogue",
+      "Fast twice a week"
+    ],
+    "options_ta": [
+      "ராஜாவைக் கனம்பண்ணு",
+      "உன்னைப்போல் பிறனையும் நேசி",
+      "பெரிய ஜெபஆலயத்தைக் கட்டு",
+      "வாரத்தில் இரண்டுமுறை உபவாசி"
+    ],
+    "bible_reference": "Matthew 22:39",
+    "correct_option": "B",
+    "explanation_en": "Love for neighbor flows alongside love for God.",
+    "explanation_ta": "தேவனிடத்திலுள்ள அன்போடு பிறனிடத்திலுள்ள அன்பும் இணைந்திருக்கிறது."
+  },
+  {
+    "quiz_date": "2027-01-31",
+    "sort_order": 5,
+    "question_en": "In Psalm 16, where did David say fullness of joy is found?",
+    "question_ta": "சங்கீதம் 16-ல் நிறைவான மகிழ்ச்சி எங்கே இருக்கிறது என்று தாவீது கூறுகிறார்?",
+    "options_en": [
+      "In God's presence",
+      "In great riches",
+      "In military victory",
+      "In human praise"
+    ],
+    "options_ta": [
+      "தேவனுடைய சந்நிதியில்",
+      "மிகுந்த செல்வத்தில்",
+      "போர்வெற்றியில்",
+      "மனிதருடைய புகழ்ச்சியில்"
+    ],
+    "bible_reference": "Psalm 16:11",
+    "correct_option": "A",
+    "explanation_en": "David finds lasting joy and pleasures in God's presence.",
+    "explanation_ta": "தேவனுடைய சந்நிதியில்தான் நிலையான மகிழ்ச்சியும் இன்பங்களும் இருப்பதாக தாவீது கூறுகிறார்."
+  },
+  {
+    "quiz_date": "2027-02-01",
+    "sort_order": 1,
+    "question_en": "What did Pharaoh's magicians say when they could not reproduce the plague of lice?",
+    "question_ta": "பேன்களின் வாதையைச் செய்ய முடியாதபோது பார்வோனின் மந்திரவாதிகள் என்ன சொன்னார்கள்?",
+    "options_en": [
+      "This is the finger of God",
+      "Moses has greater magic",
+      "The river is cursed",
+      "The plague will never end"
+    ],
+    "options_ta": [
+      "இது தேவனுடைய விரல்",
+      "மோசேக்கு அதிக வித்தை இருக்கிறது",
+      "நதி சபிக்கப்பட்டது",
+      "வாதை ஒருபோதும் முடியாது"
+    ],
+    "bible_reference": "Exodus 8:18-19",
+    "correct_option": "A",
+    "explanation_en": "Even Pharaoh's magicians recognized God's power in what had happened.",
+    "explanation_ta": "நடந்தவற்றில் தேவனுடைய வல்லமையைப் பார்வோனின் மந்திரவாதிகளும் ஒப்புக்கொண்டார்கள்."
+  },
+  {
+    "quiz_date": "2027-02-01",
+    "sort_order": 2,
+    "question_en": "What happened to the Israelites' houses during the plague of flies?",
+    "question_ta": "ஈக்களின் வாதையின்போது இஸ்ரவேலரின் வீடுகளுக்கு என்ன நேர்ந்தது?",
+    "options_en": [
+      "They were filled with flies",
+      "They were spared from the flies",
+      "They were destroyed by fire",
+      "They were covered with darkness"
+    ],
+    "options_ta": [
+      "அவை ஈக்களால் நிறைந்தன",
+      "ஈக்களின் வாதையிலிருந்து அவை விலக்கப்பட்டன",
+      "அவை அக்கினியால் அழிக்கப்பட்டன",
+      "அவை இருளால் மூடப்பட்டன"
+    ],
+    "bible_reference": "Exodus 8:22-23",
+    "correct_option": "B",
+    "explanation_en": "God made a distinction between His people and the Egyptians.",
+    "explanation_ta": "தேவன் தமது ஜனங்களுக்கும் எகிப்தியருக்கும் இடையே வித்தியாசம் உண்டாக்கினார்."
+  },
+  {
+    "quiz_date": "2027-02-01",
+    "sort_order": 3,
+    "question_en": "What did Moses say would happen if Pharaoh continued to refuse to let Israel go?",
+    "question_ta": "இஸ்ரவேலைப் போகவிட பார்வோன் தொடர்ந்து மறுத்தால் என்ன சம்பவிக்கும் என்று மோசே சொன்னார்?",
+    "options_en": [
+      "A severe hailstorm",
+      "A great earthquake",
+      "The sea would dry up",
+      "The sun would disappear forever"
+    ],
+    "options_ta": [
+      "கடுமையான கல்மழை",
+      "பெரிய பூமியதிர்ச்சி",
+      "கடல் வற்றிப்போகும்",
+      "சூரியன் என்றென்றும் மறைந்துவிடும்"
+    ],
+    "bible_reference": "Exodus 9:18",
+    "correct_option": "A",
+    "explanation_en": "Moses announced an unusually severe hailstorm as a warning from the Lord.",
+    "explanation_ta": "கர்த்தரிடமிருந்து எச்சரிக்கையாக இதுவரை இல்லாத கடுமையான கல்மழை வரும் என்று மோசே அறிவித்தார்."
+  },
+  {
+    "quiz_date": "2027-02-01",
+    "sort_order": 4,
+    "question_en": "Which animals were especially mentioned as affected by the livestock pestilence?",
+    "question_ta": "கால்நடைகளுக்கு வந்த கொள்ளைநோயால் பாதிக்கப்பட்டதாகக் குறிப்பாகச் சொல்லப்பட்டவை எவை?",
+    "options_en": [
+      "Horses, donkeys, camels, cattle, and sheep",
+      "Only fish and birds",
+      "Only wild lions",
+      "Only goats"
+    ],
+    "options_ta": [
+      "குதிரைகள், கழுதைகள், ஒட்டகங்கள், மாடுகள், ஆடுகள்",
+      "மீன்களும் பறவைகளும் மட்டும்",
+      "காட்டுச் சிங்கங்கள் மட்டும்",
+      "வெள்ளாடுகள் மட்டும்"
+    ],
+    "bible_reference": "Exodus 9:3",
+    "correct_option": "A",
+    "explanation_en": "The plague struck the Egyptians' livestock, while Israel's livestock was spared.",
+    "explanation_ta": "எகிப்தியரின் கால்நடைகளை வாதை தாக்கியது; இஸ்ரவேலரின் கால்நடைகள் காக்கப்பட்டன."
+  },
+  {
+    "quiz_date": "2027-02-01",
+    "sort_order": 5,
+    "question_en": "What did Pharaoh's servants urge him to recognize after repeated plagues?",
+    "question_ta": "தொடர்ச்சியான வாதைகளுக்குப் பிறகு பார்வோன் எதை உணர வேண்டும் என்று அவனுடைய ஊழியர்கள் வற்புறுத்தினார்கள்?",
+    "options_en": [
+      "That Egypt was already empty of people",
+      "That Egypt was being destroyed and Israel should be released",
+      "That Moses should become king",
+      "That the Nile should be worshipped"
+    ],
+    "options_ta": [
+      "எகிப்தில் மக்கள் இல்லாமல் போய்விட்டார்கள் என்பதை",
+      "எகிப்து அழிவடைகிறது; இஸ்ரவேலைப் போகவிட வேண்டும் என்பதை",
+      "மோசே ராஜாவாக வேண்டும் என்பதை",
+      "நைல் நதியை வணங்க வேண்டும் என்பதை"
+    ],
+    "bible_reference": "Exodus 10:7",
+    "correct_option": "B",
+    "explanation_en": "Pharaoh's servants saw the devastation and urged him to let the people go.",
+    "explanation_ta": "அழிவைக் கண்ட பார்வோனின் ஊழியர்கள் ஜனங்களைப் போகவிடும்படி அவனை வற்புறுத்தினார்கள்."
+  },
+  {
+    "quiz_date": "2027-02-02",
+    "sort_order": 1,
+    "question_en": "What were the Israelites instructed to do with the blood of the Passover lamb?",
+    "question_ta": "பஸ்கா ஆட்டுக்குட்டியின் இரத்தத்தைக் கொண்டு இஸ்ரவேலர் என்ன செய்யும்படி கட்டளையிடப்பட்டார்கள்?",
+    "options_en": [
+      "Pour it into the river",
+      "Put it on the doorposts and lintel",
+      "Sprinkle it on the altar in Pharaoh's palace",
+      "Keep it in a jar"
+    ],
+    "options_ta": [
+      "அதை நதியில் ஊற்ற",
+      "நிலைக்கால்களிலும் வாசல் மேற்சட்டத்திலும் பூச",
+      "பார்வோனின் அரண்மனைப் பலிபீடத்தில் தெளிக்க",
+      "ஒரு பாத்திரத்தில் வைக்க"
+    ],
+    "bible_reference": "Exodus 12:7",
+    "correct_option": "B",
+    "explanation_en": "The blood on the doorway was the sign by which the houses were passed over.",
+    "explanation_ta": "வாசலில் பூசப்பட்ட இரத்தமே அந்த வீடுகள் கடந்து செல்லப்படுவதற்கான அடையாளமாக இருந்தது."
+  },
+  {
+    "quiz_date": "2027-02-02",
+    "sort_order": 2,
+    "question_en": "What kind of lamb was required for the Passover?",
+    "question_ta": "பஸ்காவுக்காக எப்படிப்பட்ட ஆட்டுக்குட்டி தேவைப்பட்டது?",
+    "options_en": [
+      "A male without blemish, one year old",
+      "An injured female lamb",
+      "Any animal from the herd",
+      "A lamb older than five years"
+    ],
+    "options_ta": [
+      "குற்றமற்றதும் ஒரு வயதுள்ளதுமான ஆண் ஆட்டுக்குட்டி",
+      "காயமடைந்த பெண் ஆட்டுக்குட்டி",
+      "மந்தையிலுள்ள எந்த மிருகமும்",
+      "ஐந்து வயதுக்கு மேற்பட்ட ஆட்டுக்குட்டி"
+    ],
+    "bible_reference": "Exodus 12:5",
+    "correct_option": "A",
+    "explanation_en": "The Passover lamb had to be without blemish, pointing to the seriousness of the sacrifice.",
+    "explanation_ta": "பஸ்கா ஆட்டுக்குட்டி குற்றமற்றதாக இருக்க வேண்டும்; இது பலியின் பரிசுத்தத்தை உணர்த்துகிறது."
+  },
+  {
+    "quiz_date": "2027-02-02",
+    "sort_order": 3,
+    "question_en": "How were the Israelites told to eat the Passover meal?",
+    "question_ta": "பஸ்கா விருந்தை எப்படிச் சாப்பிடும்படி இஸ்ரவேலருக்குச் சொல்லப்பட்டது?",
+    "options_en": [
+      "Leisurely, reclining for many hours",
+      "With loins girded, sandals on, and staff in hand",
+      "Only after sunrise",
+      "In the fields"
+    ],
+    "options_ta": [
+      "நீண்ட நேரம் சாய்ந்திருந்து",
+      "இடுப்பில் கச்சை கட்டி, பாதரட்சை அணிந்து, கையில் கோல் பிடித்து",
+      "சூரியன் உதித்த பிறகே",
+      "வயல்களில்"
+    ],
+    "bible_reference": "Exodus 12:11",
+    "correct_option": "B",
+    "explanation_en": "They were to eat ready to depart, because the Lord was bringing them out.",
+    "explanation_ta": "கர்த்தர் அவர்களை வெளியே கொண்டுவருவதால் புறப்பட ஆயத்தமானவர்களாகச் சாப்பிட வேண்டும்."
+  },
+  {
+    "quiz_date": "2027-02-02",
+    "sort_order": 4,
+    "question_en": "What did the Israelites ask the Egyptians for before leaving?",
+    "question_ta": "புறப்படுவதற்கு முன்பு இஸ்ரவேலர் எகிப்தியரிடத்தில் எவற்றைக் கேட்டார்கள்?",
+    "options_en": [
+      "Silver, gold, and clothing",
+      "Weapons and horses",
+      "Land and houses",
+      "Boats and nets"
+    ],
+    "options_ta": [
+      "வெள்ளி, பொன், வஸ்திரங்கள்",
+      "ஆயுதங்களும் குதிரைகளும்",
+      "நிலமும் வீடுகளும்",
+      "படகுகளும் வலைகளும்"
+    ],
+    "bible_reference": "Exodus 12:35-36",
+    "correct_option": "A",
+    "explanation_en": "The Lord gave the people favor, and they received what they asked for.",
+    "explanation_ta": "கர்த்தர் ஜனங்களுக்கு எகிப்தியரிடத்தில் தயவு கிடைக்கச் செய்தார்; அவர்கள் கேட்டவற்றைப் பெற்றார்கள்."
+  },
+  {
+    "quiz_date": "2027-02-02",
+    "sort_order": 5,
+    "question_en": "According to Psalm 17, what did David ask God to keep as the apple of His eye?",
+    "question_ta": "சங்கீதம் 17-ல் தம்முடைய கண்மணியைப்போல் எதைக் காக்கும்படி தாவீது தேவனிடம் கேட்டார்?",
+    "options_en": [
+      "His life and himself",
+      "His wealth",
+      "His army",
+      "His palace"
+    ],
+    "options_ta": [
+      "தன்னையும் தன் ஜீவனையும்",
+      "தன் செல்வத்தை",
+      "தன் சேனையை",
+      "தன் அரண்மனையை"
+    ],
+    "bible_reference": "Psalm 17:8",
+    "correct_option": "A",
+    "explanation_en": "David asked for God's close and protective care.",
+    "explanation_ta": "தேவன் தன்னை நெருக்கமாகவும் பாதுகாப்பாகவும் காக்கும்படி தாவீது வேண்டினார்."
+  },
+  {
+    "quiz_date": "2027-02-03",
+    "sort_order": 1,
+    "question_en": "What did Moses stretch out over the sea before the waters divided?",
+    "question_ta": "கடல் பிளவுபடுவதற்கு முன்பு மோசே கடலின்மேல் எதை நீட்டினார்?",
+    "options_en": [
+      "His hand with his rod",
+      "A golden trumpet",
+      "A stone tablet",
+      "A branch of a tree"
+    ],
+    "options_ta": [
+      "தன் கோலுடன் தன் கையை",
+      "பொன் எக்காளத்தை",
+      "கற்பலகையை",
+      "மரக்கிளையை"
+    ],
+    "bible_reference": "Exodus 14:21",
+    "correct_option": "A",
+    "explanation_en": "The Lord used Moses' obedience as the sea was driven back by a strong east wind.",
+    "explanation_ta": "பலத்த கீழ்க்காற்றினால் கடல் விலகும்போது மோசேயின் கீழ்ப்படிதலைக் கர்த்தர் பயன்படுத்தினார்."
+  },
+  {
+    "quiz_date": "2027-02-03",
+    "sort_order": 2,
+    "question_en": "What stood between the Israelites and the Egyptians during the night at the sea?",
+    "question_ta": "கடலருகே இரவில் இஸ்ரவேலருக்கும் எகிப்தியருக்கும் நடுவில் எது நின்றது?",
+    "options_en": [
+      "The pillar of cloud and fire",
+      "A wall of stones",
+      "A line of soldiers",
+      "A mountain"
+    ],
+    "options_ta": [
+      "மேகத்தூணும் அக்கினித்தூணும்",
+      "கற்சுவர்",
+      "படைவீரர்களின் வரிசை",
+      "ஒரு மலை"
+    ],
+    "bible_reference": "Exodus 14:19-20",
+    "correct_option": "A",
+    "explanation_en": "God's presence protected Israel and kept the Egyptian army back.",
+    "explanation_ta": "தேவனுடைய பிரசன்னம் இஸ்ரவேலைக் காத்து எகிப்திய சேனையைத் தடுத்து நிறுத்தியது."
+  },
+  {
+    "quiz_date": "2027-02-03",
+    "sort_order": 3,
+    "question_en": "What did the Israelites see on the seashore after the Lord saved them?",
+    "question_ta": "கர்த்தர் அவர்களை இரட்சித்தபின் கடற்கரையில் இஸ்ரவேலர் எதைக் கண்டார்கள்?",
+    "options_en": [
+      "The Egyptians dead on the shore",
+      "A new palace",
+      "A field of grain",
+      "A fleet of ships"
+    ],
+    "options_ta": [
+      "கரையில் செத்துக்கிடந்த எகிப்தியரை",
+      "புதிய அரண்மனையை",
+      "தானிய வயலை",
+      "கப்பல்களின் கூட்டத்தை"
+    ],
+    "bible_reference": "Exodus 14:30",
+    "correct_option": "A",
+    "explanation_en": "Israel saw the Lord's deliverance from the Egyptian army.",
+    "explanation_ta": "எகிப்திய சேனையிலிருந்து கர்த்தர் தங்களை விடுவித்ததை இஸ்ரவேலர் கண்டார்கள்."
+  },
+  {
+    "quiz_date": "2027-02-03",
+    "sort_order": 4,
+    "question_en": "What did Moses and the Israelites do after crossing the sea?",
+    "question_ta": "கடலைக் கடந்தபின் மோசேயும் இஸ்ரவேலரும் என்ன செய்தார்கள்?",
+    "options_en": [
+      "They sang to the Lord",
+      "They returned to Egypt",
+      "They built a city",
+      "They chose a new Pharaoh"
+    ],
+    "options_ta": [
+      "கர்த்தரைப் பாடித் துதித்தார்கள்",
+      "எகிப்துக்குத் திரும்பினார்கள்",
+      "ஒரு பட்டணத்தைக் கட்டினார்கள்",
+      "புதிய பார்வோனைத் தேர்ந்தெடுத்தார்கள்"
+    ],
+    "bible_reference": "Exodus 15:1",
+    "correct_option": "A",
+    "explanation_en": "They responded to God's mighty deliverance with a song of praise.",
+    "explanation_ta": "தேவனுடைய மகத்தான விடுதலைக்குப் பதிலாக அவர்கள் துதிப்பாட்டைப் பாடினார்கள்."
+  },
+  {
+    "quiz_date": "2027-02-03",
+    "sort_order": 5,
+    "question_en": "In the Song of Moses, how is the Lord described?",
+    "question_ta": "மோசேயின் பாடலில் கர்த்தர் எவ்வாறு வர்ணிக்கப்படுகிறார்?",
+    "options_en": [
+      "My strength and song, and my salvation",
+      "A distant and powerless ruler",
+      "A silent observer",
+      "A temporary helper"
+    ],
+    "options_ta": [
+      "என் பெலனும் என் பாடலும் என் இரட்சிப்புமானவர்",
+      "தூரத்திலுள்ள பெலனற்ற ஆளுநர்",
+      "மௌனமாகப் பார்ப்பவர்",
+      "தற்காலிக உதவியாளர்"
+    ],
+    "bible_reference": "Exodus 15:2",
+    "correct_option": "A",
+    "explanation_en": "The song celebrates the Lord as the source of strength, praise, and salvation.",
+    "explanation_ta": "பெலன், துதி, இரட்சிப்பு ஆகியவற்றின் ஊற்றாகக் கர்த்தரை இந்தப் பாடல் கொண்டாடுகிறது."
+  },
+  {
+    "quiz_date": "2027-02-04",
+    "sort_order": 1,
+    "question_en": "What did God provide when the Israelites complained about having no food in the wilderness?",
+    "question_ta": "வனாந்தரத்தில் உணவில்லை என்று இஸ்ரவேலர் முறுமுறுத்தபோது தேவன் என்ன கொடுத்தார்?",
+    "options_en": [
+      "Manna and quail",
+      "Only fish",
+      "Wheat from Egypt",
+      "Bread from a neighboring nation"
+    ],
+    "options_ta": [
+      "மன்னாவும் காடைகளும்",
+      "மீன்கள் மட்டும்",
+      "எகிப்திலிருந்து கோதுமை",
+      "அண்டை நாட்டிலிருந்து அப்பம்"
+    ],
+    "bible_reference": "Exodus 16:4, 13-15",
+    "correct_option": "A",
+    "explanation_en": "God provided daily food in the wilderness and taught the people to depend on Him.",
+    "explanation_ta": "வனாந்தரத்தில் தேவன் நாள்தோறும் உணவு கொடுத்து தம்மைச் சார்ந்திருக்க ஜனங்களுக்குப் போதித்தார்."
+  },
+  {
+    "quiz_date": "2027-02-04",
+    "sort_order": 2,
+    "question_en": "On which day were the Israelites told to gather twice as much manna?",
+    "question_ta": "எந்த நாளில் இரட்டிப்பான மன்னாவைச் சேகரிக்கும்படி இஸ்ரவேலருக்குக் கட்டளையிடப்பட்டது?",
+    "options_en": [
+      "The first day",
+      "The sixth day",
+      "The seventh day",
+      "Every day"
+    ],
+    "options_ta": [
+      "முதலாம் நாள்",
+      "ஆறாம் நாள்",
+      "ஏழாம் நாள்",
+      "ஒவ்வொரு நாளும்"
+    ],
+    "bible_reference": "Exodus 16:22-23",
+    "correct_option": "B",
+    "explanation_en": "They gathered twice as much on the sixth day so they could rest on the Sabbath.",
+    "explanation_ta": "ஓய்வுநாளில் இளைப்பாறும்படி ஆறாம் நாளில் இரட்டிப்பாகச் சேகரித்தார்கள்."
+  },
+  {
+    "quiz_date": "2027-02-04",
+    "sort_order": 3,
+    "question_en": "What happened to manna that some people kept until the next morning on ordinary days?",
+    "question_ta": "சாதாரண நாட்களில் சிலர் மறுநாள் காலைவரை வைத்த மன்னாவுக்கு என்ன ஆனது?",
+    "options_en": [
+      "It became sweeter",
+      "It bred worms and stank",
+      "It turned into water",
+      "It multiplied into baskets"
+    ],
+    "options_ta": [
+      "அது அதிக இனிப்பானது",
+      "அதில் புழுக்கள் உண்டாகி நாற்றமெடுத்தது",
+      "அது தண்ணீரானது",
+      "அது கூடைகளாகப் பெருகியது"
+    ],
+    "bible_reference": "Exodus 16:20",
+    "correct_option": "B",
+    "explanation_en": "The people were to gather what they needed daily and trust God's instruction.",
+    "explanation_ta": "தினமும் தேவையானதைச் சேகரித்து தேவனுடைய கட்டளையை நம்பும்படி ஜனங்கள் கற்பிக்கப்பட்டார்கள்."
+  },
+  {
+    "quiz_date": "2027-02-04",
+    "sort_order": 4,
+    "question_en": "At Rephidim, from what did God provide water for the people?",
+    "question_ta": "ரெபிதீமில் ஜனங்களுக்காக தேவன் எதிலிருந்து தண்ணீர் கொடுத்தார்?",
+    "options_en": [
+      "A rock struck by Moses",
+      "A well dug by Pharaoh",
+      "The clouds alone",
+      "A river flowing from Egypt"
+    ],
+    "options_ta": [
+      "மோசே அடித்த கல்லிலிருந்து",
+      "பார்வோன் தோண்டிய கிணற்றிலிருந்து",
+      "மேகங்களிலிருந்து மட்டும்",
+      "எகிப்திலிருந்து ஓடிய நதியிலிருந்து"
+    ],
+    "bible_reference": "Exodus 17:5-6",
+    "correct_option": "A",
+    "explanation_en": "God commanded Moses to strike the rock, and water came out for the people.",
+    "explanation_ta": "கல்லை அடிக்கும்படி தேவன் மோசேக்குக் கட்டளையிட்டார்; அதிலிருந்து ஜனங்களுக்குத் தண்ணீர் வந்தது."
+  },
+  {
+    "quiz_date": "2027-02-04",
+    "sort_order": 5,
+    "question_en": "What did Moses' raised hands represent during Israel's battle with Amalek?",
+    "question_ta": "அமலேக்கியருடனான போரின்போது மோசே உயர்த்திய கைகள் எதை உணர்த்தின?",
+    "options_en": [
+      "Dependence on God in prayer",
+      "A signal to retreat",
+      "A sign of surrender to Amalek",
+      "A request for food"
+    ],
+    "options_ta": [
+      "ஜெபத்தில் தேவனைச் சார்ந்திருத்தல்",
+      "பின்வாங்குவதற்கான அடையாளம்",
+      "அமலேக்கியரிடம் சரணடையும் அடையாளம்",
+      "உணவுக்கான வேண்டுகோள்"
+    ],
+    "bible_reference": "Exodus 17:11-12",
+    "correct_option": "A",
+    "explanation_en": "As Moses' hands were upheld, Israel prevailed; the scene highlights dependence on God.",
+    "explanation_ta": "மோசேயின் கைகள் தாங்கப்பட்டபோது இஸ்ரவேல் வெற்றிபெற்றது; இது தேவனைச் சார்ந்திருப்பதை உணர்த்துகிறது."
   }
 ]
