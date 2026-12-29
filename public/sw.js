@@ -1,13 +1,9 @@
-const CACHE = 'bible-companion-v5';
+const CACHE = 'bible-companion-v6';
 const BASE = self.registration.scope;
 const CORE = [BASE, BASE + 'manifest.webmanifest', BASE + 'icon-192.png', BASE + 'icon-512.png'];
 
 self.addEventListener('install', event => {
-  event.waitUntil(
-    caches.open(CACHE)
-      .then(cache => cache.addAll(CORE))
-      .then(() => self.skipWaiting())
-  );
+  event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(CORE)).then(() => self.skipWaiting()));
 });
 
 self.addEventListener('activate', event => {
@@ -23,37 +19,23 @@ self.addEventListener('fetch', event => {
   const url = new URL(event.request.url);
   if (url.origin !== self.location.origin) return;
 
-  // Always check the network for app navigation so GitHub Pages updates are visible.
-  if (event.request.mode === 'navigate') {
-    event.respondWith(
-      fetch(event.request)
-        .then(async response => {
-          if (response && response.ok) {
-            const cache = await caches.open(CACHE);
-            await cache.put(BASE, response.clone());
-          }
-          return response;
-        })
-        .catch(async () => (await caches.open(CACHE)).match(BASE) || Response.error())
-    );
-    return;
-  }
-
-  event.respondWith(
-    caches.open(CACHE).then(async cache => {
-      const cached = await cache.match(event.request);
-      if (cached) return cached;
-      try {
-        const response = await fetch(event.request);
-        if (response && response.ok) await cache.put(event.request, response.clone());
-        return response;
-      } catch (error) {
-        return Response.error();
+  // Network-first for every same-origin request: never let an old cached app
+  // bundle or prepared quiz file hide a newly deployed fix.
+  event.respondWith((async () => {
+    const cache = await caches.open(CACHE);
+    try {
+      const response = await fetch(event.request, { cache: 'no-store' });
+      if (response && response.ok) {
+        const key = event.request.mode === 'navigate' ? BASE : event.request;
+        await cache.put(key, response.clone());
       }
-    })
-  );
+      return response;
+    } catch (error) {
+      const cached = await cache.match(event.request) || (event.request.mode === 'navigate' ? await cache.match(BASE) : null);
+      return cached || Response.error();
+    }
+  })());
 });
-
 
 self.addEventListener('push', event => {
   let payload = {};
