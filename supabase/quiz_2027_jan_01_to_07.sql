@@ -84,7 +84,7 @@ join (values
 ('2027-01-07',4,'A','Lot chose the well-watered plain of Jordan because it appeared attractive and fertile.','அது செழிப்பாகவும் நீர்வளமுள்ளதாகவும் தோன்றியதால் லோத்து யோர்தான் சமவெளியைத் தெரிந்துகொண்டான்.'),
 ('2027-01-07',5,'A','Abram surrendered the first choice to preserve peace and trusted God''s promise; Lot''s decision was based on the visible attractiveness of the plain.','சமாதானத்தைக் காக்க ஆபிராம் முதலில் தெரிந்துகொள்ளும் உரிமையை விட்டுக்கொடுத்து தேவனுடைய வாக்குத்தத்தத்தை நம்பினார்; லோத்து சமவெளியின் வெளிப்படையான செழிப்பைப் பார்த்துத் தீர்மானித்தான்.')
 ) as v(quiz_date,sort_order,correct_option,explanation_en,explanation_ta)
-on q.quiz_date=v.quiz_date and q.sort_order=v.sort_order
+on q.quiz_date=v.quiz_date::date and q.sort_order=v.sort_order
 on conflict(question_id) do update set
 correct_option=excluded.correct_option,
 explanation_en=excluded.explanation_en,
