@@ -9238,5 +9238,775 @@
     "correct_option": "B",
     "explanation_en": "The psalm praises Mount Zion as the city of the great King.",
     "explanation_ta": "மகா ராஜாவின் நகரமாகிய சீயோன் மலையை சங்கீதம் துதிக்கிறது."
+  },
+  {
+    "quiz_date": "2027-04-02",
+    "sort_order": 1,
+    "question_en": "What did Jesus say His followers should do when they see these things beginning to happen?",
+    "question_ta": "இவைகள் சம்பவிக்கத் தொடங்கும்போது தம்மைப் பின்பற்றுகிறவர்கள் என்ன செய்யவேண்டும் என்று இயேசு கூறினார்?",
+    "options_en": [
+      "Look up and lift up their heads",
+      "Hide in the mountains",
+      "Return to Egypt",
+      "Stop praying"
+    ],
+    "options_ta": [
+      "நிமிர்ந்து பார்த்துத் தங்கள் தலைகளை உயர்த்த வேண்டும்",
+      "மலைகளில் ஒளிந்துகொள்ள வேண்டும்",
+      "எகிப்துக்குத் திரும்ப வேண்டும்",
+      "ஜெபிப்பதை நிறுத்த வேண்டும்"
+    ],
+    "bible_reference": "Luke 21:28",
+    "correct_option": "A",
+    "explanation_en": "Jesus told His disciples to look up because their redemption was drawing near.",
+    "explanation_ta": "தங்கள் மீட்பு சமீபமாயிருப்பதால் நிமிர்ந்து பார்க்கும்படி இயேசு தம் சீடர்களிடம் கூறினார்."
+  },
+  {
+    "quiz_date": "2027-04-02",
+    "sort_order": 2,
+    "question_en": "What did Moses say would be a witness against Israel if they turned away from God?",
+    "question_ta": "இஸ்ரவேலர் தேவனைவிட்டு விலகினால் எது அவர்களுக்கு விரோதமான சாட்சியாக இருக்கும் என்று மோசே கூறினார்?",
+    "options_en": [
+      "The walls of Jericho",
+      "The song he taught them",
+      "The staff of Aaron",
+      "The stones of Egypt"
+    ],
+    "options_ta": [
+      "எரிகோவின் மதில்கள்",
+      "அவர் அவர்களுக்குக் கற்பித்த பாட்டு",
+      "ஆரோனின் கோல்",
+      "எகிப்தின் கற்கள்"
+    ],
+    "bible_reference": "Deuteronomy 31:19–21",
+    "correct_option": "B",
+    "explanation_en": "Moses was instructed to teach Israel a song that would testify against them when they turned away.",
+    "explanation_ta": "இஸ்ரவேலர் விலகும்போது அவர்களுக்கு விரோதமாகச் சாட்சியிடும்படி ஒரு பாடலைக் கற்பிக்க மோசேக்குக் கட்டளையிடப்பட்டது."
+  },
+  {
+    "quiz_date": "2027-04-02",
+    "sort_order": 3,
+    "question_en": "According to the Song of Moses, what is God called?",
+    "question_ta": "மோசேயின் பாடலின்படி தேவன் எவ்வாறு அழைக்கப்படுகிறார்?",
+    "options_en": [
+      "The River",
+      "The Tower of Babel",
+      "The Rock",
+      "The Golden Calf"
+    ],
+    "options_ta": [
+      "நதி",
+      "பாபேல் கோபுரம்",
+      "கன்மலை",
+      "பொற்கன்று"
+    ],
+    "bible_reference": "Deuteronomy 32:4",
+    "correct_option": "C",
+    "explanation_en": "God is described as the Rock, whose work is perfect and whose ways are just.",
+    "explanation_ta": "தேவன் கன்மலையாகவும் அவருடைய கிரியை உத்தமமானதாகவும் அவருடைய வழிகள் நியாயமானவையாகவும் விவரிக்கப்படுகிறார்."
+  },
+  {
+    "quiz_date": "2027-04-02",
+    "sort_order": 4,
+    "question_en": "What did Jesus say about His words in relation to heaven and earth?",
+    "question_ta": "வானத்தையும் பூமியையும் குறித்து தம்முடைய வார்த்தைகளைப்பற்றி இயேசு என்ன கூறினார்?",
+    "options_en": [
+      "His words will pass away first",
+      "Only the earth will remain",
+      "His words are temporary",
+      "Heaven and earth will pass away, but His words will not pass away"
+    ],
+    "options_ta": [
+      "முதலில் அவருடைய வார்த்தைகள் ஒழிந்துபோம்",
+      "பூமி மட்டும் நிலைத்திருக்கும்",
+      "அவருடைய வார்த்தைகள் தற்காலிகமானவை",
+      "வானமும் பூமியும் ஒழிந்துபோம்; அவருடைய வார்த்தைகளோ ஒழிந்துபோகமாட்டா"
+    ],
+    "bible_reference": "Luke 21:33",
+    "correct_option": "D",
+    "explanation_en": "Jesus affirmed the enduring certainty of His words.",
+    "explanation_ta": "தம்முடைய வார்த்தைகள் என்றென்றைக்கும் நிலைத்திருக்கும் என்பதை இயேசு உறுதிப்படுத்தினார்."
+  },
+  {
+    "quiz_date": "2027-04-02",
+    "sort_order": 5,
+    "question_en": "What did Moses say the Lord would do for His people after judging their enemies?",
+    "question_ta": "சத்துருக்களை நியாயந்தீர்த்தபின் கர்த்தர் தம் ஜனங்களுக்காக என்ன செய்வார் என்று மோசே கூறினார்?",
+    "options_en": [
+      "Abandon them forever",
+      "Make atonement for His land and people",
+      "Give them to Egypt",
+      "Remove His covenant"
+    ],
+    "options_ta": [
+      "அவர்களை என்றென்றைக்கும் கைவிடுவார்",
+      "தமது தேசத்திற்கும் ஜனங்களுக்கும் பாவநிவிர்த்தி செய்வார்",
+      "அவர்களை எகிப்துக்குக் கொடுப்பார்",
+      "தமது உடன்படிக்கையை நீக்குவார்"
+    ],
+    "bible_reference": "Deuteronomy 32:43",
+    "correct_option": "B",
+    "explanation_en": "The song ends with the Lord avenging His people and making atonement for His land and people.",
+    "explanation_ta": "கர்த்தர் தம் ஜனங்களுக்காகப் பழிவாங்கி தமது தேசத்திற்கும் ஜனங்களுக்கும் பாவநிவிர்த்தி செய்வதுடன் அந்தப் பாடல் முடிகிறது."
+  },
+  {
+    "quiz_date": "2027-04-03",
+    "sort_order": 1,
+    "question_en": "What did Jesus do during the Passover meal with His disciples?",
+    "question_ta": "சீடர்களுடன் பஸ்கா விருந்தின்போது இயேசு என்ன செய்தார்?",
+    "options_en": [
+      "He asked them to leave Jerusalem",
+      "He washed the temple vessels",
+      "He took bread, gave thanks, broke it, and gave it to them",
+      "He appointed a new king"
+    ],
+    "options_ta": [
+      "எருசலேமைவிட்டுப் போகச் சொன்னார்",
+      "ஆலயப் பாத்திரங்களைக் கழுவினார்",
+      "அப்பத்தை எடுத்து ஸ்தோத்திரம்பண்ணி அதைப் பிட்டு அவர்களுக்குக் கொடுத்தார்",
+      "புதிய ராஜாவை நியமித்தார்"
+    ],
+    "bible_reference": "Luke 22:19",
+    "correct_option": "C",
+    "explanation_en": "Jesus gave the bread as a memorial of His body given for them.",
+    "explanation_ta": "தங்களுக்காகக் கொடுக்கப்படும் தமது சரீரத்தை நினைவுகூரும்படி இயேசு அப்பத்தைக் கொடுத்தார்."
+  },
+  {
+    "quiz_date": "2027-04-03",
+    "sort_order": 2,
+    "question_en": "What did Jesus say the cup represented?",
+    "question_ta": "பாத்திரம் எதைக் குறிக்கிறது என்று இயேசு கூறினார்?",
+    "options_en": [
+      "The wealth of the disciples",
+      "The water of the Jordan",
+      "The crown of David",
+      "The new covenant in His blood"
+    ],
+    "options_ta": [
+      "சீடர்களுடைய செல்வம்",
+      "யோர்தானின் தண்ணீர்",
+      "தாவீதின் கிரீடம்",
+      "தமது இரத்தத்தினாலாகிய புதிய உடன்படிக்கை"
+    ],
+    "bible_reference": "Luke 22:20",
+    "correct_option": "D",
+    "explanation_en": "Jesus said the cup was the new covenant in His blood, poured out for them.",
+    "explanation_ta": "தங்களுக்காகச் சிந்தப்படும் தமது இரத்தத்தினாலாகிய புதிய உடன்படிக்கைதான் அந்தப் பாத்திரம் என்று இயேசு கூறினார்."
+  },
+  {
+    "quiz_date": "2027-04-03",
+    "sort_order": 3,
+    "question_en": "What blessing did Moses pronounce over Levi?",
+    "question_ta": "லேவியின்மேல் மோசே என்ன ஆசீர்வாதத்தைக் கூறினார்?",
+    "options_en": [
+      "That he would teach God's judgments and law to Israel",
+      "That he would become king over all nations",
+      "That he would inherit the land of Egypt",
+      "That he would lead the cavalry"
+    ],
+    "options_ta": [
+      "தேவனுடைய நியாயங்களையும் பிரமாணத்தையும் இஸ்ரவேலுக்குப் போதிப்பான்",
+      "எல்லா ஜாதிகளுக்கும் ராஜாவாவான்",
+      "எகிப்தின் தேசத்தைச் சுதந்தரிப்பான்",
+      "குதிரைப்படையை நடத்துவான்"
+    ],
+    "bible_reference": "Deuteronomy 33:10",
+    "correct_option": "A",
+    "explanation_en": "Moses described Levi's role in teaching God's judgments and law to Israel.",
+    "explanation_ta": "தேவனுடைய நியாயங்களையும் பிரமாணத்தையும் இஸ்ரவேலுக்குப் போதிப்பதே லேவியின் பணியாக மோசே விவரித்தார்."
+  },
+  {
+    "quiz_date": "2027-04-03",
+    "sort_order": 4,
+    "question_en": "Who buried Moses?",
+    "question_ta": "மோசேயை அடக்கம் செய்தவர் யார்?",
+    "options_en": [
+      "Joshua",
+      "The Lord",
+      "Aaron",
+      "The elders of Israel"
+    ],
+    "options_ta": [
+      "யோசுவா",
+      "கர்த்தர்",
+      "ஆரோன்",
+      "இஸ்ரவேலின் மூப்பர்கள்"
+    ],
+    "bible_reference": "Deuteronomy 34:5–6",
+    "correct_option": "B",
+    "explanation_en": "Scripture says the Lord buried Moses in a valley in the land of Moab.",
+    "explanation_ta": "மோவாப் தேசத்திலுள்ள பள்ளத்தாக்கில் கர்த்தர் மோசேயை அடக்கம் செய்தார் என்று வேதம் கூறுகிறது."
+  },
+  {
+    "quiz_date": "2027-04-03",
+    "sort_order": 5,
+    "question_en": "According to Psalm 49, what cannot a person use to redeem another person's life?",
+    "question_ta": "சங்கீதம் 49-ன்படி ஒருவன் மற்றொருவனுடைய ஜீவனை மீட்க எதைப் பயன்படுத்த முடியாது?",
+    "options_en": [
+      "His wisdom",
+      "His strength",
+      "His wealth",
+      "His family name"
+    ],
+    "options_ta": [
+      "தன் ஞானத்தை",
+      "தன் பெலத்தை",
+      "தன் செல்வத்தை",
+      "தன் குடும்பப் பெயரை"
+    ],
+    "bible_reference": "Psalm 49:6–8",
+    "correct_option": "C",
+    "explanation_en": "No person can pay enough to redeem another life from death.",
+    "explanation_ta": "மரணத்திலிருந்து மற்றொருவருடைய ஜீவனை மீட்கப் போதுமான கிரயத்தை எந்த மனிதனாலும் செலுத்த முடியாது."
+  },
+  {
+    "quiz_date": "2027-04-04",
+    "sort_order": 1,
+    "question_en": "What did the Lord command Joshua to be?",
+    "question_ta": "யோசுவா எப்படிப்பட்டவனாக இருக்கவேண்டும் என்று கர்த்தர் கட்டளையிட்டார்?",
+    "options_en": [
+      "Fearful and silent",
+      "Rich and famous",
+      "Independent of God",
+      "Strong and courageous"
+    ],
+    "options_ta": [
+      "பயந்தவனும் மௌனமானவனுமாக",
+      "செல்வந்தனும் புகழ்பெற்றவனுமாக",
+      "தேவனைச் சாராதவனாக",
+      "பலமுள்ளவனும் திடமனதுள்ளவனுமாக"
+    ],
+    "bible_reference": "Joshua 1:6–9",
+    "correct_option": "D",
+    "explanation_en": "God repeatedly encouraged Joshua to be strong and courageous because the Lord would be with him.",
+    "explanation_ta": "கர்த்தர் தன்னோடு இருப்பதால் பலமுள்ளவனாகவும் திடமனதுள்ளவனாகவும் இருக்கும்படி தேவன் யோசுவாவை மீண்டும் மீண்டும் ஊக்கப்படுத்தினார்."
+  },
+  {
+    "quiz_date": "2027-04-04",
+    "sort_order": 2,
+    "question_en": "What did Rahab ask the Israelite spies to show to her family?",
+    "question_ta": "தன் குடும்பத்தாருக்கு இஸ்ரவேல் வேவுகாரர் என்ன செய்யவேண்டும் என்று ராகாப் கேட்டாள்?",
+    "options_en": [
+      "Show kindness and spare their lives",
+      "Give them the city treasury",
+      "Make them rulers",
+      "Take them to Egypt"
+    ],
+    "options_ta": [
+      "தயவு செய்து அவர்களுடைய உயிரைக் காப்பாற்ற வேண்டும்",
+      "பட்டணத்தின் பொக்கிஷத்தைக் கொடுக்க வேண்டும்",
+      "அவர்களை ஆட்சியாளர்களாக்க வேண்டும்",
+      "எகிப்துக்குக் கொண்டுபோக வேண்டும்"
+    ],
+    "bible_reference": "Joshua 2:12–13",
+    "correct_option": "A",
+    "explanation_en": "Rahab asked the spies to spare her family because she had dealt kindly with them.",
+    "explanation_ta": "தான் அவர்களுக்கு தயவுசெய்ததால் தன் குடும்பத்தாரின் உயிரைக் காப்பாற்றும்படி ராகாப் வேவுகாரரிடம் கேட்டாள்."
+  },
+  {
+    "quiz_date": "2027-04-04",
+    "sort_order": 3,
+    "question_en": "What sign did the spies tell Rahab to place in her window?",
+    "question_ta": "தன் ஜன்னலில் எதைக் கட்டிவைக்கும்படி வேவுகாரர் ராகாபிடம் கூறினர்?",
+    "options_en": [
+      "A golden lamp",
+      "A white flag",
+      "A scarlet cord",
+      "A branch of olive"
+    ],
+    "options_ta": [
+      "பொன் விளக்கு",
+      "வெள்ளைக் கொடி",
+      "சிவப்புக் கயிறு",
+      "ஒலிவக் கிளை"
+    ],
+    "bible_reference": "Joshua 2:18",
+    "correct_option": "C",
+    "explanation_en": "The scarlet cord in the window would identify Rahab's house when Israel came to the city.",
+    "explanation_ta": "இஸ்ரவேலர் பட்டணத்திற்கு வரும்போது ஜன்னலில் இருக்கும் சிவப்புக் கயிறு ராகாபின் வீட்டை அடையாளப்படுத்தும்."
+  },
+  {
+    "quiz_date": "2027-04-04",
+    "sort_order": 4,
+    "question_en": "What did Joshua tell the people to do before crossing the Jordan?",
+    "question_ta": "யோர்தானைக் கடப்பதற்கு முன் ஜனங்கள் என்ன செய்யவேண்டும் என்று யோசுவா கூறினார்?",
+    "options_en": [
+      "Build ships",
+      "Return to Egypt",
+      "Choose a new king",
+      "Sanctify themselves"
+    ],
+    "options_ta": [
+      "கப்பல்களைக் கட்ட",
+      "எகிப்துக்குத் திரும்ப",
+      "புதிய ராஜாவைத் தெரிந்துகொள்ள",
+      "தங்களைப் பரிசுத்தப்படுத்திக்கொள்ள"
+    ],
+    "bible_reference": "Joshua 3:5",
+    "correct_option": "D",
+    "explanation_en": "Joshua told the people to sanctify themselves because the Lord would do wonders among them.",
+    "explanation_ta": "கர்த்தர் தங்களிடத்தில் அதிசயங்களைச் செய்வார் என்பதால் தங்களைப் பரிசுத்தப்படுத்திக்கொள்ளும்படி யோசுவா கூறினார்."
+  },
+  {
+    "quiz_date": "2027-04-04",
+    "sort_order": 5,
+    "question_en": "How many spies did Joshua send to Jericho?",
+    "question_ta": "எரிகோவுக்கு யோசுவா எத்தனை வேவுகாரரை அனுப்பினார்?",
+    "options_en": [
+      "Two",
+      "Twelve",
+      "Seven",
+      "Ten"
+    ],
+    "options_ta": [
+      "இரண்டு பேர்",
+      "பன்னிரண்டு பேர்",
+      "ஏழு பேர்",
+      "பத்து பேர்"
+    ],
+    "bible_reference": "Joshua 2:1",
+    "correct_option": "A",
+    "explanation_en": "Joshua secretly sent two spies from Shittim to view the land, especially Jericho.",
+    "explanation_ta": "தேசத்தை, குறிப்பாக எரிகோவைப் பார்க்க யோசுவா சித்தீமிலிருந்து இரகசியமாக இரண்டு வேவுகாரரை அனுப்பினார்."
+  },
+  {
+    "quiz_date": "2027-04-05",
+    "sort_order": 1,
+    "question_en": "What did Jesus pray for His enemies while He was on the cross?",
+    "question_ta": "சிலுவையில் இருந்தபோது தம் சத்துருக்களுக்காக இயேசு என்ன ஜெபித்தார்?",
+    "options_en": [
+      "Destroy them immediately",
+      "Father, forgive them",
+      "Send them away",
+      "Give them earthly riches"
+    ],
+    "options_ta": [
+      "உடனே அவர்களை அழித்துப்போடும்",
+      "பிதாவே, இவர்களுக்கு மன்னியும்",
+      "அவர்களை அனுப்பிவிடும்",
+      "அவர்களுக்குப் பூமிக்குரிய செல்வத்தைக் கொடும்"
+    ],
+    "bible_reference": "Luke 23:34",
+    "correct_option": "B",
+    "explanation_en": "Jesus prayed for forgiveness for those who crucified Him.",
+    "explanation_ta": "தம்மைச் சிலுவையில் அறைந்தவர்களுக்காக மன்னிப்பைக் கேட்டு இயேசு ஜெபித்தார்."
+  },
+  {
+    "quiz_date": "2027-04-05",
+    "sort_order": 2,
+    "question_en": "What did the repentant criminal ask Jesus to remember?",
+    "question_ta": "மனந்திரும்பிய குற்றவாளி இயேசுவிடம் எதை நினைவுகூரும்படி கேட்டான்?",
+    "options_en": [
+      "His family wealth",
+      "His place in the temple",
+      "His past victories",
+      "Him when Jesus came into His kingdom"
+    ],
+    "options_ta": [
+      "தன் குடும்பச் செல்வத்தை",
+      "ஆலயத்தில் தன் இடத்தை",
+      "தன் கடந்தகால வெற்றிகளை",
+      "இயேசு தமது ராஜ்யத்தில் வரும்போது தன்னை நினைவுகூர"
+    ],
+    "bible_reference": "Luke 23:42",
+    "correct_option": "D",
+    "explanation_en": "The criminal asked Jesus to remember him when He came into His kingdom.",
+    "explanation_ta": "இயேசு தமது ராஜ்யத்தில் வரும்போது தன்னை நினைவுகூரும்படி அந்தக் குற்றவாளி கேட்டான்."
+  },
+  {
+    "quiz_date": "2027-04-05",
+    "sort_order": 3,
+    "question_en": "What did the Israelites carry into the Jordan when the priests stood in the river?",
+    "question_ta": "ஆசாரியர்கள் யோர்தானில் நின்றபோது இஸ்ரவேலர் எதை எடுத்துக்கொண்டு ஆற்றுக்குள் சென்றார்கள்?",
+    "options_en": [
+      "The ark of the covenant",
+      "The golden calf",
+      "The tablets of Pharaoh",
+      "The altar of Baal"
+    ],
+    "options_ta": [
+      "உடன்படிக்கைப் பெட்டியை",
+      "பொற்கன்றுக்குட்டியை",
+      "பார்வோனின் கற்பலகைகளை",
+      "பாகாலின் பலிபீடத்தை"
+    ],
+    "bible_reference": "Joshua 3:14–17",
+    "correct_option": "A",
+    "explanation_en": "The priests carrying the ark stood in the Jordan while the people crossed on dry ground.",
+    "explanation_ta": "உடன்படிக்கைப் பெட்டியைச் சுமந்த ஆசாரியர்கள் யோர்தானில் நிற்க, ஜனங்கள் வெட்டாந்தரையாகக் கடந்தார்கள்."
+  },
+  {
+    "quiz_date": "2027-04-05",
+    "sort_order": 4,
+    "question_en": "Why did Joshua set up twelve stones at Gilgal?",
+    "question_ta": "கில்காலில் யோசுவா பன்னிரண்டு கற்களை ஏன் நாட்டினார்?",
+    "options_en": [
+      "To mark the boundary of Egypt",
+      "As a memorial of the Lord bringing Israel across the Jordan",
+      "To build a city wall",
+      "To count the enemy soldiers"
+    ],
+    "options_ta": [
+      "எகிப்தின் எல்லையைக் குறிக்க",
+      "கர்த்தர் இஸ்ரவேலை யோர்தானைக் கடக்கப்பண்ணியதை நினைவுகூரும் அடையாளமாக",
+      "பட்டண மதிலைக் கட்ட",
+      "சத்துரு வீரர்களைக் கணக்கிட"
+    ],
+    "bible_reference": "Joshua 4:20–24",
+    "correct_option": "B",
+    "explanation_en": "The stones were a memorial so future generations would remember God's mighty deliverance.",
+    "explanation_ta": "வருங்காலத் தலைமுறைகள் தேவனுடைய மகத்தான விடுதலையை நினைவுகூரும்படி அந்தக் கற்கள் நினைவுச் சின்னமாக நாட்டப்பட்டன."
+  },
+  {
+    "quiz_date": "2027-04-05",
+    "sort_order": 5,
+    "question_en": "According to Psalm 50, what does God desire rather than empty ritual?",
+    "question_ta": "சங்கீதம் 50-ன்படி வெறுமையான சடங்கிற்குப் பதிலாக தேவன் எதை விரும்புகிறார்?",
+    "options_en": [
+      "More silver and gold",
+      "Long public speeches",
+      "Thanksgiving and fulfilled vows",
+      "The strength of armies"
+    ],
+    "options_ta": [
+      "அதிக வெள்ளியும் பொன்னும்",
+      "நீண்ட பொது உரைகளும்",
+      "ஸ்தோத்திரபலியும் நேர்த்திக்கடன்களைச் செலுத்துதலும்",
+      "படைகளின் வல்லமையும்"
+    ],
+    "bible_reference": "Psalm 50:14",
+    "correct_option": "C",
+    "explanation_en": "God calls His people to thanksgiving and faithful fulfilment of their vows.",
+    "explanation_ta": "ஸ்தோத்திரபலியையும் தங்கள் நேர்த்திக்கடன்களை உண்மையுடன் செலுத்துவதையும் தேவன் தம் ஜனங்களிடம் எதிர்பார்க்கிறார்."
+  },
+  {
+    "quiz_date": "2027-04-06",
+    "sort_order": 1,
+    "question_en": "Who first went to the tomb on the first day of the week, according to Luke 24?",
+    "question_ta": "லூக்கா 24-ன்படி வாரத்தின் முதலாம் நாளில் முதலில் கல்லறைக்குச் சென்றவர்கள் யார்?",
+    "options_en": [
+      "The women who had come with Jesus from Galilee",
+      "The Roman soldiers",
+      "The chief priests",
+      "The disciples from Emmaus"
+    ],
+    "options_ta": [
+      "கலிலேயாவிலிருந்து இயேசுவோடே வந்த பெண்கள்",
+      "ரோமப் படைவீரர்கள்",
+      "பிரதான ஆசாரியர்கள்",
+      "எம்மாவூரிலிருந்து வந்த சீடர்கள்"
+    ],
+    "bible_reference": "Luke 24:1",
+    "correct_option": "A",
+    "explanation_en": "The women came early to the tomb carrying the spices they had prepared.",
+    "explanation_ta": "தாங்கள் ஆயத்தம்பண்ணியிருந்த கந்தவர்க்கங்களை எடுத்துக்கொண்டு பெண்கள் அதிகாலையில் கல்லறைக்கு வந்தார்கள்."
+  },
+  {
+    "quiz_date": "2027-04-06",
+    "sort_order": 2,
+    "question_en": "What did the angels remind the women that Jesus had said?",
+    "question_ta": "இயேசு கூறியிருந்த எந்த வார்த்தைகளைத் தூதர்கள் பெண்களுக்கு நினைப்பூட்டினார்கள்?",
+    "options_en": [
+      "That He would become a Roman governor",
+      "That He would be delivered into the hands of sinners, crucified, and rise again",
+      "That He would never visit Jerusalem",
+      "That He would build a new palace"
+    ],
+    "options_ta": [
+      "ரோம ஆளுநராவார்",
+      "பாவிகளுடைய கைகளில் ஒப்புக்கொடுக்கப்பட்டு, சிலுவையில் அறையப்பட்டு, மூன்றாம் நாளில் உயிர்த்தெழுவார்",
+      "எருசலேமுக்கு ஒருபோதும் வரமாட்டார்",
+      "புதிய அரண்மனையைக் கட்டுவார்"
+    ],
+    "bible_reference": "Luke 24:6–7",
+    "correct_option": "B",
+    "explanation_en": "The angels reminded them of Jesus' prediction that He would rise on the third day.",
+    "explanation_ta": "மூன்றாம் நாளில் உயிர்த்தெழுவார் என்று இயேசு முன்னறிவித்ததைத் தூதர்கள் அவர்களுக்கு நினைப்பூட்டினார்கள்."
+  },
+  {
+    "quiz_date": "2027-04-06",
+    "sort_order": 3,
+    "question_en": "What happened to the walls of Jericho after the people shouted and the priests blew the trumpets?",
+    "question_ta": "ஜனங்கள் ஆர்ப்பரித்து ஆசாரியர்கள் எக்காளங்களை ஊதியபின் எரிகோவின் மதில்களுக்கு என்ன நடந்தது?",
+    "options_en": [
+      "They became higher",
+      "They turned into water",
+      "They fell down flat",
+      "They were covered with gold"
+    ],
+    "options_ta": [
+      "அவை இன்னும் உயரமாயின",
+      "அவை தண்ணீராக மாறின",
+      "அவை இடிந்து விழுந்தன",
+      "அவை பொன்னால் மூடப்பட்டன"
+    ],
+    "bible_reference": "Joshua 6:20",
+    "correct_option": "C",
+    "explanation_en": "The wall fell after the people shouted and the trumpets sounded as God had commanded.",
+    "explanation_ta": "தேவன் கட்டளையிட்டபடி ஜனங்கள் ஆர்ப்பரித்து எக்காளங்கள் ஊதியபோது மதில் இடிந்து விழுந்தது."
+  },
+  {
+    "quiz_date": "2027-04-06",
+    "sort_order": 4,
+    "question_en": "What was the people commanded to do with the silver, gold, bronze, and iron from Jericho?",
+    "question_ta": "எரிகோவிலிருந்து கிடைத்த வெள்ளி, பொன், வெண்கலம், இரும்பு ஆகியவற்றை என்ன செய்யும்படி ஜனங்களுக்குக் கட்டளையிடப்பட்டது?",
+    "options_en": [
+      "Keep them in their tents",
+      "Sell them to Egypt",
+      "Give them to the spies",
+      "Put them into the treasury of the Lord"
+    ],
+    "options_ta": [
+      "தங்கள் கூடாரங்களில் வைத்துக்கொள்ள",
+      "எகிப்துக்கு விற்க",
+      "வேவுகாரருக்குக் கொடுக்க",
+      "அவற்றைக் கர்த்தருடைய பொக்கிஷத்தில் சேர்க்க"
+    ],
+    "bible_reference": "Joshua 6:19",
+    "correct_option": "D",
+    "explanation_en": "The valuable metals were consecrated to the Lord and placed in His treasury.",
+    "explanation_ta": "விலையுயர்ந்த உலோகங்கள் கர்த்தருக்குப் பரிசுத்தமாக்கப்பட்டு அவருடைய பொக்கிஷத்தில் சேர்க்கப்படவேண்டும்."
+  },
+  {
+    "quiz_date": "2027-04-06",
+    "sort_order": 5,
+    "question_en": "What did Jesus do when He broke bread with the two disciples at Emmaus?",
+    "question_ta": "எம்மாவூரில் இரண்டு சீடர்களுடன் அப்பம் பிட்கையில் இயேசு என்ன செய்தார்?",
+    "options_en": [
+      "They fell asleep",
+      "Their eyes were opened and they recognized Him",
+      "They left the house",
+      "They did not hear Him"
+    ],
+    "options_ta": [
+      "அவர்கள் தூங்கிவிட்டார்கள்",
+      "அவர்களுடைய கண்கள் திறக்கப்பட்டு அவரை அறிந்துகொண்டார்கள்",
+      "வீட்டை விட்டுச் சென்றார்கள்",
+      "அவர் சொன்னதைக் கேட்கவில்லை"
+    ],
+    "bible_reference": "Luke 24:30–31",
+    "correct_option": "B",
+    "explanation_en": "When Jesus broke the bread, the disciples recognized Him, and He disappeared from their sight.",
+    "explanation_ta": "இயேசு அப்பத்தைப் பிட்கையில் சீடர்கள் அவரை அறிந்துகொண்டார்கள்; அப்போது அவர் அவர்களுக்குத் தென்படாமல் போனார்."
+  },
+  {
+    "quiz_date": "2027-04-07",
+    "sort_order": 1,
+    "question_en": "What does John 1 call Jesus?",
+    "question_ta": "யோவான் 1 இயேசுவை எவ்வாறு அழைக்கிறது?",
+    "options_en": [
+      "The captain of Rome",
+      "The son of Caesar",
+      "The Word",
+      "The builder of the temple"
+    ],
+    "options_ta": [
+      "ரோமாவின் தளபதி",
+      "இராயனின் மகன்",
+      "வார்த்தை",
+      "ஆலயத்தைக் கட்டியவர்"
+    ],
+    "bible_reference": "John 1:1, 14",
+    "correct_option": "C",
+    "explanation_en": "John identifies Jesus as the Word who was with God and became flesh.",
+    "explanation_ta": "தேவனோடிருந்தவரும் மாம்சமானவருமான வார்த்தையாக இயேசுவை யோவான் அடையாளப்படுத்துகிறார்."
+  },
+  {
+    "quiz_date": "2027-04-07",
+    "sort_order": 2,
+    "question_en": "What did John the Baptist call Jesus when he saw Him?",
+    "question_ta": "இயேசுவைக் கண்டபோது யோவான் ஸ்நானகன் அவரை எவ்வாறு அழைத்தான்?",
+    "options_en": [
+      "The king of Rome",
+      "The son of Zechariah",
+      "The prophet Elijah",
+      "The Lamb of God"
+    ],
+    "options_ta": [
+      "ரோமாவின் ராஜா",
+      "சகரியாவின் மகன்",
+      "எலியா தீர்க்கதரிசி",
+      "தேவ ஆட்டுக்குட்டி"
+    ],
+    "bible_reference": "John 1:29",
+    "correct_option": "D",
+    "explanation_en": "John announced Jesus as the Lamb of God who takes away the sin of the world.",
+    "explanation_ta": "உலகத்தின் பாவத்தைச் சுமந்துதீர்க்கிற தேவ ஆட்டுக்குட்டியாக இயேசுவை யோவான் அறிவித்தான்."
+  },
+  {
+    "quiz_date": "2027-04-07",
+    "sort_order": 3,
+    "question_en": "What did Joshua do after Israel was defeated at Ai?",
+    "question_ta": "ஆயியில் இஸ்ரவேலர் தோற்கடிக்கப்பட்டபின் யோசுவா என்ன செய்தார்?",
+    "options_en": [
+      "He fell before the Lord and prayed",
+      "He immediately returned to Egypt",
+      "He crowned a new king",
+      "He abandoned the ark"
+    ],
+    "options_ta": [
+      "கர்த்தருக்கு முன்பாக விழுந்து ஜெபித்தார்",
+      "உடனே எகிப்துக்குத் திரும்பினார்",
+      "புதிய ராஜாவுக்கு முடிசூட்டினார்",
+      "உடன்படிக்கைப் பெட்டியைக் கைவிட்டார்"
+    ],
+    "bible_reference": "Joshua 7:6–9",
+    "correct_option": "A",
+    "explanation_en": "Joshua humbled himself before God and sought to understand Israel's defeat.",
+    "explanation_ta": "யோசுவா தேவனுக்கு முன்பாகத் தன்னைத் தாழ்த்தி இஸ்ரவேலின் தோல்விக்கான காரணத்தை அறிய வேண்டினார்."
+  },
+  {
+    "quiz_date": "2027-04-07",
+    "sort_order": 4,
+    "question_en": "What did Achan take from the devoted things at Jericho?",
+    "question_ta": "எரிகோவில் அழிவுக்கென்று ஒதுக்கப்பட்ட பொருட்களில் ஆகான் எவற்றை எடுத்தான்?",
+    "options_en": [
+      "The ark and the altar",
+      "Only food and water",
+      "A beautiful Babylonian garment, silver, and gold",
+      "A horse and a chariot"
+    ],
+    "options_ta": [
+      "உடன்படிக்கைப் பெட்டியும் பலிபீடமும்",
+      "உணவும் தண்ணீரும் மட்டும்",
+      "அழகான பாபிலோனிய ஆடை, வெள்ளி, பொன்",
+      "குதிரையும் இரதமும்"
+    ],
+    "bible_reference": "Joshua 7:20–21",
+    "correct_option": "C",
+    "explanation_en": "Achan confessed that he coveted and took a garment, silver, and gold.",
+    "explanation_ta": "ஆடை, வெள்ளி, பொன் ஆகியவற்றை இச்சித்து எடுத்ததாக ஆகான் ஒப்புக்கொண்டான்."
+  },
+  {
+    "quiz_date": "2027-04-07",
+    "sort_order": 5,
+    "question_en": "What did David ask God to create within him in Psalm 51?",
+    "question_ta": "சங்கீதம் 51-ல் தன்னுக்குள் எதைச் சிருஷ்டிக்கும்படி தாவீது தேவனிடம் கேட்டார்?",
+    "options_en": [
+      "A proud spirit",
+      "A wealthy kingdom",
+      "A powerful army",
+      "A clean heart"
+    ],
+    "options_ta": [
+      "பெருமையுள்ள ஆவி",
+      "செல்வமுள்ள ராஜ்யம்",
+      "வல்லமையுள்ள படை",
+      "சுத்தமான இருதயம்"
+    ],
+    "bible_reference": "Psalm 51:10",
+    "correct_option": "D",
+    "explanation_en": "David prayed for a clean heart and a steadfast spirit.",
+    "explanation_ta": "சுத்தமான இருதயத்தையும் உறுதியான ஆவியையும் தமக்குள் உண்டாக்கும்படி தாவீது ஜெபித்தார்."
+  },
+  {
+    "quiz_date": "2027-04-08",
+    "sort_order": 1,
+    "question_en": "Why did the Gibeonites deceive Joshua and the Israelites?",
+    "question_ta": "கிபியோனியர் யோசுவாவையும் இஸ்ரவேலரையும் ஏன் வஞ்சித்தார்கள்?",
+    "options_en": [
+      "They feared Israel and wanted to make a treaty",
+      "They wanted to attack Egypt",
+      "They wanted to become priests",
+      "They were sent by Pharaoh"
+    ],
+    "options_ta": [
+      "இஸ்ரவேலருக்குப் பயந்து அவர்களுடன் உடன்படிக்கை செய்ய விரும்பினார்கள்",
+      "எகிப்தைத் தாக்க விரும்பினார்கள்",
+      "ஆசாரியர்களாக விரும்பினார்கள்",
+      "பார்வோனால் அனுப்பப்பட்டார்கள்"
+    ],
+    "bible_reference": "Joshua 9:3–6",
+    "correct_option": "A",
+    "explanation_en": "The Gibeonites pretended to come from a distant land because they feared Israel's advance.",
+    "explanation_ta": "இஸ்ரவேலரின் முன்னேற்றத்திற்குப் பயந்து தூரதேசத்திலிருந்து வந்ததாகக் கிபியோனியர் நடித்தார்கள்."
+  },
+  {
+    "quiz_date": "2027-04-08",
+    "sort_order": 2,
+    "question_en": "What mistake did Israel's leaders make when dealing with the Gibeonites?",
+    "question_ta": "கிபியோனியருடன் நடந்துகொண்டபோது இஸ்ரவேலின் தலைவர்கள் செய்த தவறு என்ன?",
+    "options_en": [
+      "They forgot how to cross the Jordan",
+      "They did not ask counsel from the Lord",
+      "They destroyed the ark",
+      "They appointed a foreign king"
+    ],
+    "options_ta": [
+      "யோர்தானைக் கடப்பது எப்படி என்பதை மறந்தார்கள்",
+      "கர்த்தரிடத்தில் ஆலோசனை கேட்கவில்லை",
+      "உடன்படிக்கைப் பெட்டியை அழித்தார்கள்",
+      "அந்நிய ராஜாவை நியமித்தார்கள்"
+    ],
+    "bible_reference": "Joshua 9:14",
+    "correct_option": "B",
+    "explanation_en": "The leaders examined the provisions but did not seek the Lord's counsel.",
+    "explanation_ta": "தலைவர்கள் உணவுப் பொருட்களைப் பார்த்தார்கள்; ஆனால் கர்த்தரிடத்தில் ஆலோசனை கேட்கவில்லை."
+  },
+  {
+    "quiz_date": "2027-04-08",
+    "sort_order": 3,
+    "question_en": "What did Joshua do when the five Amorite kings gathered against Gibeon?",
+    "question_ta": "கிபியோனுக்கு விரோதமாக ஐந்து எமோரிய ராஜாக்கள் கூடினபோது யோசுவா என்ன செய்தார்?",
+    "options_en": [
+      "He made peace with the five kings",
+      "He returned to Gilgal and did nothing",
+      "He asked Egypt for help",
+      "He marched up with his army to help Gibeon"
+    ],
+    "options_ta": [
+      "ஐந்து ராஜாக்களுடன் சமாதானம் செய்தார்",
+      "கில்காலுக்குத் திரும்பி ஒன்றும் செய்யவில்லை",
+      "எகிப்திடம் உதவி கேட்டார்",
+      "கிபியோனுக்கு உதவ தன் படையுடன் சென்றார்"
+    ],
+    "bible_reference": "Joshua 10:6–7",
+    "correct_option": "D",
+    "explanation_en": "Joshua went up from Gilgal with his fighting men to defend Gibeon.",
+    "explanation_ta": "கிபியோனைப் பாதுகாக்க யோசுவா தன் யுத்தவீரர்களுடன் கில்காலிலிருந்து சென்றார்."
+  },
+  {
+    "quiz_date": "2027-04-08",
+    "sort_order": 4,
+    "question_en": "What unusual event happened during Israel's battle in Joshua 10?",
+    "question_ta": "யோசுவா 10-ல் இஸ்ரவேலின் யுத்தத்தின்போது என்ன அசாதாரண நிகழ்வு நடந்தது?",
+    "options_en": [
+      "The sun stood still",
+      "The Jordan overflowed",
+      "The walls of Jerusalem fell",
+      "The sea became dry"
+    ],
+    "options_ta": [
+      "சூரியன் அசையாமல் நின்றது",
+      "யோர்தான் பெருக்கெடுத்தது",
+      "எருசலேமின் மதில்கள் விழுந்தன",
+      "கடல் வறண்டுபோனது"
+    ],
+    "bible_reference": "Joshua 10:12–13",
+    "correct_option": "A",
+    "explanation_en": "At Joshua's request, the sun stood still during the battle.",
+    "explanation_ta": "யோசுவாவின் வேண்டுதலின்படி யுத்தத்தின்போது சூரியன் அசையாமல் நின்றது."
+  },
+  {
+    "quiz_date": "2027-04-08",
+    "sort_order": 5,
+    "question_en": "What did Joshua say to the sun and moon?",
+    "question_ta": "சூரியனையும் சந்திரனையும் நோக்கி யோசுவா என்ன கூறினார்?",
+    "options_en": [
+      "Rise over Egypt and shine",
+      "Sun, stand still upon Gibeon; and moon, in the valley of Aijalon",
+      "Hide behind the mountains",
+      "Move quickly toward the west"
+    ],
+    "options_ta": [
+      "எகிப்தின்மேல் உதித்து பிரகாசி",
+      "சூரியனே, கிபியோன்மேல் அசையாமல் நில்; சந்திரனே, அயலோன் பள்ளத்தாக்கில் நில்",
+      "மலைகளுக்குப் பின்னால் மறைந்துகொள்",
+      "மேற்கே வேகமாகச் செல்"
+    ],
+    "bible_reference": "Joshua 10:12",
+    "correct_option": "B",
+    "explanation_en": "Joshua called for the sun and moon to stand still until Israel had defeated its enemies.",
+    "explanation_ta": "இஸ்ரவேல் தன் சத்துருக்களை வெற்றிகொள்ளும்வரை சூரியனும் சந்திரனும் அசையாமல் இருக்கும்படி யோசுவா கூறினார்."
   }
 ]
