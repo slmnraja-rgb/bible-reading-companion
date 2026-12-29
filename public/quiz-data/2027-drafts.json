@@ -10778,5 +10778,775 @@
     "correct_option": "B",
     "explanation_en": "David encouraged the believer to cast his burden on the Lord, who sustains him.",
     "explanation_ta": "தன்னை ஆதரிக்கிற கர்த்தர்மேல் தன் பாரத்தை வைத்துவிடும்படி தாவீது விசுவாசியை ஊக்கப்படுத்துகிறார்."
+  },
+  {
+    "quiz_date": "2027-04-16",
+    "sort_order": 1,
+    "question_en": "What did Jesus say would set people free?",
+    "question_ta": "எது மக்களை விடுதலையாக்கும் என்று இயேசு கூறினார்?",
+    "options_en": [
+      "The truth",
+      "Earthly riches",
+      "Political power",
+      "Human traditions"
+    ],
+    "options_ta": [
+      "சத்தியம்",
+      "பூமிக்குரிய செல்வம்",
+      "அரசியல் அதிகாரம்",
+      "மனித பாரம்பரியங்கள்"
+    ],
+    "bible_reference": "John 8:31–32",
+    "correct_option": "A",
+    "explanation_en": "Jesus taught that abiding in His word leads to knowing the truth, and the truth makes people free.",
+    "explanation_ta": "தம்முடைய வசனத்தில் நிலைத்திருப்பதால் சத்தியத்தை அறியலாம்; அந்தச் சத்தியம் விடுதலையாக்கும் என்று இயேசு கற்பித்தார்."
+  },
+  {
+    "quiz_date": "2027-04-16",
+    "sort_order": 2,
+    "question_en": "What did Jesus say about Abraham's response to seeing His day?",
+    "question_ta": "தம்முடைய நாளைக் கண்டபோது ஆபிரகாம் எவ்வாறு பதிலளித்ததாக இயேசு கூறினார்?",
+    "options_en": [
+      "He was afraid",
+      "He rejoiced",
+      "He turned away",
+      "He remained silent"
+    ],
+    "options_ta": [
+      "அவன் பயந்தான்",
+      "அவன் மகிழ்ச்சியடைந்தான்",
+      "அவன் திரும்பிப்போனான்",
+      "அவன் மௌனமாக இருந்தான்"
+    ],
+    "bible_reference": "John 8:56",
+    "correct_option": "B",
+    "explanation_en": "Jesus said Abraham rejoiced to see His day and was glad.",
+    "explanation_ta": "தம்முடைய நாளைக் காண ஆபிரகாம் மகிழ்ச்சியடைந்து சந்தோஷப்பட்டான் என்று இயேசு கூறினார்."
+  },
+  {
+    "quiz_date": "2027-04-16",
+    "sort_order": 3,
+    "question_en": "Who was the first judge mentioned in Judges after Israel cried to the Lord?",
+    "question_ta": "இஸ்ரவேலர் கர்த்தரை நோக்கிக் கூப்பிட்டபின் நியாயாதிபதிகள் புத்தகத்தில் முதலில் குறிப்பிடப்படும் நியாயாதிபதி யார்?",
+    "options_en": [
+      "Ehud",
+      "Shamgar",
+      "Othniel",
+      "Gideon"
+    ],
+    "options_ta": [
+      "ஏகூத்",
+      "சம்கார்",
+      "ஒத்தினியேல்",
+      "கிதியோன்"
+    ],
+    "bible_reference": "Judges 3:9–11",
+    "correct_option": "C",
+    "explanation_en": "The Lord raised up Othniel to deliver Israel, and the land had rest.",
+    "explanation_ta": "இஸ்ரவேலை விடுவிக்க கர்த்தர் ஒத்தினியேலை எழும்பப்பண்ணினார்; தேசம் இளைப்பாறிற்று."
+  },
+  {
+    "quiz_date": "2027-04-16",
+    "sort_order": 4,
+    "question_en": "What did Ehud use to strike down Eglon king of Moab?",
+    "question_ta": "மோவாபின் ராஜாவாகிய எக்லோனை வீழ்த்த ஏகூத் எதைப் பயன்படுத்தினான்?",
+    "options_en": [
+      "A sling",
+      "A spear",
+      "A bow",
+      "A double-edged sword"
+    ],
+    "options_ta": [
+      "கவண்",
+      "ஈட்டி",
+      "வில்",
+      "இருபுறமும் கருக்குள்ள பட்டயம்"
+    ],
+    "bible_reference": "Judges 3:16–21",
+    "correct_option": "D",
+    "explanation_en": "Ehud made a double-edged sword and used it to strike Eglon.",
+    "explanation_ta": "ஏகூத் இருபுறமும் கருக்குள்ள பட்டயத்தைச் செய்து எக்லோனை அதினால் வெட்டினான்."
+  },
+  {
+    "quiz_date": "2027-04-16",
+    "sort_order": 5,
+    "question_en": "According to Psalm 56, what did David do when he was afraid?",
+    "question_ta": "சங்கீதம் 56-ன்படி தாவீது பயந்தபோது என்ன செய்தார்?",
+    "options_en": [
+      "He trusted in his weapons",
+      "He trusted in God",
+      "He sought help from idols",
+      "He gave up hope"
+    ],
+    "options_ta": [
+      "தன் ஆயுதங்களை நம்பினார்",
+      "தேவனை நம்பினார்",
+      "விக்கிரகங்களிடம் உதவி தேடினார்",
+      "நம்பிக்கையை விட்டுவிட்டார்"
+    ],
+    "bible_reference": "Psalm 56:3–4",
+    "correct_option": "B",
+    "explanation_en": "David declared that when he was afraid, he would trust in God.",
+    "explanation_ta": "பயப்படுகிற நாளில் தேவன்மேல் நம்பிக்கை வைப்பேன் என்று தாவீது அறிவித்தார்."
+  },
+  {
+    "quiz_date": "2027-04-17",
+    "sort_order": 1,
+    "question_en": "What did Jesus say He is in John 8?",
+    "question_ta": "யோவான் 8-ல் தாம் யார் என்று இயேசு கூறினார்?",
+    "options_en": [
+      "The king of Samaria",
+      "The door of the sheepfold",
+      "The light of the world",
+      "The bread from heaven"
+    ],
+    "options_ta": [
+      "சமாரியாவின் ராஜா",
+      "ஆட்டுத்தொழுவத்தின் வாசல்",
+      "உலகத்தின் ஒளி",
+      "வானத்திலிருந்து வந்த அப்பம்"
+    ],
+    "bible_reference": "John 8:12",
+    "correct_option": "C",
+    "explanation_en": "Jesus declared that whoever follows Him will not walk in darkness but have the light of life.",
+    "explanation_ta": "தம்மைப் பின்பற்றுகிறவன் இருளில் நடவாமல் ஜீவஒளியைப் பெறுவான் என்று இயேசு கூறினார்."
+  },
+  {
+    "quiz_date": "2027-04-17",
+    "sort_order": 2,
+    "question_en": "What did Jesus say the devil was from the beginning?",
+    "question_ta": "ஆதிமுதல் பிசாசு எப்படிப்பட்டவனாக இருந்தான் என்று இயேசு கூறினார்?",
+    "options_en": [
+      "A servant of truth",
+      "A giver of life",
+      "A faithful witness",
+      "A murderer and the father of lies"
+    ],
+    "options_ta": [
+      "சத்தியத்தின் ஊழியனாக",
+      "ஜீவனைக் கொடுப்பவனாக",
+      "உண்மையுள்ள சாட்சியாக",
+      "மனுஷகொலைபாதகனும் பொய்க்குப் பிதாவுமாக"
+    ],
+    "bible_reference": "John 8:44",
+    "correct_option": "D",
+    "explanation_en": "Jesus described the devil as a murderer from the beginning and the father of lies.",
+    "explanation_ta": "ஆதிமுதல் பிசாசு மனுஷகொலைபாதகனாகவும் பொய்க்குப் பிதாவாகவும் இருக்கிறான் என்று இயேசு விவரித்தார்."
+  },
+  {
+    "quiz_date": "2027-04-17",
+    "sort_order": 3,
+    "question_en": "Who was the left-handed judge who delivered Israel from Moab?",
+    "question_ta": "மோவாபின் கையிலிருந்து இஸ்ரவேலை விடுவித்த இடதுகை நியாயாதிபதி யார்?",
+    "options_en": [
+      "Ehud",
+      "Othniel",
+      "Gideon",
+      "Jephthah"
+    ],
+    "options_ta": [
+      "ஏகூத்",
+      "ஒத்தினியேல்",
+      "கிதியோன்",
+      "யெப்தா"
+    ],
+    "bible_reference": "Judges 3:15",
+    "correct_option": "A",
+    "explanation_en": "The Lord raised up Ehud, a left-handed man, as Israel's deliverer.",
+    "explanation_ta": "இடதுகைக்காரனாகிய ஏகூத்தை இஸ்ரவேலின் விடுதலையாளனாகக் கர்த்தர் எழும்பப்பண்ணினார்."
+  },
+  {
+    "quiz_date": "2027-04-17",
+    "sort_order": 4,
+    "question_en": "What did Deborah do when Israel was oppressed by Jabin?",
+    "question_ta": "யாபீனால் இஸ்ரவேல் ஒடுக்கப்பட்டபோது தெபோராள் என்ன செய்தாள்?",
+    "options_en": [
+      "She became queen of Moab",
+      "She judged Israel and summoned Barak",
+      "She fled to Egypt",
+      "She built a temple"
+    ],
+    "options_ta": [
+      "மோவாபின் ராணியானாள்",
+      "இஸ்ரவேலுக்கு நியாயாதிபதியாக இருந்து பாராக்கை அழைத்தாள்",
+      "எகிப்துக்குத் தப்பியோடினாள்",
+      "ஆலயம் கட்டினாள்"
+    ],
+    "bible_reference": "Judges 4:4–6",
+    "correct_option": "B",
+    "explanation_en": "Deborah was judging Israel and called Barak to gather men for the battle.",
+    "explanation_ta": "தெபோராள் இஸ்ரவேலுக்கு நியாயாதிபதியாக இருந்து யுத்தத்திற்காக ஆட்களைச் சேர்க்க பாராக்கை அழைத்தாள்."
+  },
+  {
+    "quiz_date": "2027-04-17",
+    "sort_order": 5,
+    "question_en": "What did Jesus say about the person who keeps His word?",
+    "question_ta": "தம்முடைய வசனத்தைக் கைக்கொள்ளுகிறவனைப்பற்றி இயேசு என்ன கூறினார்?",
+    "options_en": [
+      "He will become a Roman ruler",
+      "He will never face opposition",
+      "He will never see death",
+      "He will no longer need faith"
+    ],
+    "options_ta": [
+      "அவன் ரோம ஆட்சியாளனாவான்",
+      "அவன் ஒருபோதும் எதிர்ப்பைச் சந்திக்கமாட்டான்",
+      "அவன் ஒருபோதும் மரணத்தைக் காண்பதில்லை",
+      "அவனுக்கு இனி விசுவாசம் தேவையில்லை"
+    ],
+    "bible_reference": "John 8:51",
+    "correct_option": "C",
+    "explanation_en": "Jesus promised that whoever keeps His word will never see death in the ultimate sense.",
+    "explanation_ta": "தம்முடைய வசனத்தைக் கைக்கொள்ளுகிறவன் இறுதியாக மரணத்தைக் காணமாட்டான் என்று இயேசு வாக்குத்தத்தம் செய்தார்."
+  },
+  {
+    "quiz_date": "2027-04-18",
+    "sort_order": 1,
+    "question_en": "What did Deborah and Barak sing about the stars in their battle song?",
+    "question_ta": "தங்கள் யுத்தப் பாடலில் நட்சத்திரங்களைக் குறித்து தெபோராளும் பாராக்கும் என்ன பாடினார்கள்?",
+    "options_en": [
+      "The stars disappeared forever",
+      "The stars fell into the sea",
+      "The stars guided Sisera home",
+      "The stars fought from heaven against Sisera"
+    ],
+    "options_ta": [
+      "நட்சத்திரங்கள் என்றென்றைக்கும் மறைந்தன",
+      "நட்சத்திரங்கள் கடலில் விழுந்தன",
+      "நட்சத்திரங்கள் சிசெராவை வீட்டிற்கு வழிநடத்தின",
+      "சிசெராவுக்கு விரோதமாக நட்சத்திரங்கள் வானத்திலிருந்து யுத்தம்பண்ணின"
+    ],
+    "bible_reference": "Judges 5:20",
+    "correct_option": "D",
+    "explanation_en": "The song poetically describes the stars fighting from heaven against Sisera.",
+    "explanation_ta": "சிசெராவுக்கு விரோதமாக வானத்திலிருந்து நட்சத்திரங்கள் யுத்தம்பண்ணினதாக அந்தப் பாடல் கவிதைநயத்துடன் விவரிக்கிறது."
+  },
+  {
+    "quiz_date": "2027-04-18",
+    "sort_order": 2,
+    "question_en": "What sign did the angel of the Lord give Gideon to confirm his calling?",
+    "question_ta": "தன் அழைப்பை உறுதிப்படுத்த கர்த்தருடைய தூதன் கிதியோனுக்குக் கொடுத்த அடையாளம் என்ன?",
+    "options_en": [
+      "Fire came up from the rock and consumed the offering",
+      "The Jordan river stopped flowing",
+      "The sun stood still",
+      "A fleece turned into gold"
+    ],
+    "options_ta": [
+      "கன்மலையிலிருந்து அக்கினி எழும்பி காணிக்கையைப் பட்சித்தது",
+      "யோர்தான் நதி ஓடாமல் நின்றது",
+      "சூரியன் அசையாமல் நின்றது",
+      "கம்பளி பொன்னாக மாறியது"
+    ],
+    "bible_reference": "Judges 6:20–21",
+    "correct_option": "A",
+    "explanation_en": "The angel touched the offering with his staff, and fire came from the rock and consumed it.",
+    "explanation_ta": "தூதன் தன் கோலின் நுனியால் காணிக்கையைத் தொட்டபோது கன்மலையிலிருந்து அக்கினி எழும்பி அதைச் சுட்டெரித்தது."
+  },
+  {
+    "quiz_date": "2027-04-18",
+    "sort_order": 3,
+    "question_en": "How many men did Gideon finally take with him against Midian?",
+    "question_ta": "மீதியானுக்கு விரோதமாகக் கிதியோன் கடைசியாக எத்தனை பேரை அழைத்துச் சென்றான்?",
+    "options_en": [
+      "Three thousand",
+      "Thirty thousand",
+      "Three hundred",
+      "Twelve thousand"
+    ],
+    "options_ta": [
+      "மூவாயிரம் பேர்",
+      "முப்பதாயிரம் பேர்",
+      "முந்நூறு பேர்",
+      "பன்னிரண்டாயிரம் பேர்"
+    ],
+    "bible_reference": "Judges 7:7",
+    "correct_option": "C",
+    "explanation_en": "God reduced Gideon's army to three hundred men so Israel would know the victory came from Him.",
+    "explanation_ta": "வெற்றி தம்மிடமிருந்து வந்தது என்பதை இஸ்ரவேல் அறியும்படி தேவன் கிதியோனின் படையை முந்நூறு பேராகக் குறைத்தார்."
+  },
+  {
+    "quiz_date": "2027-04-18",
+    "sort_order": 4,
+    "question_en": "What did Gideon place in the enemy camp that caused the Midianites to panic?",
+    "question_ta": "மீதியானியரின் பாளயத்தில் அவர்களைப் பயப்படச் செய்தது எது?",
+    "options_en": [
+      "A golden crown",
+      "A letter from Pharaoh",
+      "A burning altar",
+      "A dream about a barley loaf tumbling into the camp"
+    ],
+    "options_ta": [
+      "பொற்கிரீடம்",
+      "பார்வோனிடமிருந்து வந்த கடிதம்",
+      "எரியும் பலிபீடம்",
+      "ஒரு வாற்கோதுமை அப்பம் பாளயத்திற்குள் உருண்டுவந்ததாகிய சொப்பனம்"
+    ],
+    "bible_reference": "Judges 7:13–14",
+    "correct_option": "D",
+    "explanation_en": "A Midianite soldier's dream of a barley loaf gave Gideon encouragement that God would give victory.",
+    "explanation_ta": "ஒரு மீதியானிய வீரன் கண்ட வாற்கோதுமை அப்பத்தின் சொப்பனம் தேவன் வெற்றியளிப்பார் என்ற உறுதியைக் கிதியோனுக்குக் கொடுத்தது."
+  },
+  {
+    "quiz_date": "2027-04-18",
+    "sort_order": 5,
+    "question_en": "According to Psalm 57, what does David ask God to send?",
+    "question_ta": "சங்கீதம் 57-ன்படி தேவன் எதை அனுப்பும்படி தாவீது வேண்டுகிறார்?",
+    "options_en": [
+      "His mercy and truth",
+      "An earthly army",
+      "Gold and silver",
+      "A new throne"
+    ],
+    "options_ta": [
+      "தமது கிருபையையும் சத்தியத்தையும்",
+      "பூமிக்குரிய படையை",
+      "பொன்னையும் வெள்ளியையும்",
+      "புதிய சிங்காசனத்தை"
+    ],
+    "bible_reference": "Psalm 57:3",
+    "correct_option": "A",
+    "explanation_en": "David asks God to send His mercy and truth to deliver him.",
+    "explanation_ta": "தன்னை விடுவிக்கத் தமது கிருபையையும் சத்தியத்தையும் அனுப்பும்படி தாவீது தேவனிடம் வேண்டுகிறார்."
+  },
+  {
+    "quiz_date": "2027-04-19",
+    "sort_order": 1,
+    "question_en": "What did Jesus do for the man who was born blind?",
+    "question_ta": "பிறவிக்குருடனாக இருந்த மனிதனுக்கு இயேசு என்ன செய்தார்?",
+    "options_en": [
+      "He appointed him a priest",
+      "He gave him sight",
+      "He sent him to Rome",
+      "He gave him a new house"
+    ],
+    "options_ta": [
+      "அவனை ஆசாரியனாக்கினார்",
+      "அவனுக்குப் பார்வை கொடுத்தார்",
+      "அவனை ரோமாவுக்கு அனுப்பினார்",
+      "அவனுக்குப் புதிய வீடு கொடுத்தார்"
+    ],
+    "bible_reference": "John 9:6–7",
+    "correct_option": "B",
+    "explanation_en": "Jesus healed the man who had been blind from birth, and he returned seeing.",
+    "explanation_ta": "பிறவிக்குருடனாக இருந்த மனிதனை இயேசு குணமாக்கினார்; அவன் பார்வையடைந்து திரும்பினான்."
+  },
+  {
+    "quiz_date": "2027-04-19",
+    "sort_order": 2,
+    "question_en": "What did the healed man say when questioned about Jesus?",
+    "question_ta": "இயேசுவைக் குறித்து விசாரிக்கப்பட்டபோது குணமாக்கப்பட்டவன் என்ன கூறினான்?",
+    "options_en": [
+      "I have never met Jesus",
+      "I was healed by the priests",
+      "I do not remember anything",
+      "One thing I know, that, whereas I was blind, now I see"
+    ],
+    "options_ta": [
+      "நான் இயேசுவை ஒருபோதும் சந்திக்கவில்லை",
+      "ஆசாரியர்களால் குணமாக்கப்பட்டேன்",
+      "எனக்கு ஒன்றும் நினைவில்லை",
+      "ஒன்று அறிந்திருக்கிறேன்; நான் குருடனாயிருந்தேன், இப்பொழுது காண்கிறேன்"
+    ],
+    "bible_reference": "John 9:25",
+    "correct_option": "D",
+    "explanation_en": "The healed man gave a clear testimony about the change Jesus had made in his life.",
+    "explanation_ta": "இயேசு தன் வாழ்க்கையில் செய்த மாற்றத்தைக் குறித்து அந்தக் குணமாக்கப்பட்டவன் தெளிவாகச் சாட்சி கூறினான்."
+  },
+  {
+    "quiz_date": "2027-04-19",
+    "sort_order": 3,
+    "question_en": "What did Gideon ask God to confirm with the fleece?",
+    "question_ta": "கம்பளியைக் கொண்டு எதை உறுதிப்படுத்தும்படி கிதியோன் தேவனிடம் கேட்டான்?",
+    "options_en": [
+      "That God would save Israel by his hand",
+      "That he would become king",
+      "That Midian would become peaceful",
+      "That the Jordan would part"
+    ],
+    "options_ta": [
+      "தன் கையினால் இஸ்ரவேலை இரட்சிப்பார் என்பதை",
+      "தான் ராஜாவாவதை",
+      "மீதியான் சமாதானமாக மாறுவதை",
+      "யோர்தான் பிளவுபடுவதை"
+    ],
+    "bible_reference": "Judges 6:36–40",
+    "correct_option": "A",
+    "explanation_en": "Gideon asked for signs with the fleece to confirm God's promise of deliverance.",
+    "explanation_ta": "விடுதலை அளிப்பதாகிய தேவனுடைய வாக்குத்தத்தத்தை உறுதிப்படுத்த கிதியோன் கம்பளியைக் கொண்டு அடையாளங்களைக் கேட்டான்."
+  },
+  {
+    "quiz_date": "2027-04-19",
+    "sort_order": 4,
+    "question_en": "What did Gideon do to the altar of Baal in his father's household?",
+    "question_ta": "தன் தகப்பனுடைய வீட்டிலிருந்த பாகாலின் பலிபீடத்திற்கு கிதியோன் என்ன செய்தான்?",
+    "options_en": [
+      "He decorated it",
+      "He tore it down",
+      "He offered a lamb on it",
+      "He moved it to Shiloh"
+    ],
+    "options_ta": [
+      "அதை அலங்கரித்தான்",
+      "அதை இடித்துப்போட்டான்",
+      "அதின்மேல் ஆட்டுக்குட்டியைப் பலியிட்டான்",
+      "அதை சீலோவுக்கு மாற்றினான்"
+    ],
+    "bible_reference": "Judges 6:25–27",
+    "correct_option": "B",
+    "explanation_en": "God commanded Gideon to tear down his father's altar to Baal and build an altar to the Lord.",
+    "explanation_ta": "தன் தகப்பனுடைய பாகாலின் பலிபீடத்தை இடித்து கர்த்தருக்குப் பலிபீடம் கட்டும்படி தேவன் கிதியோனுக்குக் கட்டளையிட்டார்."
+  },
+  {
+    "quiz_date": "2027-04-19",
+    "sort_order": 5,
+    "question_en": "What did Jesus say about His sheep?",
+    "question_ta": "தம்முடைய ஆடுகளைக் குறித்து இயேசு என்ன கூறினார்?",
+    "options_en": [
+      "They never need a shepherd",
+      "They belong to the Pharisees",
+      "They hear His voice, and He knows them",
+      "They cannot follow Him"
+    ],
+    "options_ta": [
+      "அவற்றுக்கு ஒருபோதும் மேய்ப்பன் தேவையில்லை",
+      "அவை பரிசேயருக்குச் சொந்தமானவை",
+      "அவை அவருடைய சத்தத்தைக் கேட்கின்றன; அவர் அவற்றை அறிந்திருக்கிறார்",
+      "அவை அவரைப் பின்பற்ற முடியாது"
+    ],
+    "bible_reference": "John 10:27",
+    "correct_option": "C",
+    "explanation_en": "Jesus said His sheep hear His voice, He knows them, and they follow Him.",
+    "explanation_ta": "தம்முடைய ஆடுகள் தமது சத்தத்தைக் கேட்கின்றன, தாம் அவற்றை அறிந்திருக்கிறார், அவை தம்மைப் பின்பற்றுகின்றன என்று இயேசு கூறினார்."
+  },
+  {
+    "quiz_date": "2027-04-20",
+    "sort_order": 1,
+    "question_en": "What did Jesus say He is in relation to the sheep?",
+    "question_ta": "ஆடுகளைக் குறித்து தாம் யார் என்று இயேசு கூறினார்?",
+    "options_en": [
+      "The door",
+      "The hired servant",
+      "The wolf",
+      "The gatekeeper"
+    ],
+    "options_ta": [
+      "வாசல்",
+      "கூலிக்காரன்",
+      "ஓநாய்",
+      "வாசல் காப்பவன்"
+    ],
+    "bible_reference": "John 10:7–9",
+    "correct_option": "A",
+    "explanation_en": "Jesus described Himself as the door; whoever enters through Him will be saved.",
+    "explanation_ta": "தம்மையே வாசலாக இயேசு விவரித்தார்; தம்மால் உள்ளே பிரவேசிக்கிறவன் இரட்சிக்கப்படுவான்."
+  },
+  {
+    "quiz_date": "2027-04-20",
+    "sort_order": 2,
+    "question_en": "What happened to Abimelech when a woman dropped a piece of a millstone on his head?",
+    "question_ta": "ஒரு பெண் திரிகைக்கல்லின் துண்டை அவன் தலையின்மேல் போட்டபோது அபிமெலேக்குக்கு என்ன நடந்தது?",
+    "options_en": [
+      "He became king of Israel",
+      "His skull was fractured",
+      "He escaped unharmed",
+      "He defeated the woman"
+    ],
+    "options_ta": [
+      "அவன் இஸ்ரவேலின் ராஜாவானான்",
+      "அவனுடைய மண்டை உடைந்தது",
+      "அவன் காயமின்றித் தப்பினான்",
+      "அந்தப் பெண்ணை வென்றான்"
+    ],
+    "bible_reference": "Judges 9:52–54",
+    "correct_option": "B",
+    "explanation_en": "A woman dropped an upper millstone on Abimelech, fatally injuring him.",
+    "explanation_ta": "ஒரு பெண் திரிகைக்கல்லின் மேற்பகுதியை அபிமெலேக்கின்மேல் போட்டதால் அவன் மரணத்துக்கேதுவாகக் காயமடைந்தான்."
+  },
+  {
+    "quiz_date": "2027-04-20",
+    "sort_order": 3,
+    "question_en": "Who judged Israel for twenty-three years after Abimelech?",
+    "question_ta": "அபிமெலேக்குக்குப் பின் இருபத்துமூன்று ஆண்டுகள் இஸ்ரவேலுக்கு நியாயாதிபதியாக இருந்தவர் யார்?",
+    "options_en": [
+      "Jair",
+      "Jephthah",
+      "Tola",
+      "Ibzan"
+    ],
+    "options_ta": [
+      "யாவீர்",
+      "யெப்தா",
+      "தோலா",
+      "இப்சான்"
+    ],
+    "bible_reference": "Judges 10:1–2",
+    "correct_option": "C",
+    "explanation_en": "Tola arose to deliver Israel and judged for twenty-three years.",
+    "explanation_ta": "இஸ்ரவேலை இரட்சிக்க தோலா எழும்பி இருபத்துமூன்று ஆண்டுகள் நியாயாதிபதியாக இருந்தான்."
+  },
+  {
+    "quiz_date": "2027-04-20",
+    "sort_order": 4,
+    "question_en": "What did Psalm 58 say the righteous would do when God judges?",
+    "question_ta": "தேவன் நியாயந்தீர்க்கும்போது நீதிமான்கள் என்ன செய்வார்கள் என்று சங்கீதம் 58 கூறுகிறது?",
+    "options_en": [
+      "Hide from God's presence",
+      "Trust in unjust rulers",
+      "Forget the poor",
+      "Rejoice when they see His vengeance"
+    ],
+    "options_ta": [
+      "தேவனுடைய பிரசன்னத்தைவிட்டு ஒளிந்துகொள்வார்கள்",
+      "அநியாய ஆட்சியாளர்களை நம்புவார்கள்",
+      "ஏழைகளை மறந்துவிடுவார்கள்",
+      "அவருடைய பழிவாங்குதலைக் காணும்போது மகிழ்வார்கள்"
+    ],
+    "bible_reference": "Psalm 58:10",
+    "correct_option": "D",
+    "explanation_en": "The psalm says the righteous will rejoice when they see God's righteous judgment.",
+    "explanation_ta": "தேவனுடைய நீதியான நியாயத்தீர்ப்பைக் காணும்போது நீதிமான்கள் மகிழ்வார்கள் என்று சங்கீதம் கூறுகிறது."
+  },
+  {
+    "quiz_date": "2027-04-20",
+    "sort_order": 5,
+    "question_en": "What did Jesus say no one can do to His sheep?",
+    "question_ta": "தம்முடைய ஆடுகளுக்கு யாராலும் என்ன செய்ய முடியாது என்று இயேசு கூறினார்?",
+    "options_en": [
+      "Make them hear His voice",
+      "Snatch them out of His hand",
+      "Lead them to green pastures",
+      "Give them eternal life"
+    ],
+    "options_ta": [
+      "அவை அவருடைய சத்தத்தைக் கேட்கச் செய்ய",
+      "அவருடைய கையிலிருந்து அவற்றைப் பறித்துக்கொள்ள",
+      "பசும்புல்லுள்ள இடங்களுக்கு நடத்த",
+      "அவற்றுக்கு நித்தியஜீவன் கொடுக்க"
+    ],
+    "bible_reference": "John 10:28–29",
+    "correct_option": "B",
+    "explanation_en": "Jesus promised that no one can snatch His sheep out of His or the Father's hand.",
+    "explanation_ta": "தம்முடைய கையிலிருந்தும் பிதாவின் கையிலிருந்தும் தமது ஆடுகளை யாரும் பறித்துக்கொள்ள முடியாது என்று இயேசு வாக்குத்தத்தம் செய்தார்."
+  },
+  {
+    "quiz_date": "2027-04-21",
+    "sort_order": 1,
+    "question_en": "What did Jesus do when He heard that Lazarus was sick?",
+    "question_ta": "லாசரு வியாதிப்பட்டிருக்கிறான் என்று கேள்விப்பட்டபோது இயேசு என்ன செய்தார்?",
+    "options_en": [
+      "He immediately went to Jerusalem",
+      "He sent the disciples to Egypt",
+      "He remained where He was for two more days",
+      "He asked the priests to heal him"
+    ],
+    "options_ta": [
+      "உடனே எருசலேமுக்குச் சென்றார்",
+      "சீடர்களை எகிப்துக்கு அனுப்பினார்",
+      "தாம் இருந்த இடத்திலேயே இன்னும் இரண்டு நாட்கள் தங்கினார்",
+      "ஆசாரியர்களைக் குணமாக்கும்படி கேட்டார்"
+    ],
+    "bible_reference": "John 11:6",
+    "correct_option": "C",
+    "explanation_en": "Jesus stayed two more days where He was before going to Judea.",
+    "explanation_ta": "யூதேயாவுக்குச் செல்வதற்கு முன் இயேசு தாம் இருந்த இடத்தில் இன்னும் இரண்டு நாட்கள் தங்கினார்."
+  },
+  {
+    "quiz_date": "2027-04-21",
+    "sort_order": 2,
+    "question_en": "What did Jesus declare to Martha?",
+    "question_ta": "மார்த்தாளிடம் இயேசு என்ன அறிவித்தார்?",
+    "options_en": [
+      "I am the king of Rome",
+      "I am the temple built by Solomon",
+      "I am the prophet Jonah",
+      "I am the resurrection and the life"
+    ],
+    "options_ta": [
+      "நானே ரோமாவின் ராஜா",
+      "நானே சாலொமோன் கட்டிய ஆலயம்",
+      "நானே யோனா தீர்க்கதரிசி",
+      "நானே உயிர்த்தெழுதலும் ஜீவனுமாயிருக்கிறேன்"
+    ],
+    "bible_reference": "John 11:25",
+    "correct_option": "D",
+    "explanation_en": "Jesus declared Himself to be the resurrection and the life, calling people to believe in Him.",
+    "explanation_ta": "தாமே உயிர்த்தெழுதலும் ஜீவனுமாயிருக்கிறார் என்று அறிவித்து தம்மை விசுவாசிக்கும்படி இயேசு அழைத்தார்."
+  },
+  {
+    "quiz_date": "2027-04-21",
+    "sort_order": 3,
+    "question_en": "What did Jephthah send to the king of Ammon before fighting?",
+    "question_ta": "அம்மோன் ராஜாவுடன் யுத்தம் செய்வதற்கு முன் யெப்தா எதை அனுப்பினான்?",
+    "options_en": [
+      "Messengers to ask why he was attacking Israel",
+      "A gift of gold",
+      "A request to become king",
+      "An army to surrender"
+    ],
+    "options_ta": [
+      "அவன் இஸ்ரவேலைத் தாக்குவதற்கான காரணத்தைக் கேட்கத் தூதர்களை",
+      "பொன் காணிக்கையை",
+      "ராஜாவாகும்படி வேண்டுகோளை",
+      "சரணடைய ஒரு படையை"
+    ],
+    "bible_reference": "Judges 11:12–14",
+    "correct_option": "A",
+    "explanation_en": "Jephthah sent messengers asking the Ammonite king why he had come against Israel.",
+    "explanation_ta": "அம்மோன் ராஜா ஏன் இஸ்ரவேலுக்கு விரோதமாக வந்தான் என்று கேட்க யெப்தா தூதர்களை அனுப்பினான்."
+  },
+  {
+    "quiz_date": "2027-04-21",
+    "sort_order": 4,
+    "question_en": "What did Jephthah vow to the Lord before going against the Ammonites?",
+    "question_ta": "அம்மோனியருக்கு விரோதமாகச் செல்வதற்கு முன் யெப்தா கர்த்தருக்குச் செய்த பொருத்தனை என்ன?",
+    "options_en": [
+      "He would build a golden temple",
+      "He would never return home",
+      "Whatever came out of his house to meet him would belong to the Lord",
+      "He would give all the land to Ammon"
+    ],
+    "options_ta": [
+      "பொன்னாலான ஆலயம் கட்டுவான்",
+      "ஒருபோதும் வீட்டிற்குத் திரும்பமாட்டான்",
+      "தன் வீட்டிலிருந்து தன்னைச் சந்திக்க வருவது கர்த்தருக்குரியதாக இருக்கும்",
+      "தேசமெல்லாம் அம்மோனுக்குக் கொடுப்பான்"
+    ],
+    "bible_reference": "Judges 11:30–31",
+    "correct_option": "C",
+    "explanation_en": "Jephthah made a vow before the Lord, a serious promise whose consequences followed his victory.",
+    "explanation_ta": "யெப்தா கர்த்தருக்கு முன்பாக ஒரு பொருத்தனை செய்தான்; அவனுடைய வெற்றிக்குப் பின் அதன் கடுமையான விளைவுகள் ஏற்பட்டன."
+  },
+  {
+    "quiz_date": "2027-04-21",
+    "sort_order": 5,
+    "question_en": "What did Jesus do when He came to the tomb of Lazarus?",
+    "question_ta": "லாசருவின் கல்லறையினிடத்தில் வந்தபோது இயேசு என்ன செய்தார்?",
+    "options_en": [
+      "He called for soldiers",
+      "He left immediately",
+      "He built an altar",
+      "He wept"
+    ],
+    "options_ta": [
+      "படைவீரர்களை அழைத்தார்",
+      "உடனே புறப்பட்டுச் சென்றார்",
+      "பலிபீடம் கட்டினார்",
+      "கண்ணீர் விட்டார்"
+    ],
+    "bible_reference": "John 11:35",
+    "correct_option": "D",
+    "explanation_en": "Jesus wept, showing His compassion and sorrow at death.",
+    "explanation_ta": "மரணத்தைக் கண்டு தமது மனதுருக்கத்தையும் துக்கத்தையும் வெளிப்படுத்தி இயேசு கண்ணீர் விட்டார்."
+  },
+  {
+    "quiz_date": "2027-04-22",
+    "sort_order": 1,
+    "question_en": "What sign did the angel give Manoah's wife about the child she would bear?",
+    "question_ta": "தான் பெறப்போகும் பிள்ளையைக் குறித்து மனோவாவின் மனைவிக்கு தூதன் என்ன அறிவித்தான்?",
+    "options_en": [
+      "The child would be a Nazirite to God from the womb",
+      "The child would become king of Egypt",
+      "The child would never grow old",
+      "The child would serve in the temple at Jerusalem"
+    ],
+    "options_ta": [
+      "அந்தப் பிள்ளை கர்ப்பத்திலிருந்தே தேவனுக்கென்று நசரேயனாயிருப்பான்",
+      "அந்தப் பிள்ளை எகிப்தின் ராஜாவாவான்",
+      "அந்தப் பிள்ளை ஒருபோதும் வயதாகமாட்டான்",
+      "அந்தப் பிள்ளை எருசலேம் ஆலயத்தில் ஊழியம் செய்வான்"
+    ],
+    "bible_reference": "Judges 13:3–5",
+    "correct_option": "A",
+    "explanation_en": "The angel announced that the child would be set apart as a Nazirite from the womb and begin delivering Israel.",
+    "explanation_ta": "அந்தப் பிள்ளை கர்ப்பத்திலிருந்தே நசரேயனாகப் பிரித்தெடுக்கப்பட்டு இஸ்ரவேலை விடுவிக்கத் தொடங்குவான் என்று தூதன் அறிவித்தான்."
+  },
+  {
+    "quiz_date": "2027-04-22",
+    "sort_order": 2,
+    "question_en": "What name was given to the child born to Manoah's wife?",
+    "question_ta": "மனோவாவின் மனைவிக்குப் பிறந்த பிள்ளைக்கு என்ன பெயர் சூட்டப்பட்டது?",
+    "options_en": [
+      "Samuel",
+      "Samson",
+      "Saul",
+      "Simeon"
+    ],
+    "options_ta": [
+      "சாமுவேல்",
+      "சிம்சோன்",
+      "சவுல்",
+      "சிமியோன்"
+    ],
+    "bible_reference": "Judges 13:24",
+    "correct_option": "B",
+    "explanation_en": "The child was named Samson, and the Lord blessed him.",
+    "explanation_ta": "அந்தப் பிள்ளைக்கு சிம்சோன் என்று பெயரிடப்பட்டது; கர்த்தர் அவனை ஆசீர்வதித்தார்."
+  },
+  {
+    "quiz_date": "2027-04-22",
+    "sort_order": 3,
+    "question_en": "What did Samson find inside the carcass of the lion?",
+    "question_ta": "சிங்கத்தின் உடலுக்குள் சிம்சோன் எதைக் கண்டான்?",
+    "options_en": [
+      "Silver",
+      "A sword",
+      "A scroll",
+      "Honey"
+    ],
+    "options_ta": [
+      "வெள்ளி",
+      "பட்டயம்",
+      "சுருள்",
+      "தேன்"
+    ],
+    "bible_reference": "Judges 14:8–9",
+    "correct_option": "D",
+    "explanation_en": "Samson found a swarm of bees and honey in the carcass of the lion.",
+    "explanation_ta": "சிங்கத்தின் உடலுக்குள் தேனீக்கூட்டத்தையும் தேனையும் சிம்சோன் கண்டான்."
+  },
+  {
+    "quiz_date": "2027-04-22",
+    "sort_order": 4,
+    "question_en": "What did Samson's riddle ask about the eater and the strong?",
+    "question_ta": "புசிக்கிறவனையும் பலமுள்ளவனையும் குறித்து சிம்சோனின் விடுகதை என்ன கேட்டது?",
+    "options_en": [
+      "Out of the eater came forth meat, and out of the strong came forth sweetness",
+      "Who can count the stars",
+      "Who can cross the Jordan",
+      "Who can build a tower"
+    ],
+    "options_ta": [
+      "புசிக்கிறவனிடத்திலிருந்து புசிக்கப்படுவது வந்தது; பலமுள்ளவனிடத்திலிருந்து இனிமை வந்தது",
+      "நட்சத்திரங்களை யாரால் எண்ண முடியும்",
+      "யோர்தானைக் கடக்க யாரால் முடியும்",
+      "கோபுரத்தைக் கட்ட யாரால் முடியும்"
+    ],
+    "bible_reference": "Judges 14:14",
+    "correct_option": "A",
+    "explanation_en": "Samson's riddle referred to the honey he had found in the lion's carcass.",
+    "explanation_ta": "சிங்கத்தின் உடலில் சிம்சோன் கண்ட தேனைக் குறித்தே அவனுடைய விடுகதை இருந்தது."
+  },
+  {
+    "quiz_date": "2027-04-22",
+    "sort_order": 5,
+    "question_en": "According to Psalm 59, what did David call God?",
+    "question_ta": "சங்கீதம் 59-ன்படி தாவீது தேவனை எவ்வாறு அழைத்தார்?",
+    "options_en": [
+      "The source of his wealth",
+      "My defence and my refuge",
+      "The ruler of Moab",
+      "The judge of the Philistines"
+    ],
+    "options_ta": [
+      "என் செல்வத்தின் ஊற்று",
+      "என் அரணும் என் அடைக்கலமும்",
+      "மோவாபின் ஆட்சியாளர்",
+      "பெலிஸ்தியரின் நியாயாதிபதி"
+    ],
+    "bible_reference": "Psalm 59:9, 16",
+    "correct_option": "B",
+    "explanation_en": "David praised God as his defence, strength, and refuge in trouble.",
+    "explanation_ta": "துன்பத்தில் தேவனைத் தன் அரணாகவும் பெலனாகவும் அடைக்கலமாகவும் தாவீது துதித்தார்."
   }
 ]
