@@ -768,5 +768,775 @@
     "correct_option": "A",
     "explanation_en": "David would praise the LORD according to His righteousness.",
     "explanation_ta": "கர்த்தருடைய நீதியின்படி அவரைத் துதிப்பேன் என்று தாவீது கூறினார்."
+  },
+  {
+    "quiz_date": "2027-01-15",
+    "sort_order": 1,
+    "question_en": "In Matthew 10, what were the disciples instructed to do when entering a house?",
+    "question_ta": "மத்தேயு 10ஆம் அதிகாரத்தில், ஒரு வீட்டிற்குள் பிரவேசிக்கும்போது சீஷர்கள் என்ன செய்யும்படி கூறப்பட்டார்கள்?",
+    "options_en": [
+      "Leave immediately",
+      "Give it a greeting",
+      "Demand food",
+      "Remain silent"
+    ],
+    "options_ta": [
+      "உடனே வெளியேறுங்கள்",
+      "வீட்டிற்கு வாழ்த்துக் கூறுங்கள்",
+      "உணவு கேளுங்கள்",
+      "அமைதியாக இருங்கள்"
+    ],
+    "bible_reference": "Matthew 10:12",
+    "correct_option": "B",
+    "explanation_en": "Jesus told them to salute or greet the household.",
+    "explanation_ta": "வீட்டிற்குள் பிரவேசிக்கும்போது வாழ்த்துக் கூறும்படி இயேசு சொன்னார்."
+  },
+  {
+    "quiz_date": "2027-01-15",
+    "sort_order": 2,
+    "question_en": "What did Jesus say the labourer is worthy of?",
+    "question_ta": "வேலையாள் எதற்குப் பாத்திரன் என்று இயேசு கூறினார்?",
+    "options_en": [
+      "His wages",
+      "A royal position",
+      "A large house",
+      "Public honour"
+    ],
+    "options_ta": [
+      "தன் கூலிக்கு",
+      "ராஜபதவிக்கு",
+      "பெரிய வீட்டிற்கு",
+      "பொது மரியாதைக்கு"
+    ],
+    "bible_reference": "Matthew 10:10",
+    "correct_option": "A",
+    "explanation_en": "Jesus taught that the worker deserves his support.",
+    "explanation_ta": "வேலையாள் தன் ஆதரிப்பிற்கும் கூலிக்கும் பாத்திரன் என்று இயேசு கற்பித்தார்."
+  },
+  {
+    "quiz_date": "2027-01-15",
+    "sort_order": 3,
+    "question_en": "What did Jacob see in his dream at Bethel?",
+    "question_ta": "பெத்தேலில் யாக்கோபு தன் சொப்பனத்தில் எதைக் கண்டான்?",
+    "options_en": [
+      "A burning mountain",
+      "A river in the desert",
+      "A palace of kings",
+      "A ladder reaching to heaven"
+    ],
+    "options_ta": [
+      "எரியும் மலை",
+      "வனாந்தரத்தில் ஓர் ஆறு",
+      "ராஜாக்களின் அரண்மனை",
+      "வானத்தை எட்டும் ஏணி"
+    ],
+    "bible_reference": "Genesis 28:12",
+    "correct_option": "D",
+    "explanation_en": "Jacob saw a ladder set up on the earth whose top reached heaven.",
+    "explanation_ta": "பூமியில் வைக்கப்பட்டு உச்சி வானத்தை எட்டும் ஏணியை யாக்கோபு கண்டான்."
+  },
+  {
+    "quiz_date": "2027-01-15",
+    "sort_order": 4,
+    "question_en": "What did Jacob place under his head when he slept?",
+    "question_ta": "யாக்கோபு தூங்கும்போது தன் தலையின்கீழ் எதை வைத்தான்?",
+    "options_en": [
+      "His staff",
+      "A bundle of clothes",
+      "A stone",
+      "A wooden bowl"
+    ],
+    "options_ta": [
+      "தன் கோலை",
+      "துணி மூட்டையை",
+      "ஒரு கல்லை",
+      "மரக்கிண்ணத்தை"
+    ],
+    "bible_reference": "Genesis 28:11",
+    "correct_option": "C",
+    "explanation_en": "Jacob took stones of that place and put one for his pillows.",
+    "explanation_ta": "அந்த இடத்திலிருந்த கற்களில் ஒன்றைத் தன் தலையணையாக வைத்தான்."
+  },
+  {
+    "quiz_date": "2027-01-15",
+    "sort_order": 5,
+    "question_en": "What did Jacob call the place where God appeared to him?",
+    "question_ta": "தேவன் தன்னிடம் தோன்றிய இடத்திற்கு யாக்கோபு என்ன பெயரிட்டான்?",
+    "options_en": [
+      "Haran",
+      "Bethel",
+      "Peniel",
+      "Beersheba"
+    ],
+    "options_ta": [
+      "ஆரான்",
+      "பெத்தேல்",
+      "பெனியேல்",
+      "பெயெர்செபா"
+    ],
+    "bible_reference": "Genesis 28:19",
+    "correct_option": "B",
+    "explanation_en": "Jacob called the place Bethel, meaning the house of God.",
+    "explanation_ta": "தேவனுடைய வீடு என்று பொருள்படும் பெத்தேல் என்று யாக்கோபு அந்த இடத்திற்குப் பெயரிட்டான்."
+  },
+  {
+    "quiz_date": "2027-01-16",
+    "sort_order": 1,
+    "question_en": "What did Jesus say about John the Baptist?",
+    "question_ta": "யோவான் ஸ்நானகனைக் குறித்து இயேசு என்ன கூறினார்?",
+    "options_en": [
+      "Among those born of women, none greater had arisen",
+      "He was a king",
+      "He never preached repentance",
+      "He lived in Jerusalem"
+    ],
+    "options_ta": [
+      "ஸ்திரீகளிடத்தில் பிறந்தவர்களில் யோவானைவிடப் பெரியவன் எழும்பவில்லை",
+      "அவர் ஒரு ராஜாவாக இருந்தார்",
+      "அவர் மனந்திரும்புதலைப் பிரசங்கிக்கவில்லை",
+      "அவர் எருசலேமில் வாழ்ந்தார்"
+    ],
+    "bible_reference": "Matthew 11:11",
+    "correct_option": "A",
+    "explanation_en": "Jesus highly commended John as a faithful prophet.",
+    "explanation_ta": "உண்மையுள்ள தீர்க்கதரிசியாக யோவானை இயேசு உயர்வாகப் பாராட்டினார்."
+  },
+  {
+    "quiz_date": "2027-01-16",
+    "sort_order": 2,
+    "question_en": "What invitation did Jesus give to those who labour and are heavy laden?",
+    "question_ta": "பிரயாசப்படுகிறவர்களுக்கும் பாரஞ்சுமக்கிறவர்களுக்கும் இயேசு என்ன அழைப்பு கொடுத்தார்?",
+    "options_en": [
+      "Go to the wilderness",
+      "Become rulers",
+      "Gather more wealth",
+      "Come unto me"
+    ],
+    "options_ta": [
+      "வனாந்தரத்திற்குப் போங்கள்",
+      "ஆளுநர்களாகுங்கள்",
+      "அதிக செல்வம் சேருங்கள்",
+      "என்னிடத்தில் வாருங்கள்"
+    ],
+    "bible_reference": "Matthew 11:28",
+    "correct_option": "D",
+    "explanation_en": "Jesus invited the weary to come to Him for rest.",
+    "explanation_ta": "இளைப்புற்றவர்கள் இளைப்பாறுதலுக்காக தம்மிடத்தில் வரும்படி இயேசு அழைத்தார்."
+  },
+  {
+    "quiz_date": "2027-01-16",
+    "sort_order": 3,
+    "question_en": "What did Jacob use to serve Laban for Rachel?",
+    "question_ta": "ராகேலுக்காக யாக்கோபு லாபானுக்கு எத்தனை வருடங்கள் வேலை செய்தான்?",
+    "options_en": [
+      "Ten years",
+      "Fourteen years",
+      "Seven years",
+      "Three years"
+    ],
+    "options_ta": [
+      "பத்து வருடங்கள்",
+      "பதினான்கு வருடங்கள்",
+      "ஏழு வருடங்கள்",
+      "மூன்று வருடங்கள்"
+    ],
+    "bible_reference": "Genesis 29:18-20",
+    "correct_option": "C",
+    "explanation_en": "Jacob agreed to serve seven years for Rachel.",
+    "explanation_ta": "ராகேலுக்காக ஏழு வருடங்கள் வேலை செய்ய யாக்கோபு ஒப்புக்கொண்டான்."
+  },
+  {
+    "quiz_date": "2027-01-16",
+    "sort_order": 4,
+    "question_en": "Which daughter did Laban give Jacob first?",
+    "question_ta": "லாபான் முதலில் யாக்கோபுக்கு எந்த மகளைக் கொடுத்தான்?",
+    "options_en": [
+      "Zilpah",
+      "Leah",
+      "Rachel",
+      "Bilhah"
+    ],
+    "options_ta": [
+      "சில்பாள்",
+      "லேயாள்",
+      "ராகேல்",
+      "பில்காள்"
+    ],
+    "bible_reference": "Genesis 29:23-25",
+    "correct_option": "B",
+    "explanation_en": "Laban gave Leah to Jacob instead of Rachel.",
+    "explanation_ta": "ராகேலுக்குப் பதிலாக லேயாளை லாபான் யாக்கோபுக்குக் கொடுத்தான்."
+  },
+  {
+    "quiz_date": "2027-01-16",
+    "sort_order": 5,
+    "question_en": "What did Jacob name the son born to Rachel?",
+    "question_ta": "ராகேலுக்குப் பிறந்த மகனுக்கு யாக்கோபு என்ன பெயரிட்டான்?",
+    "options_en": [
+      "Joseph",
+      "Reuben",
+      "Judah",
+      "Levi"
+    ],
+    "options_ta": [
+      "யோசேப்பு",
+      "ரூபன்",
+      "யூதா",
+      "லேவி"
+    ],
+    "bible_reference": "Genesis 30:22-24",
+    "correct_option": "A",
+    "explanation_en": "Rachel bore a son and Jacob called him Joseph.",
+    "explanation_ta": "ராகேல் ஒரு குமாரனைப் பெற்றாள்; யாக்கோபு அவனுக்கு யோசேப்பு என்று பெயரிட்டான்."
+  },
+  {
+    "quiz_date": "2027-01-17",
+    "sort_order": 1,
+    "question_en": "Why did Jesus tell the parable of the sower?",
+    "question_ta": "விதைக்கிறவனுடைய உவமையை இயேசு எதற்காகக் கூறினார்?",
+    "options_en": [
+      "To explain Roman taxes",
+      "To teach fishing methods",
+      "To describe a harvest festival",
+      "To show how people receive the word"
+    ],
+    "options_ta": [
+      "ரோம வரியை விளக்க",
+      "மீன்பிடிக்கும் முறையைக் கற்பிக்க",
+      "அறுவடைப் பண்டிகையை விவரிக்க",
+      "மனிதர்கள் வார்த்தையை எவ்வாறு ஏற்றுக்கொள்கிறார்கள் என்பதைக் காட்ட"
+    ],
+    "bible_reference": "Matthew 13:3-9,18-23",
+    "correct_option": "D",
+    "explanation_en": "The soils represent different ways people respond to God's word.",
+    "explanation_ta": "நிலங்கள் தேவனுடைய வார்த்தைக்கு மனிதர்கள் காட்டும் வெவ்வேறு பதில்களைக் குறிக்கின்றன."
+  },
+  {
+    "quiz_date": "2027-01-17",
+    "sort_order": 2,
+    "question_en": "In the parable, what happened to the seed among thorns?",
+    "question_ta": "முட்செடிகளுக்குள் விழுந்த விதைக்கு என்ன நேர்ந்தது?",
+    "options_en": [
+      "It became a tree",
+      "It was carried by birds",
+      "The thorns choked it",
+      "It produced the greatest harvest"
+    ],
+    "options_ta": [
+      "அது மரமானது",
+      "பறவைகள் அதை எடுத்துச் சென்றன",
+      "முட்செடிகள் அதை நெருக்கிப்போட்டன",
+      "அது மிகுந்த பலன் கொடுத்தது"
+    ],
+    "bible_reference": "Matthew 13:7,22",
+    "correct_option": "C",
+    "explanation_en": "The cares of this world and deceitfulness of riches choke the word.",
+    "explanation_ta": "உலகக் கவலைகளும் ஐசுவரியத்தின் மயக்கமும் வார்த்தையை நெருக்கிப்போடுகின்றன."
+  },
+  {
+    "quiz_date": "2027-01-17",
+    "sort_order": 3,
+    "question_en": "What did Jacob do after meeting Esau?",
+    "question_ta": "ஏசாவைச் சந்தித்தபின் யாக்கோபு என்ன செய்தான்?",
+    "options_en": [
+      "He crossed the sea",
+      "He journeyed to Succoth",
+      "He returned to Egypt",
+      "He settled in Sodom"
+    ],
+    "options_ta": [
+      "கடலைக் கடந்தான்",
+      "சுக்கோத்திற்குப் பிரயாணம் செய்தான்",
+      "எகிப்துக்குத் திரும்பினான்",
+      "சோதோமில் குடியேறினான்"
+    ],
+    "bible_reference": "Genesis 33:17",
+    "correct_option": "B",
+    "explanation_en": "Jacob travelled to Succoth and built a house there.",
+    "explanation_ta": "யாக்கோபு சுக்கோத்திற்குச் சென்று அங்கே ஒரு வீட்டைக் கட்டினான்."
+  },
+  {
+    "quiz_date": "2027-01-17",
+    "sort_order": 4,
+    "question_en": "What did Dinah go out to see?",
+    "question_ta": "தீனா எதைக் காண வெளியே சென்றாள்?",
+    "options_en": [
+      "The daughters of the land",
+      "The flocks of Laban",
+      "The army of Egypt",
+      "The wells of Beersheba"
+    ],
+    "options_ta": [
+      "அந்த தேசத்தின் பெண்களை",
+      "லாபானின் மந்தைகளை",
+      "எகிப்தின் சேனையை",
+      "பெயெர்செபாவின் கிணறுகளை"
+    ],
+    "bible_reference": "Genesis 34:1",
+    "correct_option": "A",
+    "explanation_en": "Dinah went out to see the daughters of the land.",
+    "explanation_ta": "அந்த தேசத்தின் பெண்களைப் பார்க்க தீனா வெளியே சென்றாள்."
+  },
+  {
+    "quiz_date": "2027-01-17",
+    "sort_order": 5,
+    "question_en": "What does Psalm 8 say God has set above the heavens?",
+    "question_ta": "சங்கீதம் 8இன்படி, தேவன் வானங்களுக்கு மேலாக எதை வைத்திருக்கிறார்?",
+    "options_en": [
+      "The sun only",
+      "The temple",
+      "The mountains",
+      "His glory"
+    ],
+    "options_ta": [
+      "சூரியனை மட்டும்",
+      "ஆலயத்தை",
+      "மலைகளை",
+      "தமது மகிமையை"
+    ],
+    "bible_reference": "Psalm 8:1",
+    "correct_option": "D",
+    "explanation_en": "The psalm declares God's excellent name and glory above the heavens.",
+    "explanation_ta": "வானங்களுக்கு மேலாக தேவனுடைய நாமமும் மகிமையும் உயர்ந்திருக்கின்றன என்று சங்கீதம் கூறுகிறது."
+  },
+  {
+    "quiz_date": "2027-01-18",
+    "sort_order": 1,
+    "question_en": "What did Jesus say about a tree and its fruit?",
+    "question_ta": "மரத்தையும் அதன் கனியையும் குறித்து இயேசு என்ன கூறினார்?",
+    "options_en": [
+      "A bad tree produces good fruit",
+      "Fruit cannot reveal a tree",
+      "A good tree brings forth good fruit",
+      "Every tree bears the same fruit"
+    ],
+    "options_ta": [
+      "கெட்ட மரம் நல்ல கனிகளைக் கொடுக்கும்",
+      "கனி மரத்தை வெளிப்படுத்தாது",
+      "நல்ல மரம் நல்ல கனிகளைக் கொடுக்கும்",
+      "எல்லா மரங்களும் ஒரே கனியைக் கொடுக்கும்"
+    ],
+    "bible_reference": "Matthew 12:33",
+    "correct_option": "C",
+    "explanation_en": "A tree is known by its fruit.",
+    "explanation_ta": "மரம் தன் கனியினால் அறியப்படும்."
+  },
+  {
+    "quiz_date": "2027-01-18",
+    "sort_order": 2,
+    "question_en": "What sign did Jesus say would be given to that generation?",
+    "question_ta": "அந்தச் சந்ததிக்கு என்ன அடையாளம் கொடுக்கப்படும் என்று இயேசு கூறினார்?",
+    "options_en": [
+      "The sign of David's harp",
+      "The sign of the prophet Jonah",
+      "The sign of Moses' staff",
+      "The sign of Elijah's mantle"
+    ],
+    "options_ta": [
+      "தாவீதின் சுரமண்டலத்தின் அடையாளம்",
+      "யோனா தீர்க்கதரிசியின் அடையாளம்",
+      "மோசேயின் கோலின் அடையாளம்",
+      "எலியாவின் சால்வையின் அடையாளம்"
+    ],
+    "bible_reference": "Matthew 12:39-40",
+    "correct_option": "B",
+    "explanation_en": "Jesus compared His burial and resurrection to Jonah's three days.",
+    "explanation_ta": "யோனாவின் மூன்று நாட்களைத் தமது அடக்கத்திற்கும் உயிர்த்தெழுதலுக்கும் இயேசு ஒப்பிட்டார்."
+  },
+  {
+    "quiz_date": "2027-01-18",
+    "sort_order": 3,
+    "question_en": "What did Jacob set up as a pillar at Bethel?",
+    "question_ta": "பெத்தேலில் யாக்கோபு தூணாக எதை நிறுத்தினான்?",
+    "options_en": [
+      "The stone he had used as a pillow",
+      "An altar of gold",
+      "A cedar tree",
+      "A tent pole"
+    ],
+    "options_ta": [
+      "தலையணையாக வைத்திருந்த கல்லை",
+      "பொன்னாலான பலிபீடத்தை",
+      "கேதுரு மரத்தை",
+      "கூடாரக் கம்பத்தை"
+    ],
+    "bible_reference": "Genesis 35:14",
+    "correct_option": "A",
+    "explanation_en": "Jacob set up the stone as a pillar and poured a drink offering on it.",
+    "explanation_ta": "யாக்கோபு அந்தக் கல்லைத் தூணாக நிறுத்தி அதின்மேல் பானபலியை ஊற்றினான்."
+  },
+  {
+    "quiz_date": "2027-01-18",
+    "sort_order": 4,
+    "question_en": "What new name did God give Jacob?",
+    "question_ta": "யாக்கோபுக்கு தேவன் கொடுத்த புதிய பெயர் என்ன?",
+    "options_en": [
+      "Judah",
+      "Joseph",
+      "Edom",
+      "Israel"
+    ],
+    "options_ta": [
+      "யூதா",
+      "யோசேப்பு",
+      "ஏதோம்",
+      "இஸ்ரவேல்"
+    ],
+    "bible_reference": "Genesis 35:10",
+    "correct_option": "D",
+    "explanation_en": "God said Jacob's name would no longer be Jacob but Israel.",
+    "explanation_ta": "இனி யாக்கோபு என்று அழைக்கப்படாமல் இஸ்ரவேல் என்று அழைக்கப்படுவான் என்று தேவன் கூறினார்."
+  },
+  {
+    "quiz_date": "2027-01-18",
+    "sort_order": 5,
+    "question_en": "Which son of Isaac died before his father?",
+    "question_ta": "ஈசாக்கின் எந்த மகன் தன் தகப்பனுக்கு முன்பாக மரித்தான்?",
+    "options_en": [
+      "Esau",
+      "Joseph",
+      "None; both sons outlived Isaac",
+      "Jacob"
+    ],
+    "options_ta": [
+      "ஏசா",
+      "யோசேப்பு",
+      "யாருமில்லை; இரு மகன்களும் ஈசாக்குக்குப் பின் வாழ்ந்தனர்",
+      "யாக்கோபு"
+    ],
+    "bible_reference": "Genesis 35:28-29",
+    "correct_option": "C",
+    "explanation_en": "Isaac died at an old age, and both Esau and Jacob buried him.",
+    "explanation_ta": "ஈசாக்கு முதிர்வயதில் மரித்தபோது ஏசாவும் யாக்கோபும் அவரை அடக்கம் செய்தார்கள்."
+  },
+  {
+    "quiz_date": "2027-01-19",
+    "sort_order": 1,
+    "question_en": "In the parable of the tares, who sowed the good seed?",
+    "question_ta": "களைகளைப் பற்றிய உவமையில் நல்ல விதையை விதைத்தவன் யார்?",
+    "options_en": [
+      "The householder's servant",
+      "The Son of man",
+      "The enemy",
+      "The reapers"
+    ],
+    "options_ta": [
+      "வீட்டெஜமானின் வேலைக்காரன்",
+      "மனுஷகுமாரன்",
+      "சத்துரு",
+      "அறுவடை செய்பவர்கள்"
+    ],
+    "bible_reference": "Matthew 13:37",
+    "correct_option": "B",
+    "explanation_en": "Jesus explained that the Son of man is the one who sows the good seed.",
+    "explanation_ta": "நல்ல விதையை விதைப்பவர் மனுஷகுமாரன் என்று இயேசு விளக்கினார்."
+  },
+  {
+    "quiz_date": "2027-01-19",
+    "sort_order": 2,
+    "question_en": "What did Jesus compare the kingdom of heaven to in Matthew 13:31?",
+    "question_ta": "மத்தேயு 13:31இல் பரலோகராஜ்யத்தை இயேசு எதற்கு ஒப்பிட்டார்?",
+    "options_en": [
+      "A grain of mustard seed",
+      "A great stone",
+      "A silver coin",
+      "A fishing boat"
+    ],
+    "options_ta": [
+      "கடுகு விதை",
+      "பெரிய கல்",
+      "வெள்ளிக்காசு",
+      "மீன்பிடிப் படகு"
+    ],
+    "bible_reference": "Matthew 13:31-32",
+    "correct_option": "A",
+    "explanation_en": "The mustard seed begins small and grows into a large plant.",
+    "explanation_ta": "கடுகு விதை சிறியதாகத் தொடங்கி பெரிய செடியாக வளர்கிறது."
+  },
+  {
+    "quiz_date": "2027-01-19",
+    "sort_order": 3,
+    "question_en": "What did Joseph's brothers do when they saw him coming?",
+    "question_ta": "யோசேப்பு வருவதைக் கண்டபோது அவன் சகோதரர்கள் என்ன செய்தார்கள்?",
+    "options_en": [
+      "They welcomed him with a feast",
+      "They crowned him king",
+      "They returned home",
+      "They plotted against him"
+    ],
+    "options_ta": [
+      "விருந்துடன் வரவேற்றார்கள்",
+      "அவனை ராஜாவாக்கினார்கள்",
+      "வீட்டிற்குத் திரும்பினார்கள்",
+      "அவனுக்கு விரோதமாகச் சதித்திட்டம் தீட்டினார்கள்"
+    ],
+    "bible_reference": "Genesis 37:18",
+    "correct_option": "D",
+    "explanation_en": "His brothers conspired to kill him when they saw him approaching.",
+    "explanation_ta": "அவன் வருவதைக் கண்ட அவன் சகோதரர்கள் அவனைக் கொல்ல ஆலோசனை செய்தார்கள்."
+  },
+  {
+    "quiz_date": "2027-01-19",
+    "sort_order": 4,
+    "question_en": "What special garment did Jacob make for Joseph?",
+    "question_ta": "யாக்கோபு யோசேப்புக்கு என்ன விசேஷமான ஆடையைச் செய்துகொடுத்தான்?",
+    "options_en": [
+      "A crown and mantle",
+      "A soldier's armour",
+      "A coat of many colours",
+      "A priestly robe"
+    ],
+    "options_ta": [
+      "கிரீடமும் சால்வையும்",
+      "போர்வீரனின் கவசம்",
+      "பலவர்ணமான அங்கி",
+      "ஆசாரியனுடைய வஸ்திரம்"
+    ],
+    "bible_reference": "Genesis 37:3",
+    "correct_option": "C",
+    "explanation_en": "Jacob made Joseph a coat of many colours because he loved him.",
+    "explanation_ta": "யாக்கோபு யோசேப்பை நேசித்ததால் அவனுக்குப் பலவர்ண அங்கியைச் செய்தான்."
+  },
+  {
+    "quiz_date": "2027-01-19",
+    "sort_order": 5,
+    "question_en": "According to Psalm 10, what does the LORD do for the humble?",
+    "question_ta": "சங்கீதம் 10இன்படி, தாழ்மையானவர்களுக்கு கர்த்தர் என்ன செய்கிறார்?",
+    "options_en": [
+      "He removes their hope",
+      "He hears their desire",
+      "He forgets them",
+      "He rejects their prayer"
+    ],
+    "options_ta": [
+      "அவர்களுடைய நம்பிக்கையை நீக்குகிறார்",
+      "அவர்களுடைய விருப்பத்தைக் கேட்கிறார்",
+      "அவர்களை மறந்துவிடுகிறார்",
+      "அவர்களுடைய ஜெபத்தை நிராகரிக்கிறார்"
+    ],
+    "bible_reference": "Psalm 10:17",
+    "correct_option": "B",
+    "explanation_en": "The LORD hears the desire of the humble and prepares their heart.",
+    "explanation_ta": "கர்த்தர் தாழ்மையானவர்களின் விருப்பத்தைக் கேட்டு அவர்களுடைய இருதயத்தை ஆயத்தப்படுத்துகிறார்."
+  },
+  {
+    "quiz_date": "2027-01-20",
+    "sort_order": 1,
+    "question_en": "What did Jesus do when He saw the multitude was hungry?",
+    "question_ta": "திரளான ஜனங்கள் பசியாயிருந்ததைக் கண்டபோது இயேசு என்ன செய்தார்?",
+    "options_en": [
+      "He fed them with five loaves and two fishes",
+      "He sent them to Egypt",
+      "He told them to fast for a month",
+      "He dismissed the disciples"
+    ],
+    "options_ta": [
+      "ஐந்து அப்பங்களாலும் இரண்டு மீன்களாலும் அவர்களுக்கு உணவளித்தார்",
+      "அவர்களை எகிப்துக்கு அனுப்பினார்",
+      "ஒரு மாதம் உபவாசிக்கச் சொன்னார்",
+      "சீஷர்களை அனுப்பிவிட்டார்"
+    ],
+    "bible_reference": "Matthew 14:15-21",
+    "correct_option": "A",
+    "explanation_en": "Jesus blessed and multiplied the loaves and fishes to feed the people.",
+    "explanation_ta": "ஜனங்களுக்கு உணவளிக்க இயேசு அப்பங்களையும் மீன்களையும் ஆசீர்வதித்துப் பெருகச் செய்தார்."
+  },
+  {
+    "quiz_date": "2027-01-20",
+    "sort_order": 2,
+    "question_en": "What did Peter do when Jesus called him to come on the water?",
+    "question_ta": "தண்ணீரின்மேல் வரும்படி இயேசு அழைத்தபோது பேதுரு என்ன செய்தான்?",
+    "options_en": [
+      "He swam to the shore",
+      "He stayed in the boat",
+      "He climbed a tree",
+      "He walked on the water toward Jesus"
+    ],
+    "options_ta": [
+      "கரையை நோக்கி நீந்தினான்",
+      "படகிலேயே இருந்தான்",
+      "மரத்தில் ஏறினான்",
+      "இயேசுவை நோக்கித் தண்ணீரின்மேல் நடந்தான்"
+    ],
+    "bible_reference": "Matthew 14:28-29",
+    "correct_option": "D",
+    "explanation_en": "Peter stepped out of the boat and walked on the water toward Jesus.",
+    "explanation_ta": "பேதுரு படகிலிருந்து இறங்கி இயேசுவை நோக்கித் தண்ணீரின்மேல் நடந்தான்."
+  },
+  {
+    "quiz_date": "2027-01-20",
+    "sort_order": 3,
+    "question_en": "Where did Joseph's brothers cast him?",
+    "question_ta": "யோசேப்பின் சகோதரர்கள் அவனை எங்கே போட்டார்கள்?",
+    "options_en": [
+      "Into a prison",
+      "Into a burning furnace",
+      "Into a pit",
+      "Into the sea"
+    ],
+    "options_ta": [
+      "சிறையில்",
+      "எரியும் சூளையில்",
+      "ஒரு குழியில்",
+      "கடலில்"
+    ],
+    "bible_reference": "Genesis 37:24",
+    "correct_option": "C",
+    "explanation_en": "They stripped Joseph's coat and cast him into an empty pit.",
+    "explanation_ta": "யோசேப்பின் அங்கியைக் கழற்றி அவனைத் தண்ணீரில்லாத குழியில் போட்டார்கள்."
+  },
+  {
+    "quiz_date": "2027-01-20",
+    "sort_order": 4,
+    "question_en": "What did Judah suggest doing with Joseph?",
+    "question_ta": "யோசேப்பைக் குறித்து யூதா என்ன செய்யலாம் என்று ஆலோசனை கூறினான்?",
+    "options_en": [
+      "Return him to Jacob immediately",
+      "Sell him to the Ishmeelites",
+      "Make him a ruler",
+      "Send him to Pharaoh"
+    ],
+    "options_ta": [
+      "உடனே யாக்கோபிடம் திருப்பி அனுப்ப",
+      "இஸ்மவேலருக்கு அவனை விற்றுவிட",
+      "அவனை ஆளுநராக்க",
+      "பார்வோனிடம் அனுப்ப"
+    ],
+    "bible_reference": "Genesis 37:26-27",
+    "correct_option": "B",
+    "explanation_en": "Judah proposed selling Joseph rather than killing him.",
+    "explanation_ta": "யோசேப்பைக் கொல்லாமல் விற்றுவிடலாம் என்று யூதா ஆலோசனை கூறினான்."
+  },
+  {
+    "quiz_date": "2027-01-20",
+    "sort_order": 5,
+    "question_en": "What does Psalm 11 say the LORD's throne is in?",
+    "question_ta": "சங்கீதம் 11இன்படி, கர்த்தருடைய சிங்காசனம் எங்கே இருக்கிறது?",
+    "options_en": [
+      "In heaven",
+      "In the temple courtyard",
+      "On Mount Sinai",
+      "In Jerusalem's gate"
+    ],
+    "options_ta": [
+      "பரலோகத்தில்",
+      "ஆலயப் பிராகாரத்தில்",
+      "சீனாய் மலையில்",
+      "எருசலேமின் வாசலில்"
+    ],
+    "bible_reference": "Psalm 11:4",
+    "correct_option": "A",
+    "explanation_en": "The LORD is in His holy temple; His throne is in heaven.",
+    "explanation_ta": "கர்த்தர் தமது பரிசுத்த ஆலயத்தில் இருக்கிறார்; அவருடைய சிங்காசனம் பரலோகத்தில் இருக்கிறது."
+  },
+  {
+    "quiz_date": "2027-01-21",
+    "sort_order": 1,
+    "question_en": "What did Jesus say defiles a person?",
+    "question_ta": "ஒரு மனிதனைத் தீட்டுப்படுத்துவது எது என்று இயேசு கூறினார்?",
+    "options_en": [
+      "Food entering the mouth",
+      "Clean hands",
+      "Washing before meals",
+      "Things that come out of the heart"
+    ],
+    "options_ta": [
+      "வாய்க்குள் போகிற உணவு",
+      "சுத்தமான கைகள்",
+      "உணவுக்கு முன் கழுவுதல்",
+      "இருதயத்திலிருந்து புறப்படுகிறவைகள்"
+    ],
+    "bible_reference": "Matthew 15:17-20",
+    "correct_option": "D",
+    "explanation_en": "Evil thoughts and actions proceed from the heart and defile a person.",
+    "explanation_ta": "தீய சிந்தனைகளும் செயல்களும் இருதயத்திலிருந்து புறப்பட்டு மனிதனைத் தீட்டுப்படுத்துகின்றன."
+  },
+  {
+    "quiz_date": "2027-01-21",
+    "sort_order": 2,
+    "question_en": "What did the Canaanite woman ask Jesus to do for her daughter?",
+    "question_ta": "கானானிய ஸ்திரீ தன் மகளுக்காக இயேசுவிடம் என்ன செய்யும்படி கேட்டாள்?",
+    "options_en": [
+      "Teach her to read",
+      "Make her a queen",
+      "Cast out the devil",
+      "Give her a new home"
+    ],
+    "options_ta": [
+      "வாசிக்கக் கற்றுக்கொடுக்க",
+      "ராணியாக்க",
+      "பிசாசைத் துரத்திவிட",
+      "புதிய வீட்டைக் கொடுக்க"
+    ],
+    "bible_reference": "Matthew 15:22-28",
+    "correct_option": "C",
+    "explanation_en": "The woman pleaded for her daughter to be delivered from the demon.",
+    "explanation_ta": "தன் மகள் பிசாசின் பிடியிலிருந்து விடுதலையடையும்படி அந்த ஸ்திரீ வேண்டினாள்."
+  },
+  {
+    "quiz_date": "2027-01-21",
+    "sort_order": 3,
+    "question_en": "What did Joseph's brothers tell Jacob about Joseph's coat?",
+    "question_ta": "யோசேப்பின் அங்கியைக் குறித்து அவன் சகோதரர்கள் யாக்கோபிடம் என்ன சொன்னார்கள்?",
+    "options_en": [
+      "They hid it forever",
+      "They presented it and let him identify it",
+      "They said Joseph had become king",
+      "They said it was lost in Egypt"
+    ],
+    "options_ta": [
+      "அதை என்றென்றும் மறைத்தார்கள்",
+      "அங்கியைக் காட்டி அடையாளம் காணச் சொன்னார்கள்",
+      "யோசேப்பு ராஜாவாகிவிட்டான் என்றார்கள்",
+      "அது எகிப்தில் தொலைந்தது என்றார்கள்"
+    ],
+    "bible_reference": "Genesis 37:31-33",
+    "correct_option": "B",
+    "explanation_en": "They dipped the coat in goat's blood and showed it to Jacob.",
+    "explanation_ta": "அங்கியை வெள்ளாட்டுக்கடாவின் இரத்தத்தில் தோய்த்து யாக்கோபுக்குக் காட்டினார்கள்."
+  },
+  {
+    "quiz_date": "2027-01-21",
+    "sort_order": 4,
+    "question_en": "What did Tamar do to show Judah that he was the father?",
+    "question_ta": "தாமார் தான் கர்ப்பமடைந்ததற்குக் காரணம் யூதா என்பதை எதைக் காட்டி நிரூபித்தாள்?",
+    "options_en": [
+      "His signet, bracelets, and staff",
+      "His sword and shield",
+      "His sandals and robe",
+      "His bow and arrows"
+    ],
+    "options_ta": [
+      "அவனுடைய முத்திரை மோதிரம், காப்புகள், கோல்",
+      "அவனுடைய பட்டயமும் கேடகமும்",
+      "அவனுடைய பாதரட்சைகளும் அங்கியும்",
+      "அவனுடைய வில்லும் அம்புகளும்"
+    ],
+    "bible_reference": "Genesis 38:25-26",
+    "correct_option": "A",
+    "explanation_en": "Tamar sent Judah's signet, bracelets, and staff to identify their owner.",
+    "explanation_ta": "யாருடையவை என்பதை அறிய யூதாவின் முத்திரை மோதிரம், காப்புகள், கோல் ஆகியவற்றை தாமார் அனுப்பினாள்."
+  },
+  {
+    "quiz_date": "2027-01-21",
+    "sort_order": 5,
+    "question_en": "According to Psalm 11, what does the LORD love?",
+    "question_ta": "சங்கீதம் 11இன்படி, கர்த்தர் எதை நேசிக்கிறார்?",
+    "options_en": [
+      "Violence",
+      "Deceit",
+      "Pride",
+      "Righteousness"
+    ],
+    "options_ta": [
+      "கொடுமையை",
+      "வஞ்சகத்தை",
+      "பெருமையை",
+      "நீதியை"
+    ],
+    "bible_reference": "Psalm 11:7",
+    "correct_option": "D",
+    "explanation_en": "The LORD is righteous and loves righteousness.",
+    "explanation_ta": "கர்த்தர் நீதியுள்ளவர்; நீதியை நேசிக்கிறார்."
   }
 ]
