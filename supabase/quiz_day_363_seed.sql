@@ -2,8 +2,6 @@
 -- Reading plan day 363: Zechariah 13-14 and Revelation 20.
 -- Five bilingual MCQs. Run in Supabase SQL Editor after the quiz tables exist.
 do $$
-declare
-  qid uuid;
 begin
   insert into public.daily_quiz_questions
     (quiz_date, sort_order, question_en, question_ta, options_en, options_ta, bible_reference, published, created_by)
@@ -44,8 +42,7 @@ begin
     options_en = excluded.options_en,
     options_ta = excluded.options_ta,
     bible_reference = excluded.bible_reference,
-    published = excluded.published
-  returning id into qid;
+    published = excluded.published;
 
   -- Upsert answer keys by question date/order, without exposing them to members.
   insert into public.daily_quiz_answer_keys
