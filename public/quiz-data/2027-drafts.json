@@ -16967,18 +16967,18 @@
     "question_en": "What did the Lord tell Paul about the people to whom he would be sent?",
     "question_ta": "தாம் அனுப்பப்போகும் மக்களைக் குறித்து கர்த்தர் பவுலிடம் என்ன கூறினார்?",
     "options_en": [
-      "He would open their eyes and turn them from darkness to light",
       "They would all become Roman soldiers",
+      "He would open their eyes and turn them from darkness to light",
       "They must leave their homes",
       "They would never hear the gospel"
     ],
     "options_ta": [
-      "அவர்களுடைய கண்களைத் திறந்து இருளிலிருந்து ஒளிக்குத் திருப்புவார்",
       "அவர்கள் அனைவரும் ரோமப் படைவீரர்களாவார்கள்",
+      "அவர்களுடைய கண்களைத் திறந்து இருளிலிருந்து ஒளிக்குத் திருப்புவார்",
       "அவர்கள் வீடுகளை விட்டுச் செல்ல வேண்டும்",
       "அவர்கள் ஒருபோதும் சுவிசேஷத்தைக் கேட்கமாட்டார்கள்"
     ],
-    "correct_option": "A",
+    "correct_option": "B",
     "bible_reference": "Acts 26:17-18",
     "explanation_en": "Paul was commissioned to open people's eyes so they might turn from darkness to light and receive forgiveness.",
     "explanation_ta": "இருளிலிருந்து ஒளிக்குத் திரும்பி பாவமன்னிப்பைப் பெறும்படி மக்களின் கண்களைத் திறக்க பவுல் அனுப்பப்பட்டார்."
@@ -16989,18 +16989,18 @@
     "question_en": "What did Elisha tell Joash to do with the arrows?",
     "question_ta": "அம்புகளைக் கொண்டு என்ன செய்யும்படி எலிசா யோவாசிடம் கூறினார்?",
     "options_en": [
-      "Strike the ground",
       "Throw them into the sea",
       "Give them to the priests",
+      "Strike the ground",
       "Burn them"
     ],
     "options_ta": [
-      "தரையை அடிக்கும்படி",
       "கடலில் எறியும்படி",
       "ஆசாரியர்களிடம் கொடுக்கும்படி",
+      "தரையை அடிக்கும்படி",
       "அவற்றை எரிக்கும்படி"
     ],
-    "correct_option": "A",
+    "correct_option": "C",
     "bible_reference": "2 Kings 13:15-19",
     "explanation_en": "Joash struck the ground three times, but stopped; Elisha said he should have struck it more times.",
     "explanation_ta": "யோவாஸ் தரையை மூன்றுமுறை அடித்துவிட்டு நிறுத்தினான்; இன்னும் பலமுறை அடித்திருக்க வேண்டும் என்று எலிசா கூறினார்."
@@ -17011,18 +17011,18 @@
     "question_en": "What happened when a dead man was thrown into Elisha's tomb?",
     "question_ta": "மரித்த மனிதனின் உடல் எலிசாவின் கல்லறையில் போடப்பட்டபோது என்ன நடந்தது?",
     "options_en": [
-      "He came to life when he touched Elisha's bones",
       "The tomb collapsed",
       "The body disappeared",
-      "A fire came from heaven"
+      "A fire came from heaven",
+      "He came to life when he touched Elisha's bones"
     ],
     "options_ta": [
-      "எலிசாவின் எலும்புகளைத் தொட்டதும் அவன் உயிரடைந்தான்",
       "கல்லறை இடிந்தது",
       "உடல் மறைந்துபோனது",
-      "வானத்திலிருந்து அக்கினி வந்தது"
+      "வானத்திலிருந்து அக்கினி வந்தது",
+      "எலிசாவின் எலும்புகளைத் தொட்டதும் அவன் உயிரடைந்தான்"
     ],
-    "correct_option": "A",
+    "correct_option": "D",
     "bible_reference": "2 Kings 13:20-21",
     "explanation_en": "When the dead man touched Elisha's bones, he revived and stood up.",
     "explanation_ta": "மரித்தவன் எலிசாவின் எலும்புகளைத் தொட்டபோது உயிரடைந்து எழுந்து நின்றான்."
@@ -17055,18 +17055,18 @@
     "question_en": "What happened to the ship carrying Paul during the storm?",
     "question_ta": "பவுலை ஏற்றிச் சென்ற கப்பலுக்கு புயலின்போது என்ன நடந்தது?",
     "options_en": [
-      "It was wrecked, but everyone reached land safely",
       "It reached Rome without damage",
+      "It was wrecked, but everyone reached land safely",
       "It returned to Caesarea",
       "It was rescued by another ship"
     ],
     "options_ta": [
-      "அது உடைந்தது; ஆனாலும் அனைவரும் பாதுகாப்பாகக் கரையை அடைந்தார்கள்",
       "சேதமின்றி ரோமை அடைந்தது",
+      "அது உடைந்தது; ஆனாலும் அனைவரும் பாதுகாப்பாகக் கரையை அடைந்தார்கள்",
       "செசரியாவுக்குத் திரும்பியது",
       "மற்றொரு கப்பலால் காப்பாற்றப்பட்டது"
     ],
-    "correct_option": "A",
+    "correct_option": "B",
     "bible_reference": "Acts 27:41-44",
     "explanation_en": "The ship ran aground and broke apart, but all aboard reached land safely as Paul had said.",
     "explanation_ta": "கப்பல் தரையில் மோதிச் சிதறியது; பவுல் கூறியபடி அதிலிருந்த அனைவரும் பாதுகாப்பாகக் கரையை அடைந்தார்கள்."
@@ -17077,18 +17077,18 @@
     "question_en": "How did Paul encourage those on the ship during the storm?",
     "question_ta": "புயலின்போது கப்பலில் இருந்தவர்களைப் பவுல் எவ்வாறு தைரியப்படுத்தினார்?",
     "options_en": [
-      "He assured them that no life would be lost",
       "He told them to abandon all hope",
       "He asked them to fight one another",
+      "He assured them that no life would be lost",
       "He promised the ship would not move"
     ],
     "options_ta": [
-      "ஒருவருடைய உயிரும் இழக்கப்படாது என்று உறுதியளித்தார்",
       "நம்பிக்கையை விட்டுவிடச் சொன்னார்",
       "ஒருவரோடொருவர் சண்டையிடச் சொன்னார்",
+      "ஒருவருடைய உயிரும் இழக்கப்படாது என்று உறுதியளித்தார்",
       "கப்பல் அசையாது என்று வாக்களித்தார்"
     ],
-    "correct_option": "A",
+    "correct_option": "C",
     "bible_reference": "Acts 27:22-25",
     "explanation_en": "An angel had assured Paul that everyone aboard would be spared, and Paul trusted God's word.",
     "explanation_ta": "கப்பலில் இருந்த அனைவரும் காப்பாற்றப்படுவார்கள் என்று தூதன் பவுலுக்கு அறிவித்திருந்தான்; பவுல் தேவனுடைய வார்த்தையை நம்பினார்."
@@ -17096,46 +17096,46 @@
   {
     "quiz_date": "2027-06-12",
     "sort_order": 3,
-    "question_en": "What did the Lord promise David concerning his descendants?",
-    "question_ta": "தாவீதின் சந்ததியைக் குறித்து கர்த்தர் என்ன வாக்குத்தத்தம் செய்தார்?",
+    "question_en": "What did Amaziah do with the children of the men who had murdered his father?",
+    "question_ta": "தன் தகப்பனைக் கொன்றவர்களின் பிள்ளைகளுக்கு அமத்சியா என்ன செய்தான்?",
     "options_en": [
-      "His throne would be established",
-      "His family would never face trouble",
-      "His descendants would rule Egypt",
-      "His kingdom would have no borders"
+      "He put them to death",
+      "He sent them to Assyria",
+      "He made them priests",
+      "He spared them according to the Law of Moses"
     ],
     "options_ta": [
-      "அவனுடைய சிங்காசனம் நிலைநிறுத்தப்படும்",
-      "அவன் குடும்பம் ஒருபோதும் துன்பத்தைச் சந்திக்காது",
-      "அவன் சந்ததியினர் எகிப்தை ஆள்வார்கள்",
-      "அவன் ராஜ்யத்திற்கு எல்லைகள் இருக்காது"
+      "அவர்களைக் கொன்றுபோட்டான்",
+      "அவர்களை அசீரியாவுக்கு அனுப்பினான்",
+      "அவர்களை ஆசாரியர்களாக்கினான்",
+      "மோசேயின் நியாயப்பிரமாணத்தின்படி அவர்களை உயிரோடே விட்டான்"
     ],
-    "correct_option": "A",
+    "correct_option": "D",
     "bible_reference": "2 Kings 14:5-6",
-    "explanation_en": "The account recalls the Lord's covenant with David that his descendants would continue after him.",
-    "explanation_ta": "தாவீதுக்குப் பிறகு அவனுடைய சந்ததியினர் தொடர்வார்கள் என்ற கர்த்தருடைய உடன்படிக்கையை இந்தப் பகுதி நினைவுபடுத்துகிறது."
+    "explanation_en": "Amaziah executed his father's murderers but did not put their children to death, obeying the written command that children should not be punished for their parents' sins.",
+    "explanation_ta": "அமத்சியா தன் தகப்பனைக் கொன்றவர்களைக் கொன்றான்; ஆனால் பிள்ளைகள் தங்கள் பெற்றோரின் பாவத்தினிமித்தம் கொல்லப்படக்கூடாது என்ற கட்டளையின்படி அவர்களை உயிரோடே விட்டான்."
   },
   {
     "quiz_date": "2027-06-12",
     "sort_order": 4,
-    "question_en": "What did Jonah's sign teach in the message of Jesus?",
-    "question_ta": "இயேசுவின் போதனையில் யோனாவின் அடையாளம் எதைச் சுட்டிக்காட்டுகிறது?",
+    "question_en": "What did Jonah prophesy during the reign of Jeroboam son of Joash?",
+    "question_ta": "யோவாசின் குமாரனாகிய யெரொபெயாமின் ஆட்சிக்காலத்தில் யோனா எதைத் தீர்க்கதரிசனமாகக் கூறினார்?",
     "options_en": [
-      "The sign of the prophet Jonah",
-      "The fall of Samaria",
-      "The rebuilding of Jericho",
-      "The victory of Jehu"
+      "Israel's border would be restored",
+      "Jerusalem would be destroyed that year",
+      "Assyria would rule Egypt",
+      "The temple would be moved"
     ],
     "options_ta": [
-      "யோனா தீர்க்கதரிசியின் அடையாளம்",
-      "சமாரியாவின் வீழ்ச்சி",
-      "எரிகோவை மீண்டும் கட்டுதல்",
-      "யேகூவின் வெற்றி"
+      "இஸ்ரவேலின் எல்லை மீண்டும் நிலைநிறுத்தப்படும்",
+      "அந்த ஆண்டில் எருசலேம் அழிக்கப்படும்",
+      "அசீரியா எகிப்தை ஆளும்",
+      "ஆலயம் வேறிடத்திற்கு மாற்றப்படும்"
     ],
     "correct_option": "A",
     "bible_reference": "2 Kings 14:25",
-    "explanation_en": "The passage notes that the Lord spoke through Jonah concerning the restoration of Israel's borders.",
-    "explanation_ta": "இஸ்ரவேலின் எல்லைகள் மீண்டும் நிலைநிறுத்தப்படுவதைக் குறித்து கர்த்தர் யோனா தீர்க்கதரிசியின் மூலம் பேசினார்."
+    "explanation_en": "Jonah foretold that the Lord would restore Israel's border from the entrance of Hamath to the Sea of the Arabah.",
+    "explanation_ta": "ஆமாத்தின் எல்லையிலிருந்து சமவெளியின் சமுத்திரம்வரைக்கும் இஸ்ரவேலின் எல்லையை கர்த்தர் திரும்பக் கொடுப்பார் என்று யோனா முன்னறிவித்தார்."
   },
   {
     "quiz_date": "2027-06-12",
@@ -17143,18 +17143,18 @@
     "question_en": "According to Psalm 86, what does the Lord abundantly provide?",
     "question_ta": "சங்கீதம் 86-ன்படி கர்த்தர் எதை மிகுதியாக அளிக்கிறார்?",
     "options_en": [
-      "Mercy and truth",
       "Gold and silver",
+      "Mercy and truth",
       "Military strength only",
       "Earthly fame"
     ],
     "options_ta": [
-      "இரக்கத்தையும் சத்தியத்தையும்",
       "பொன்னையும் வெள்ளியையும்",
+      "இரக்கத்தையும் சத்தியத்தையும்",
       "போர்வலிமையை மட்டும்",
       "உலகப் புகழை"
     ],
-    "correct_option": "A",
+    "correct_option": "B",
     "bible_reference": "Psalm 86:5,15",
     "explanation_en": "The psalm describes the Lord as good, ready to forgive, and abundant in mercy and truth.",
     "explanation_ta": "கர்த்தர் நல்லவரும் மன்னிக்க ஆயத்தமுள்ளவரும் மிகுந்த இரக்கமும் சத்தியமும் உடையவருமாக இருக்கிறார் என்று சங்கீதம் கூறுகிறது."
@@ -17165,18 +17165,18 @@
     "question_en": "What did Ahaz do when he saw the altar in Damascus?",
     "question_ta": "தமஸ்குவிலிருந்த பலிபீடத்தைக் கண்டபோது ஆகாஸ் என்ன செய்தான்?",
     "options_en": [
-      "He sent its design to Uriah the priest",
       "He destroyed it immediately",
       "He brought it to Jerusalem himself",
+      "He sent its design to Uriah the priest",
       "He asked Isaiah to build a new one"
     ],
     "options_ta": [
-      "அதன் மாதிரியை உரியா ஆசாரியனுக்கு அனுப்பினான்",
       "உடனே அதை அழித்தான்",
       "தானே அதை எருசலேமுக்குக் கொண்டுவந்தான்",
+      "அதன் மாதிரியை உரியா ஆசாரியனுக்கு அனுப்பினான்",
       "புதியதை அமைக்க ஏசாயாவிடம் கேட்டான்"
     ],
-    "correct_option": "A",
+    "correct_option": "C",
     "bible_reference": "2 Kings 16:10-11",
     "explanation_en": "Ahaz sent the pattern of the altar to Uriah, who built a copy in Jerusalem.",
     "explanation_ta": "ஆகாஸ் பலிபீடத்தின் மாதிரியை உரியா ஆசாரியனுக்கு அனுப்பினான்; அவன் எருசலேமில் அதைப் போன்ற ஒன்றைக் கட்டினான்."
@@ -17187,18 +17187,18 @@
     "question_en": "Why did the northern kingdom of Israel go into captivity?",
     "question_ta": "வடராஜ்யமாகிய இஸ்ரவேல் ஏன் சிறைபிடிக்கப்பட்டது?",
     "options_en": [
-      "Because they sinned against the Lord and worshipped other gods",
       "Because they had no harvest",
       "Because they refused to build walls",
-      "Because they made peace with Judah"
+      "Because they made peace with Judah",
+      "Because they sinned against the Lord and worshipped other gods"
     ],
     "options_ta": [
-      "அவர்கள் கர்த்தருக்கு விரோதமாகப் பாவஞ்செய்து வேறு தெய்வங்களை வணங்கியதால்",
       "அவர்களுக்கு அறுவடை இல்லாததால்",
       "மதில்களைக் கட்ட மறுத்ததால்",
-      "யூதாவுடன் சமாதானம் செய்ததால்"
+      "யூதாவுடன் சமாதானம் செய்ததால்",
+      "அவர்கள் கர்த்தருக்கு விரோதமாகப் பாவஞ்செய்து வேறு தெய்வங்களை வணங்கியதால்"
     ],
-    "correct_option": "A",
+    "correct_option": "D",
     "bible_reference": "2 Kings 17:7-18",
     "explanation_en": "Israel was taken away because the people forsook the Lord, followed idols, and rejected His commandments.",
     "explanation_ta": "ஜனங்கள் கர்த்தரை விட்டுவிட்டு விக்கிரகங்களைப் பின்பற்றி அவருடைய கட்டளைகளை நிராகரித்ததால் இஸ்ரவேல் சிறைபிடிக்கப்பட்டது."
@@ -17231,18 +17231,18 @@
     "question_en": "What did the people of Samaria do while fearing the Lord?",
     "question_ta": "கர்த்தருக்குப் பயந்திருந்தபோதும் சமாரியாவின் மக்கள் என்ன செய்தார்கள்?",
     "options_en": [
-      "They continued serving their own gods",
       "They destroyed every idol",
+      "They continued serving their own gods",
       "They all moved to Jerusalem",
       "They stopped farming"
     ],
     "options_ta": [
-      "தங்கள் சொந்த தெய்வங்களையும் தொடர்ந்து சேவித்தார்கள்",
       "எல்லா விக்கிரகங்களையும் அழித்தார்கள்",
+      "தங்கள் சொந்த தெய்வங்களையும் தொடர்ந்து சேவித்தார்கள்",
       "அனைவரும் எருசலேமுக்குக் குடிபெயர்ந்தார்கள்",
       "விவசாயத்தை நிறுத்தினார்கள்"
     ],
-    "correct_option": "A",
+    "correct_option": "B",
     "bible_reference": "2 Kings 17:33,41",
     "explanation_en": "They feared the Lord but also served their carved images, following the practices of the nations.",
     "explanation_ta": "அவர்கள் கர்த்தருக்குப் பயந்திருந்தும், அந்நிய ஜாதிகளின் வழக்கத்தின்படி தங்கள் செதுக்கப்பட்ட விக்கிரகங்களையும் சேவித்தார்கள்."
@@ -17250,29 +17250,24 @@
   {
     "quiz_date": "2027-06-13",
     "sort_order": 5,
-    "question_en": "What lesson does Israel's captivity give about God's commandments?",
-    "question_ta": "இஸ்ரவேலின் சிறைபிடிப்பு தேவனுடைய கட்டளைகளைக் குறித்து என்ன பாடம் கற்பிக்கிறது?",
+    "question_en": "What does Israel's continued worship of idols show in 2 Kings 17?",
+    "question_ta": "2 இராஜாக்கள் 17-ல் இஸ்ரவேலின் தொடர்ந்த விக்கிரக வழிபாடு எதைக் காட்டுகிறது?",
     "options_en": [
-      "Rejecting God's warnings has serious consequences",
-      "God's commandments can be ignored safely",
-      "Idolatry brings lasting peace",
-      "Prophets have no purpose"
+      "They had completely abandoned every foreign practice",
+      "They had no knowledge of the Lord's warnings",
+      "They did not fully obey the Lord",
+      "They had become faithful in every way"
     ],
     "options_ta": [
-      "தேவனுடைய எச்சரிப்புகளைப் புறக்கணிப்பது கடுமையான விளைவுகளை உண்டாக்கும்",
-      "தேவனுடைய கட்டளைகளைப் பாதுகாப்பாகப் புறக்கணிக்கலாம்",
-      "விக்கிரக வழிபாடு நிலையான சமாதானத்தைத் தரும்",
-      "தீர்க்கதரிசிகளுக்கு எந்தப் பயனுமில்லை"
+      "அவர்கள் எல்லா அந்நிய வழக்கங்களையும் முற்றிலும் விட்டுவிட்டார்கள்",
+      "கர்த்தருடைய எச்சரிப்புகளைப் பற்றி அவர்களுக்கு அறிவில்லை",
+      "அவர்கள் கர்த்தருக்கு முழுமையாகக் கீழ்ப்படியவில்லை",
+      "அவர்கள் எல்லா வகையிலும் உண்மையுள்ளவர்களாகிவிட்டார்கள்"
     ],
-    "correct_option": [
-      "தேவனுடைய எச்சரிப்புகளைப் புறக்கணிப்பது கடுமையான விளைவுகளை உண்டாக்கும்",
-      "தேவனுடைய கட்டளைகளைப் பாதுகாப்பாகப் புறக்கணிக்கலாம்",
-      "விக்கிரக வழிபாடு நிலையான சமாதானத்தைத் தரும்",
-      "தீர்க்கதரிசிகளுக்கு எந்தப் பயனுமில்லை"
-    ],
-    "bible_reference": "A",
-    "explanation_en": "2 Kings 17:13-18",
-    "explanation_ta": "Israel's history shows the consequences of repeatedly refusing God's warnings and commandments."
+    "correct_option": "C",
+    "bible_reference": "2 Kings 17:33,41",
+    "explanation_en": "Although they feared the Lord, they continued serving their own gods, showing divided worship rather than wholehearted obedience.",
+    "explanation_ta": "அவர்கள் கர்த்தருக்குப் பயந்திருந்தும் தங்கள் தெய்வங்களையும் சேவித்தார்கள்; இது முழு இருதயக் கீழ்ப்படிதலுக்குப் பதிலாகப் பிரிந்துபோன வழிபாட்டைக் காட்டுகிறது."
   },
   {
     "quiz_date": "2027-06-14",
@@ -17280,18 +17275,18 @@
     "question_en": "What did Paul do after arriving in Rome?",
     "question_ta": "ரோமாபுரியை அடைந்தபின் பவுல் என்ன செய்தார்?",
     "options_en": [
-      "He lived under guard and welcomed those who came to him",
       "He immediately returned to Jerusalem",
       "He became the emperor",
-      "He stopped preaching"
+      "He stopped preaching",
+      "He lived under guard and welcomed those who came to him"
     ],
     "options_ta": [
-      "காவலுடன் தங்கி தன்னிடம் வந்தவர்களை வரவேற்றார்",
       "உடனே எருசலேமுக்குத் திரும்பினார்",
       "பேரரசரானார்",
-      "பிரசங்கிப்பதை நிறுத்தினார்"
+      "பிரசங்கிப்பதை நிறுத்தினார்",
+      "காவலுடன் தங்கி தன்னிடம் வந்தவர்களை வரவேற்றார்"
     ],
-    "correct_option": "A",
+    "correct_option": "D",
     "bible_reference": "Acts 28:16,30-31",
     "explanation_en": "Paul stayed in Rome for two years, receiving visitors and teaching about the Lord Jesus Christ.",
     "explanation_ta": "பவுல் ரோமாபுரியில் இரண்டு ஆண்டுகள் தங்கி, தன்னைச் சந்திக்க வந்தவர்களை ஏற்றுக்கொண்டு கர்த்தராகிய இயேசு கிறிஸ்துவைக் குறித்து போதித்தார்."
@@ -17324,18 +17319,18 @@
     "question_en": "What sign did God give Hezekiah that Jerusalem would be sustained?",
     "question_ta": "எருசலேம் காக்கப்படும் என்பதற்கு தேவன் எசேக்கியாவுக்கு என்ன அடையாளம் கொடுத்தார்?",
     "options_en": [
-      "They would eat what grew by itself for two years, then sow and reap",
       "The Nile would flow through Jerusalem",
+      "They would eat what grew by itself for two years, then sow and reap",
       "The sun would never set again",
       "The city would move to the coast"
     ],
     "options_ta": [
-      "இரண்டு ஆண்டுகள் தானாக விளைந்ததைச் சாப்பிட்டு, பின்னர் விதைத்து அறுப்பார்கள்",
       "நைல் நதி எருசலேம் வழியாக ஓடும்",
+      "இரண்டு ஆண்டுகள் தானாக விளைந்ததைச் சாப்பிட்டு, பின்னர் விதைத்து அறுப்பார்கள்",
       "சூரியன் இனி ஒருபோதும் மறையாது",
       "நகரம் கடற்கரைக்கு மாற்றப்படும்"
     ],
-    "correct_option": "A",
+    "correct_option": "B",
     "bible_reference": "2 Kings 19:29",
     "explanation_en": "God gave a sign that the people would have provision and that the remnant would take root and bear fruit.",
     "explanation_ta": "ஜனங்களுக்கு உணவு கிடைக்கும் என்றும் மீதியானவர்கள் வேரூன்றி கனிகொடுப்பார்கள் என்றும் தேவன் அடையாளம் கொடுத்தார்."
@@ -17346,18 +17341,18 @@
     "question_en": "What did the Lord say He would defend and save Jerusalem for?",
     "question_ta": "எருசலேமை எதினிமித்தம் காப்பாற்றி இரட்சிப்பதாக கர்த்தர் கூறினார்?",
     "options_en": [
-      "For His own sake and for David's sake",
       "For the wealth of Assyria",
       "For the strength of its walls",
+      "For His own sake and for David's sake",
       "For the king of Egypt"
     ],
     "options_ta": [
-      "தமது நிமித்தமும் தாவீதின் நிமித்தமும்",
       "அசீரியாவின் செல்வத்தினிமித்தம்",
       "அதன் மதில்களின் வலிமையினிமித்தம்",
+      "தமது நிமித்தமும் தாவீதின் நிமித்தமும்",
       "எகிப்தின் ராஜாவினிமித்தம்"
     ],
-    "correct_option": "A",
+    "correct_option": "C",
     "bible_reference": "2 Kings 19:34",
     "explanation_en": "The Lord promised to defend the city for His own sake and for His servant David's sake.",
     "explanation_ta": "தமது நிமித்தமும் தமது தாசனாகிய தாவீதின் நிமித்தமும் நகரத்தைக் காப்பதாக கர்த்தர் வாக்குத்தத்தம் செய்தார்."
@@ -17368,18 +17363,18 @@
     "question_en": "According to Psalm 87, what is said about Zion?",
     "question_ta": "சங்கீதம் 87-ன்படி சீயோனைக் குறித்து என்ன சொல்லப்படுகிறது?",
     "options_en": [
-      "The Lord loves its gates more than all the dwellings of Jacob",
       "It belongs to Egypt",
       "It has no place among God's people",
-      "It is forgotten by God"
+      "It is forgotten by God",
+      "The Lord loves its gates more than all the dwellings of Jacob"
     ],
     "options_ta": [
-      "யாக்கோபின் எல்லா வாசஸ்தலங்களையும்விட அதன் வாசல்களை கர்த்தர் நேசிக்கிறார்",
       "அது எகிப்துக்குச் சொந்தமானது",
       "தேவனுடைய ஜனங்களில் அதற்கு இடமில்லை",
-      "தேவன் அதை மறந்துவிட்டார்"
+      "தேவன் அதை மறந்துவிட்டார்",
+      "யாக்கோபின் எல்லா வாசஸ்தலங்களையும்விட அதன் வாசல்களை கர்த்தர் நேசிக்கிறார்"
     ],
-    "correct_option": "A",
+    "correct_option": "D",
     "bible_reference": "Psalm 87:2",
     "explanation_en": "The psalm declares the Lord's special love for the gates of Zion.",
     "explanation_ta": "சீயோனின் வாசல்கள்மேல் கர்த்தர் கொண்டுள்ள விசேஷ அன்பை இந்தச் சங்கீதம் அறிவிக்கிறது."
@@ -17412,18 +17407,18 @@
     "question_en": "What did Hezekiah do when Isaiah told him to set his house in order?",
     "question_ta": "தன் வீட்டை ஒழுங்குபடுத்தும்படி ஏசாயா கூறியபோது எசேக்கியா என்ன செய்தான்?",
     "options_en": [
-      "He prayed to the Lord and wept",
       "He called the Assyrian king",
+      "He prayed to the Lord and wept",
       "He left Jerusalem",
       "He destroyed the temple"
     ],
     "options_ta": [
-      "கர்த்தரிடம் ஜெபித்து அழுதான்",
       "அசீரிய ராஜாவை அழைத்தான்",
+      "கர்த்தரிடம் ஜெபித்து அழுதான்",
       "எருசலேமை விட்டுச் சென்றான்",
       "ஆலயத்தை அழித்தான்"
     ],
-    "correct_option": "A",
+    "correct_option": "B",
     "bible_reference": "2 Kings 20:1-3",
     "explanation_en": "Hezekiah turned his face to the wall, prayed, and reminded the Lord of his faithful walk.",
     "explanation_ta": "எசேக்கியா முகத்தைச் சுவர்ப்பக்கமாகத் திருப்பி ஜெபித்து, தான் உண்மையாய் நடந்ததை கர்த்தருக்கு நினைப்பூட்டினான்."
@@ -17434,18 +17429,18 @@
     "question_en": "What sign did God give Hezekiah concerning the shadow on the steps?",
     "question_ta": "படிகளில் இருந்த நிழலைக் குறித்து தேவன் எசேக்கியாவுக்கு என்ன அடையாளம் கொடுத்தார்?",
     "options_en": [
-      "The shadow went backward ten steps",
       "The shadow disappeared at noon",
       "The shadow doubled in size",
+      "The shadow went backward ten steps",
       "The steps melted"
     ],
     "options_ta": [
-      "நிழல் பத்து படிகள் பின்னோக்கிச் சென்றது",
       "நண்பகலில் நிழல் மறைந்தது",
       "நிழல் இரட்டிப்பானது",
+      "நிழல் பத்து படிகள் பின்னோக்கிச் சென்றது",
       "படிகள் உருகின"
     ],
-    "correct_option": "A",
+    "correct_option": "C",
     "bible_reference": "2 Kings 20:9-11",
     "explanation_en": "As a sign of God's promise, the shadow moved backward ten steps.",
     "explanation_ta": "தேவனுடைய வாக்குத்தத்தத்திற்கு அடையாளமாக நிழல் பத்து படிகள் பின்னோக்கிச் சென்றது."
@@ -17456,18 +17451,18 @@
     "question_en": "What did Manasseh do that provoked the Lord?",
     "question_ta": "கர்த்தருக்குக் கோபமூட்டும்படி மனாசே என்ன செய்தான்?",
     "options_en": [
-      "He practised idolatry and filled Jerusalem with innocent blood",
       "He removed every idol",
       "He restored the temple worship",
-      "He destroyed the high places"
+      "He destroyed the high places",
+      "He practised idolatry and filled Jerusalem with innocent blood"
     ],
     "options_ta": [
-      "விக்கிரக வழிபாடு செய்து எருசலேமை நிரபராதிகளின் இரத்தத்தால் நிரப்பினான்",
       "எல்லா விக்கிரகங்களையும் அகற்றினான்",
       "ஆலய வழிபாட்டைச் சீரமைத்தான்",
-      "மேடைகளை அழித்தான்"
+      "மேடைகளை அழித்தான்",
+      "விக்கிரக வழிபாடு செய்து எருசலேமை நிரபராதிகளின் இரத்தத்தால் நிரப்பினான்"
     ],
-    "correct_option": "A",
+    "correct_option": "D",
     "bible_reference": "2 Kings 21:1-16",
     "explanation_en": "Manasseh led Judah into grave evil, including idolatry and the shedding of much innocent blood.",
     "explanation_ta": "மனாசே யூதாவை விக்கிரக வழிபாட்டிலும் பல நிரபராதிகளின் இரத்தத்தைச் சிந்துவதிலும் நடத்தினான்."
@@ -17500,18 +17495,18 @@
     "question_en": "What did Josiah do when the Book of the Law was read to him?",
     "question_ta": "நியாயப்பிரமாணப் புத்தகம் யோசியாவுக்கு வாசிக்கப்பட்டபோது அவன் என்ன செய்தான்?",
     "options_en": [
-      "He tore his clothes",
       "He hid the book",
+      "He tore his clothes",
       "He laughed at the words",
       "He sent the book to Egypt"
     ],
     "options_ta": [
-      "தன் வஸ்திரங்களைக் கிழித்துக்கொண்டான்",
       "புத்தகத்தை மறைத்தான்",
+      "தன் வஸ்திரங்களைக் கிழித்துக்கொண்டான்",
       "வார்த்தைகளைக் கேலி செய்தான்",
       "புத்தகத்தை எகிப்துக்கு அனுப்பினான்"
     ],
-    "correct_option": "A",
+    "correct_option": "B",
     "bible_reference": "2 Kings 22:10-13",
     "explanation_en": "When Josiah heard the words of the Law, he humbled himself and tore his clothes.",
     "explanation_ta": "நியாயப்பிரமாணத்தின் வார்த்தைகளைக் கேட்டபோது யோசியா தன்னைத் தாழ்த்தி வஸ்திரங்களைக் கிழித்துக்கொண்டான்."
@@ -17522,18 +17517,18 @@
     "question_en": "What did Josiah do after hearing the words of the Book of the Covenant?",
     "question_ta": "உடன்படிக்கையின் புத்தக வார்த்தைகளைக் கேட்டபின் யோசியா என்ன செய்தான்?",
     "options_en": [
-      "He renewed the covenant before the Lord",
       "He made an alliance with Egypt",
       "He closed the temple",
+      "He renewed the covenant before the Lord",
       "He crowned a new king"
     ],
     "options_ta": [
-      "கர்த்தருக்கு முன்பாக உடன்படிக்கையைப் புதுப்பித்தான்",
       "எகிப்துடன் கூட்டணி செய்தான்",
       "ஆலயத்தை மூடினான்",
+      "கர்த்தருக்கு முன்பாக உடன்படிக்கையைப் புதுப்பித்தான்",
       "புதிய ராஜாவுக்கு முடிசூட்டினான்"
     ],
-    "correct_option": "A",
+    "correct_option": "C",
     "bible_reference": "2 Kings 23:1-3",
     "explanation_en": "Josiah gathered the people and made a covenant to follow the Lord and keep His commandments.",
     "explanation_ta": "யோசியா ஜனங்களைக் கூட்டி, கர்த்தரைப் பின்பற்றி அவருடைய கட்டளைகளைக் கைக்கொள்ள உடன்படிக்கை செய்தான்."
@@ -17544,18 +17539,18 @@
     "question_en": "What did Josiah remove from the temple of the Lord?",
     "question_ta": "கர்த்தருடைய ஆலயத்திலிருந்து யோசியா எவற்றை அகற்றினான்?",
     "options_en": [
-      "Objects made for Baal, Asherah, and the host of heaven",
       "The ark of the covenant",
       "The altar of the Lord",
-      "The priests' garments"
+      "The priests' garments",
+      "Objects made for Baal, Asherah, and the host of heaven"
     ],
     "options_ta": [
-      "பாகாலுக்கும் அசேராவுக்கும் வானசேனைக்கும் செய்யப்பட்ட பொருட்கள்",
       "உடன்படிக்கைப் பெட்டி",
       "கர்த்தருடைய பலிபீடம்",
-      "ஆசாரியர்களின் வஸ்திரங்கள்"
+      "ஆசாரியர்களின் வஸ்திரங்கள்",
+      "பாகாலுக்கும் அசேராவுக்கும் வானசேனைக்கும் செய்யப்பட்ட பொருட்கள்"
     ],
-    "correct_option": "A",
+    "correct_option": "D",
     "bible_reference": "2 Kings 23:4-6",
     "explanation_en": "Josiah ordered the removal and destruction of objects used in idolatrous worship from the temple.",
     "explanation_ta": "விக்கிரக வழிபாட்டிற்குப் பயன்படுத்தப்பட்ட பொருட்களை ஆலயத்திலிருந்து அகற்றி அழிக்கும்படி யோசியா கட்டளையிட்டான்."
@@ -17588,18 +17583,18 @@
     "question_en": "What did Josiah do when he discovered that the Passover had not been kept as written?",
     "question_ta": "பஸ்கா எழுதப்பட்டபடி ஆசரிக்கப்படவில்லை என்பதை அறிந்தபின் யோசியா என்ன செய்தான்?",
     "options_en": [
-      "He commanded the people to keep the Passover",
       "He cancelled the feast forever",
+      "He commanded the people to keep the Passover",
       "He moved the feast to Egypt",
       "He appointed foreign priests"
     ],
     "options_ta": [
-      "பஸ்காவை ஆசரிக்கும்படி ஜனங்களுக்குக் கட்டளையிட்டான்",
       "பண்டிகையை என்றென்றும் ரத்துசெய்தான்",
+      "பஸ்காவை ஆசரிக்கும்படி ஜனங்களுக்குக் கட்டளையிட்டான்",
       "பண்டிகையை எகிப்துக்கு மாற்றினான்",
       "அந்நிய ஆசாரியர்களை நியமித்தான்"
     ],
-    "correct_option": "A",
+    "correct_option": "B",
     "bible_reference": "2 Kings 23:21-23",
     "explanation_en": "Josiah commanded the people to keep the Passover according to what was written in the Book of the Covenant.",
     "explanation_ta": "உடன்படிக்கைப் புத்தகத்தில் எழுதப்பட்டபடி பஸ்காவை ஆசரிக்கும்படி யோசியா ஜனங்களுக்குக் கட்டளையிட்டான்."
@@ -17610,18 +17605,18 @@
     "question_en": "According to Romans 2, what leads a person to repentance?",
     "question_ta": "ரோமர் 2-ன்படி ஒருவரை மனந்திரும்புதலுக்கு நடத்துவது எது?",
     "options_en": [
-      "The goodness of God",
       "Human pride",
       "Fear of losing wealth",
+      "The goodness of God",
       "Praise from people"
     ],
     "options_ta": [
-      "தேவனுடைய தயவு",
       "மனிதனுடைய பெருமை",
       "செல்வத்தை இழக்கும் பயம்",
+      "தேவனுடைய தயவு",
       "மக்களின் புகழ்ச்சி"
     ],
-    "correct_option": "A",
+    "correct_option": "C",
     "bible_reference": "Romans 2:4",
     "explanation_en": "Paul teaches that God's goodness, forbearance, and patience lead people toward repentance.",
     "explanation_ta": "தேவனுடைய தயவும் பொறுமையும் நீடிய சாந்தமும் மனிதனை மனந்திரும்புதலுக்கு நடத்துகின்றன என்று பவுல் போதிக்கிறார்."
@@ -17632,18 +17627,18 @@
     "question_en": "What happened to Jerusalem after the Babylonian army broke through its walls?",
     "question_ta": "பாபிலோனியப் படை எருசலேமின் மதில்களை உடைத்தபின் என்ன நடந்தது?",
     "options_en": [
-      "The city was captured and its people were taken away",
       "The city became the capital of Egypt",
       "The army withdrew without entering",
-      "The temple was enlarged"
+      "The temple was enlarged",
+      "The city was captured and its people were taken away"
     ],
     "options_ta": [
-      "நகரம் கைப்பற்றப்பட்டு அதன் மக்கள் சிறைபிடிக்கப்பட்டார்கள்",
       "நகரம் எகிப்தின் தலைநகரானது",
       "படை உள்ளே வராமல் பின்வாங்கியது",
-      "ஆலயம் விரிவாக்கப்பட்டது"
+      "ஆலயம் விரிவாக்கப்பட்டது",
+      "நகரம் கைப்பற்றப்பட்டு அதன் மக்கள் சிறைபிடிக்கப்பட்டார்கள்"
     ],
-    "correct_option": "A",
+    "correct_option": "D",
     "bible_reference": "2 Kings 25:1-11",
     "explanation_en": "Babylon captured Jerusalem, burned important buildings, and carried many people into exile.",
     "explanation_ta": "பாபிலோன் எருசலேமைக் கைப்பற்றி முக்கியமான கட்டிடங்களை எரித்து, பலரைச் சிறைபிடித்துச் சென்றது."
@@ -17676,18 +17671,18 @@
     "question_en": "According to Romans 2, does God show partiality in judgment?",
     "question_ta": "ரோமர் 2-ன்படி நியாயத்தீர்ப்பில் தேவன் பட்சபாதம் காட்டுகிறாரா?",
     "options_en": [
-      "No, God shows no partiality",
       "Yes, only the wealthy are accepted",
+      "No, God shows no partiality",
       "Yes, only one nation is judged",
       "God does not judge anyone"
     ],
     "options_ta": [
-      "இல்லை, தேவன் பட்சபாதம் காட்டுவதில்லை",
       "ஆம், செல்வந்தர்கள் மட்டுமே ஏற்றுக்கொள்ளப்படுவர்",
+      "இல்லை, தேவன் பட்சபாதம் காட்டுவதில்லை",
       "ஆம், ஒரு தேசம் மட்டுமே நியாயந்தீர்க்கப்படும்",
       "தேவன் யாரையும் நியாயந்தீர்ப்பதில்லை"
     ],
-    "correct_option": "A",
+    "correct_option": "B",
     "bible_reference": "Romans 2:11",
     "explanation_en": "Paul clearly states that there is no partiality with God.",
     "explanation_ta": "தேவனிடத்தில் பட்சபாதமில்லை என்று பவுல் தெளிவாகக் கூறுகிறார்."
@@ -17698,18 +17693,18 @@
     "question_en": "What happened to King Jehoiachin after he had been in Babylonian captivity?",
     "question_ta": "பாபிலோனில் சிறைப்பட்டிருந்த யோயாக்கீன் ராஜாவுக்கு பின்னர் என்ன நடந்தது?",
     "options_en": [
-      "The king of Babylon released him and gave him a place of honour",
       "He was sent back to Jerusalem as king",
       "He was made a Babylonian priest",
+      "The king of Babylon released him and gave him a place of honour",
       "He escaped into Egypt"
     ],
     "options_ta": [
-      "பாபிலோன் ராஜா அவனை விடுதலை செய்து கௌரவமான இடம் கொடுத்தான்",
       "ராஜாவாக எருசலேமுக்குத் திருப்பி அனுப்பப்பட்டான்",
       "பாபிலோனிய ஆசாரியனாக்கப்பட்டான்",
+      "பாபிலோன் ராஜா அவனை விடுதலை செய்து கௌரவமான இடம் கொடுத்தான்",
       "எகிப்துக்குத் தப்பியோடினான்"
     ],
-    "correct_option": "A",
+    "correct_option": "C",
     "bible_reference": "2 Kings 25:27-30",
     "explanation_en": "Evil-merodach released Jehoiachin, spoke kindly to him, and gave him a regular place at the king's table.",
     "explanation_ta": "ஏவில் மெரொதாக் யோயாக்கீனை விடுதலை செய்து அவனுடன் தயவாகப் பேசி, ராஜாவின் பந்தியில் அவனுக்கு இடம் கொடுத்தான்."
