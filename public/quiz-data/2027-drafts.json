@@ -7001,16 +7001,16 @@
     "question_en": "Which family did Zelophehad, whose daughters are named in the census, belong to?",
     "question_ta": "கணக்கெடுப்பில் மகள்கள் குறிப்பிடப்பட்ட செலொப்பியாத் எந்தக் குடும்பத்தைச் சேர்ந்தவர்?",
     "options_en": [
-      "Hepher",
+      "Gershon",
       "Korah",
       "Kohath",
-      "Gershon"
+      "Hepher"
     ],
     "options_ta": [
-      "ஏப்பேர்",
+      "கெர்சோன்",
       "கோரா",
       "கோகாத்",
-      "கெர்சோன்"
+      "ஏப்பேர்"
     ],
     "bible_reference": "Numbers 26:33",
     "correct_option": "D",
@@ -7353,16 +7353,16 @@
     "question_en": "What did David say about the length of human life in Psalm 39?",
     "question_ta": "சங்கீதம் 39-ல் மனித வாழ்நாளின் நீளத்தைப் பற்றி தாவீது என்ன கூறினார்?",
     "options_en": [
-      "His days are like a handbreadth, and his lifetime is as nothing before God",
+      "A person's days are controlled by kings",
       "Human life is endless on earth",
       "We can add years by trusting riches",
-      "A person's days are controlled by kings"
+      "His days are like a handbreadth, and his lifetime is as nothing before God"
     ],
     "options_ta": [
-      "அவருடைய நாட்கள் ஒரு சாணளவாகவும் தேவனுக்கு முன்பாக அவருடைய ஆயுள் ஒன்றுமில்லாததாகவும் இருக்கிறது",
+      "ஒருவருடைய நாட்களை ராஜாக்கள் கட்டுப்படுத்துகிறார்கள்",
       "பூமியில் மனித வாழ்வு முடிவற்றது",
       "செல்வத்தை நம்புவதால் ஆண்டுகளைச் சேர்க்கலாம்",
-      "ஒருவருடைய நாட்களை ராஜாக்கள் கட்டுப்படுத்துகிறார்கள்"
+      "அவருடைய நாட்கள் ஒரு சாணளவாகவும் தேவனுக்கு முன்பாக அவருடைய ஆயுள் ஒன்றுமில்லாததாகவும் இருக்கிறது"
     ],
     "bible_reference": "Psalm 39:4–5",
     "correct_option": "D",
@@ -7419,15 +7419,15 @@
     "question_en": "What warning did God give Israel about the inhabitants they failed to drive out of the land?",
     "question_ta": "தேசத்திலிருந்து துரத்திவிடத் தவறுகிற குடிகளைக் குறித்து தேவன் இஸ்ரவேலருக்கு என்ன எச்சரிக்கை கொடுத்தார்?",
     "options_en": [
-      "They would become thorns in their eyes and thorns in their sides",
-      "They would provide them with food",
       "They would build the tabernacle",
+      "They would provide them with food",
+      "They would become thorns in their eyes and thorns in their sides",
       "They would become their priests"
     ],
     "options_ta": [
-      "அவர்கள் கண்களில் முள்ளாகவும் விலாக்களில் முள்ளாகவும் இருப்பார்கள்",
-      "அவர்கள் உணவு கொடுப்பார்கள்",
       "அவர்கள் ஆசரிப்புக் கூடாரத்தைக் கட்டுவார்கள்",
+      "அவர்கள் உணவு கொடுப்பார்கள்",
+      "அவர்கள் கண்களில் முள்ளாகவும் விலாக்களில் முள்ளாகவும் இருப்பார்கள்",
       "அவர்கள் ஆசாரியர்களாவார்கள்"
     ],
     "bible_reference": "Numbers 33:55",
