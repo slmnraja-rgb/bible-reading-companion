@@ -11200,24 +11200,24 @@
   {
     "quiz_date": "2027-04-19",
     "sort_order": 5,
-    "question_en": "What did Jesus say about His sheep?",
-    "question_ta": "தம்முடைய ஆடுகளைக் குறித்து இயேசு என்ன கூறினார்?",
+    "question_en": "What did Gideon say when the men of Israel asked him to rule over them?",
+    "question_ta": "இஸ்ரவேலர் தங்களை ஆளும்படி கேட்டபோது கிதியோன் என்ன கூறினான்?",
     "options_en": [
-      "They never need a shepherd",
-      "They belong to the Pharisees",
-      "They hear His voice, and He knows them",
-      "They cannot follow Him"
+      "I will become your king",
+      "My son will rule instead",
+      "I will not rule over you; the Lord shall rule over you",
+      "We must return to Egypt"
     ],
     "options_ta": [
-      "அவற்றுக்கு ஒருபோதும் மேய்ப்பன் தேவையில்லை",
-      "அவை பரிசேயருக்குச் சொந்தமானவை",
-      "அவை அவருடைய சத்தத்தைக் கேட்கின்றன; அவர் அவற்றை அறிந்திருக்கிறார்",
-      "அவை அவரைப் பின்பற்ற முடியாது"
+      "நான் உங்கள் ராஜாவாவேன்",
+      "என் மகன் அதற்குப் பதிலாக ஆள்வான்",
+      "நான் உங்களை ஆளமாட்டேன்; கர்த்தரே உங்களை ஆளுவார்",
+      "நாம் எகிப்துக்குத் திரும்பவேண்டும்"
     ],
-    "bible_reference": "John 10:27",
+    "bible_reference": "Judges 8:22–23",
     "correct_option": "C",
-    "explanation_en": "Jesus said His sheep hear His voice, He knows them, and they follow Him.",
-    "explanation_ta": "தம்முடைய ஆடுகள் தமது சத்தத்தைக் கேட்கின்றன, தாம் அவற்றை அறிந்திருக்கிறார், அவை தம்மைப் பின்பற்றுகின்றன என்று இயேசு கூறினார்."
+    "explanation_en": "Gideon refused to rule over Israel and declared that the Lord would rule over them.",
+    "explanation_ta": "கிதியோன் இஸ்ரவேலை ஆள மறுத்து, கர்த்தரே அவர்களை ஆள்வார் என்று அறிவித்தான்."
   },
   {
     "quiz_date": "2027-04-20",
