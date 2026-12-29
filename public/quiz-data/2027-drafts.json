@@ -15398,5 +15398,775 @@
     "bible_reference": "1 Kings 3:28",
     "explanation_en": "All Israel recognized that God's wisdom was in Solomon to administer justice.",
     "explanation_ta": "நியாயம் செய்ய தேவனுடைய ஞானம் சாலொமோனுக்குள் இருப்பதை இஸ்ரவேலர் உணர்ந்தார்கள்."
+  },
+  {
+    "quiz_date": "2027-05-28",
+    "sort_order": 1,
+    "question_en": "What did the jailer ask Paul and Silas after the earthquake opened the prison doors?",
+    "question_ta": "நிலநடுக்கத்தால் சிறைக்கதவுகள் திறந்தபின் சிறைக்காவலன் பவுலிடமும் சீலாவிடமும் என்ன கேட்டான்?",
+    "options_en": [
+      "What must I do to be saved?",
+      "Where are the prisoners?",
+      "Who opened the doors?",
+      "May I leave the city?"
+    ],
+    "options_ta": [
+      "இரட்சிக்கப்படுவதற்கு நான் என்ன செய்யவேண்டும்?",
+      "கைதிகள் எங்கே?",
+      "கதவுகளைத் திறந்தவர் யார்?",
+      "நான் பட்டணத்தைவிட்டு போகலாமா?"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Acts 16:30",
+    "explanation_en": "The jailer asked how he could be saved, and Paul and Silas told him to believe in the Lord Jesus.",
+    "explanation_ta": "எவ்வாறு இரட்சிக்கப்படலாம் என்று காவலன் கேட்டான்; கர்த்தராகிய இயேசுவை விசுவாசிக்கும்படி பவுலும் சீலாவும் கூறினார்கள்."
+  },
+  {
+    "quiz_date": "2027-05-28",
+    "sort_order": 2,
+    "question_en": "What were Paul and Silas doing at midnight in the prison?",
+    "question_ta": "சிறையில் நடுராத்திரியில் பவுலும் சீலாவும் என்ன செய்துகொண்டிருந்தார்கள்?",
+    "options_en": [
+      "Sleeping",
+      "Praying and singing praises to God",
+      "Planning an escape",
+      "Arguing with the jailer"
+    ],
+    "options_ta": [
+      "தூங்கிக்கொண்டிருந்தார்கள்",
+      "ஜெபித்து தேவனைத் துதித்துப் பாடிக்கொண்டிருந்தார்கள்",
+      "தப்பிச் செல்லத் திட்டமிட்டார்கள்",
+      "காவலனுடன் வாதிட்டார்கள்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Acts 16:25",
+    "explanation_en": "They prayed and sang hymns to God, and the prisoners listened to them.",
+    "explanation_ta": "அவர்கள் தேவனை நோக்கி ஜெபித்து துதிப்பாடல்களைப் பாடினார்கள்; மற்ற கைதிகள் கேட்டுக்கொண்டிருந்தார்கள்."
+  },
+  {
+    "quiz_date": "2027-05-28",
+    "sort_order": 3,
+    "question_en": "What did Solomon place inside the inner sanctuary of the temple?",
+    "question_ta": "ஆலயத்தின் மகா பரிசுத்த ஸ்தலத்தில் சாலொமோன் எதை வைத்தார்?",
+    "options_en": [
+      "The ark of the covenant",
+      "A golden throne",
+      "A bronze altar",
+      "The king's crown"
+    ],
+    "options_ta": [
+      "உடன்படிக்கைப் பெட்டி",
+      "பொன் சிங்காசனம்",
+      "வெண்கல பலிபீடம்",
+      "ராஜாவின் கிரீடம்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "1 Kings 8:6",
+    "explanation_en": "The priests brought the ark of the Lord into its place in the inner sanctuary.",
+    "explanation_ta": "ஆசாரியர்கள் கர்த்தருடைய உடன்படிக்கைப் பெட்டியை மகா பரிசுத்த ஸ்தலத்திலுள்ள அதற்குரிய இடத்தில் வைத்தார்கள்."
+  },
+  {
+    "quiz_date": "2027-05-28",
+    "sort_order": 4,
+    "question_en": "What filled the temple when the priests came out of the holy place?",
+    "question_ta": "ஆசாரியர்கள் பரிசுத்த ஸ்தலத்திலிருந்து வெளியே வந்தபோது ஆலயத்தை எது நிரப்பியது?",
+    "options_en": [
+      "A great army",
+      "The cloud of the Lord's glory",
+      "A strong wind",
+      "The sound of trumpets alone"
+    ],
+    "options_ta": [
+      "பெரிய படை",
+      "கர்த்தருடைய மகிமையின் மேகம்",
+      "பலத்த காற்று",
+      "எக்காளச் சத்தம் மட்டும்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "1 Kings 8:10-11",
+    "explanation_en": "The cloud filled the house of the Lord, and the priests could not continue ministering because of the glory.",
+    "explanation_ta": "கர்த்தருடைய ஆலயத்தை மேகம் நிரப்பியது; மகிமையின் காரணமாக ஆசாரியர்கள் ஊழியம் செய்ய நிற்க முடியவில்லை."
+  },
+  {
+    "quiz_date": "2027-05-28",
+    "sort_order": 5,
+    "question_en": "In Psalm 78, what did the psalmist want the next generation to learn?",
+    "question_ta": "சங்கீதம் 78-ல் அடுத்த தலைமுறை எதைக் கற்றுக்கொள்ள வேண்டும் என்று சங்கீதக்காரன் விரும்பினார்?",
+    "options_en": [
+      "To forget the past",
+      "To set their hope in God and remember His works",
+      "To trust in military strength",
+      "To seek earthly fame"
+    ],
+    "options_ta": [
+      "கடந்த காலத்தை மறக்க",
+      "தேவன்மேல் நம்பிக்கை வைத்து அவருடைய செயல்களை நினைவுகூர",
+      "இராணுவ வலிமையை நம்ப",
+      "உலகப் புகழைத் தேட"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Psalm 78:4-7",
+    "explanation_en": "God's works and commandments were to be told to the next generation so that they would set their hope in Him.",
+    "explanation_ta": "தேவனுடைய செயல்களையும் கட்டளைகளையும் அடுத்த தலைமுறைக்குச் சொல்லி, அவர்கள் அவர்மேல் நம்பிக்கை வைக்கச் செய்யவேண்டும்."
+  },
+  {
+    "quiz_date": "2027-05-29",
+    "sort_order": 1,
+    "question_en": "How did the people of Berea respond to Paul's message?",
+    "question_ta": "பெரேயா மக்கள் பவுலின் செய்திக்கு எவ்வாறு பதிலளித்தார்கள்?",
+    "options_en": [
+      "They examined the Scriptures daily to see whether the things were so",
+      "They refused to listen",
+      "They immediately left the city",
+      "They worshipped Paul"
+    ],
+    "options_ta": [
+      "கூறப்பட்டவை உண்மையா என்று தினமும் வேதவாக்கியங்களை ஆராய்ந்தார்கள்",
+      "கேட்க மறுத்தார்கள்",
+      "உடனே பட்டணத்தைவிட்டுச் சென்றார்கள்",
+      "பவுலை வணங்கினார்கள்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Acts 17:11",
+    "explanation_en": "The Bereans received the word eagerly and searched the Scriptures daily.",
+    "explanation_ta": "பெரேயா மக்கள் மனமுவந்து வசனத்தை ஏற்றுக்கொண்டு தினமும் வேதவாக்கியங்களை ஆராய்ந்தார்கள்."
+  },
+  {
+    "quiz_date": "2027-05-29",
+    "sort_order": 2,
+    "question_en": "What did Paul say about the God who made the world and everything in it?",
+    "question_ta": "உலகத்தையும் அதிலுள்ள அனைத்தையும் உண்டாக்கின தேவனைப்பற்றி பவுல் என்ன கூறினார்?",
+    "options_en": [
+      "He lives in temples made by human hands",
+      "He does not dwell in temples made with hands",
+      "He needs gifts from people",
+      "He is served by human hands as though He needed anything"
+    ],
+    "options_ta": [
+      "மனிதக் கைகளால் கட்டப்பட்ட ஆலயங்களில் வாழ்கிறார்",
+      "கைகளால் கட்டப்பட்ட ஆலயங்களில் வாசம்பண்ணுவதில்லை",
+      "மனிதர்களின் காணிக்கைகள் அவருக்குத் தேவை",
+      "ஏதோ குறைவுள்ளவர்போல் மனிதக் கைகளால் பணிவிடை செய்யப்படுகிறார்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Acts 17:24-25",
+    "explanation_en": "God is Lord of heaven and earth and is not dependent on human service or gifts.",
+    "explanation_ta": "தேவன் வானத்திற்கும் பூமிக்கும் ஆண்டவர்; மனிதரின் பணிவிடையையோ காணிக்கைகளையோ சார்ந்தவர் அல்ல."
+  },
+  {
+    "quiz_date": "2027-05-29",
+    "sort_order": 3,
+    "question_en": "What did Solomon ask God to do when anyone prayed toward the temple?",
+    "question_ta": "யாராவது ஆலயத்தை நோக்கி ஜெபித்தால் தேவன் என்ன செய்யும்படி சாலொமோன் வேண்டினார்?",
+    "options_en": [
+      "Hear from heaven and forgive",
+      "Send them to Egypt",
+      "Give them riches immediately",
+      "Close the temple"
+    ],
+    "options_ta": [
+      "வானத்திலிருந்து கேட்டு மன்னிக்க",
+      "அவர்களை எகிப்துக்கு அனுப்ப",
+      "உடனே செல்வம் கொடுக்க",
+      "ஆலயத்தை மூட"
+    ],
+    "correct_option": "A",
+    "bible_reference": "1 Kings 8:30",
+    "explanation_en": "Solomon asked God to hear the prayers directed toward the temple and forgive His people.",
+    "explanation_ta": "ஆலயத்தை நோக்கி ஏறெடுக்கப்படும் ஜெபங்களைக் கேட்டு தமது ஜனங்களை மன்னிக்கும்படி சாலொமோன் வேண்டினார்."
+  },
+  {
+    "quiz_date": "2027-05-29",
+    "sort_order": 4,
+    "question_en": "What did Solomon say about the heavens and the highest heavens?",
+    "question_ta": "வானத்தையும் வானாதி வானங்களையும் குறித்து சாலொமோன் என்ன கூறினார்?",
+    "options_en": [
+      "They are too small to contain God",
+      "They are God's only dwelling",
+      "They were made by Solomon",
+      "They have no connection with God"
+    ],
+    "options_ta": [
+      "அவை தேவனை அடக்குவதற்குப் போதாதவை",
+      "அவையே தேவனுடைய ஒரே வாசஸ்தலம்",
+      "அவை சாலொமோனால் உண்டாக்கப்பட்டவை",
+      "அவற்றுக்கும் தேவனுக்கும் தொடர்பில்லை"
+    ],
+    "correct_option": "A",
+    "bible_reference": "1 Kings 8:27",
+    "explanation_en": "Even the highest heavens cannot contain God, much less the temple Solomon built.",
+    "explanation_ta": "வானாதி வானங்களும் தேவனை அடக்கமுடியாது; சாலொமோன் கட்டிய ஆலயம் அதைவிட எவ்வளவு சிறியது."
+  },
+  {
+    "quiz_date": "2027-05-29",
+    "sort_order": 5,
+    "question_en": "What did God promise Solomon concerning the temple and His name?",
+    "question_ta": "ஆலயத்தையும் தமது நாமத்தையும் குறித்து தேவன் சாலொமோனுக்கு என்ன வாக்குத்தத்தம் செய்தார்?",
+    "options_en": [
+      "His eyes and heart would be there continually",
+      "He would never hear prayer again",
+      "The temple would never need care",
+      "The people would never sin"
+    ],
+    "options_ta": [
+      "தமது கண்களும் இருதயமும் அங்கே எப்போதும் இருக்கும்",
+      "இனிமேல் ஜெபத்தைக் கேட்கமாட்டார்",
+      "ஆலயத்திற்கு பராமரிப்பு தேவையில்லை",
+      "ஜனங்கள் ஒருபோதும் பாவஞ்செய்யமாட்டார்கள்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "1 Kings 9:3",
+    "explanation_en": "God said He had sanctified the house and that His eyes and heart would be there perpetually.",
+    "explanation_ta": "அந்த வீட்டைப் பரிசுத்தப்படுத்தியதாகவும் தமது கண்களும் இருதயமும் அங்கே எப்போதும் இருக்கும் என்றும் தேவன் கூறினார்."
+  },
+  {
+    "quiz_date": "2027-05-30",
+    "sort_order": 1,
+    "question_en": "What did the queen of Sheba come to test Solomon with?",
+    "question_ta": "சேபாவின் ராஜஸ்திரீ சாலொமோனை எதைக் கொண்டு சோதிக்க வந்தாள்?",
+    "options_en": [
+      "Hard questions",
+      "A military challenge",
+      "A request for land",
+      "A demand for tribute"
+    ],
+    "options_ta": [
+      "கடினமான கேள்விகள்",
+      "இராணுவச் சவால்",
+      "நிலம் கேட்க",
+      "கப்பம் கேட்க"
+    ],
+    "correct_option": "A",
+    "bible_reference": "1 Kings 10:1",
+    "explanation_en": "The queen came to test Solomon with hard questions after hearing of his fame.",
+    "explanation_ta": "சாலொமோனின் புகழைக் கேள்விப்பட்ட சேபாவின் ராஜஸ்திரீ கடினமான கேள்விகளைக் கேட்க வந்தாள்."
+  },
+  {
+    "quiz_date": "2027-05-30",
+    "sort_order": 2,
+    "question_en": "What impressed the queen of Sheba when she saw Solomon's kingdom?",
+    "question_ta": "சாலொமோனின் ராஜ்யத்தைக் கண்டபோது சேபாவின் ராஜஸ்திரீயை எது வியப்பில் ஆழ்த்தியது?",
+    "options_en": [
+      "His wisdom, house, servants, and worship arrangements",
+      "Only his horses",
+      "His military weapons",
+      "His ships alone"
+    ],
+    "options_ta": [
+      "அவருடைய ஞானம், அரண்மனை, ஊழியர்கள், ஆராதனை ஒழுங்குகள்",
+      "அவருடைய குதிரைகள் மட்டும்",
+      "அவருடைய போராயுதங்கள்",
+      "அவருடைய கப்பல்கள் மட்டும்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "1 Kings 10:4-5",
+    "explanation_en": "She was overwhelmed by Solomon's wisdom and the order and abundance of his court.",
+    "explanation_ta": "சாலொமோனின் ஞானத்தையும் அவருடைய அரண்மனையின் ஒழுங்கையும் செழிப்பையும் கண்டு அவள் வியந்தாள்."
+  },
+  {
+    "quiz_date": "2027-05-30",
+    "sort_order": 3,
+    "question_en": "What led Solomon's heart away from wholehearted devotion to the Lord?",
+    "question_ta": "கர்த்தருக்கான முழு பக்தியிலிருந்து சாலொமோனின் இருதயத்தை விலக்கியது எது?",
+    "options_en": [
+      "His many foreign wives who turned his heart after other gods",
+      "A famine in Israel",
+      "The queen of Sheba's questions",
+      "The building of the temple"
+    ],
+    "options_ta": [
+      "அவருடைய அநேக அந்நிய மனைவிகள் அவருடைய இருதயத்தை வேறு தேவர்களிடத்தில் திருப்பினார்கள்",
+      "இஸ்ரவேலில் ஏற்பட்ட பஞ்சம்",
+      "சேபாவின் ராஜஸ்திரீயின் கேள்விகள்",
+      "ஆலயம் கட்டியது"
+    ],
+    "correct_option": "A",
+    "bible_reference": "1 Kings 11:1-4",
+    "explanation_en": "Solomon's foreign wives turned his heart after other gods when he was old.",
+    "explanation_ta": "சாலொமோன் முதிர்வயதானபோது அவருடைய அந்நிய மனைவிகள் அவருடைய இருதயத்தை வேறு தேவர்களிடத்தில் திருப்பினார்கள்."
+  },
+  {
+    "quiz_date": "2027-05-30",
+    "sort_order": 4,
+    "question_en": "What did God raise up against Solomon as an adversary?",
+    "question_ta": "சாலொமோனுக்கு விரோதியாக தேவன் யாரை எழுப்பினார்?",
+    "options_en": [
+      "Hadad the Edomite",
+      "Goliath",
+      "Nebuchadnezzar",
+      "Haman"
+    ],
+    "options_ta": [
+      "ஏதோமியனாகிய ஆதாத்",
+      "கோலியாத்",
+      "நேபுகாத்நேச்சார்",
+      "ஆமான்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "1 Kings 11:14",
+    "explanation_en": "The Lord raised Hadad the Edomite as an adversary against Solomon.",
+    "explanation_ta": "சாலொமோன் ராஜாவுக்கு விரோதியாக ஏதோமியனாகிய ஆதாத்தை கர்த்தர் எழுப்பினார்."
+  },
+  {
+    "quiz_date": "2027-05-30",
+    "sort_order": 5,
+    "question_en": "What did Psalm 79 ask God to do for His people?",
+    "question_ta": "சங்கீதம் 79-ல் தேவனுடைய ஜனங்களுக்காக என்ன செய்யும்படி வேண்டப்படுகிறது?",
+    "options_en": [
+      "Help and deliver them for the glory of His name",
+      "Forget their suffering",
+      "Give their land to enemies",
+      "Remove all worship"
+    ],
+    "options_ta": [
+      "தமது நாமத்தின் மகிமைக்காக அவர்களுக்கு உதவி செய்து விடுவிக்க",
+      "அவர்களுடைய துன்பத்தை மறக்க",
+      "அவர்களுடைய தேசத்தை சத்துருக்களுக்குக் கொடுக்க",
+      "எல்லா ஆராதனையையும் நீக்க"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Psalm 79:9",
+    "explanation_en": "The psalmist asks God to help and deliver His people and atone for their sins for His name's sake.",
+    "explanation_ta": "தமது நாமத்தின் நிமித்தம் உதவி செய்து, பாவங்களை நிவிர்த்தி செய்து, தமது ஜனங்களை விடுவிக்கும்படி சங்கீதக்காரன் வேண்டுகிறார்."
+  },
+  {
+    "quiz_date": "2027-05-31",
+    "sort_order": 1,
+    "question_en": "What did the Lord tell Paul in a vision at Corinth?",
+    "question_ta": "கொரிந்துவில் தரிசனத்தில் கர்த்தர் பவுலிடம் என்ன கூறினார்?",
+    "options_en": [
+      "Do not be afraid; keep speaking, for I am with you",
+      "Return to Jerusalem at once",
+      "Stop teaching in the city",
+      "Travel to Egypt"
+    ],
+    "options_ta": [
+      "பயப்படாதே; பேசிக்கொண்டிரு; நான் உன்னுடனே இருக்கிறேன்",
+      "உடனே எருசலேமுக்குத் திரும்பு",
+      "பட்டணத்தில் போதிப்பதை நிறுத்து",
+      "எகிப்துக்குப் பயணம் செய்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Acts 18:9-10",
+    "explanation_en": "The Lord encouraged Paul to keep speaking because He had many people in that city.",
+    "explanation_ta": "அந்தப் பட்டணத்தில் தமக்கு அநேக ஜனங்கள் இருப்பதால் தொடர்ந்து பேசும்படி கர்த்தர் பவுலை ஊக்கப்படுத்தினார்."
+  },
+  {
+    "quiz_date": "2027-05-31",
+    "sort_order": 2,
+    "question_en": "How long did Paul stay in Corinth teaching the word of God?",
+    "question_ta": "கொரிந்துவில் தேவவசனத்தைப் போதிக்க பவுல் எவ்வளவு காலம் தங்கினார்?",
+    "options_en": [
+      "One month",
+      "One year and six months",
+      "Three years",
+      "Seven days"
+    ],
+    "options_ta": [
+      "ஒரு மாதம்",
+      "ஒரு வருடமும் ஆறு மாதமும்",
+      "மூன்று ஆண்டுகள்",
+      "ஏழு நாட்கள்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Acts 18:11",
+    "explanation_en": "Paul stayed a year and six months, teaching the word of God among them.",
+    "explanation_ta": "பவுல் அவர்களிடத்தில் தேவவசனத்தைப் போதித்துக்கொண்டு ஒரு வருடமும் ஆறு மாதமும் தங்கினார்."
+  },
+  {
+    "quiz_date": "2027-05-31",
+    "sort_order": 3,
+    "question_en": "What did Jeroboam make for Israel to worship?",
+    "question_ta": "இஸ்ரவேல் வணங்குவதற்காக யெரொபெயாம் எதைச் செய்தான்?",
+    "options_en": [
+      "Two golden calves",
+      "A bronze serpent",
+      "A golden ark",
+      "A stone altar to the Lord"
+    ],
+    "options_ta": [
+      "இரண்டு பொற்கன்றுக்குட்டிகள்",
+      "வெண்கல சர்ப்பம்",
+      "பொன் பெட்டி",
+      "கர்த்தருக்கான கற்பலிபீடம்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "1 Kings 12:28",
+    "explanation_en": "Jeroboam made two golden calves and set them up at Bethel and Dan.",
+    "explanation_ta": "யெரொபெயாம் இரண்டு பொற்கன்றுக்குட்டிகளைச் செய்து பெத்தேலிலும் தாணிலும் வைத்தான்."
+  },
+  {
+    "quiz_date": "2027-05-31",
+    "sort_order": 4,
+    "question_en": "What message did the man of God deliver against the altar at Bethel?",
+    "question_ta": "பெத்தேலிலிருந்த பலிபீடத்திற்கு விரோதமாக தேவனுடைய மனிதன் என்ன செய்தியை அறிவித்தான்?",
+    "options_en": [
+      "A future king named Josiah would act against it",
+      "It would become the temple",
+      "It would be moved to Jerusalem",
+      "It would never be judged"
+    ],
+    "options_ta": [
+      "யோசியா என்னும் வருங்கால ராஜா அதற்கு விரோதமாகச் செயல்படுவான்",
+      "அது ஆலயமாகும்",
+      "அது எருசலேமுக்கு மாற்றப்படும்",
+      "அதற்கு ஒருபோதும் நியாயத்தீர்ப்பு வராது"
+    ],
+    "correct_option": "A",
+    "bible_reference": "1 Kings 13:2",
+    "explanation_en": "The man of God foretold that Josiah would sacrifice the idolatrous priests upon the altar.",
+    "explanation_ta": "விக்கிரக ஆசாரியர்களை யோசியா அந்தப் பலிபீடத்தின்மேல் பலியிடுவான் என்று தேவனுடைய மனிதன் முன்னறிவித்தான்."
+  },
+  {
+    "quiz_date": "2027-05-31",
+    "sort_order": 5,
+    "question_en": "What happened to Jeroboam's hand when he stretched it out against the man of God?",
+    "question_ta": "தேவனுடைய மனிதனுக்கு விரோதமாக யெரொபெயாம் தன் கையை நீட்டியபோது என்ன நடந்தது?",
+    "options_en": [
+      "It became leprous",
+      "It dried up and he could not draw it back",
+      "It was wounded by a sword",
+      "It turned white"
+    ],
+    "options_ta": [
+      "அது குஷ்டரோகமானது",
+      "அது சூம்பிப்போய் அவனால் அதைத் திரும்ப இழுக்க முடியவில்லை",
+      "வாளால் காயமடைந்தது",
+      "வெண்மையானது"
+    ],
+    "correct_option": "B",
+    "bible_reference": "1 Kings 13:4",
+    "explanation_en": "His hand dried up, and he could not pull it back to himself.",
+    "explanation_ta": "அவனுடைய கை சூம்பிப்போனது; அதைத் தன்னிடத்தில் திரும்ப இழுக்க அவனால் முடியவில்லை."
+  },
+  {
+    "quiz_date": "2027-06-01",
+    "sort_order": 1,
+    "question_en": "What happened to the sons of Sceva when they tried to use Jesus' name without truly knowing Him?",
+    "question_ta": "இயேசுவை உண்மையாக அறியாமல் அவருடைய நாமத்தைப் பயன்படுத்த முயன்ற ஸ்கேவாவின் மக்களுக்கு என்ன நடந்தது?",
+    "options_en": [
+      "The evil spirit overpowered and wounded them",
+      "They became apostles",
+      "They received wealth",
+      "They were made rulers"
+    ],
+    "options_ta": [
+      "தீய ஆவி அவர்களை மேற்கொண்டு காயப்படுத்தியது",
+      "அவர்கள் அப்போஸ்தலர்களானார்கள்",
+      "செல்வம் பெற்றார்கள்",
+      "ஆட்சியாளர்களாக்கப்பட்டார்கள்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Acts 19:13-16",
+    "explanation_en": "The evil spirit recognized Jesus and Paul but did not recognize the sons of Sceva, and overpowered them.",
+    "explanation_ta": "தீய ஆவி இயேசுவையும் பவுலையும் அறிந்தது; ஸ்கேவாவின் மக்களை அறியாமல் அவர்களை மேற்கொண்டது."
+  },
+  {
+    "quiz_date": "2027-06-01",
+    "sort_order": 2,
+    "question_en": "What did many believers do after the events in Ephesus?",
+    "question_ta": "எபேசுவில் நடந்த சம்பவங்களுக்குப் பிறகு அநேக விசுவாசிகள் என்ன செய்தார்கள்?",
+    "options_en": [
+      "They confessed their practices and burned their magic books",
+      "They returned to idol worship",
+      "They left the church",
+      "They hid the books"
+    ],
+    "options_ta": [
+      "தங்கள் செயல்களை அறிக்கையிட்டு மந்திரப் புத்தகங்களை எரித்தார்கள்",
+      "விக்கிரக ஆராதனைக்குத் திரும்பினார்கள்",
+      "சபையை விட்டுச் சென்றார்கள்",
+      "புத்தகங்களை மறைத்தார்கள்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Acts 19:18-19",
+    "explanation_en": "Many confessed their deeds and publicly burned costly books of magical arts.",
+    "explanation_ta": "அநேகர் தங்கள் செயல்களை அறிக்கையிட்டு விலையுயர்ந்த மந்திரப் புத்தகங்களை எல்லாருக்கும் முன்பாக எரித்தார்கள்."
+  },
+  {
+    "quiz_date": "2027-06-01",
+    "sort_order": 3,
+    "question_en": "What caused Demetrius and the craftsmen to oppose Paul?",
+    "question_ta": "தேமேத்திரியுவும் கைத்தொழிலாளிகளும் பவுலுக்கு எதிராக எழுந்ததற்குக் காரணம் என்ன?",
+    "options_en": [
+      "The preaching against idols threatened their trade in silver shrines",
+      "Paul refused to buy food",
+      "They wanted to become priests",
+      "Paul closed the harbor"
+    ],
+    "options_ta": [
+      "விக்கிரகங்களுக்கு எதிரான பிரசங்கம் வெள்ளிச் சிறு கோயில்களின் வியாபாரத்தைப் பாதித்தது",
+      "பவுல் உணவு வாங்க மறுத்தார்",
+      "அவர்கள் ஆசாரியர்களாக விரும்பினர்",
+      "பவுல் துறைமுகத்தை மூடினார்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Acts 19:24-27",
+    "explanation_en": "Demetrius feared that the trade making silver shrines of Artemis would lose its importance.",
+    "explanation_ta": "அர்த்தமி தேவியின் வெள்ளிச் சிறு கோயில்களைச் செய்யும் தொழில் மதிப்பிழக்கும் என்று தேமேத்திரியு பயந்தான்."
+  },
+  {
+    "quiz_date": "2027-06-01",
+    "sort_order": 4,
+    "question_en": "What did Asa, king of Judah, do that was right in the eyes of the Lord?",
+    "question_ta": "யூதாவின் ராஜாவாகிய ஆசா கர்த்தரின் பார்வையில் சரியானதைச் செய்ய என்ன செய்தார்?",
+    "options_en": [
+      "He removed idols and commanded Judah to seek the Lord",
+      "He built altars to Baal",
+      "He persecuted all prophets",
+      "He abandoned the temple"
+    ],
+    "options_ta": [
+      "விக்கிரகங்களை அகற்றி கர்த்தரைத் தேடும்படி யூதாவுக்குக் கட்டளையிட்டார்",
+      "பாகாலுக்கு பலிபீடங்கள் கட்டினார்",
+      "எல்லா தீர்க்கதரிசிகளையும் துன்புறுத்தினார்",
+      "ஆலயத்தை கைவிட்டார்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "1 Kings 15:11-14",
+    "explanation_en": "Asa did what was right and removed idols, though the high places were not all removed.",
+    "explanation_ta": "ஆசா கர்த்தரின் பார்வையில் சரியானதைச் செய்து விக்கிரகங்களை அகற்றினார்; மேடைகள் அனைத்தும் அகற்றப்படவில்லை."
+  },
+  {
+    "quiz_date": "2027-06-01",
+    "sort_order": 5,
+    "question_en": "What did Psalm 80 repeatedly ask God to do for His people?",
+    "question_ta": "சங்கீதம் 80-ல் தமது ஜனங்களுக்காக தேவன் என்ன செய்யும்படி மீண்டும் மீண்டும் வேண்டப்படுகிறது?",
+    "options_en": [
+      "Restore us and cause Your face to shine",
+      "Give us earthly riches",
+      "Make us stronger than every nation",
+      "Remove all correction"
+    ],
+    "options_ta": [
+      "எங்களைத் திரும்பப்பெற்று உமது முகத்தைப் பிரகாசிக்கச் செய்யும்",
+      "உலகச் செல்வம் கொடுக்கும்",
+      "எல்லா ஜாதிகளையும்விட எங்களை வலிமையாக்கும்",
+      "எல்லாத் திருத்தத்தையும் நீக்கும்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Psalm 80:3, 7, 19",
+    "explanation_en": "The repeated prayer is for God to restore His people and shine His face upon them.",
+    "explanation_ta": "தமது ஜனங்களைத் திரும்பப்பெற்று தமது முகத்தை அவர்கள்மேல் பிரகாசிக்கச் செய்யும்படி மீண்டும் மீண்டும் ஜெபிக்கப்படுகிறது."
+  },
+  {
+    "quiz_date": "2027-06-02",
+    "sort_order": 1,
+    "question_en": "Who was the prophet during the reign of Ahab who announced a drought?",
+    "question_ta": "ஆகாபின் ஆட்சிக்காலத்தில் வறட்சியை அறிவித்த தீர்க்கதரிசி யார்?",
+    "options_en": [
+      "Elijah",
+      "Elisha",
+      "Isaiah",
+      "Jeremiah"
+    ],
+    "options_ta": [
+      "எலியா",
+      "எலிசா",
+      "ஏசாயா",
+      "எரேமியா"
+    ],
+    "correct_option": "A",
+    "bible_reference": "1 Kings 17:1",
+    "explanation_en": "Elijah the Tishbite announced that there would be neither dew nor rain except by his word.",
+    "explanation_ta": "தன் வார்த்தையினாலன்றி பனியும் மழையும் இருக்காது என்று திஸ்பியனாகிய எலியா அறிவித்தார்."
+  },
+  {
+    "quiz_date": "2027-06-02",
+    "sort_order": 2,
+    "question_en": "Where did God direct Elijah to go during the drought, where ravens fed him?",
+    "question_ta": "வறட்சிக்காலத்தில் காகங்கள் உணவளித்த இடத்திற்கு எலியாவை தேவன் எங்கே அனுப்பினார்?",
+    "options_en": [
+      "The brook Cherith",
+      "Mount Carmel",
+      "Jerusalem",
+      "The Jordan valley"
+    ],
+    "options_ta": [
+      "கேரீத் ஆறு",
+      "கர்மேல் மலை",
+      "எருசலேம்",
+      "யோர்தான் பள்ளத்தாக்கு"
+    ],
+    "correct_option": "A",
+    "bible_reference": "1 Kings 17:3-6",
+    "explanation_en": "God told Elijah to hide by the brook Cherith, where ravens brought him bread and meat.",
+    "explanation_ta": "கேரீத் ஆற்றருகே ஒளிந்திருக்கும்படி தேவன் கூறினார்; காகங்கள் அவருக்கு அப்பமும் இறைச்சியும் கொண்டுவந்தன."
+  },
+  {
+    "quiz_date": "2027-06-02",
+    "sort_order": 3,
+    "question_en": "What did the widow of Zarephath have left when Elijah met her?",
+    "question_ta": "எலியா சந்தித்தபோது சாரெபாத் விதவையிடம் என்ன மீதமிருந்தது?",
+    "options_en": [
+      "A handful of flour and a little oil",
+      "A storehouse of grain",
+      "A basket of fish",
+      "A jar of honey"
+    ],
+    "options_ta": [
+      "ஒரு கைப்பிடி மாவும் கொஞ்சம் எண்ணெயும்",
+      "தானியக் களஞ்சியம்",
+      "மீன் கூடை",
+      "தேன் குடுவை"
+    ],
+    "correct_option": "A",
+    "bible_reference": "1 Kings 17:12",
+    "explanation_en": "She had only a handful of flour in a barrel and a little oil in a jar.",
+    "explanation_ta": "ஒரு பானையில் ஒரு கைப்பிடி மாவும் குடுவையில் கொஞ்சம் எண்ணெயும் மட்டுமே அவளிடம் இருந்தது."
+  },
+  {
+    "quiz_date": "2027-06-02",
+    "sort_order": 4,
+    "question_en": "What happened to the widow's flour and oil during the famine?",
+    "question_ta": "பஞ்சத்தின்போது விதவையின் மாவுக்கும் எண்ணெய்க்கும் என்ன நடந்தது?",
+    "options_en": [
+      "They did not run out according to the word of the Lord",
+      "They were stolen",
+      "They turned into stones",
+      "They were sold"
+    ],
+    "options_ta": [
+      "கர்த்தருடைய வார்த்தையின்படி அவை தீர்ந்துபோகவில்லை",
+      "அவை திருடப்பட்டன",
+      "கற்களாக மாறின",
+      "விற்கப்பட்டன"
+    ],
+    "correct_option": "A",
+    "bible_reference": "1 Kings 17:14-16",
+    "explanation_en": "The flour and oil continued to provide food, as the Lord had spoken through Elijah.",
+    "explanation_ta": "எலியாவின் மூலம் கர்த்தர் சொன்னபடியே மாவும் எண்ணெயும் தொடர்ந்து உணவளித்தன."
+  },
+  {
+    "quiz_date": "2027-06-02",
+    "sort_order": 5,
+    "question_en": "What did Elijah do when the widow's son became ill and died?",
+    "question_ta": "விதவையின் மகன் நோயுற்று மரித்தபோது எலியா என்ன செய்தார்?",
+    "options_en": [
+      "He prayed to the Lord and stretched himself upon the child three times",
+      "He buried the child immediately",
+      "He left the house",
+      "He called the king"
+    ],
+    "options_ta": [
+      "கர்த்தரை நோக்கி ஜெபித்து பிள்ளையின்மேல் மூன்றுமுறை படுத்தார்",
+      "உடனே பிள்ளையை அடக்கம் செய்தார்",
+      "வீட்டை விட்டுச் சென்றார்",
+      "ராஜாவை அழைத்தார்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "1 Kings 17:19-22",
+    "explanation_en": "Elijah cried to the Lord, and the Lord heard him; the child's life returned.",
+    "explanation_ta": "எலியா கர்த்தரை நோக்கிக் கூப்பிட்டார்; கர்த்தர் கேட்டார்; பிள்ளையின் உயிர் அவனுக்குள் திரும்ப வந்தது."
+  },
+  {
+    "quiz_date": "2027-06-03",
+    "sort_order": 1,
+    "question_en": "What question did Elijah ask the people on Mount Carmel?",
+    "question_ta": "கர்மேல் மலையில் எலியா ஜனங்களிடம் என்ன கேள்வி கேட்டார்?",
+    "options_en": [
+      "How long will you halt between two opinions?",
+      "Who is the richest king?",
+      "Where is the temple?",
+      "Who will lead the army?"
+    ],
+    "options_ta": [
+      "எதுவரைக்கும் இரண்டு நினைவுகளால் குந்திக்குந்தி நடப்பீர்கள்?",
+      "செல்வந்த ராஜா யார்?",
+      "ஆலயம் எங்கே?",
+      "படையை நடத்துபவர் யார்?"
+    ],
+    "correct_option": "A",
+    "bible_reference": "1 Kings 18:21",
+    "explanation_en": "Elijah challenged the people to stop wavering and decide whether they would follow the Lord or Baal.",
+    "explanation_ta": "கர்த்தரையா பாகாலையா பின்பற்றுவது என்பதைத் தீர்மானித்து இருமனமாயிருப்பதை நிறுத்தும்படி எலியா சவால் விட்டார்."
+  },
+  {
+    "quiz_date": "2027-06-03",
+    "sort_order": 2,
+    "question_en": "What happened when Elijah prayed and the Lord answered by fire?",
+    "question_ta": "எலியா ஜெபித்தபோது கர்த்தர் அக்கினியால் பதிலளித்ததில் என்ன நடந்தது?",
+    "options_en": [
+      "The sacrifice, wood, stones, dust, and water were consumed",
+      "Only the altar became warm",
+      "Rain began immediately",
+      "The people ran away"
+    ],
+    "options_ta": [
+      "பலியும் விறகும் கற்களும் மண்ணும் தண்ணீரும் எரிக்கப்பட்டன",
+      "பலிபீடம் மட்டும் சூடானது",
+      "உடனே மழை பெய்தது",
+      "ஜனங்கள் ஓடிப்போனார்கள்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "1 Kings 18:36-38",
+    "explanation_en": "The fire of the Lord consumed the offering and even the water in the trench.",
+    "explanation_ta": "கர்த்தருடைய அக்கினி பலியையும் அகழியிலிருந்த தண்ணீரையும் முழுவதும் பட்சித்தது."
+  },
+  {
+    "quiz_date": "2027-06-03",
+    "sort_order": 3,
+    "question_en": "What did the people declare after the Lord answered Elijah?",
+    "question_ta": "கர்த்தர் எலியாவுக்குப் பதிலளித்தபின் மக்கள் என்ன அறிவித்தார்கள்?",
+    "options_en": [
+      "The Lord, He is God",
+      "Baal is the only god",
+      "Elijah is king",
+      "The altar is holy"
+    ],
+    "options_ta": [
+      "கர்த்தரே தேவன்",
+      "பாகாலே ஒரே தேவன்",
+      "எலியாவே ராஜா",
+      "பலிபீடம் பரிசுத்தமானது"
+    ],
+    "correct_option": "A",
+    "bible_reference": "1 Kings 18:39",
+    "explanation_en": "The people fell on their faces and confessed that the Lord is God.",
+    "explanation_ta": "ஜனங்கள் முகங்குப்புற விழுந்து, கர்த்தரே தேவன் என்று அறிக்கையிட்டார்கள்."
+  },
+  {
+    "quiz_date": "2027-06-03",
+    "sort_order": 4,
+    "question_en": "What did Elijah hear after the wind, earthquake, and fire at Horeb?",
+    "question_ta": "ஓரேபில் காற்று, பூமியதிர்ச்சி, அக்கினிக்குப் பிறகு எலியா எதைக் கேட்டார்?",
+    "options_en": [
+      "A still small voice",
+      "A loud trumpet",
+      "The sound of chariots",
+      "A crowd shouting"
+    ],
+    "options_ta": [
+      "மெல்லிய அமர்ந்த சத்தம்",
+      "பெரிய எக்காளச் சத்தம்",
+      "இரதங்களின் சத்தம்",
+      "கூட்டத்தின் ஆரவாரம்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "1 Kings 19:11-13",
+    "explanation_en": "The Lord was revealed to Elijah in a still small voice after those powerful signs.",
+    "explanation_ta": "அந்த வல்லமையான அடையாளங்களுக்குப் பிறகு மெல்லிய அமர்ந்த சத்தத்தில் கர்த்தர் எலியாவுக்கு வெளிப்பட்டார்."
+  },
+  {
+    "quiz_date": "2027-06-03",
+    "sort_order": 5,
+    "question_en": "What did God tell Elijah about the faithful in Israel?",
+    "question_ta": "இஸ்ரவேலில் உண்மையுள்ளவர்களைக் குறித்து தேவன் எலியாவிடம் என்ன கூறினார்?",
+    "options_en": [
+      "He had reserved seven thousand who had not bowed to Baal",
+      "Only Elijah remained faithful",
+      "All Israel had worshipped Baal",
+      "There were no faithful people"
+    ],
+    "options_ta": [
+      "பாகாலுக்குமுன் முழங்காற்படியிடாத ஏழாயிரம் பேரை மீதியாக வைத்திருந்தார்",
+      "எலியா மட்டுமே உண்மையுள்ளவராக இருந்தார்",
+      "இஸ்ரவேலர் அனைவரும் பாகாலை வணங்கினார்கள்",
+      "உண்மையுள்ளவர்கள் யாரும் இல்லை"
+    ],
+    "correct_option": "A",
+    "bible_reference": "1 Kings 19:18",
+    "explanation_en": "God assured Elijah that seven thousand in Israel had not bowed to Baal or kissed him.",
+    "explanation_ta": "இஸ்ரவேலில் பாகாலுக்கு முன்பாக முழங்காற்படியிடாமலும் அவனை முத்தஞ்செய்யாமலும் இருந்த ஏழாயிரம் பேரை தேவன் வைத்திருந்தார்."
   }
 ]
