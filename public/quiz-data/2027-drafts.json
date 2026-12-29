@@ -18478,5 +18478,775 @@
     "bible_reference": "1 Chronicles 14:10",
     "explanation_en": "David asked God whether he should go up against the Philistines, and the Lord gave him direction.",
     "explanation_ta": "பெலிஸ்தியருக்கு விரோதமாகச் செல்லலாமா என்று தாவீது தேவனிடம் கேட்டான்; கர்த்தர் அவனுக்கு வழிகாட்டினார்."
+  },
+  {
+    "quiz_date": "2027-06-25",
+    "sort_order": 1,
+    "question_en": "According to Romans 8, what is true for those who are in Christ Jesus?",
+    "question_ta": "ரோமர் 8-ன்படி கிறிஸ்து இயேசுவுக்குள் இருப்பவர்களுக்கு எது உண்மை?",
+    "options_en": [
+      "There is no condemnation",
+      "They will never face hardship",
+      "They no longer need prayer",
+      "They become earthly rulers"
+    ],
+    "options_ta": [
+      "கிறிஸ்து இயேசுவுக்குள் இருப்பவர்களுக்கு ஆக்கினைத்தீர்ப்பு இல்லை",
+      "அவர்கள் ஒருபோதும் துன்பத்தைச் சந்திக்கமாட்டார்கள்",
+      "அவர்களுக்கு இனி ஜெபம் தேவையில்லை",
+      "அவர்கள் உலக ஆட்சியாளர்களாகிறார்கள்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Romans 8:1",
+    "explanation_en": "Paul declares that there is no condemnation for those who are in Christ Jesus.",
+    "explanation_ta": "கிறிஸ்து இயேசுவுக்குள் இருப்பவர்களுக்கு ஆக்கினைத்தீர்ப்பு இல்லை என்று பவுல் அறிவிக்கிறார்."
+  },
+  {
+    "quiz_date": "2027-06-25",
+    "sort_order": 2,
+    "question_en": "Who carried the ark of God when it was brought to Jerusalem?",
+    "question_ta": "தேவனுடைய பெட்டி எருசலேமுக்குக் கொண்டுவரப்பட்டபோது அதை யார் சுமந்தார்கள்?",
+    "options_en": [
+      "The Philistine soldiers",
+      "The Levites",
+      "The king's horses",
+      "The people of Moab"
+    ],
+    "options_ta": [
+      "பெலிஸ்தியப் போர்வீரர்கள்",
+      "லேவியர்கள்",
+      "ராஜாவின் குதிரைகள்",
+      "மோவாபிய ஜனங்கள்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "1 Chronicles 15:2,15",
+    "explanation_en": "David said that the Levites were to carry the ark, and they carried it as Moses had commanded.",
+    "explanation_ta": "பெட்டியை லேவியர்களே சுமக்கவேண்டும் என்று தாவீது கூறினான்; மோசே கட்டளையிட்டபடியே அவர்கள் அதைச் சுமந்தார்கள்."
+  },
+  {
+    "quiz_date": "2027-06-25",
+    "sort_order": 3,
+    "question_en": "What does the Spirit do for believers according to Romans 8?",
+    "question_ta": "ரோமர் 8-ன்படி பரிசுத்த ஆவியானவர் விசுவாசிகளுக்காக என்ன செய்கிறார்?",
+    "options_en": [
+      "He makes them immune to every temptation",
+      "He replaces the need for faith",
+      "He helps them in their weakness and intercedes for them",
+      "He promises earthly riches"
+    ],
+    "options_ta": [
+      "ஒவ்வொரு சோதனையிலிருந்தும் அவர்களை விலக்குகிறார்",
+      "விசுவாசத்தின் தேவையை மாற்றுகிறார்",
+      "அவர்களுடைய பலவீனத்தில் உதவி செய்து அவர்களுக்காகப் பரிந்துபேசுகிறார்",
+      "உலகச் செல்வத்தை வாக்களிக்கிறார்"
+    ],
+    "correct_option": "C",
+    "bible_reference": "Romans 8:26-27",
+    "explanation_en": "The Spirit helps our infirmities and intercedes according to God's will.",
+    "explanation_ta": "ஆவியானவர் நம்முடைய பலவீனங்களில் நமக்கு உதவி செய்து தேவனுடைய சித்தத்தின்படி நமக்காகப் பரிந்துபேசுகிறார்."
+  },
+  {
+    "quiz_date": "2027-06-25",
+    "sort_order": 4,
+    "question_en": "What did David appoint Asaph and his fellow Levites to do before the ark?",
+    "question_ta": "பெட்டிக்கு முன்பாக ஆசாபையும் அவனுடைய சக லேவியரையும் தாவீது எதற்காக நியமித்தான்?",
+    "options_en": [
+      "To collect taxes",
+      "To train the army",
+      "To guard the city gates",
+      "To give thanks and praise to the Lord"
+    ],
+    "options_ta": [
+      "வரி வசூலிக்க",
+      "படைக்குப் பயிற்சி அளிக்க",
+      "நகர வாசல்களைக் காக்க",
+      "கர்த்தருக்கு ஸ்தோத்திரமும் துதியும் செலுத்த"
+    ],
+    "correct_option": "D",
+    "bible_reference": "1 Chronicles 16:4-7",
+    "explanation_en": "David appointed Levites to minister before the ark with thanksgiving and praise.",
+    "explanation_ta": "ஸ்தோத்திரத்தோடும் துதியோடும் பெட்டிக்கு முன்பாகப் பணிசெய்ய லேவியர்களைத் தாவீது நியமித்தான்."
+  },
+  {
+    "quiz_date": "2027-06-25",
+    "sort_order": 5,
+    "question_en": "What does Psalm 93 declare about the Lord?",
+    "question_ta": "கர்த்தரைக் குறித்து சங்கீதம் 93 என்ன அறிவிக்கிறது?",
+    "options_en": [
+      "The Lord reigns, clothed with majesty",
+      "The Lord has forgotten His throne",
+      "The sea is stronger than the Lord",
+      "The earth has no foundation"
+    ],
+    "options_ta": [
+      "கர்த்தர் மகிமையைத் தரித்துக்கொண்டு ஆளுகிறார்",
+      "கர்த்தர் தமது சிங்காசனத்தை மறந்துவிட்டார்",
+      "சமுத்திரம் கர்த்தரைவிட வல்லமையானது",
+      "பூமிக்கு அஸ்திபாரம் இல்லை"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Psalm 93:1",
+    "explanation_en": "The psalm celebrates the Lord's reign, majesty, and strength.",
+    "explanation_ta": "கர்த்தருடைய ஆளுகையையும் மகிமையையும் வல்லமையையும் இந்தச் சங்கீதம் போற்றுகிறது."
+  },
+  {
+    "quiz_date": "2027-06-26",
+    "sort_order": 1,
+    "question_en": "What does Paul say about God's mercy in Romans 9?",
+    "question_ta": "ரோமர் 9-ல் தேவனுடைய இரக்கத்தைக் குறித்து பவுல் என்ன கூறுகிறார்?",
+    "options_en": [
+      "It is earned by family heritage",
+      "It depends on God's mercy, not merely human desire or effort",
+      "It is controlled by earthly kings",
+      "It is given only to the wealthy"
+    ],
+    "options_ta": [
+      "குடும்பப் பாரம்பரியத்தால் சம்பாதிக்கப்படுகிறது",
+      "அது மனித விருப்பத்தினாலோ முயற்சியினாலோ அல்ல, தேவனுடைய இரக்கத்தினால் உண்டாகிறது",
+      "உலக ராஜாக்களால் கட்டுப்படுத்தப்படுகிறது",
+      "செல்வந்தர்களுக்கு மட்டுமே கொடுக்கப்படுகிறது"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Romans 9:16",
+    "explanation_en": "Paul teaches that God's mercy is not based simply on human willing or running.",
+    "explanation_ta": "தேவனுடைய இரக்கம் மனிதனுடைய விருப்பத்தினாலோ முயற்சியினாலோ மட்டும் உண்டாவதில்லை என்று பவுல் போதிக்கிறார்."
+  },
+  {
+    "quiz_date": "2027-06-26",
+    "sort_order": 2,
+    "question_en": "What promise did God make to David concerning his house?",
+    "question_ta": "தாவீதின் வீட்டைக் குறித்து தேவன் என்ன வாக்குத்தத்தம் செய்தார்?",
+    "options_en": [
+      "His family would never face opposition",
+      "His descendants would rule Egypt",
+      "God would establish his house and kingdom",
+      "He would build the temple himself"
+    ],
+    "options_ta": [
+      "அவருடைய குடும்பம் ஒருபோதும் எதிர்ப்பைச் சந்திக்காது",
+      "அவருடைய சந்ததியினர் எகிப்தை ஆள்வார்கள்",
+      "அவருடைய வீட்டையும் ராஜ்யத்தையும் தேவன் நிலைநிறுத்துவார்",
+      "அவரே ஆலயத்தைக் கட்டுவார்"
+    ],
+    "correct_option": "C",
+    "bible_reference": "1 Chronicles 17:10-14",
+    "explanation_en": "God promised to raise up David's descendant and establish his kingdom.",
+    "explanation_ta": "தாவீதின் சந்ததியிலிருந்து ஒருவரை எழுப்பி அவனுடைய ராஜ்யத்தை நிலைநிறுத்துவதாக தேவன் வாக்குத்தத்தம் செய்தார்."
+  },
+  {
+    "quiz_date": "2027-06-26",
+    "sort_order": 3,
+    "question_en": "According to Romans 9, what does the potter have authority over?",
+    "question_ta": "ரோமர் 9-ன்படி குயவனுக்கு எதின்மேல் அதிகாரம் உண்டு?",
+    "options_en": [
+      "The weather over every nation",
+      "The decisions of every king",
+      "The course of the stars",
+      "The clay, to make vessels for different purposes"
+    ],
+    "options_ta": [
+      "ஒவ்வொரு தேசத்தின் வானிலை",
+      "ஒவ்வொரு ராஜாவின் தீர்மானங்கள்",
+      "நட்சத்திரங்களின் இயக்கம்",
+      "வெவ்வேறு பயன்பாட்டிற்கான பாத்திரங்களை உருவாக்கக் களிமண்"
+    ],
+    "correct_option": "D",
+    "bible_reference": "Romans 9:20-21",
+    "explanation_en": "Paul uses the potter and clay to illustrate the Creator's authority.",
+    "explanation_ta": "சிருஷ்டிகருடைய அதிகாரத்தை விளக்க பவுல் குயவனையும் களிமண்ணையும் எடுத்துக்காட்டுகிறார்."
+  },
+  {
+    "quiz_date": "2027-06-26",
+    "sort_order": 4,
+    "question_en": "Which king did David defeat in the campaign described in 1 Chronicles 18?",
+    "question_ta": "1 நாளாகமம் 18-ல் விவரிக்கப்படும் போரில் தாவீது எந்த ராஜாவைத் தோற்கடித்தான்?",
+    "options_en": [
+      "Hadadezer of Zobah",
+      "Pharaoh of Egypt",
+      "Nebuchadnezzar of Babylon",
+      "Cyrus of Persia"
+    ],
+    "options_ta": [
+      "சோபாவின் ராஜாவாகிய ஆதாதேசேர்",
+      "எகிப்தின் பார்வோன்",
+      "பாபிலோனின் நேபுகாத்நேச்சார்",
+      "பெர்சியாவின் கோரேஸ்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "1 Chronicles 18:3-6",
+    "explanation_en": "David defeated Hadadezer when he went to establish his power by the Euphrates.",
+    "explanation_ta": "ஐபிராத்து நதியருகே தன் அதிகாரத்தை நிலைநிறுத்தச் சென்றபோது தாவீது ஆதாதேசேரைத் தோற்கடித்தான்."
+  },
+  {
+    "quiz_date": "2027-06-26",
+    "sort_order": 5,
+    "question_en": "What does Romans 9 say about the word of God?",
+    "question_ta": "தேவனுடைய வார்த்தையைக் குறித்து ரோமர் 9 என்ன கூறுகிறது?",
+    "options_en": [
+      "It changes with human opinion",
+      "It has not failed",
+      "It is limited to one generation",
+      "It is powerless"
+    ],
+    "options_ta": [
+      "மனித கருத்துக்கு ஏற்ப மாறுகிறது",
+      "அது தவறிப்போகவில்லை",
+      "ஒரு தலைமுறைக்கு மட்டுமே உரியது",
+      "அது வல்லமையற்றது"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Romans 9:6",
+    "explanation_en": "Paul states that God's word has not failed.",
+    "explanation_ta": "தேவனுடைய வார்த்தை தவறிப்போகவில்லை என்று பவுல் கூறுகிறார்."
+  },
+  {
+    "quiz_date": "2027-06-27",
+    "sort_order": 1,
+    "question_en": "How did Hanun treat David's servants who came to comfort him?",
+    "question_ta": "தன்னைத் தேற்ற வந்த தாவீதின் ஊழியக்காரரை ஆனூன் எவ்வாறு நடத்தினான்?",
+    "options_en": [
+      "He welcomed them with honour",
+      "He made them commanders",
+      "He humiliated them by shaving and cutting their garments",
+      "He sent them safely home with gifts"
+    ],
+    "options_ta": [
+      "அவர்களை மரியாதையுடன் வரவேற்றான்",
+      "அவர்களைத் தளபதிகளாக்கினான்",
+      "அவர்களுடைய தாடியைச் சிரைத்து ஆடைகளைக் கத்தரித்து அவமானப்படுத்தினான்",
+      "பரிசுகளுடன் பாதுகாப்பாக அனுப்பினான்"
+    ],
+    "correct_option": "C",
+    "bible_reference": "1 Chronicles 19:4",
+    "explanation_en": "Hanun shaved the men and cut their garments, humiliating David's servants.",
+    "explanation_ta": "ஆனூன் அந்த மனிதர்களின் தாடியைச் சிரைத்து ஆடைகளைக் கத்தரித்து தாவீதின் ஊழியக்காரரை அவமானப்படுத்தினான்."
+  },
+  {
+    "quiz_date": "2027-06-27",
+    "sort_order": 2,
+    "question_en": "What does Psalm 94 teach about the Lord?",
+    "question_ta": "கர்த்தரைக் குறித்து சங்கீதம் 94 என்ன போதிக்கிறது?",
+    "options_en": [
+      "He does not notice oppression",
+      "He favours the wicked",
+      "He cannot correct nations",
+      "He is the Judge who sees injustice"
+    ],
+    "options_ta": [
+      "அவர் ஒடுக்குதலைக் கவனிப்பதில்லை",
+      "அவர் துன்மார்க்கருக்குச் சார்பாக இருக்கிறார்",
+      "அவரால் தேசங்களைக் கண்டிக்க முடியாது",
+      "அநீதியைக் காண்கிற நியாயாதிபதி அவர்"
+    ],
+    "correct_option": "D",
+    "bible_reference": "Psalm 94:2,9",
+    "explanation_en": "The psalm appeals to God as the Judge who sees and hears and will act justly.",
+    "explanation_ta": "காண்கிறவரும் கேட்கிறவருமான தேவன் நீதியோடு செயல்படும் நியாயாதிபதி என்று இந்தச் சங்கீதம் வேண்டுகிறது."
+  },
+  {
+    "quiz_date": "2027-06-27",
+    "sort_order": 3,
+    "question_en": "What did Joab tell the soldiers when the enemy forces stood before and behind them?",
+    "question_ta": "சத்துருப் படைகள் முன்னும் பின்னும் நின்றபோது யோவாப் வீரர்களிடம் என்ன கூறினான்?",
+    "options_en": [
+      "Be courageous and let the Lord do what is good in His sight",
+      "Lay down your weapons and surrender",
+      "Wait for Egypt to rescue you",
+      "Choose a new king"
+    ],
+    "options_ta": [
+      "தைரியமாயிருங்கள்; கர்த்தர் தமது பார்வைக்கு நலமானதைச் செய்யட்டும்",
+      "ஆயுதங்களைப் போட்டு சரணடையுங்கள்",
+      "எகிப்து வந்து காப்பாற்றும்வரை காத்திருங்கள்",
+      "புதிய ராஜாவைத் தேர்ந்தெடுங்கள்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "1 Chronicles 19:13",
+    "explanation_en": "Joab urged courage and trust in the Lord's will as the armies faced battle.",
+    "explanation_ta": "படைகள் போருக்குச் சென்றபோது தைரியமாக இருந்து கர்த்தருடைய சித்தத்தை நம்பும்படி யோவாப் ஊக்கப்படுத்தினான்."
+  },
+  {
+    "quiz_date": "2027-06-27",
+    "sort_order": 4,
+    "question_en": "What did David take from the crown of the king of Rabbah?",
+    "question_ta": "ரப்பாவின் ராஜாவின் கிரீடத்திலிருந்து தாவீது எதை எடுத்தான்?",
+    "options_en": [
+      "A bronze shield",
+      "A crown of gold with precious stones",
+      "A silver trumpet",
+      "A book of laws"
+    ],
+    "options_ta": [
+      "வெண்கலக் கேடயம்",
+      "விலையேறப்பெற்ற கற்கள் பதித்த பொற்கிரீடம்",
+      "வெள்ளிப் பூரிகை",
+      "நியாயப்பிரமாணப் புத்தகம்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "1 Chronicles 20:2",
+    "explanation_en": "David took the crown from the king's head, and it was placed on David's head.",
+    "explanation_ta": "ராஜாவின் தலையிலிருந்த கிரீடத்தைத் தாவீது எடுத்தான்; அது தாவீதின் தலையில் வைக்கப்பட்டது."
+  },
+  {
+    "quiz_date": "2027-06-27",
+    "sort_order": 5,
+    "question_en": "According to Psalm 94, who knows the thoughts of human beings?",
+    "question_ta": "மனிதர்களுடைய சிந்தனைகளை யார் அறிந்திருக்கிறார் என்று சங்கீதம் 94 கூறுகிறது?",
+    "options_en": [
+      "Only the kings",
+      "No one",
+      "The Lord, who knows they are vanity",
+      "The nations around Israel"
+    ],
+    "options_ta": [
+      "ராஜாக்கள் மட்டுமே",
+      "ஒருவரும் இல்லை",
+      "அவை வீணானவை என்பதை அறிந்திருக்கிற கர்த்தர்",
+      "இஸ்ரவேலைச் சுற்றியுள்ள தேசங்கள்"
+    ],
+    "correct_option": "C",
+    "bible_reference": "Psalm 94:11",
+    "explanation_en": "The Lord knows the thoughts of humanity and that they are vanity.",
+    "explanation_ta": "மனிதர்களுடைய சிந்தனைகள் வீணானவை என்பதை கர்த்தர் அறிந்திருக்கிறார்."
+  },
+  {
+    "quiz_date": "2027-06-28",
+    "sort_order": 1,
+    "question_en": "According to Romans 10, what must a person do to be saved?",
+    "question_ta": "ரோமர் 10-ன்படி இரட்சிக்கப்பட ஒருவன் என்ன செய்ய வேண்டும்?",
+    "options_en": [
+      "Trust in family status",
+      "Earn salvation by wealth",
+      "Depend on national identity",
+      "Confess Jesus as Lord and believe God raised Him from the dead"
+    ],
+    "options_ta": [
+      "குடும்ப அந்தஸ்தை நம்ப வேண்டும்",
+      "செல்வத்தால் இரட்சிப்பைச் சம்பாதிக்க வேண்டும்",
+      "தேசிய அடையாளத்தைச் சார்ந்திருக்க வேண்டும்",
+      "இயேசுவைக் கர்த்தரென்று அறிக்கையிட்டு தேவன் அவரை மரித்தோரிலிருந்து எழுப்பினார் என்று விசுவாசிக்க வேண்டும்"
+    ],
+    "correct_option": "D",
+    "bible_reference": "Romans 10:9",
+    "explanation_en": "Paul connects salvation with confessing Jesus as Lord and believing in His resurrection.",
+    "explanation_ta": "இயேசுவைக் கர்த்தரென்று அறிக்கையிட்டு அவருடைய உயிர்த்தெழுதலை விசுவாசிப்பதுடன் இரட்சிப்பை பவுல் இணைக்கிறார்."
+  },
+  {
+    "quiz_date": "2027-06-28",
+    "sort_order": 2,
+    "question_en": "Why did David's census bring judgment upon Israel?",
+    "question_ta": "தாவீதின் கணக்கெடுப்பு இஸ்ரவேலின்மேல் நியாயத்தீர்ப்பைக் கொண்டுவந்ததற்கு என்ன காரணம்?",
+    "options_en": [
+      "David's action displeased God",
+      "The people had built a new temple",
+      "The census was ordered by the Philistines",
+      "Joab had become king"
+    ],
+    "options_ta": [
+      "தாவீதின் செயல் தேவனுக்குப் பிரியமில்லாதிருந்தது",
+      "ஜனங்கள் புதிய ஆலயத்தைக் கட்டியிருந்தார்கள்",
+      "பெலிஸ்தியர் கணக்கெடுப்புக்குக் கட்டளையிட்டார்கள்",
+      "யோவாப் ராஜாவாகியிருந்தான்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "1 Chronicles 21:7",
+    "explanation_en": "The census displeased God, and He judged Israel.",
+    "explanation_ta": "கணக்கெடுப்பு தேவனுக்குப் பிரியமில்லாதிருந்ததால் அவர் இஸ்ரவேலை நியாயந்தீர்த்தார்."
+  },
+  {
+    "quiz_date": "2027-06-28",
+    "sort_order": 3,
+    "question_en": "What did David choose when God gave him three possible punishments?",
+    "question_ta": "தேவன் மூன்று தண்டனைகளில் ஒன்றைத் தேர்ந்தெடுக்கச் சொன்னபோது தாவீது எதைத் தேர்ந்தெடுத்தான்?",
+    "options_en": [
+      "To fall into the hand of his enemies",
+      "To fall into the hand of the Lord, for His mercies are great",
+      "To flee to Egypt",
+      "To leave Israel forever"
+    ],
+    "options_ta": [
+      "தன் சத்துருக்களின் கையில் விழுவதை",
+      "கர்த்தருடைய இரக்கங்கள் மிகுதியானதால் அவருடைய கையில் விழுவதை",
+      "எகிப்துக்கு ஓடிப்போவதை",
+      "இஸ்ரவேலை என்றென்றும் விட்டுச் செல்வதை"
+    ],
+    "correct_option": "B",
+    "bible_reference": "1 Chronicles 21:13",
+    "explanation_en": "David preferred the Lord's hand because His mercies are very great.",
+    "explanation_ta": "கர்த்தருடைய இரக்கங்கள் மிகுதியானவை என்பதால் அவருடைய கையில் விழுவதையே தாவீது விரும்பினான்."
+  },
+  {
+    "quiz_date": "2027-06-28",
+    "sort_order": 4,
+    "question_en": "What did David prepare in abundance for the future temple?",
+    "question_ta": "எதிர்கால ஆலயத்திற்காக தாவீது மிகுதியாக எதை ஆயத்தப்படுத்தினான்?",
+    "options_en": [
+      "Ships and chariots",
+      "Silver idols",
+      "Materials such as iron, bronze, cedar, and stone",
+      "Weapons for foreign armies"
+    ],
+    "options_ta": [
+      "கப்பல்களும் இரதங்களும்",
+      "வெள்ளி விக்கிரகங்கள்",
+      "இரும்பு, வெண்கலம், கேதுரு மரம், கற்கள் போன்ற பொருட்கள்",
+      "அந்நியப் படைகளுக்கான ஆயுதங்கள்"
+    ],
+    "correct_option": "C",
+    "bible_reference": "1 Chronicles 22:2-5",
+    "explanation_en": "David gathered abundant building materials because the house for the Lord was to be magnificent.",
+    "explanation_ta": "கர்த்தருக்கான ஆலயம் மகிமையுள்ளதாக இருக்கவேண்டும் என்பதால் தாவீது கட்டுமானப் பொருட்களை மிகுதியாகச் சேர்த்தான்."
+  },
+  {
+    "quiz_date": "2027-06-28",
+    "sort_order": 5,
+    "question_en": "According to Romans 10, how do people come to believe in the Lord?",
+    "question_ta": "ரோமர் 10-ன்படி மக்கள் கர்த்தரை விசுவாசிக்க எவ்வாறு வழி உண்டாகிறது?",
+    "options_en": [
+      "They inherit faith automatically",
+      "They see earthly wealth",
+      "They study only human traditions",
+      "They hear the word through someone preaching"
+    ],
+    "options_ta": [
+      "ஒருவர் பிரசங்கிப்பதன் மூலம் வார்த்தையைக் கேட்கிறார்கள்",
+      "விசுவாசத்தைத் தானாகவே பெற்றுக்கொள்கிறார்கள்",
+      "உலகச் செல்வத்தைக் காண்கிறார்கள்",
+      "மனித மரபுகளை மட்டுமே படிக்கிறார்கள்"
+    ],
+    "correct_option": "D",
+    "bible_reference": "Romans 10:14-17",
+    "explanation_en": "Faith comes by hearing, and hearing by the word of God.",
+    "explanation_ta": "விசுவாசம் கேள்வியினால் உண்டாகிறது; கேள்வி தேவனுடைய வார்த்தையினால் வருகிறது."
+  },
+  {
+    "quiz_date": "2027-06-29",
+    "sort_order": 1,
+    "question_en": "What does Romans 11 say about the remnant of Israel?",
+    "question_ta": "இஸ்ரவேலில் மீதியானவர்களைக் குறித்து ரோமர் 11 என்ன கூறுகிறது?",
+    "options_en": [
+      "They are chosen by grace",
+      "They are chosen because of wealth",
+      "They are chosen by military strength",
+      "They are chosen by human ancestry alone"
+    ],
+    "options_ta": [
+      "கிருபையின்படி தெரிந்துகொள்ளப்பட்டவர்கள்",
+      "செல்வத்தினால் தெரிந்துகொள்ளப்பட்டவர்கள்",
+      "படை வலிமையினால் தெரிந்துகொள்ளப்பட்டவர்கள்",
+      "மனித வம்சாவளியினால் மட்டுமே தெரிந்துகொள்ளப்பட்டவர்கள்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Romans 11:5-6",
+    "explanation_en": "Paul describes a remnant chosen by grace, not by works.",
+    "explanation_ta": "கிரியைகளினால் அல்ல, கிருபையினால் தெரிந்துகொள்ளப்பட்ட மீதியானவர்களைப் பற்றி பவுல் கூறுகிறார்."
+  },
+  {
+    "quiz_date": "2027-06-29",
+    "sort_order": 2,
+    "question_en": "What responsibility did the Levites have in 1 Chronicles 23?",
+    "question_ta": "1 நாளாகமம் 23-ன்படி லேவியர்களுக்கு என்ன பொறுப்பு இருந்தது?",
+    "options_en": [
+      "To rule the surrounding nations",
+      "To assist in the service of the house of the Lord",
+      "To command the cavalry",
+      "To collect tribute from Egypt"
+    ],
+    "options_ta": [
+      "சுற்றியுள்ள தேசங்களை ஆள்வது",
+      "கர்த்தருடைய ஆலயப் பணியில் உதவுவது",
+      "குதிரைப்படைக்குக் கட்டளையிடுவது",
+      "எகிப்திலிருந்து கப்பம் வசூலிப்பது"
+    ],
+    "correct_option": "B",
+    "bible_reference": "1 Chronicles 23:28",
+    "explanation_en": "The Levites were assigned duties connected with the service of the house of the Lord.",
+    "explanation_ta": "கர்த்தருடைய ஆலயப் பணியோடு தொடர்புடைய பொறுப்புகள் லேவியர்களுக்கு ஒப்படைக்கப்பட்டன."
+  },
+  {
+    "quiz_date": "2027-06-29",
+    "sort_order": 3,
+    "question_en": "What does Romans 11 say about God's gifts and calling?",
+    "question_ta": "தேவனுடைய வரங்களையும் அழைப்பையும் குறித்து ரோமர் 11 என்ன கூறுகிறது?",
+    "options_en": [
+      "They are temporary and unreliable",
+      "They depend on human wealth",
+      "They are irrevocable",
+      "They are given only to kings"
+    ],
+    "options_ta": [
+      "அவை தற்காலிகமானவையும் நம்பமுடியாதவையும்",
+      "அவை மனித செல்வத்தைச் சார்ந்தவை",
+      "அவை மாறாதவை",
+      "அவை ராஜாக்களுக்கு மட்டுமே கொடுக்கப்படுகின்றன"
+    ],
+    "correct_option": "C",
+    "bible_reference": "Romans 11:29",
+    "explanation_en": "Paul says that God's gifts and calling are without repentance.",
+    "explanation_ta": "தேவனுடைய வரங்களும் அழைப்பும் மாறாதவை என்று பவுல் கூறுகிறார்."
+  },
+  {
+    "quiz_date": "2027-06-29",
+    "sort_order": 4,
+    "question_en": "How were the priests organized in 1 Chronicles 24?",
+    "question_ta": "1 நாளாகமம் 24-ல் ஆசாரியர்கள் எவ்வாறு ஒழுங்குபடுத்தப்பட்டார்கள்?",
+    "options_en": [
+      "By choosing the richest families",
+      "According to military rank",
+      "By dividing them among foreign nations",
+      "Into divisions by lot for their service"
+    ],
+    "options_ta": [
+      "செல்வந்தக் குடும்பங்களைத் தேர்ந்தெடுத்து",
+      "படைத் தரவரிசையின்படி",
+      "அந்நிய தேசங்களுக்குள் பிரித்து",
+      "தங்கள் பணிக்காக சீட்டுப்போட்டு வகுப்புகளாக"
+    ],
+    "correct_option": "D",
+    "bible_reference": "1 Chronicles 24:5,7",
+    "explanation_en": "The priests were divided into appointed courses by lot.",
+    "explanation_ta": "ஆசாரியர்கள் சீட்டுப்போட்டு நியமிக்கப்பட்ட வகுப்புகளாகப் பிரிக்கப்பட்டார்கள்."
+  },
+  {
+    "quiz_date": "2027-06-29",
+    "sort_order": 5,
+    "question_en": "What invitation appears in Psalm 95?",
+    "question_ta": "சங்கீதம் 95-ல் என்ன அழைப்பு கொடுக்கப்படுகிறது?",
+    "options_en": [
+      "Come, worship and bow down before the Lord",
+      "Trust in idols made by hands",
+      "Boast in human strength",
+      "Forget the Creator"
+    ],
+    "options_ta": [
+      "வந்து கர்த்தருக்கு முன்பாகத் தொழுதுகொண்டு பணிந்துகொள்ளுங்கள்",
+      "கைகளால் செய்யப்பட்ட விக்கிரகங்களை நம்புங்கள்",
+      "மனித வலிமையில் மேன்மைபாராட்டுங்கள்",
+      "சிருஷ்டிகரை மறந்துவிடுங்கள்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Psalm 95:6",
+    "explanation_en": "The psalm invites God's people to worship and bow before their Maker.",
+    "explanation_ta": "தங்கள் சிருஷ்டிகருக்கு முன்பாகத் தொழுதுகொண்டு பணிந்துகொள்ளும்படி தேவனுடைய ஜனங்களை இந்தச் சங்கீதம் அழைக்கிறது."
+  },
+  {
+    "quiz_date": "2027-06-30",
+    "sort_order": 1,
+    "question_en": "What musical service was assigned to the sons of Asaph, Heman, and Jeduthun?",
+    "question_ta": "ஆசாப், ஏமான், எதூத்தூன் ஆகியோரின் மகன்களுக்கு என்ன இசைப் பணி ஒப்படைக்கப்பட்டது?",
+    "options_en": [
+      "Building city walls",
+      "Prophesying with instruments and songs",
+      "Guarding the king's horses",
+      "Collecting temple taxes"
+    ],
+    "options_ta": [
+      "நகர மதில்களைக் கட்டுதல்",
+      "இசைக்கருவிகளுடனும் பாடல்களுடனும் தீர்க்கதரிசனம் உரைத்தல்",
+      "ராஜாவின் குதிரைகளைக் காத்தல்",
+      "ஆலய வரிகளை வசூலித்தல்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "1 Chronicles 25:1",
+    "explanation_en": "These families were appointed for musical ministry with instruments and songs.",
+    "explanation_ta": "இசைக்கருவிகளுடனும் பாடல்களுடனும் ஊழியம் செய்ய இந்தக் குடும்பங்கள் நியமிக்கப்பட்டன."
+  },
+  {
+    "quiz_date": "2027-06-30",
+    "sort_order": 2,
+    "question_en": "What was the duty of the gatekeepers in 1 Chronicles 26?",
+    "question_ta": "1 நாளாகமம் 26-ல் வாசல் காவலர்களின் பணி என்ன?",
+    "options_en": [
+      "To lead the army into battle",
+      "To write the royal psalms",
+      "To guard the gates of the house of the Lord",
+      "To govern foreign lands"
+    ],
+    "options_ta": [
+      "படையைப் போருக்கு நடத்துவது",
+      "ராஜாவின் சங்கீதங்களை எழுதுவது",
+      "கர்த்தருடைய ஆலயத்தின் வாசல்களைக் காப்பது",
+      "அந்நிய நாடுகளை ஆள்வது"
+    ],
+    "correct_option": "C",
+    "bible_reference": "1 Chronicles 26:12-13",
+    "explanation_en": "The gatekeepers were assigned their posts by lot to guard the entrances.",
+    "explanation_ta": "நுழைவாயில்களைக் காப்பதற்காக வாசல் காவலர்களுக்குச் சீட்டுப்போட்டு இடங்கள் ஒதுக்கப்பட்டன."
+  },
+  {
+    "quiz_date": "2027-06-30",
+    "sort_order": 3,
+    "question_en": "How many divisions of singers are described in 1 Chronicles 25?",
+    "question_ta": "1 நாளாகமம் 25-ல் பாடகர்களின் எத்தனை வகுப்புகள் விவரிக்கப்படுகின்றன?",
+    "options_en": [
+      "Twelve",
+      "Seven",
+      "Forty",
+      "Twenty-four"
+    ],
+    "options_ta": [
+      "பன்னிரண்டு",
+      "ஏழு",
+      "நாற்பது",
+      "இருபத்துநான்கு"
+    ],
+    "correct_option": "D",
+    "bible_reference": "1 Chronicles 25:9-31",
+    "explanation_en": "The lots list twenty-four divisions, each with its appointed group.",
+    "explanation_ta": "சீட்டுப்பட்டியலில் ஒவ்வொன்றுக்கும் நியமிக்கப்பட்ட குழுவுடன் இருபத்துநான்கு வகுப்புகள் குறிப்பிடப்படுகின்றன."
+  },
+  {
+    "quiz_date": "2027-06-30",
+    "sort_order": 4,
+    "question_en": "Who, with his brothers, was entrusted with the treasures of the house of God?",
+    "question_ta": "தன் சகோதரர்களுடன் தேவனுடைய ஆலயத்தின் பொக்கிஷங்கள் ஒப்படைக்கப்பட்டவர் யார்?",
+    "options_en": [
+      "Shelomith",
+      "Joab",
+      "Asaph",
+      "Heman"
+    ],
+    "options_ta": [
+      "சேலோமித்",
+      "யோவாப்",
+      "ஆசாப்",
+      "ஏமான்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "1 Chronicles 26:26-28",
+    "explanation_en": "Shelomith and his brothers were in charge of the treasures of the dedicated things.",
+    "explanation_ta": "பிரதிஷ்டை செய்யப்பட்ட பொருட்களின் பொக்கிஷங்கள்மேல் சேலோமித்தும் அவனுடைய சகோதரர்களும் பொறுப்பாளர்களாக இருந்தார்கள்."
+  },
+  {
+    "quiz_date": "2027-06-30",
+    "sort_order": 5,
+    "question_en": "What principle guided the assignment of the singers' divisions?",
+    "question_ta": "பாடகர்களின் வகுப்புகளை ஒதுக்குவதற்கு எந்த முறை பயன்படுத்தப்பட்டது?",
+    "options_en": [
+      "They competed in battle",
+      "They cast lots for their duties",
+      "They inherited posts only by wealth",
+      "The king chose them by age alone"
+    ],
+    "options_ta": [
+      "போரில் போட்டியிட்டார்கள்",
+      "தங்கள் பணிகளுக்குச் சீட்டுப்போட்டார்கள்",
+      "செல்வத்தின் அடிப்படையில் மட்டுமே பதவிகளைப் பெற்றார்கள்",
+      "வயதின் அடிப்படையில் மட்டுமே ராஜா தேர்ந்தெடுத்தார்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "1 Chronicles 25:8",
+    "explanation_en": "The singers cast lots for their duties, young and old alike.",
+    "explanation_ta": "இளையவர்களும் முதியவர்களும் தங்கள் பணிகளுக்குச் சீட்டுப்போட்டார்கள்."
+  },
+  {
+    "quiz_date": "2027-07-01",
+    "sort_order": 1,
+    "question_en": "According to Romans 12, how should believers present their bodies to God?",
+    "question_ta": "ரோமர் 12-ன்படி விசுவாசிகள் தங்கள் சரீரங்களை எவ்வாறு தேவனுக்கு ஒப்புக்கொடுக்க வேண்டும்?",
+    "options_en": [
+      "As an instrument for selfish ambition",
+      "As a possession of the world",
+      "As a living, holy, acceptable sacrifice",
+      "As something unimportant"
+    ],
+    "options_ta": [
+      "சுயநல ஆசைக்கான கருவியாக",
+      "உலகத்திற்குச் சொந்தமானதாக",
+      "ஜீவனுள்ளதும் பரிசுத்தமும் தேவனுக்குப் பிரியமுமான பலியாக",
+      "முக்கியமற்ற ஒன்றாக"
+    ],
+    "correct_option": "C",
+    "bible_reference": "Romans 12:1",
+    "explanation_en": "Paul urges believers to present their bodies as a living sacrifice, holy and acceptable to God.",
+    "explanation_ta": "தங்கள் சரீரங்களை ஜீவனுள்ளதும் பரிசுத்தமும் தேவனுக்குப் பிரியமுமான பலியாக ஒப்புக்கொடுக்கும்படி பவுல் அறிவுறுத்துகிறார்."
+  },
+  {
+    "quiz_date": "2027-07-01",
+    "sort_order": 2,
+    "question_en": "What did David tell Solomon to do with a whole heart and a willing mind?",
+    "question_ta": "முழு இருதயத்தோடும் மனவிருப்பத்தோடும் என்ன செய்யும்படி தாவீது சாலொமோனிடம் கூறினான்?",
+    "options_en": [
+      "Seek foreign riches",
+      "Build his own fame",
+      "Avoid the work of the temple",
+      "Seek and serve the Lord"
+    ],
+    "options_ta": [
+      "அந்நிய செல்வத்தைத் தேட",
+      "தன் புகழை உருவாக்க",
+      "ஆலயப் பணியைத் தவிர்க்க",
+      "கர்த்தரைத் தேடி அவருக்குச் சேவைசெய்ய"
+    ],
+    "correct_option": "D",
+    "bible_reference": "1 Chronicles 28:9",
+    "explanation_en": "David urged Solomon to know the God of his father and serve Him with a willing mind.",
+    "explanation_ta": "தன் தகப்பனுடைய தேவனை அறிந்து மனவிருப்பத்தோடு அவருக்குச் சேவைசெய்யும்படி தாவீது சாலொமோனை அறிவுறுத்தினான்."
+  },
+  {
+    "quiz_date": "2027-07-01",
+    "sort_order": 3,
+    "question_en": "What does Romans 12 say believers should do with their spiritual gifts?",
+    "question_ta": "ஆவிக்குரிய வரங்களைக் குறித்து விசுவாசிகள் என்ன செய்யவேண்டும் என்று ரோமர் 12 கூறுகிறது?",
+    "options_en": [
+      "Use them faithfully according to the grace given",
+      "Hide them from everyone",
+      "Use them to gain status",
+      "Compare them to boast over others"
+    ],
+    "options_ta": [
+      "கொடுக்கப்பட்ட கிருபையின்படி உண்மையுடன் பயன்படுத்த வேண்டும்",
+      "அவற்றை எல்லாரிடமிருந்தும் மறைக்க வேண்டும்",
+      "அந்தஸ்தைப் பெற அவற்றைப் பயன்படுத்த வேண்டும்",
+      "மற்றவர்களைவிட மேன்மைபாராட்ட ஒப்பிட வேண்டும்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Romans 12:6-8",
+    "explanation_en": "Paul lists different gifts and urges each person to use them faithfully.",
+    "explanation_ta": "பல்வேறு வரங்களைப் பட்டியலிட்டு ஒவ்வொருவரும் அவற்றை உண்மையுடன் பயன்படுத்தும்படி பவுல் அறிவுறுத்துகிறார்."
+  },
+  {
+    "quiz_date": "2027-07-01",
+    "sort_order": 4,
+    "question_en": "What does Psalm 96 invite all the earth to do?",
+    "question_ta": "பூமியெங்கும் உள்ளவர்களைச் சங்கீதம் 96 எதற்காக அழைக்கிறது?",
+    "options_en": [
+      "Worship the works of human hands",
+      "Sing a new song to the Lord",
+      "Fear the power of idols",
+      "Keep God's salvation hidden"
+    ],
+    "options_ta": [
+      "மனிதக் கைகளின் கிரியைகளை வணங்க",
+      "கர்த்தருக்குப் புதிய பாடலைப் பாட",
+      "விக்கிரகங்களின் வல்லமைக்குப் பயப்பட",
+      "தேவனுடைய இரட்சிப்பை மறைக்க"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Psalm 96:1-3",
+    "explanation_en": "The psalm calls all the earth to sing to the Lord and declare His salvation and glory.",
+    "explanation_ta": "கர்த்தருக்குப் பாடி அவருடைய இரட்சிப்பையும் மகிமையையும் அறிவிக்கும்படி பூமியனைத்தையும் இந்தச் சங்கீதம் அழைக்கிறது."
+  },
+  {
+    "quiz_date": "2027-07-01",
+    "sort_order": 5,
+    "question_en": "According to Romans 12, how should believers respond to those who persecute them?",
+    "question_ta": "தங்களைத் துன்பப்படுத்துகிறவர்களுக்கு விசுவாசிகள் எவ்வாறு பதிலளிக்க வேண்டும் என்று ரோமர் 12 கூறுகிறது?",
+    "options_en": [
+      "Take revenge immediately",
+      "Refuse to pray for them",
+      "Bless them and do not curse",
+      "Return evil for evil"
+    ],
+    "options_ta": [
+      "உடனே பழிவாங்க வேண்டும்",
+      "அவர்களுக்காக ஜெபிக்க மறுக்க வேண்டும்",
+      "அவர்களை ஆசீர்வதிக்க வேண்டும்; சபிக்கக்கூடாது",
+      "தீமைக்குத் தீமையால் பதிலளிக்க வேண்டும்"
+    ],
+    "correct_option": "C",
+    "bible_reference": "Romans 12:14",
+    "explanation_en": "Paul commands believers to bless those who persecute them and not to curse.",
+    "explanation_ta": "தங்களைத் துன்பப்படுத்துகிறவர்களை ஆசீர்வதிக்கவும் சபிக்காமலிருக்கவும் பவுல் கட்டளையிடுகிறார்."
   }
 ]
