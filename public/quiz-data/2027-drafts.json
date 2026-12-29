@@ -6888,24 +6888,24 @@
   {
     "quiz_date": "2027-03-11",
     "sort_order": 4,
-    "question_en": "What happened when Aaron's staff was kept before the testimony?",
-    "question_ta": "சாட்சிப்பெட்டிக்கு முன்பாக ஆரோனின் கோல் வைக்கப்பட்டபோது என்ன நடந்தது?",
+    "question_en": "What did Balaam prophesy about the ruler who would come from Jacob?",
+    "question_ta": "யாக்கோபிலிருந்து வரப்போகும் ஆட்சியாளரைப் பற்றி பிலேயாம் என்ன தீர்க்கதரிசனம் கூறினான்?",
     "options_en": [
-      "It caught fire",
-      "It became a stone",
-      "It disappeared",
-      "It budded and produced almonds"
+      "A star would come out of Jacob and a sceptre would rise out of Israel",
+      "Israel would have no king",
+      "Moab would rule Israel forever",
+      "The people would return to Egypt"
     ],
     "options_ta": [
-      "அது தீப்பற்றியது",
-      "அது கல்லாக மாறியது",
-      "அது மறைந்துபோனது",
-      "அது துளிர்த்து வாதுமைப் பழங்களைத் தந்தது"
+      "யாக்கோபிலிருந்து ஒரு நட்சத்திரமும் இஸ்ரவேலிலிருந்து ஒரு செங்கோலும் எழும்பும்",
+      "இஸ்ரவேலுக்கு ராஜா இருக்கமாட்டார்",
+      "மோவாப் என்றென்றும் இஸ்ரவேலை ஆளும்",
+      "ஜனங்கள் எகிப்துக்குத் திரும்புவார்கள்"
     ],
-    "bible_reference": "Numbers 17:8",
+    "bible_reference": "Numbers 24:17",
     "correct_option": "D",
-    "explanation_en": "The budding staff was a sign of God's chosen priesthood.",
-    "explanation_ta": "துளிர்த்த கோல் தேவனால் தேர்ந்தெடுக்கப்பட்ட ஆசாரியத்துவத்தின் அடையாளமாக இருந்தது."
+    "explanation_en": "Balaam spoke of a star from Jacob and a sceptre from Israel, pointing to a coming ruler.",
+    "explanation_ta": "யாக்கோபிலிருந்து நட்சத்திரமும் இஸ்ரவேலிலிருந்து செங்கோலும் எழும்பும் என்று பிலேயாம் வரப்போகும் ஆட்சியாளரைக் குறித்து கூறினான்."
   },
   {
     "quiz_date": "2027-03-11",
