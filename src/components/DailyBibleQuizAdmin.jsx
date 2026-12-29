@@ -22,23 +22,27 @@ export default function DailyBibleQuizAdmin({supabase,session}) {
       const rows=await response.json();
       if(!Array.isArray(rows)||rows.length===0) throw new Error('No prepared drafts are available in the import file yet.');
       if(rows.some(q=>!q.quiz_date||!q.sort_order||!q.question_en||!q.question_ta||!Array.isArray(q.options_en)||q.options_en.length!==4||!Array.isArray(q.options_ta)||q.options_ta.length!==4||!q.correct_option||!q.bible_reference||!q.explanation_en||!q.explanation_ta)) throw new Error('The prepared file contains an incomplete question. No import was started.');
-      const questionRows=rows.map(q=>({quiz_date:q.quiz_date,sort_order:q.sort_order,question_en:q.question_en,question_ta:q.question_ta,options_en:q.options_en,options_ta:q.options_ta,bible_reference:q.bible_reference,published:false,created_by:session.user.id}));
-      const {error:questionError}=await supabase.from('daily_quiz_questions').upsert(questionRows,{onConflict:'quiz_date,sort_order'});
-      if(questionError) throw questionError;
-      const dates=[...new Set(rows.map(q=>q.quiz_date))];
-      const {data:saved,error:readError}=await supabase.from('daily_quiz_questions').select('id,quiz_date,sort_order').in('quiz_date',dates);
-      if(readError) throw readError;
-      const byKey=new Map(saved.map(q=>[q.quiz_date+'|'+q.sort_order,q.id]));
-      const keys=rows.map(q=>({question_id:byKey.get(q.quiz_date+'|'+q.sort_order),correct_option:q.correct_option,explanation_en:q.explanation_en,explanation_ta:q.explanation_ta,updated_at:new Date().toISOString()}));
-      if(keys.some(k=>!k.question_id)) throw new Error('Questions were saved, but some answer keys could not be matched. Please contact support before publishing.');
-      const {error:keyError}=await supabase.from('daily_quiz_answer_keys').upsert(keys,{onConflict:'question_id'});
-      if(keyError) throw keyError;
+      const chunkSize=200;
+      for(let offset=0;offset<rows.length;offset+=chunkSize){
+        const chunk=rows.slice(offset,offset+chunkSize);
+        const questionRows=chunk.map(q=>({quiz_date:q.quiz_date,sort_order:q.sort_order,question_en:q.question_en,question_ta:q.question_ta,options_en:q.options_en,options_ta:q.options_ta,bible_reference:q.bible_reference,published:false,created_by:session.user.id}));
+        const {error:questionError}=await supabase.from('daily_quiz_questions').upsert(questionRows,{onConflict:'quiz_date,sort_order'});
+        if(questionError) throw questionError;
+        const dates=[...new Set(chunk.map(q=>q.quiz_date))];
+        const {data:saved,error:readError}=await supabase.from('daily_quiz_questions').select('id,quiz_date,sort_order').in('quiz_date',dates);
+        if(readError) throw readError;
+        const byKey=new Map(saved.map(q=>[q.quiz_date+'|'+q.sort_order,q.id]));
+        const keys=chunk.map(q=>({question_id:byKey.get(q.quiz_date+'|'+q.sort_order),correct_option:q.correct_option,explanation_en:q.explanation_en,explanation_ta:q.explanation_ta,updated_at:new Date().toISOString()}));
+        if(keys.some(k=>!k.question_id)) throw new Error('Questions were saved, but some answer keys could not be matched. Please contact support before publishing.');
+        const {error:keyError}=await supabase.from('daily_quiz_answer_keys').upsert(keys,{onConflict:'question_id'});
+        if(keyError) throw keyError;
+        setMessage('Imported '+Math.min(offset+chunk.length,rows.length)+' of '+rows.length+' prepared questions…');
+      }
       setMessage(rows.length+' prepared questions imported as unpublished drafts. Review them before publishing.');
-      loadQuestions();
+      await loadQuestions();
     }catch(error){setMessage(error.message||'Import failed.');}
     finally{setImportBusy(false);}
   }
-
   useEffect(()=>{loadQuestions()},[date]);
   async function loadQuestions(){
     const {data,error}=await supabase.from('daily_quiz_questions').select('id,sort_order,question_en,question_ta,options_en,options_ta,bible_reference,published,daily_quiz_answer_keys(correct_option,explanation_en,explanation_ta)').eq('quiz_date',date).order('sort_order');
