@@ -3848,5 +3848,775 @@
     "correct_option": "A",
     "explanation_en": "The psalm declares that dominion belongs to the Lord and He rules over the nations.",
     "explanation_ta": "ஆளுகை கர்த்தருக்குரியது; அவர் ஜாதிகளின்மேல் ஆளுகை செய்கிறார் என்று சங்கீதம் அறிவிக்கிறது."
+  },
+  {
+    "quiz_date": "2027-02-12",
+    "sort_order": 1,
+    "question_en": "Who did Jesus call to follow Him while he was sitting at the tax office?",
+    "question_ta": "வரி வசூலிக்கும் இடத்தில் உட்கார்ந்திருந்தபோது தம்மைப் பின்பற்றும்படி இயேசு யாரை அழைத்தார்?",
+    "options_en": [
+      "Levi",
+      "Peter",
+      "Jairus",
+      "Bartimaeus"
+    ],
+    "options_ta": [
+      "லேவி",
+      "பேதுரு",
+      "யவீரு",
+      "பர்த்திமேயு"
+    ],
+    "bible_reference": "Mark 2:14",
+    "correct_option": "A",
+    "explanation_en": "Jesus called Levi, the son of Alphaeus, to follow Him.",
+    "explanation_ta": "அல்பேயுவின் மகனாகிய லேவியை இயேசு தம்மைப் பின்பற்ற அழைத்தார்."
+  },
+  {
+    "quiz_date": "2027-02-12",
+    "sort_order": 2,
+    "question_en": "What did Jesus say the sick need?",
+    "question_ta": "வியாதியுள்ளவர்களுக்கு எது தேவை என்று இயேசு கூறினார்?",
+    "options_en": [
+      "A physician",
+      "A judge",
+      "A soldier",
+      "A teacher"
+    ],
+    "options_ta": [
+      "வைத்தியன்",
+      "நியாயாதிபதி",
+      "போர்வீரன்",
+      "போதகர்"
+    ],
+    "bible_reference": "Mark 2:17",
+    "correct_option": "B",
+    "explanation_en": "Jesus said that those who are sick need a physician; He came to call sinners.",
+    "explanation_ta": "வியாதியுள்ளவர்களுக்கு வைத்தியன் தேவை என்றும், பாவிகளை அழைக்க வந்ததாகவும் இயேசு கூறினார்."
+  },
+  {
+    "quiz_date": "2027-02-12",
+    "sort_order": 3,
+    "question_en": "On what day did Jesus say the Son of man is Lord?",
+    "question_ta": "எந்த நாளுக்கு மனுஷகுமாரன் ஆண்டவராயிருக்கிறார் என்று இயேசு கூறினார்?",
+    "options_en": [
+      "Passover",
+      "The Sabbath",
+      "The Day of Atonement",
+      "The new moon"
+    ],
+    "options_ta": [
+      "பஸ்கா",
+      "ஓய்வுநாள்",
+      "பாவநிவாரண நாள்",
+      "அமாவாசை"
+    ],
+    "bible_reference": "Mark 2:27-28",
+    "correct_option": "C",
+    "explanation_en": "Jesus taught that the Sabbath was made for man and that the Son of man is Lord also of the Sabbath.",
+    "explanation_ta": "ஓய்வுநாள் மனுஷனுக்காக உண்டாக்கப்பட்டது என்றும், மனுஷகுமாரன் ஓய்வுநாளுக்கும் ஆண்டவர் என்றும் இயேசு போதித்தார்."
+  },
+  {
+    "quiz_date": "2027-02-12",
+    "sort_order": 4,
+    "question_en": "What material did the Israelites use abundantly for the tabernacle curtains?",
+    "question_ta": "வாசஸ்தலத்தின் திரைகளுக்காக இஸ்ரவேலர் மிகுதியாக எதைப் பயன்படுத்தினர்?",
+    "options_en": [
+      "Iron",
+      "Leather only",
+      "Silver",
+      "Fine linen and blue, purple and scarlet materials"
+    ],
+    "options_ta": [
+      "இரும்பு",
+      "தோல் மாத்திரம்",
+      "வெள்ளி",
+      "மெல்லிய பஞ்சுநூலும் நீலம், இரத்தாம்பரம், சிவப்பு நூலும்"
+    ],
+    "bible_reference": "Exodus 35:25-26; 36:8",
+    "correct_option": "D",
+    "explanation_en": "Skilled women spun yarn, and the workmen made the tabernacle curtains from the specified materials.",
+    "explanation_ta": "திறமையுள்ள பெண்கள் நூல் நூற்றார்கள்; வேலைக்காரர்கள் குறிப்பிடப்பட்ட பொருட்களால் வாசஸ்தலத் திரைகளைச் செய்தார்கள்."
+  },
+  {
+    "quiz_date": "2027-02-12",
+    "sort_order": 5,
+    "question_en": "Why did Moses tell the people to stop bringing offerings for the tabernacle?",
+    "question_ta": "வாசஸ்தலத்திற்காக காணிக்கைகள் கொண்டுவருவதை நிறுத்தும்படி மோசே ஏன் சொன்னார்?",
+    "options_en": [
+      "There was already more than enough",
+      "The work had been cancelled",
+      "The people had forgotten the plan",
+      "The materials were unsuitable"
+    ],
+    "options_ta": [
+      "தேவைக்கு அதிகமாகவே பொருட்கள் இருந்தன",
+      "வேலை ரத்துசெய்யப்பட்டது",
+      "ஜனங்கள் திட்டத்தை மறந்துவிட்டார்கள்",
+      "பொருட்கள் பொருத்தமற்றவையாக இருந்தன"
+    ],
+    "bible_reference": "Exodus 36:5-7",
+    "correct_option": "A",
+    "explanation_en": "The people brought more than enough, so Moses announced that no more contributions were needed.",
+    "explanation_ta": "ஜனங்கள் தேவைக்கு அதிகமாகக் கொண்டுவந்ததால் இனி காணிக்கை தேவையில்லை என்று மோசே அறிவித்தார்."
+  },
+  {
+    "quiz_date": "2027-02-13",
+    "sort_order": 1,
+    "question_en": "What did Jesus do for the man with the withered hand?",
+    "question_ta": "சூம்பின கையையுடைய மனிதனுக்கு இயேசு என்ன செய்தார்?",
+    "options_en": [
+      "He sent him away",
+      "He healed his hand",
+      "He asked him to leave the synagogue",
+      "He appointed him a ruler"
+    ],
+    "options_ta": [
+      "அவரை அனுப்பிவிட்டார்",
+      "அவருடைய கையைச் சொஸ்தமாக்கினார்",
+      "ஜெபஆலயத்தைவிட்டு வெளியேறச் சொன்னார்",
+      "அவரை அதிகாரியாக நியமித்தார்"
+    ],
+    "bible_reference": "Mark 3:1-5",
+    "correct_option": "B",
+    "explanation_en": "Jesus told the man to stretch out his hand, and it was restored.",
+    "explanation_ta": "கையை நீட்டும்படி இயேசு சொன்னார்; அவனுடைய கை சொஸ்தமானது."
+  },
+  {
+    "quiz_date": "2027-02-13",
+    "sort_order": 2,
+    "question_en": "How many apostles did Jesus appoint?",
+    "question_ta": "இயேசு எத்தனை அப்போஸ்தலர்களை நியமித்தார்?",
+    "options_en": [
+      "Seven",
+      "Ten",
+      "Twelve",
+      "Seventy"
+    ],
+    "options_ta": [
+      "ஏழு",
+      "பத்து",
+      "பன்னிரண்டு",
+      "எழுபது"
+    ],
+    "bible_reference": "Mark 3:13-19",
+    "correct_option": "C",
+    "explanation_en": "Jesus appointed twelve to be with Him and to be sent out to preach.",
+    "explanation_ta": "தம்மோடு இருக்கவும் பிரசங்கிக்க அனுப்பப்படவும் இயேசு பன்னிருவரை நியமித்தார்."
+  },
+  {
+    "quiz_date": "2027-02-13",
+    "sort_order": 3,
+    "question_en": "According to Jesus, what happens to a kingdom divided against itself?",
+    "question_ta": "தனக்குத்தானே விரோதமாகப் பிரிந்திருக்கிற ராஜ்யத்திற்கு என்ன நேரிடும் என்று இயேசு கூறினார்?",
+    "options_en": [
+      "It becomes stronger",
+      "It conquers all nations",
+      "It never changes",
+      "It cannot stand"
+    ],
+    "options_ta": [
+      "அது அதிக பலமடையும்",
+      "எல்லா ஜாதிகளையும் ஜெயிக்கும்",
+      "அது ஒருபோதும் மாறாது",
+      "அது நிலைநிற்க முடியாது"
+    ],
+    "bible_reference": "Mark 3:24",
+    "correct_option": "D",
+    "explanation_en": "Jesus taught that a kingdom divided against itself cannot stand.",
+    "explanation_ta": "தனக்குத்தானே விரோதமாகப் பிரிந்திருக்கிற ராஜ்யம் நிலைநிற்க முடியாது என்று இயேசு போதித்தார்."
+  },
+  {
+    "quiz_date": "2027-02-13",
+    "sort_order": 4,
+    "question_en": "What was placed on the ark of the covenant as its covering?",
+    "question_ta": "உடன்படிக்கைப் பெட்டியின் மூடியாக எது செய்யப்பட்டது?",
+    "options_en": [
+      "A mercy seat of pure gold",
+      "A bronze plate",
+      "A wooden lid",
+      "A silver screen"
+    ],
+    "options_ta": [
+      "பசும்பொன்னினால் செய்யப்பட்ட கிருபாசனம்",
+      "வெண்கலத் தகடு",
+      "மர மூடி",
+      "வெள்ளித் திரை"
+    ],
+    "bible_reference": "Exodus 37:6",
+    "correct_option": "A",
+    "explanation_en": "Bezalel made the mercy seat of pure gold.",
+    "explanation_ta": "பெசலெயேல் பசும்பொன்னினால் கிருபாசனத்தைச் செய்தான்."
+  },
+  {
+    "quiz_date": "2027-02-13",
+    "sort_order": 5,
+    "question_en": "What was the altar of burnt offering covered with?",
+    "question_ta": "சர்வாங்க தகனபலிபீடம் எதனால் மூடப்பட்டிருந்தது?",
+    "options_en": [
+      "Gold",
+      "Brass (bronze)",
+      "Silver",
+      "Blue cloth"
+    ],
+    "options_ta": [
+      "பொன்",
+      "வெண்கலம்",
+      "வெள்ளி",
+      "நீலத் துணி"
+    ],
+    "bible_reference": "Exodus 38:1-2",
+    "correct_option": "B",
+    "explanation_en": "The altar was made of acacia wood and overlaid with brass.",
+    "explanation_ta": "பலிபீடம் சீத்திம் மரத்தால் செய்யப்பட்டு வெண்கலத்தால் மூடப்பட்டது."
+  },
+  {
+    "quiz_date": "2027-02-14",
+    "sort_order": 1,
+    "question_en": "In Jesus' parable, what did the sower sow?",
+    "question_ta": "விதைக்கிறவனுடைய உவமையில் விதைக்கிறவன் எதை விதைத்தான்?",
+    "options_en": [
+      "Wheat only",
+      "Olive branches",
+      "The word",
+      "Mustard trees"
+    ],
+    "options_ta": [
+      "கோதுமையை மாத்திரம்",
+      "ஒலிவக் கிளைகளை",
+      "வசனத்தை",
+      "கடுகு மரங்களை"
+    ],
+    "bible_reference": "Mark 4:14",
+    "correct_option": "C",
+    "explanation_en": "Jesus explained that the sower sows the word.",
+    "explanation_ta": "விதைக்கிறவன் வசனத்தை விதைக்கிறான் என்று இயேசு விளக்கினார்."
+  },
+  {
+    "quiz_date": "2027-02-14",
+    "sort_order": 2,
+    "question_en": "What happened to the seed that fell among thorns?",
+    "question_ta": "முள்ளுகளுக்குள் விழுந்த விதைக்கு என்ன நேர்ந்தது?",
+    "options_en": [
+      "It produced a hundredfold",
+      "It was eaten by birds",
+      "It grew immediately",
+      "The thorns choked it"
+    ],
+    "options_ta": [
+      "நூறுமடங்கு பலன் கொடுத்தது",
+      "பறவைகள் அதைத் தின்றன",
+      "உடனே வளர்ந்தது",
+      "முள்ளுகள் அதை நெருக்கிப்போட்டன"
+    ],
+    "bible_reference": "Mark 4:7,18-19",
+    "correct_option": "D",
+    "explanation_en": "The cares of this world and the deceitfulness of riches choke the word.",
+    "explanation_ta": "உலகக்கவலைகளும் ஐசுவரியத்தின் மயக்கமும் வசனத்தை நெருக்கிப்போடுகின்றன."
+  },
+  {
+    "quiz_date": "2027-02-14",
+    "sort_order": 3,
+    "question_en": "What did Jesus say about the mustard seed?",
+    "question_ta": "கடுகு விதையைக் குறித்து இயேசு என்ன கூறினார்?",
+    "options_en": [
+      "It is the smallest of seeds and grows into a large plant",
+      "It cannot grow in soil",
+      "It produces no branches",
+      "It must be planted in water"
+    ],
+    "options_ta": [
+      "அது விதைகளில் சிறியது; வளர்ந்து பெரிய செடியாகிறது",
+      "அது மண்ணில் வளராது",
+      "அது கிளைகளை உண்டாக்காது",
+      "அதைத் தண்ணீரில் நடவேண்டும்"
+    ],
+    "bible_reference": "Mark 4:30-32",
+    "correct_option": "A",
+    "explanation_en": "Jesus used the mustard seed to illustrate the growth of God's kingdom.",
+    "explanation_ta": "தேவனுடைய ராஜ்யத்தின் வளர்ச்சியை விளக்க இயேசு கடுகு விதையை எடுத்துக்காட்டாகக் கூறினார்."
+  },
+  {
+    "quiz_date": "2027-02-14",
+    "sort_order": 4,
+    "question_en": "What were the priests' garments made for?",
+    "question_ta": "ஆசாரியரின் வஸ்திரங்கள் எதற்காகச் செய்யப்பட்டன?",
+    "options_en": [
+      "For battle",
+      "For glory and beauty",
+      "For travelling",
+      "For ordinary farming"
+    ],
+    "options_ta": [
+      "யுத்தத்திற்காக",
+      "மகிமைக்கும் அலங்காரத்திற்கும்",
+      "பிரயாணத்திற்காக",
+      "சாதாரண விவசாயத்திற்காக"
+    ],
+    "bible_reference": "Exodus 39:1",
+    "correct_option": "B",
+    "explanation_en": "The garments were made for ministering in the sanctuary, for glory and beauty.",
+    "explanation_ta": "பரிசுத்த ஸ்தலத்தில் ஊழியம் செய்யவும் மகிமைக்கும் அலங்காரத்திற்குமாக வஸ்திரங்கள் செய்யப்பட்டன."
+  },
+  {
+    "quiz_date": "2027-02-14",
+    "sort_order": 5,
+    "question_en": "What did Moses do after seeing that all the tabernacle work was completed as commanded?",
+    "question_ta": "கட்டளையிட்டபடியே வாசஸ்தலத்தின் வேலை முடிந்ததைக் கண்ட மோசே என்ன செய்தான்?",
+    "options_en": [
+      "He changed the design",
+      "He delayed its setting up",
+      "He blessed the people",
+      "He destroyed the work"
+    ],
+    "options_ta": [
+      "வடிவத்தை மாற்றினான்",
+      "அதை நிறுவுவதைத் தாமதித்தான்",
+      "ஜனங்களை ஆசீர்வதித்தான்",
+      "வேலையை அழித்தான்"
+    ],
+    "bible_reference": "Exodus 39:43",
+    "correct_option": "C",
+    "explanation_en": "Moses inspected the work, saw that it had been done as commanded, and blessed the people.",
+    "explanation_ta": "வேலை கட்டளையிட்டபடியே செய்யப்பட்டதைக் மோசே பார்த்து ஜனங்களை ஆசீர்வதித்தான்."
+  },
+  {
+    "quiz_date": "2027-02-15",
+    "sort_order": 1,
+    "question_en": "What was the first offering described in Leviticus?",
+    "question_ta": "லேவியராகமத்தில் முதலில் விவரிக்கப்படும் பலி எது?",
+    "options_en": [
+      "The sin offering",
+      "The peace offering",
+      "The trespass offering",
+      "The burnt offering"
+    ],
+    "options_ta": [
+      "பாவநிவாரணபலி",
+      "சமாதானபலி",
+      "குற்றநிவாரணபலி",
+      "சர்வாங்க தகனபலி"
+    ],
+    "bible_reference": "Leviticus 1:1-3",
+    "correct_option": "D",
+    "explanation_en": "Leviticus begins its instructions about offerings with the burnt offering.",
+    "explanation_ta": "லேவியராகமம் பலிகளைப் பற்றிய கட்டளைகளை சர்வாங்க தகனபலியுடன் தொடங்குகிறது."
+  },
+  {
+    "quiz_date": "2027-02-15",
+    "sort_order": 2,
+    "question_en": "What kind of animal could be brought as a burnt offering from the herd?",
+    "question_ta": "மாட்டுமந்தையிலிருந்து சர்வாங்க தகனபலியாக எப்படிப்பட்ட மிருகத்தைக் கொண்டுவரலாம்?",
+    "options_en": [
+      "A male without blemish",
+      "A sick female",
+      "A blind animal",
+      "Any animal with a defect"
+    ],
+    "options_ta": [
+      "குற்றமில்லாத ஆண் மிருகம்",
+      "வியாதியுள்ள பெண் மிருகம்",
+      "குருடான மிருகம்",
+      "குறைபாடுள்ள எந்த மிருகமும்"
+    ],
+    "bible_reference": "Leviticus 1:3",
+    "correct_option": "A",
+    "explanation_en": "The offering from the herd had to be a male without blemish.",
+    "explanation_ta": "மாட்டுமந்தையிலிருந்து கொண்டுவரும் பலி குற்றமில்லாத ஆண் மிருகமாக இருக்கவேண்டும்."
+  },
+  {
+    "quiz_date": "2027-02-15",
+    "sort_order": 3,
+    "question_en": "What was not to be burned with the grain offering?",
+    "question_ta": "போஜனபலியுடன் எது எரிக்கப்படக்கூடாது?",
+    "options_en": [
+      "Oil",
+      "Frankincense",
+      "Leaven",
+      "Fine flour"
+    ],
+    "options_ta": [
+      "எண்ணெய்",
+      "தூபவர்க்கம்",
+      "புளிப்பு",
+      "மெல்லிய மாவு"
+    ],
+    "bible_reference": "Leviticus 2:11",
+    "correct_option": "C",
+    "explanation_en": "No leaven or honey was to be burned in the offering made by fire to the LORD.",
+    "explanation_ta": "கர்த்தருக்குத் தகனபலியாகச் செலுத்தப்படும் காணிக்கையில் புளிப்பும் தேனும் எரிக்கப்படக்கூடாது."
+  },
+  {
+    "quiz_date": "2027-02-15",
+    "sort_order": 4,
+    "question_en": "What did the grain offering have to include?",
+    "question_ta": "போஜனபலியில் எது சேர்க்கப்படவேண்டும்?",
+    "options_en": [
+      "Salt",
+      "Yeast",
+      "Honey",
+      "Vinegar"
+    ],
+    "options_ta": [
+      "உப்பு",
+      "புளிப்பு மாவு",
+      "தேன்",
+      "காடி"
+    ],
+    "bible_reference": "Leviticus 2:13",
+    "correct_option": "D",
+    "explanation_en": "Every grain offering was to be seasoned with the salt of the covenant of God.",
+    "explanation_ta": "ஒவ்வொரு போஜனபலியும் தேவனுடைய உடன்படிக்கையின் உப்பினால் உப்பிடப்படவேண்டும்."
+  },
+  {
+    "quiz_date": "2027-02-15",
+    "sort_order": 5,
+    "question_en": "According to Psalm 24, who may stand in God's holy place?",
+    "question_ta": "சங்கீதம் 24-ன்படி, தேவனுடைய பரிசுத்த ஸ்தலத்தில் யார் நிற்கலாம்?",
+    "options_en": [
+      "One with clean hands and a pure heart",
+      "One who trusts in idols",
+      "One who loves deceit",
+      "One who lifts up his soul to vanity"
+    ],
+    "options_ta": [
+      "சுத்தமான கைகளும் தூய இருதயமும் உள்ளவன்",
+      "விக்கிரகங்களை நம்புகிறவன்",
+      "வஞ்சகத்தை விரும்புகிறவன்",
+      "மாயைக்கு தன் ஆத்துமாவை உயர்த்துகிறவன்"
+    ],
+    "bible_reference": "Psalm 24:3-4",
+    "correct_option": "A",
+    "explanation_en": "The psalm describes the person with clean hands and a pure heart as fit to stand in God's holy place.",
+    "explanation_ta": "சுத்தமான கைகளும் தூய இருதயமும் உள்ளவனே தேவனுடைய பரிசுத்த ஸ்தலத்தில் நிற்கத்தக்கவன் என்று சங்கீதம் கூறுகிறது."
+  },
+  {
+    "quiz_date": "2027-02-16",
+    "sort_order": 1,
+    "question_en": "What did the demons call Jesus when they saw Him?",
+    "question_ta": "இயேசுவைக் கண்ட அசுத்த ஆவிகள் அவரை என்னவென்று அழைத்தன?",
+    "options_en": [
+      "Son of David",
+      "Son of the Most High God",
+      "King of the Jews",
+      "Son of Joseph"
+    ],
+    "options_ta": [
+      "தாவீதின் குமாரன்",
+      "உன்னதமான தேவனுடைய குமாரன்",
+      "யூதரின் ராஜா",
+      "யோசேப்பின் குமாரன்"
+    ],
+    "bible_reference": "Mark 5:6-7",
+    "correct_option": "B",
+    "explanation_en": "The man with the unclean spirit cried out that Jesus was the Son of the Most High God.",
+    "explanation_ta": "அசுத்த ஆவியுள்ள மனிதன் இயேசுவை உன்னதமான தேவனுடைய குமாரன் என்று கூப்பிட்டான்."
+  },
+  {
+    "quiz_date": "2027-02-16",
+    "sort_order": 2,
+    "question_en": "What happened to the woman who touched Jesus' garment?",
+    "question_ta": "இயேசுவின் வஸ்திரத்தைத் தொட்ட ஸ்திரீக்கு என்ன நடந்தது?",
+    "options_en": [
+      "She became blind",
+      "She fell asleep",
+      "Her flow of blood stopped",
+      "She lost her voice"
+    ],
+    "options_ta": [
+      "அவள் குருடானாள்",
+      "அவள் தூங்கினாள்",
+      "அவளுடைய இரத்தப்போக்கு நின்றது",
+      "அவள் குரலை இழந்தாள்"
+    ],
+    "bible_reference": "Mark 5:25-29",
+    "correct_option": "C",
+    "explanation_en": "She was healed immediately when she touched Jesus' garment in faith.",
+    "explanation_ta": "விசுவாசத்துடன் இயேசுவின் வஸ்திரத்தைத் தொட்டவுடனே அவள் சொஸ்தமானாள்."
+  },
+  {
+    "quiz_date": "2027-02-16",
+    "sort_order": 3,
+    "question_en": "What did Jesus tell Jairus after hearing that his daughter had died?",
+    "question_ta": "யவீருவின் மகள் மரித்துவிட்டாள் என்று கேட்டபின் இயேசு அவனிடம் என்ன சொன்னார்?",
+    "options_en": [
+      "Do not be afraid; only believe",
+      "Go home without hope",
+      "Ask the priests to help",
+      "Wait until tomorrow"
+    ],
+    "options_ta": [
+      "பயப்படாதே, விசுவாசமுள்ளவனாயிரு",
+      "நம்பிக்கையின்றி வீட்டிற்குப் போ",
+      "ஆசாரியர்களிடம் உதவி கேள்",
+      "நாளைவரை காத்திரு"
+    ],
+    "bible_reference": "Mark 5:35-36",
+    "correct_option": "A",
+    "explanation_en": "Jesus encouraged Jairus not to fear but to believe.",
+    "explanation_ta": "பயப்படாமல் விசுவாசிக்கும்படி இயேசு யவீருவை உற்சாகப்படுத்தினார்."
+  },
+  {
+    "quiz_date": "2027-02-16",
+    "sort_order": 4,
+    "question_en": "What was required for a sin offering when a person sinned unintentionally?",
+    "question_ta": "ஒருவன் அறியாமல் பாவஞ்செய்தால் பாவநிவாரணபலிக்காக என்ன செய்யவேண்டும்?",
+    "options_en": [
+      "Bring a perfect male goat in every case",
+      "Bring only grain",
+      "Bring no offering",
+      "Bring the offering prescribed for the case"
+    ],
+    "options_ta": [
+      "எல்லா சந்தர்ப்பத்திலும் குற்றமில்லாத ஆண் வெள்ளாட்டைக் கொண்டுவரவேண்டும்",
+      "போஜனபலியை மாத்திரம் கொண்டுவரவேண்டும்",
+      "எந்தப் பலியும் தேவையில்லை",
+      "அந்தச் சந்தர்ப்பத்திற்குக் கட்டளையிட்ட பலியைக் கொண்டுவரவேண்டும்"
+    ],
+    "bible_reference": "Leviticus 4:2-3, 27-28",
+    "correct_option": "D",
+    "explanation_en": "Leviticus gives different prescribed offerings according to the person and circumstance.",
+    "explanation_ta": "நபருக்கும் சூழ்நிலைக்கும் ஏற்றவாறு வெவ்வேறு பலிகள் லேவியராகமத்தில் கட்டளையிடப்பட்டுள்ளன."
+  },
+  {
+    "quiz_date": "2027-02-16",
+    "sort_order": 5,
+    "question_en": "What did the priest do with the blood of the sin offering?",
+    "question_ta": "பாவநிவாரணபலியின் இரத்தத்தை ஆசாரியன் என்ன செய்தான்?",
+    "options_en": [
+      "Poured it into the river",
+      "Applied it as instructed at the altar",
+      "Kept it in his home",
+      "Mixed it with flour"
+    ],
+    "options_ta": [
+      "ஆற்றில் ஊற்றினான்",
+      "பலிபீடத்தில் கட்டளையிட்டபடி தெளித்தான்",
+      "தன் வீட்டில் வைத்தான்",
+      "மாவுடன் கலந்தான்"
+    ],
+    "bible_reference": "Leviticus 4:5-7",
+    "correct_option": "B",
+    "explanation_en": "The priest applied the blood according to the instructions for the particular offering.",
+    "explanation_ta": "குறிப்பிட்ட பலிக்குக் கொடுக்கப்பட்ட கட்டளையின்படி ஆசாரியன் இரத்தத்தைப் பயன்படுத்தினான்."
+  },
+  {
+    "quiz_date": "2027-02-17",
+    "sort_order": 1,
+    "question_en": "Where did Jesus go when He sent the twelve disciples out two by two?",
+    "question_ta": "பன்னிரண்டு சீஷர்களையும் இரண்டிரண்டு பேராக அனுப்பியபோது இயேசு எங்கே சென்றார்?",
+    "options_en": [
+      "To the palace",
+      "To the desert",
+      "To the villages teaching",
+      "To Rome"
+    ],
+    "options_ta": [
+      "அரண்மனைக்கு",
+      "வனாந்தரத்திற்கு",
+      "கிராமங்களுக்குப் போதிக்க",
+      "ரோமாபுரிக்கு"
+    ],
+    "bible_reference": "Mark 6:6-7",
+    "correct_option": "C",
+    "explanation_en": "Jesus went around the villages teaching and sent the twelve out two by two.",
+    "explanation_ta": "இயேசு கிராமங்களிலே போதித்துக்கொண்டே சுற்றி வந்து பன்னிருவரையும் இரண்டிரண்டு பேராக அனுப்பினார்."
+  },
+  {
+    "quiz_date": "2027-02-17",
+    "sort_order": 2,
+    "question_en": "How many loaves and fish were available before Jesus fed the five thousand?",
+    "question_ta": "ஐயாயிரம் பேருக்கு இயேசு உணவளிப்பதற்கு முன் எத்தனை அப்பங்களும் மீன்களும் இருந்தன?",
+    "options_en": [
+      "Five loaves and two fish",
+      "Seven loaves and one fish",
+      "Two loaves and five fish",
+      "Twelve loaves and twelve fish"
+    ],
+    "options_ta": [
+      "ஐந்து அப்பங்களும் இரண்டு மீன்களும்",
+      "ஏழு அப்பங்களும் ஒரு மீனும்",
+      "இரண்டு அப்பங்களும் ஐந்து மீன்களும்",
+      "பன்னிரண்டு அப்பங்களும் பன்னிரண்டு மீன்களும்"
+    ],
+    "bible_reference": "Mark 6:38",
+    "correct_option": "A",
+    "explanation_en": "The disciples found five loaves and two fish.",
+    "explanation_ta": "சீஷர்கள் ஐந்து அப்பங்களையும் இரண்டு மீன்களையும் கண்டார்கள்."
+  },
+  {
+    "quiz_date": "2027-02-17",
+    "sort_order": 3,
+    "question_en": "What did Jesus do when He saw the disciples struggling against the wind?",
+    "question_ta": "காற்றுக்கு எதிராகப் படகைத் தள்ளுவதைக் கண்டபோது இயேசு என்ன செய்தார்?",
+    "options_en": [
+      "He left them",
+      "He walked on the sea toward them",
+      "He sent another boat",
+      "He stopped the wind from the shore"
+    ],
+    "options_ta": [
+      "அவர்களை விட்டுவிட்டார்",
+      "கடலின்மேல் நடந்து அவர்களிடத்தில் வந்தார்",
+      "வேறொரு படகை அனுப்பினார்",
+      "கரையிலிருந்து காற்றை நிறுத்தினார்"
+    ],
+    "bible_reference": "Mark 6:48-50",
+    "correct_option": "B",
+    "explanation_en": "Jesus came to them walking on the sea and told them to be of good cheer.",
+    "explanation_ta": "இயேசு கடலின்மேல் நடந்து அவர்களிடத்தில் வந்து திடன்கொள்ளும்படி சொன்னார்."
+  },
+  {
+    "quiz_date": "2027-02-17",
+    "sort_order": 4,
+    "question_en": "What was to be done with a guilt offering involving holy things?",
+    "question_ta": "பரிசுத்தமானவைகளில் குற்றம் செய்ததற்கான குற்றநிவாரணபலியுடன் வேறு என்ன செய்யவேண்டும்?",
+    "options_en": [
+      "Ignore the loss",
+      "Pay nothing",
+      "Return nothing",
+      "Make restitution and add a fifth"
+    ],
+    "options_ta": [
+      "நஷ்டத்தைப் பொருட்படுத்தாதிருக்கவேண்டும்",
+      "எதையும் செலுத்தக்கூடாது",
+      "எதையும் திருப்பிக்கொடுக்கக்கூடாது",
+      "ஈடுசெய்து அதனுடன் ஐந்தில் ஒரு பங்கைச் சேர்க்கவேண்டும்"
+    ],
+    "bible_reference": "Leviticus 5:16",
+    "correct_option": "D",
+    "explanation_en": "The person was to make restitution for the holy thing and add a fifth part.",
+    "explanation_ta": "பரிசுத்தமானதற்கான ஈட்டைச் செலுத்தி அதனுடன் ஐந்தில் ஒரு பங்கையும் சேர்க்கவேண்டும்."
+  },
+  {
+    "quiz_date": "2027-02-17",
+    "sort_order": 5,
+    "question_en": "What did the fire on the altar have to do continually?",
+    "question_ta": "பலிபீடத்திலுள்ள அக்கினி எப்படியிருக்கவேண்டும்?",
+    "options_en": [
+      "Be kept burning and never go out",
+      "Be lit only on Sabbaths",
+      "Be extinguished every evening",
+      "Be used only for grain"
+    ],
+    "options_ta": [
+      "எரிந்துகொண்டிருக்கவேண்டும்; அணையக்கூடாது",
+      "ஓய்வுநாட்களில் மாத்திரம் எரியவேண்டும்",
+      "ஒவ்வொரு மாலையும் அணைக்கப்படவேண்டும்",
+      "போஜனபலிக்காக மாத்திரம் பயன்படுத்தவேண்டும்"
+    ],
+    "bible_reference": "Leviticus 6:12-13",
+    "correct_option": "A",
+    "explanation_en": "The fire on the altar was to be kept burning continually.",
+    "explanation_ta": "பலிபீடத்திலுள்ள அக்கினி இடைவிடாமல் எரிந்துகொண்டிருக்கவேண்டும்."
+  },
+  {
+    "quiz_date": "2027-02-18",
+    "sort_order": 1,
+    "question_en": "What part of the peace offering was described as belonging to the LORD?",
+    "question_ta": "சமாதானபலியில் கர்த்தருக்குரியது என்று எது குறிப்பிடப்பட்டது?",
+    "options_en": [
+      "The horns only",
+      "The skin only",
+      "The fat",
+      "The bones"
+    ],
+    "options_ta": [
+      "கொம்புகள் மாத்திரம்",
+      "தோல் மாத்திரம்",
+      "கொழுப்பு",
+      "எலும்புகள்"
+    ],
+    "bible_reference": "Leviticus 7:22-25",
+    "correct_option": "C",
+    "explanation_en": "The fat specified in the law was not to be eaten; it belonged to the LORD.",
+    "explanation_ta": "நியாயப்பிரமாணத்தில் குறிப்பிடப்பட்ட கொழுப்பைச் சாப்பிடக்கூடாது; அது கர்த்தருக்குரியது."
+  },
+  {
+    "quiz_date": "2027-02-18",
+    "sort_order": 2,
+    "question_en": "Who was allowed to eat the wave breast and heave thigh from the peace offerings?",
+    "question_ta": "சமாதானபலிகளில் அசைவாட்டும் மார்பையும் உயர்த்தப்பட்ட தொடையையும் யார் சாப்பிடலாம்?",
+    "options_en": [
+      "The strangers only",
+      "The priest and his family as assigned",
+      "The king only",
+      "The whole camp without distinction"
+    ],
+    "options_ta": [
+      "அந்நியர்கள் மாத்திரம்",
+      "ஒதுக்கப்பட்டபடி ஆசாரியனும் அவன் குடும்பத்தாரும்",
+      "ராஜா மாத்திரம்",
+      "வித்தியாசமின்றி பாளயத்தார் அனைவரும்"
+    ],
+    "bible_reference": "Leviticus 7:31-34",
+    "correct_option": "B",
+    "explanation_en": "These portions were assigned to Aaron and his sons as a perpetual due from Israel.",
+    "explanation_ta": "இந்தப் பாகங்கள் இஸ்ரவேலரிடமிருந்து ஆரோனுக்கும் அவன் குமாரருக்கும் உரிய பங்காகக் கொடுக்கப்பட்டன."
+  },
+  {
+    "quiz_date": "2027-02-18",
+    "sort_order": 3,
+    "question_en": "What did Moses put on Aaron and his sons when he consecrated them?",
+    "question_ta": "ஆரோனையும் அவன் குமாரரையும் பிரதிஷ்டை செய்தபோது மோசே அவர்களுக்கு என்ன அணிவித்தான்?",
+    "options_en": [
+      "Royal crowns",
+      "Travel clothes",
+      "Ordinary robes",
+      "The priestly garments"
+    ],
+    "options_ta": [
+      "ராஜ கிரீடங்கள்",
+      "பிரயாண உடைகள்",
+      "சாதாரண அங்கிகள்",
+      "ஆசாரிய வஸ்திரங்கள்"
+    ],
+    "bible_reference": "Leviticus 8:7-13",
+    "correct_option": "D",
+    "explanation_en": "Moses clothed Aaron and his sons with the garments appointed for their priestly service.",
+    "explanation_ta": "ஆசாரிய ஊழியத்திற்காகக் குறிக்கப்பட்ட வஸ்திரங்களை மோசே ஆரோனுக்கும் அவன் குமாரருக்கும் அணிவித்தான்."
+  },
+  {
+    "quiz_date": "2027-02-18",
+    "sort_order": 4,
+    "question_en": "What did Moses apply to the altar and its utensils during the consecration?",
+    "question_ta": "பிரதிஷ்டையின்போது மோசே பலிபீடத்திற்கும் அதின் பணிமுட்டுகளுக்கும் எதைப் பூசினான்?",
+    "options_en": [
+      "Anointing oil",
+      "Honey",
+      "Wine",
+      "Water mixed with flour"
+    ],
+    "options_ta": [
+      "அபிஷேக தைலம்",
+      "தேன்",
+      "திராட்சரசம்",
+      "மாவு கலந்த தண்ணீர்"
+    ],
+    "bible_reference": "Leviticus 8:10-11",
+    "correct_option": "A",
+    "explanation_en": "Moses anointed the tabernacle, altar and its utensils with the anointing oil.",
+    "explanation_ta": "மோசே வாசஸ்தலத்தையும் பலிபீடத்தையும் அதின் பணிமுட்டுகளையும் அபிஷேக தைலத்தால் அபிஷேகம் செய்தான்."
+  },
+  {
+    "quiz_date": "2027-02-18",
+    "sort_order": 5,
+    "question_en": "What did Moses tell Aaron and his sons to do at the entrance of the tabernacle during their consecration?",
+    "question_ta": "பிரதிஷ்டையின் நாட்களில் வாசஸ்தல வாசலில் ஆரோனும் அவன் குமாரரும் என்ன செய்யவேண்டும் என்று மோசே சொன்னான்?",
+    "options_en": [
+      "Go to their homes",
+      "Travel to another camp",
+      "Remain there day and night for the appointed days",
+      "Offer no sacrifices"
+    ],
+    "options_ta": [
+      "தங்கள் வீடுகளுக்குப் போகவேண்டும்",
+      "வேறொரு பாளயத்திற்குப் பிரயாணம் செய்யவேண்டும்",
+      "குறிக்கப்பட்ட நாட்கள் இரவும் பகலும் அங்கேயே இருக்கவேண்டும்",
+      "பலிகள் எதையும் செலுத்தக்கூடாது"
+    ],
+    "bible_reference": "Leviticus 8:33-35",
+    "correct_option": "B",
+    "explanation_en": "They were commanded to remain at the entrance of the tabernacle for seven days and keep the LORD's charge.",
+    "explanation_ta": "ஏழு நாட்கள் வாசஸ்தல வாசலில் தங்கி கர்த்தருடைய கட்டளையைக் கைக்கொள்ளும்படி அவர்களுக்குக் கட்டளையிடப்பட்டது."
   }
 ]
