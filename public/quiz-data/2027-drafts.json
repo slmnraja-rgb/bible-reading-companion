@@ -7698,5 +7698,775 @@
     "correct_option": "B",
     "explanation_en": "Moses urged Israel to remember that the Lord Himself would fight for them.",
     "explanation_ta": "கர்த்தரே அவர்களுக்காகப் போராடுவார் என்பதை நினைவுகூர்ந்து பயப்படாதிருக்கும்படி மோசே இஸ்ரவேலை ஊக்குவித்தார்."
+  },
+  {
+    "quiz_date": "2027-03-19",
+    "sort_order": 1,
+    "question_en": "What did Jesus teach His disciples to ask the Father for in Luke 11?",
+    "question_ta": "லூக்கா 11-ல் பிதாவிடம் எதைக் கேட்கும்படி இயேசு தம் சீடர்களுக்குக் கற்பித்தார்?",
+    "options_en": [
+      "The Holy Spirit",
+      "Earthly power",
+      "A larger house",
+      "Freedom from every responsibility"
+    ],
+    "options_ta": [
+      "பரிசுத்த ஆவி",
+      "பூமிக்குரிய அதிகாரம்",
+      "பெரிய வீடு",
+      "எல்லாப் பொறுப்புகளிலிருந்தும் விடுதலை"
+    ],
+    "bible_reference": "Luke 11:13",
+    "correct_option": "A",
+    "explanation_en": "A",
+    "explanation_ta": "Jesus said the heavenly Father gives the Holy Spirit to those who ask Him."
+  },
+  {
+    "quiz_date": "2027-03-19",
+    "sort_order": 2,
+    "question_en": "What did Jesus say a lamp should be placed on so that people may see the light?",
+    "question_ta": "மக்கள் வெளிச்சத்தைக் காணும்படி விளக்கை எதன்மேல் வைக்க வேண்டும் என்று இயேசு கூறினார்?",
+    "options_en": [
+      "A covered basket",
+      "A lampstand",
+      "The floor",
+      "A closed cupboard"
+    ],
+    "options_ta": [
+      "மூடிய கூடை",
+      "விளக்குத்தண்டு",
+      "தரை",
+      "மூடிய அலமாரி"
+    ],
+    "bible_reference": "Luke 11:33",
+    "correct_option": "B",
+    "explanation_en": "A",
+    "explanation_ta": "A lamp is placed on a stand so that those who enter may see its light."
+  },
+  {
+    "quiz_date": "2027-03-19",
+    "sort_order": 3,
+    "question_en": "Which king of Bashan did Israel defeat east of the Jordan?",
+    "question_ta": "யோர்தானுக்குக் கிழக்கே இஸ்ரவேலர் பாசானின் எந்த ராஜாவைத் தோற்கடித்தார்கள்?",
+    "options_en": [
+      "Sihon",
+      "Balak",
+      "Og",
+      "Adoni-zedek"
+    ],
+    "options_ta": [
+      "சீகோன்",
+      "பாலாக்",
+      "ஓக்",
+      "அதோனிசேதேக்"
+    ],
+    "bible_reference": "Deuteronomy 3:1–3",
+    "correct_option": "C",
+    "explanation_en": "A",
+    "explanation_ta": "Israel defeated Og king of Bashan and took his territory."
+  },
+  {
+    "quiz_date": "2027-03-19",
+    "sort_order": 4,
+    "question_en": "What did Moses urge Israel to do with the statutes and judgments God had given them?",
+    "question_ta": "தேவன் கொடுத்த கட்டளைகளையும் நியாயங்களையும் குறித்து இஸ்ரவேலர் என்ன செய்யும்படி மோசே வலியுறுத்தினார்?",
+    "options_en": [
+      "Add human traditions to replace them",
+      "Hide them from their children",
+      "Follow them only during festivals",
+      "Keep and do them"
+    ],
+    "options_ta": [
+      "அவற்றுக்குப் பதிலாக மனித பாரம்பரியங்களைச் சேர்க்க வேண்டும்",
+      "அவற்றைத் தங்கள் பிள்ளைகளிடமிருந்து மறைக்க வேண்டும்",
+      "பண்டிகைக் காலத்தில் மட்டும் அவற்றைப் பின்பற்ற வேண்டும்",
+      "அவற்றைக் கைக்கொண்டு செய்ய வேண்டும்"
+    ],
+    "bible_reference": "Deuteronomy 4:1–2",
+    "correct_option": "D",
+    "explanation_en": "A",
+    "explanation_ta": "Moses called Israel to obey God's commands without adding to or taking away from them."
+  },
+  {
+    "quiz_date": "2027-03-19",
+    "sort_order": 5,
+    "question_en": "According to Psalm 41, whom does the Lord bless?",
+    "question_ta": "சங்கீதம் 41-ன்படி கர்த்தர் யாரை ஆசீர்வதிக்கிறார்?",
+    "options_en": [
+      "The one who trusts in riches",
+      "The one who considers the poor",
+      "The one who oppresses the weak",
+      "The one who seeks revenge"
+    ],
+    "options_ta": [
+      "செல்வத்தை நம்புகிறவன்",
+      "ஏழையை நினைக்கிறவன்",
+      "பலவீனரை ஒடுக்குகிறவன்",
+      "பழிவாங்குகிறவன்"
+    ],
+    "bible_reference": "Psalm 41:1",
+    "correct_option": "B",
+    "explanation_en": "A",
+    "explanation_ta": "The psalm says the Lord blesses the person who considers the poor."
+  },
+  {
+    "quiz_date": "2027-03-20",
+    "sort_order": 1,
+    "question_en": "In Luke 12, what did Jesus say a person's life does not consist of?",
+    "question_ta": "லூக்கா 12-ல் ஒருவனுடைய ஜீவன் எதில் அடங்கியிருக்கவில்லை என்று இயேசு கூறினார்?",
+    "options_en": [
+      "The love of God",
+      "Faithfulness",
+      "The abundance of possessions",
+      "Mercy toward others"
+    ],
+    "options_ta": [
+      "தேவனுடைய அன்பு",
+      "உண்மைத்தன்மை",
+      "ஆஸ்திகளின் பெருக்கம்",
+      "மற்றவர்கள்மேல் இரக்கம்"
+    ],
+    "bible_reference": "Luke 12:15",
+    "correct_option": "C",
+    "explanation_en": "A",
+    "explanation_ta": "Jesus warned that life is not measured by the abundance of possessions."
+  },
+  {
+    "quiz_date": "2027-03-20",
+    "sort_order": 2,
+    "question_en": "What did Jesus tell His disciples not to be anxious about?",
+    "question_ta": "எதைக்குறித்து கவலைப்பட வேண்டாம் என்று இயேசு தம் சீடர்களிடம் கூறினார்?",
+    "options_en": [
+      "The coming of God's kingdom",
+      "Showing mercy",
+      "Forgiving others",
+      "Their life, what they would eat, or their body, what they would wear"
+    ],
+    "options_ta": [
+      "தேவனுடைய ராஜ்யத்தின் வருகையைக் குறித்து",
+      "இரக்கம் காட்டுவதைக் குறித்து",
+      "மற்றவர்களை மன்னிப்பதைக் குறித்து",
+      "தங்கள் ஜீவனையும் உணவையும் உடையையும் குறித்து"
+    ],
+    "bible_reference": "Luke 12:22–23",
+    "correct_option": "D",
+    "explanation_en": "A",
+    "explanation_ta": "Jesus taught them to trust God's care rather than be consumed by anxiety over daily needs."
+  },
+  {
+    "quiz_date": "2027-03-20",
+    "sort_order": 3,
+    "question_en": "What is the great commandment Moses repeated in Deuteronomy 6?",
+    "question_ta": "உபாகமம் 6-ல் மோசே மீண்டும் கூறிய பிரதான கட்டளை எது?",
+    "options_en": [
+      "Love the Lord with all your heart, soul, and might",
+      "Build a palace for every tribe",
+      "Trust in military strength",
+      "Gather wealth before worship"
+    ],
+    "options_ta": [
+      "முழு இருதயத்தோடும் ஆத்துமாவோடும் பலத்தோடும் கர்த்தரை நேசிக்க வேண்டும்",
+      "ஒவ்வொரு கோத்திரத்திற்கும் அரண்மனை கட்ட வேண்டும்",
+      "இராணுவ வல்லமையை நம்ப வேண்டும்",
+      "ஆராதனைக்கு முன் செல்வம் சேர்க்க வேண்டும்"
+    ],
+    "bible_reference": "Deuteronomy 6:4–5",
+    "correct_option": "A",
+    "explanation_en": "A",
+    "explanation_ta": "Israel was commanded to love the Lord wholly, with every part of life."
+  },
+  {
+    "quiz_date": "2027-03-20",
+    "sort_order": 4,
+    "question_en": "What were the Israelites instructed to teach their children diligently?",
+    "question_ta": "தங்கள் பிள்ளைகளுக்கு விடாமுயற்சியுடன் எதைக் கற்பிக்கும்படி இஸ்ரவேலருக்குக் கட்டளையிடப்பட்டது?",
+    "options_en": [
+      "The customs of Egypt",
+      "God's commandments",
+      "The names of foreign kings",
+      "The plans of neighbouring armies"
+    ],
+    "options_ta": [
+      "எகிப்தின் பழக்கவழக்கங்கள்",
+      "தேவனுடைய கட்டளைகள்",
+      "அந்நிய ராஜாக்களின் பெயர்கள்",
+      "அண்டை நாடுகளின் படைத்திட்டங்கள்"
+    ],
+    "bible_reference": "Deuteronomy 6:6–7",
+    "correct_option": "B",
+    "explanation_en": "A",
+    "explanation_ta": "God's words were to be taught diligently to children in everyday life."
+  },
+  {
+    "quiz_date": "2027-03-20",
+    "sort_order": 5,
+    "question_en": "What did Moses say Israel should remember about the Lord's deliverance from Egypt?",
+    "question_ta": "எகிப்திலிருந்து கர்த்தர் விடுவித்ததைப் பற்றி இஸ்ரவேலர் எதை நினைவுகூர வேண்டும் என்று மோசே கூறினார்?",
+    "options_en": [
+      "They escaped by their own military power",
+      "Pharaoh willingly gave them the land",
+      "The Lord brought them out with a mighty hand",
+      "They were delivered by another nation"
+    ],
+    "options_ta": [
+      "அவர்கள் தங்கள் இராணுவ வல்லமையால் தப்பினார்கள்",
+      "பார்வோன் மனமுவந்து தேசத்தைக் கொடுத்தான்",
+      "கர்த்தர் பலத்த கரத்தினால் அவர்களை வெளியே கொண்டுவந்தார்",
+      "வேறொரு ஜாதி அவர்களை விடுவித்தது"
+    ],
+    "bible_reference": "Deuteronomy 6:21–23",
+    "correct_option": "C",
+    "explanation_en": "A",
+    "explanation_ta": "Moses reminded them that God brought them out of Egypt and gave them the promised land."
+  },
+  {
+    "quiz_date": "2027-03-21",
+    "sort_order": 1,
+    "question_en": "According to Deuteronomy 7, why did the Lord set His love on Israel?",
+    "question_ta": "உபாகமம் 7-ன்படி கர்த்தர் இஸ்ரவேல்மேல் அன்பு வைத்ததற்குக் காரணம் என்ன?",
+    "options_en": [
+      "Because they were the largest nation",
+      "Because they had the strongest army",
+      "Because they had earned His favour",
+      "Because the Lord loved them and kept His oath"
+    ],
+    "options_ta": [
+      "அவர்கள் மிகப்பெரிய ஜாதியாக இருந்ததினால்",
+      "அவர்களிடம் வலிமையான படை இருந்ததினால்",
+      "அவர்கள் அவருடைய தயவைச் சம்பாதித்ததினால்",
+      "கர்த்தர் அவர்களை நேசித்து தாம் செய்த ஆணையைக் காத்ததினால்"
+    ],
+    "bible_reference": "Deuteronomy 7:7–8",
+    "correct_option": "D",
+    "explanation_en": "A",
+    "explanation_ta": "God's choice was rooted in His love and faithfulness to His promise, not Israel's greatness."
+  },
+  {
+    "quiz_date": "2027-03-21",
+    "sort_order": 2,
+    "question_en": "What did Moses say God's discipline was like?",
+    "question_ta": "தேவனுடைய சிட்சை எதைப்போன்றது என்று மோசே கூறினார்?",
+    "options_en": [
+      "A father disciplines his son",
+      "A stranger punishes an enemy",
+      "A king rewards a soldier",
+      "A merchant trains an apprentice"
+    ],
+    "options_ta": [
+      "ஒரு தகப்பன் தன் மகனைச் சிட்சிப்பதுபோல்",
+      "ஒரு அந்நியன் சத்துருவைத் தண்டிப்பதுபோல்",
+      "ஒரு ராஜா வீரனுக்குப் பரிசளிப்பதுபோல்",
+      "ஒரு வியாபாரி சீடனைப் பயிற்றுவிப்பதுபோல்"
+    ],
+    "bible_reference": "Deuteronomy 8:5",
+    "correct_option": "A",
+    "explanation_en": "A",
+    "explanation_ta": "Moses compared the Lord's discipline to a father's loving correction of his child."
+  },
+  {
+    "quiz_date": "2027-03-21",
+    "sort_order": 3,
+    "question_en": "What did Jesus say the leaven of the Pharisees is?",
+    "question_ta": "பரிசேயருடைய புளித்தமாவு எது என்று இயேசு கூறினார்?",
+    "options_en": [
+      "Faith",
+      "Compassion",
+      "Hypocrisy",
+      "Wisdom"
+    ],
+    "options_ta": [
+      "விசுவாசம்",
+      "இரக்கம்",
+      "மாய்மாலம்",
+      "ஞானம்"
+    ],
+    "bible_reference": "Luke 12:1",
+    "correct_option": "C",
+    "explanation_en": "A",
+    "explanation_ta": "Jesus warned His disciples to beware of the hypocrisy of the Pharisees."
+  },
+  {
+    "quiz_date": "2027-03-21",
+    "sort_order": 4,
+    "question_en": "What image does Psalm 42 use to describe the soul longing for God?",
+    "question_ta": "தேவனுக்காக ஏங்கும் ஆத்துமாவை விவரிக்க சங்கீதம் 42 எந்த உருவகத்தைப் பயன்படுத்துகிறது?",
+    "options_en": [
+      "A bird building a nest",
+      "A tree bearing fruit",
+      "A shepherd finding a sheep",
+      "A deer panting for water"
+    ],
+    "options_ta": [
+      "கூடு கட்டும் பறவை",
+      "கனி கொடுக்கும் மரம்",
+      "ஆட்டைக் கண்டுபிடிக்கும் மேய்ப்பன்",
+      "நீரோடைகளை வாஞ்சித்துத் தவிக்கும் மான்"
+    ],
+    "bible_reference": "Psalm 42:1",
+    "correct_option": "D",
+    "explanation_en": "A",
+    "explanation_ta": "The psalmist compares his longing for God to a deer thirsting for streams of water."
+  },
+  {
+    "quiz_date": "2027-03-21",
+    "sort_order": 5,
+    "question_en": "What warning did Moses give Israel about becoming proud after gaining wealth?",
+    "question_ta": "செல்வம் பெருகியபின் பெருமை கொள்ளுவதைக் குறித்து மோசே இஸ்ரவேலருக்கு என்ன எச்சரிக்கை கொடுத்தார்?",
+    "options_en": [
+      "They must not forget the Lord who gave them power to gain wealth",
+      "They should boast about their own strength",
+      "They should worship the wealth itself",
+      "They should stop remembering the wilderness"
+    ],
+    "options_ta": [
+      "செல்வத்தைச் சம்பாதிக்க வல்லமை கொடுத்த கர்த்தரை மறக்கக்கூடாது",
+      "தங்கள் சொந்த வல்லமையைக் குறித்து பெருமை பேச வேண்டும்",
+      "செல்வத்தையே வணங்க வேண்டும்",
+      "வனாந்தரத்தை நினைவுகூருவதை நிறுத்த வேண்டும்"
+    ],
+    "bible_reference": "Deuteronomy 8:17–18",
+    "correct_option": "A",
+    "explanation_en": "A",
+    "explanation_ta": "Moses warned that wealth must not lead Israel to forget that God gives the ability to prosper."
+  },
+  {
+    "quiz_date": "2027-03-22",
+    "sort_order": 1,
+    "question_en": "What did Jesus say about the woman whom Satan had bound for eighteen years?",
+    "question_ta": "பதினெட்டு ஆண்டுகளாகச் சாத்தான் கட்டியிருந்த பெண்ணைக் குறித்து இயேசு என்ன கூறினார்?",
+    "options_en": [
+      "She had no place among God's people",
+      "She was a daughter of Abraham who ought to be set free",
+      "She must remain bound",
+      "She was a Roman official"
+    ],
+    "options_ta": [
+      "தேவ ஜனங்களிடத்தில் அவளுக்கு இடமில்லை",
+      "அவள் விடுதலையாக்கப்பட வேண்டிய ஆபிரகாமின் குமாரத்தி",
+      "அவள் கட்டப்பட்ட நிலையிலேயே இருக்க வேண்டும்",
+      "அவள் ரோம அதிகாரி"
+    ],
+    "bible_reference": "Luke 13:10–16",
+    "correct_option": "B",
+    "explanation_en": "A",
+    "explanation_ta": "Jesus healed her and declared that she should be released from her bondage."
+  },
+  {
+    "quiz_date": "2027-03-22",
+    "sort_order": 2,
+    "question_en": "What did Jesus compare the kingdom of God to in Luke 13?",
+    "question_ta": "லூக்கா 13-ல் தேவனுடைய ராஜ்யத்தை இயேசு எதற்கு ஒப்பிட்டார்?",
+    "options_en": [
+      "A sword and shield",
+      "A mountain and river",
+      "A palace and crown",
+      "A mustard seed and leaven"
+    ],
+    "options_ta": [
+      "பட்டயத்திற்கும் கேடகத்திற்கும்",
+      "மலைக்கும் நதிக்கும்",
+      "அரண்மனைக்கும் கிரீடத்திற்கும்",
+      "கடுகு விதைக்கும் புளித்தமாவுக்கும்"
+    ],
+    "bible_reference": "Luke 13:18–21",
+    "correct_option": "D",
+    "explanation_en": "A",
+    "explanation_ta": "Jesus used the mustard seed and leaven to illustrate the kingdom's growth and influence."
+  },
+  {
+    "quiz_date": "2027-03-22",
+    "sort_order": 3,
+    "question_en": "What did Moses say Israel should do to circumcise their hearts?",
+    "question_ta": "தங்கள் இருதயங்களை விருத்தசேதனம் செய்யும்படி இஸ்ரவேலர் என்ன செய்ய வேண்டும் என்று மோசே கூறினார்?",
+    "options_en": [
+      "Stop being stubborn",
+      "Seek greater riches",
+      "Build fortified cities",
+      "Depend on foreign rulers"
+    ],
+    "options_ta": [
+      "முரட்டாட்டம் செய்வதை நிறுத்த வேண்டும்",
+      "அதிக செல்வத்தைத் தேட வேண்டும்",
+      "அரணான பட்டணங்களைக் கட்ட வேண்டும்",
+      "அந்நிய ஆட்சியாளர்களைச் சார்ந்திருக்க வேண்டும்"
+    ],
+    "bible_reference": "Deuteronomy 10:16",
+    "correct_option": "A",
+    "explanation_en": "A",
+    "explanation_ta": "Moses called Israel to inward surrender and to stop resisting God stubbornly."
+  },
+  {
+    "quiz_date": "2027-03-22",
+    "sort_order": 4,
+    "question_en": "What did God require of Israel, according to Deuteronomy 10?",
+    "question_ta": "உபாகமம் 10-ன்படி தேவன் இஸ்ரவேலரிடத்தில் என்ன எதிர்பார்த்தார்?",
+    "options_en": [
+      "To trust in horses and chariots",
+      "To fear Him, walk in His ways, love Him, and serve Him",
+      "To seek honour from other nations",
+      "To build a kingdom for Moses"
+    ],
+    "options_ta": [
+      "குதிரைகளையும் இரதங்களையும் நம்ப வேண்டும்",
+      "அவருக்குப் பயந்து அவருடைய வழிகளில் நடந்து அவரை நேசித்து சேவிக்க வேண்டும்",
+      "மற்ற ஜாதிகளிடமிருந்து மதிப்பைத் தேட வேண்டும்",
+      "மோசேக்காக ஒரு ராஜ்யத்தைக் கட்ட வேண்டும்"
+    ],
+    "bible_reference": "Deuteronomy 10:12–13",
+    "correct_option": "B",
+    "explanation_en": "A",
+    "explanation_ta": "Moses summarized God's requirement as reverence, obedience, love, and wholehearted service."
+  },
+  {
+    "quiz_date": "2027-03-22",
+    "sort_order": 5,
+    "question_en": "According to Deuteronomy 9, why was Israel not receiving the land because of its own righteousness?",
+    "question_ta": "உபாகமம் 9-ன்படி இஸ்ரவேல் தன் சொந்த நீதியினால் தேசத்தைப் பெறவில்லை என்பதற்குக் காரணம் என்ன?",
+    "options_en": [
+      "Israel's military weakness alone",
+      "The absence of any promise",
+      "The nations' wickedness and God's promise to the patriarchs",
+      "The favour of the king of Egypt"
+    ],
+    "options_ta": [
+      "இஸ்ரவேலின் இராணுவ பலவீனம் மட்டுமே",
+      "எந்த வாக்குத்தத்தமும் இல்லாதது",
+      "அந்த ஜாதிகளின் துன்மார்க்கமும் முற்பிதாக்களுக்குத் தேவன் செய்த வாக்குத்தத்தமும்",
+      "எகிப்தின் ராஜாவின் தயவு"
+    ],
+    "bible_reference": "Deuteronomy 9:4–6",
+    "correct_option": "C",
+    "explanation_en": "A",
+    "explanation_ta": "Moses made clear that Israel's possession was not proof of its own righteousness."
+  },
+  {
+    "quiz_date": "2027-03-23",
+    "sort_order": 1,
+    "question_en": "In Luke 14, whom did Jesus say should be invited to a feast when giving a banquet?",
+    "question_ta": "லூக்கா 14-ல் விருந்து கொடுக்கும்போது யாரை அழைக்க வேண்டும் என்று இயேசு கூறினார்?",
+    "options_en": [
+      "The poor, crippled, lame, and blind",
+      "Only wealthy neighbours",
+      "Only those who can repay",
+      "Only powerful officials"
+    ],
+    "options_ta": [
+      "ஏழைகள், ஊனமுற்றோர், சப்பாணிகள், குருடர்கள்",
+      "செல்வந்த அயலார் மட்டுமே",
+      "திரும்பக் கைம்மாறு செய்யக்கூடியவர்கள் மட்டுமே",
+      "அதிகாரமுள்ள அதிகாரிகள் மட்டுமே"
+    ],
+    "bible_reference": "Luke 14:12–14",
+    "correct_option": "A",
+    "explanation_en": "A",
+    "explanation_ta": "Jesus taught generosity toward those who cannot repay, looking to God's reward."
+  },
+  {
+    "quiz_date": "2027-03-23",
+    "sort_order": 2,
+    "question_en": "What did Jesus say a disciple must be willing to do?",
+    "question_ta": "ஒரு சீடன் எதைச் செய்ய ஆயத்தமாக இருக்க வேண்டும் என்று இயேசு கூறினார்?",
+    "options_en": [
+      "Seek comfort above everything",
+      "Count the cost and put Him above all else",
+      "Avoid carrying a cross",
+      "Follow only when praised"
+    ],
+    "options_ta": [
+      "எல்லாவற்றிற்கும் மேலாக சுகத்தைத் தேட வேண்டும்",
+      "செலவை எண்ணி எல்லாவற்றிற்கும் மேலாக அவரை வைக்க வேண்டும்",
+      "சிலுவையைச் சுமப்பதைத் தவிர்க்க வேண்டும்",
+      "பாராட்டப்படும்போது மட்டுமே பின்பற்ற வேண்டும்"
+    ],
+    "bible_reference": "Luke 14:25–33",
+    "correct_option": "B",
+    "explanation_en": "A",
+    "explanation_ta": "Jesus explained that discipleship requires wholehearted commitment and counting the cost."
+  },
+  {
+    "quiz_date": "2027-03-23",
+    "sort_order": 3,
+    "question_en": "What did Moses tell Israel to place on their hearts and teach their children?",
+    "question_ta": "தங்கள் இருதயங்களில் வைத்து பிள்ளைகளுக்குக் கற்பிக்கும்படி மோசே எதைக் கூறினார்?",
+    "options_en": [
+      "The names of all neighbouring kings",
+      "The customs of the wilderness nations",
+      "The words and commandments of God",
+      "The laws of Egypt"
+    ],
+    "options_ta": [
+      "அண்டை ராஜாக்களின் பெயர்கள் அனைத்தையும்",
+      "வனாந்தர ஜாதிகளின் பழக்கவழக்கங்களை",
+      "தேவனுடைய வார்த்தைகளையும் கட்டளைகளையும்",
+      "எகிப்தின் சட்டங்களை"
+    ],
+    "bible_reference": "Deuteronomy 11:18–19",
+    "correct_option": "C",
+    "explanation_en": "A",
+    "explanation_ta": "God's words were to be kept in the heart and taught diligently to the next generation."
+  },
+  {
+    "quiz_date": "2027-03-23",
+    "sort_order": 4,
+    "question_en": "What were the Israelites commanded to do with the place the Lord would choose for His name?",
+    "question_ta": "தம்முடைய நாமம் விளங்கும்படி கர்த்தர் தெரிந்துகொள்ளும் இடத்தைக் குறித்து இஸ்ரவேலருக்கு என்ன கட்டளை கொடுக்கப்பட்டது?",
+    "options_en": [
+      "Build a rival sanctuary in every town",
+      "Avoid gathering there",
+      "Give its offerings to foreign kings",
+      "Seek that place and bring their offerings there"
+    ],
+    "options_ta": [
+      "ஒவ்வொரு ஊரிலும் போட்டிப் பரிசுத்த ஸ்தலத்தைக் கட்ட வேண்டும்",
+      "அங்கே கூடுவதைத் தவிர்க்க வேண்டும்",
+      "அதன் காணிக்கைகளை அந்நிய ராஜாக்களுக்குக் கொடுக்க வேண்டும்",
+      "அந்த இடத்தைத் தேடி தங்கள் காணிக்கைகளை அங்கே கொண்டுவர வேண்டும்"
+    ],
+    "bible_reference": "Deuteronomy 12:5–7",
+    "correct_option": "D",
+    "explanation_en": "A",
+    "explanation_ta": "Israel was to seek the place God chose and worship there with its offerings."
+  },
+  {
+    "quiz_date": "2027-03-23",
+    "sort_order": 5,
+    "question_en": "What did the psalmist ask God to do in Psalm 43?",
+    "question_ta": "சங்கீதம் 43-ல் சங்கீதக்காரன் தேவனிடம் என்ன செய்யும்படி வேண்டினார்?",
+    "options_en": [
+      "Give him an earthly throne",
+      "Send out His light and truth to lead him",
+      "Remove every responsibility",
+      "Make his enemies wealthy"
+    ],
+    "options_ta": [
+      "பூமிக்குரிய சிங்காசனத்தைக் கொடுக்க",
+      "தம்முடைய வெளிச்சத்தையும் சத்தியத்தையும் அனுப்பி வழிநடத்த",
+      "எல்லாப் பொறுப்புகளையும் நீக்க",
+      "தன் சத்துருக்களைச் செல்வந்தராக்க"
+    ],
+    "bible_reference": "Psalm 43:3",
+    "correct_option": "B",
+    "explanation_en": "A",
+    "explanation_ta": "The psalmist prayed for God's light and truth to guide him to God's holy dwelling."
+  },
+  {
+    "quiz_date": "2027-03-24",
+    "sort_order": 1,
+    "question_en": "In the parable of the lost sheep, how does the shepherd respond when he finds the sheep?",
+    "question_ta": "காணாமற்போன ஆட்டின் உவமையில் ஆட்டைக் கண்டுபிடித்த மேய்ப்பன் எவ்வாறு செயல்படுகிறான்?",
+    "options_en": [
+      "He leaves it behind",
+      "He sells it immediately",
+      "He rejoices and carries it home",
+      "He punishes the other sheep"
+    ],
+    "options_ta": [
+      "அதை அங்கேயே விட்டுவிடுகிறான்",
+      "உடனே அதை விற்றுவிடுகிறான்",
+      "சந்தோஷப்பட்டு அதைத் தன் வீட்டிற்குச் சுமந்து செல்கிறான்",
+      "மற்ற ஆடுகளைத் தண்டிக்கிறான்"
+    ],
+    "bible_reference": "Luke 15:4–6",
+    "correct_option": "C",
+    "explanation_en": "A",
+    "explanation_ta": "The shepherd rejoices because the lost sheep has been found and restored."
+  },
+  {
+    "quiz_date": "2027-03-24",
+    "sort_order": 2,
+    "question_en": "What did the father do when he saw his returning prodigal son?",
+    "question_ta": "திரும்பிவந்த ஊதாரி மகனைக் கண்ட தகப்பன் என்ன செய்தார்?",
+    "options_en": [
+      "He refused to speak to him",
+      "He sent him away again",
+      "He demanded payment first",
+      "He ran, embraced him, and kissed him"
+    ],
+    "options_ta": [
+      "அவனுடன் பேச மறுத்தார்",
+      "மீண்டும் அவனை அனுப்பிவிட்டார்",
+      "முதலில் பணம் கேட்டு வற்புறுத்தினார்",
+      "ஓடி அவனை அணைத்து முத்தமிட்டார்"
+    ],
+    "bible_reference": "Luke 15:20",
+    "correct_option": "D",
+    "explanation_en": "A",
+    "explanation_ta": "The father welcomed his returning son with compassion and affection."
+  },
+  {
+    "quiz_date": "2027-03-24",
+    "sort_order": 3,
+    "question_en": "What did Deuteronomy 13 teach Israel to do if a prophet urged them to worship other gods?",
+    "question_ta": "வேறு தேவர்களை வணங்கும்படி ஒரு தீர்க்கதரிசி தூண்டினால் இஸ்ரவேலர் என்ன செய்ய வேண்டும் என்று உபாகமம் 13 கற்பித்தது?",
+    "options_en": [
+      "Reject the message and remain faithful to the Lord",
+      "Follow the prophet because of signs",
+      "Combine the worship of all gods",
+      "Ask neighbouring nations to decide"
+    ],
+    "options_ta": [
+      "அந்தச் செய்தியை நிராகரித்து கர்த்தருக்கு உண்மையாயிருக்க வேண்டும்",
+      "அடையாளங்களைக் கண்டதால் தீர்க்கதரிசியைப் பின்பற்ற வேண்டும்",
+      "எல்லாத் தேவர்களின் வழிபாட்டையும் ஒன்றுசேர்க்க வேண்டும்",
+      "அண்டை ஜாதிகளிடம் தீர்மானிக்கச் சொல்ல வேண்டும்"
+    ],
+    "bible_reference": "Deuteronomy 13:1–4",
+    "correct_option": "A",
+    "explanation_en": "A",
+    "explanation_ta": "Even impressive signs were not to lead Israel away from the Lord."
+  },
+  {
+    "quiz_date": "2027-03-24",
+    "sort_order": 4,
+    "question_en": "Which animals does Deuteronomy 14 identify as clean among those that chew the cud and divide the hoof?",
+    "question_ta": "அசைபோட்டு குளம்பைப் பிளந்த மிருகங்களில் எவற்றை உண்ணத்தக்கவையாக உபாகமம் 14 குறிப்பிடுகிறது?",
+    "options_en": [
+      "The camel, hare, and rock badger",
+      "The pig and horse",
+      "The ox, sheep, and goat",
+      "The lion and bear"
+    ],
+    "options_ta": [
+      "ஒட்டகம், முயல், கற்பாறை முயல்",
+      "பன்றி, குதிரை",
+      "மாடு, செம்மறியாடு, வெள்ளாடு",
+      "சிங்கம், கரடி"
+    ],
+    "bible_reference": "Deuteronomy 14:4–6",
+    "correct_option": "C",
+    "explanation_en": "A",
+    "explanation_ta": "The passage lists the ox, sheep, and goat among the clean land animals."
+  },
+  {
+    "quiz_date": "2027-03-24",
+    "sort_order": 5,
+    "question_en": "What did Jesus say causes joy in heaven over one sinner who repents?",
+    "question_ta": "மனந்திரும்புகிற ஒரு பாவியினிமித்தம் பரலோகத்தில் சந்தோஷம் உண்டாகக் காரணம் என்ன என்று இயேசு கூறினார்?",
+    "options_en": [
+      "The sinner's wealth",
+      "The sinner's public status",
+      "The sinner's family name",
+      "The sinner's repentance"
+    ],
+    "options_ta": [
+      "பாவியின் செல்வம்",
+      "பாவியின் பொது மதிப்பு",
+      "பாவியின் குடும்பப் பெயர்",
+      "பாவி மனந்திரும்புவது"
+    ],
+    "bible_reference": "Luke 15:7, 10",
+    "correct_option": "D",
+    "explanation_en": "A",
+    "explanation_ta": "Jesus taught that heaven rejoices when a sinner repents."
+  },
+  {
+    "quiz_date": "2027-03-25",
+    "sort_order": 1,
+    "question_en": "What did Moses say should happen to a Hebrew servant in the seventh year?",
+    "question_ta": "ஏழாம் ஆண்டில் எபிரெய அடிமைக்கு என்ன செய்ய வேண்டும் என்று மோசே கூறினார்?",
+    "options_en": [
+      "He should be set free",
+      "He should be sold to another nation",
+      "He should serve for life",
+      "He should lose his family inheritance"
+    ],
+    "options_ta": [
+      "அவன் விடுதலையாக்கப்பட வேண்டும்",
+      "அவன் வேறொரு ஜாதிக்கு விற்கப்பட வேண்டும்",
+      "அவன் வாழ்நாள் முழுவதும் வேலை செய்ய வேண்டும்",
+      "அவன் குடும்பச் சுதந்தரத்தை இழக்க வேண்டும்"
+    ],
+    "bible_reference": "Deuteronomy 15:12",
+    "correct_option": "A",
+    "explanation_en": "A",
+    "explanation_ta": "A Hebrew servant was to be released in the seventh year according to the instruction."
+  },
+  {
+    "quiz_date": "2027-03-25",
+    "sort_order": 2,
+    "question_en": "What did God command Israel to do when giving to a poor brother?",
+    "question_ta": "ஏழையான சகோதரனுக்குக் கொடுக்கும்போது இஸ்ரவேலர் என்ன செய்ய வேண்டும் என்று தேவன் கட்டளையிட்டார்?",
+    "options_en": [
+      "Refuse because the seventh year was near",
+      "Give generously and not with a grudging heart",
+      "Lend only to the wealthy",
+      "Give only after public praise"
+    ],
+    "options_ta": [
+      "ஏழாம் ஆண்டு நெருங்குவதால் மறுக்க வேண்டும்",
+      "தாராளமாகவும் மனவருத்தமின்றியும் கொடுக்க வேண்டும்",
+      "செல்வந்தருக்கே கடன் கொடுக்க வேண்டும்",
+      "பொது பாராட்டுக்குப் பிறகே கொடுக்க வேண்டும்"
+    ],
+    "bible_reference": "Deuteronomy 15:7–10",
+    "correct_option": "B",
+    "explanation_en": "A",
+    "explanation_ta": "God called His people to open their hands and give willingly to those in need."
+  },
+  {
+    "quiz_date": "2027-03-25",
+    "sort_order": 3,
+    "question_en": "Which three annual feasts did Moses name in Deuteronomy 16?",
+    "question_ta": "உபாகமம் 16-ல் மோசே குறிப்பிட்ட மூன்று ஆண்டு பண்டிகைகள் எவை?",
+    "options_en": [
+      "Trumpets, Purim, and Dedication",
+      "New Moon, Sabbath, and Jubilee",
+      "Harvest, Esther, and Pentecost only",
+      "Passover/Unleavened Bread, Weeks, and Tabernacles"
+    ],
+    "options_ta": [
+      "எக்காளம், பூரீம், பிரதிஷ்டை",
+      "அமாவாசை, ஓய்வுநாள், யூபிலி",
+      "அறுவடை, எஸ்தர், பெந்தெகொஸ்தே மட்டும்",
+      "பஸ்கா/புளிப்பில்லா அப்பம், வாரங்களின் பண்டிகை, கூடாரப்பண்டிகை"
+    ],
+    "bible_reference": "Deuteronomy 16:1, 9, 13",
+    "correct_option": "D",
+    "explanation_en": "A",
+    "explanation_ta": "The chapter gives instructions for the three pilgrimage feasts Israel was to observe each year."
+  },
+  {
+    "quiz_date": "2027-03-25",
+    "sort_order": 4,
+    "question_en": "What did Moses say God had done for Israel in Psalm 44's historical remembrance?",
+    "question_ta": "சங்கீதம் 44-ன் வரலாற்று நினைவுகூருதலில் இஸ்ரவேலுக்காக தேவன் என்ன செய்தார் என்று கூறப்படுகிறது?",
+    "options_en": [
+      "He drove out nations and planted Israel",
+      "He gave Israel victory through its own sword alone",
+      "He abandoned the people in Egypt",
+      "He made Israel rule over every nation"
+    ],
+    "options_ta": [
+      "ஜாதிகளைத் துரத்தி இஸ்ரவேலை நாட்டினார்",
+      "இஸ்ரவேலின் பட்டயத்தினால் மட்டுமே வெற்றி கொடுத்தார்",
+      "ஜனங்களை எகிப்தில் கைவிட்டார்",
+      "எல்லா ஜாதிகளையும் இஸ்ரவேல் ஆளும்படி செய்தார்"
+    ],
+    "bible_reference": "Psalm 44:1–3",
+    "correct_option": "A",
+    "explanation_en": "A",
+    "explanation_ta": "The psalm remembers that Israel's settlement came through God's hand and favour, not their own strength."
+  },
+  {
+    "quiz_date": "2027-03-25",
+    "sort_order": 5,
+    "question_en": "What did Moses say Israel must not do when the Lord blessed them with prosperity?",
+    "question_ta": "கர்த்தர் செழிப்பைக் கொடுக்கும்போது இஸ்ரவேலர் என்ன செய்யக்கூடாது என்று மோசே கூறினார்?",
+    "options_en": [
+      "Care for the poor",
+      "Forget the Lord and turn to other gods",
+      "Remember their deliverance",
+      "Give thanks to God"
+    ],
+    "options_ta": [
+      "ஏழைகளைக் கவனிக்க வேண்டும்",
+      "கர்த்தரை மறந்து வேறு தேவர்களிடம் திரும்பக்கூடாது",
+      "தங்கள் விடுதலையை நினைவுகூர வேண்டும்",
+      "தேவனுக்கு நன்றி செலுத்த வேண்டும்"
+    ],
+    "bible_reference": "Deuteronomy 8:11–14",
+    "correct_option": "B",
+    "explanation_en": "A",
+    "explanation_ta": "Moses warned that prosperity could lead them to forget the Lord who had delivered them."
   }
 ]
