@@ -14628,5 +14628,775 @@
     "bible_reference": "Psalm 74:12",
     "explanation_en": "The psalmist declares that God is his King of old, working salvation in the midst of the earth.",
     "explanation_ta": "தேவன் பூர்வகாலத்திலிருந்து தமது ராஜாவாக இருந்து பூமியின் நடுவே இரட்சிப்பைச் செய்கிறார் என்று சங்கீதக்காரன் அறிவிக்கிறார்."
+  },
+  {
+    "quiz_date": "2027-05-21",
+    "sort_order": 1,
+    "question_en": "Who was the first Gentile convert whose household received the Holy Spirit in the account of Acts?",
+    "question_ta": "அப்போஸ்தலர் நடபடிகளில் பரிசுத்த ஆவியைப் பெற்ற புறஜாதியாரின் வீட்டாருக்குத் தலைவராக இருந்தவர் யார்?",
+    "options_en": [
+      "Cornelius",
+      "The Ethiopian official",
+      "The jailer at Philippi",
+      "Sergius Paulus"
+    ],
+    "options_ta": [
+      "கொர்நேலியு",
+      "எத்தியோப்பிய அதிகாரி",
+      "பிலிப்பி சிறைக்காவலன்",
+      "செர்கியு பவுலு"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Acts 10:1, 44",
+    "explanation_en": "Cornelius and his household received the Holy Spirit as Peter preached to them.",
+    "explanation_ta": "பேதுரு பிரசங்கித்தபோது கொர்நேலியுவும் அவருடைய வீட்டாரும் பரிசுத்த ஆவியைப் பெற்றார்கள்."
+  },
+  {
+    "quiz_date": "2027-05-21",
+    "sort_order": 2,
+    "question_en": "What did the believers in Jerusalem do when they heard that Gentiles had received God's word?",
+    "question_ta": "புறஜாதியார் தேவவசனத்தை ஏற்றுக்கொண்டார்கள் என்று எருசலேமிலிருந்த விசுவாசிகள் கேட்டபோது என்ன செய்தார்கள்?",
+    "options_en": [
+      "They immediately rejected Peter",
+      "They glorified God, recognizing that repentance unto life was granted to Gentiles",
+      "They stopped preaching",
+      "They left Jerusalem"
+    ],
+    "options_ta": [
+      "உடனே பேதுருவை நிராகரித்தார்கள்",
+      "புறஜாதியாருக்கும் ஜீவனுக்கேதுவான மனந்திரும்புதல் அருளப்பட்டதை உணர்ந்து தேவனை மகிமைப்படுத்தினார்கள்",
+      "பிரசங்கிப்பதை நிறுத்தினார்கள்",
+      "எருசலேமை விட்டுச் சென்றார்கள்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Acts 11:18",
+    "explanation_en": "They glorified God because God had granted the Gentiles repentance unto life.",
+    "explanation_ta": "புறஜாதியாருக்கும் ஜீவனுக்கேதுவான மனந்திரும்புதலை தேவன் அருளியதால் அவர்கள் அவரை மகிமைப்படுத்தினார்கள்."
+  },
+  {
+    "quiz_date": "2027-05-21",
+    "sort_order": 3,
+    "question_en": "What did David do when Shimei cursed him during his flight from Absalom?",
+    "question_ta": "அப்சலோமிடமிருந்து தப்பியோடியபோது சிமெய் சபித்தபோது தாவீது என்ன செய்தார்?",
+    "options_en": [
+      "He ordered his immediate execution",
+      "He asked Abishai to kill him",
+      "He restrained his men and allowed the cursing",
+      "He returned to Jerusalem"
+    ],
+    "options_ta": [
+      "உடனே அவனைக் கொல்லும்படி கட்டளையிட்டார்",
+      "அபிசாயை அவனைக் கொல்லச் சொன்னார்",
+      "தன் ஆட்களைத் தடுத்து அவன் சபிக்க அனுமதித்தார்",
+      "எருசலேமுக்குத் திரும்பினார்"
+    ],
+    "correct_option": "C",
+    "bible_reference": "2 Samuel 16:10-11",
+    "explanation_en": "David restrained Abishai and considered that the Lord might have permitted Shimei's words.",
+    "explanation_ta": "தாவீது அபிசாயைத் தடுத்து, சிமெயின் வார்த்தைகளை கர்த்தர் அனுமதித்திருக்கலாம் என்று எண்ணினார்."
+  },
+  {
+    "quiz_date": "2027-05-21",
+    "sort_order": 4,
+    "question_en": "Whose counsel did Absalom reject in favor of Hushai's advice?",
+    "question_ta": "ஊசாயின் ஆலோசனையை ஏற்றுக்கொள்வதற்காக அப்சலோம் யாருடைய ஆலோசனையை நிராகரித்தான்?",
+    "options_en": [
+      "Ahithophel",
+      "Joab",
+      "Zadok",
+      "Abiathar"
+    ],
+    "options_ta": [
+      "அகித்தோப்பேல்",
+      "யோவாப்",
+      "சாதோக்கு",
+      "அபியத்தார்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "2 Samuel 17:14",
+    "explanation_en": "The Lord brought Ahithophel's good counsel to nothing so that Absalom would face trouble.",
+    "explanation_ta": "அப்சலோமுக்கு தீங்கு வரும்படி அகித்தோப்பேலின் நல்ல ஆலோசனையை கர்த்தர் பயனற்றதாக்கினார்."
+  },
+  {
+    "quiz_date": "2027-05-21",
+    "sort_order": 5,
+    "question_en": "What does Psalm 75 say about promotion or exaltation?",
+    "question_ta": "உயர்வு அல்லது மேன்மை குறித்து சங்கீதம் 75 என்ன கூறுகிறது?",
+    "options_en": [
+      "It comes only through wealth",
+      "It comes from the east or west",
+      "God is the judge who puts down one and lifts up another",
+      "It is controlled by armies"
+    ],
+    "options_ta": [
+      "அது செல்வத்தினால் மட்டுமே வருகிறது",
+      "அது கிழக்கிலிருந்தோ மேற்கிலிருந்தோ வருகிறது",
+      "ஒருவனைத் தாழ்த்தி மற்றொருவனை உயர்த்துகிற நியாயாதிபதி தேவனே",
+      "அது படைகளால் கட்டுப்படுத்தப்படுகிறது"
+    ],
+    "correct_option": "C",
+    "bible_reference": "Psalm 75:6-7",
+    "explanation_en": "Exaltation does not come from human directions; God is the judge who raises and brings down.",
+    "explanation_ta": "உயர்வு மனிதரிடமிருந்து வருவதில்லை; உயர்த்துகிறவரும் தாழ்த்துகிறவரும் தேவனே."
+  },
+  {
+    "quiz_date": "2027-05-22",
+    "sort_order": 1,
+    "question_en": "Who helped Peter escape from prison in Acts 12?",
+    "question_ta": "அப்போஸ்தலர் 12-ல் பேதுரு சிறையிலிருந்து தப்ப உதவியவர் யார்?",
+    "options_en": [
+      "An angel of the Lord",
+      "A Roman soldier",
+      "Barnabas",
+      "James"
+    ],
+    "options_ta": [
+      "கர்த்தருடைய தூதன்",
+      "ரோமப் படைவீரன்",
+      "பர்னபா",
+      "யாக்கோபு"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Acts 12:7-10",
+    "explanation_en": "An angel appeared, the chains fell from Peter's hands, and the gate opened before them.",
+    "explanation_ta": "ஒரு தூதன் தோன்றினான்; பேதுருவின் கைகளிலிருந்த சங்கிலிகள் விழுந்தன; வாசல் தானாகத் திறந்தது."
+  },
+  {
+    "quiz_date": "2027-05-22",
+    "sort_order": 2,
+    "question_en": "What were many believers doing while Peter was in prison?",
+    "question_ta": "பேதுரு சிறையில் இருந்தபோது அநேக விசுவாசிகள் என்ன செய்துகொண்டிருந்தார்கள்?",
+    "options_en": [
+      "Preparing to leave Jerusalem",
+      "Praying earnestly for him",
+      "Gathering weapons",
+      "Writing to Caesar"
+    ],
+    "options_ta": [
+      "எருசலேமை விட்டு செல்லத் தயாரானார்கள்",
+      "அவருக்காக ஊக்கமாக ஜெபித்தார்கள்",
+      "ஆயுதங்களைச் சேகரித்தார்கள்",
+      "இராயனுக்கு எழுதினார்கள்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Acts 12:5",
+    "explanation_en": "The church prayed earnestly to God for Peter while he was kept in prison.",
+    "explanation_ta": "பேதுரு சிறையில் வைக்கப்பட்டிருந்தபோது சபையார் அவருக்காக தேவனை நோக்கி ஊக்கமாக ஜெபித்தார்கள்."
+  },
+  {
+    "quiz_date": "2027-05-22",
+    "sort_order": 3,
+    "question_en": "What happened to Absalom when his mule passed under a great oak?",
+    "question_ta": "அப்சலோமின் கோவேறு கழுதை பெரிய கர்வாலி மரத்தின்கீழ் சென்றபோது என்ன நடந்தது?",
+    "options_en": [
+      "He fell into a river",
+      "His head became caught in the tree",
+      "He escaped to Egypt",
+      "He was captured by David"
+    ],
+    "options_ta": [
+      "ஆற்றில் விழுந்தான்",
+      "அவனுடைய தலை மரத்தில் சிக்கிக்கொண்டது",
+      "எகிப்துக்குத் தப்பிச் சென்றான்",
+      "தாவீதினால் பிடிக்கப்பட்டான்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "2 Samuel 18:9",
+    "explanation_en": "Absalom was left hanging in the oak while the mule went on.",
+    "explanation_ta": "கோவேறு கழுதை சென்றபோது அப்சலோம் கர்வாலி மரத்தில் தொங்கிக்கொண்டிருந்தான்."
+  },
+  {
+    "quiz_date": "2027-05-22",
+    "sort_order": 4,
+    "question_en": "How did David react when he heard of Absalom's death?",
+    "question_ta": "அப்சலோமின் மரணச் செய்தியைக் கேட்ட தாவீது எவ்வாறு நடந்துகொண்டார்?",
+    "options_en": [
+      "He celebrated publicly",
+      "He showed no emotion",
+      "He mourned deeply for his son",
+      "He immediately crowned Joab"
+    ],
+    "options_ta": [
+      "பொதுவாகக் கொண்டாடினார்",
+      "எந்த உணர்ச்சியையும் காட்டவில்லை",
+      "தன் மகனுக்காக மிகவும் துக்கப்பட்டார்",
+      "உடனே யோவாபுக்கு முடிசூட்டினார்"
+    ],
+    "correct_option": "C",
+    "bible_reference": "2 Samuel 18:33",
+    "explanation_en": "David was deeply moved and wished that he had died instead of Absalom.",
+    "explanation_ta": "தாவீது மிகவும் கலங்கி, அப்சலோமுக்குப் பதிலாகத் தானே மரித்திருக்கலாம் என்று விரும்பினார்."
+  },
+  {
+    "quiz_date": "2027-05-22",
+    "sort_order": 5,
+    "question_en": "According to Psalm 75, what is in the Lord's hand?",
+    "question_ta": "சங்கீதம் 75-ன்படி கர்த்தருடைய கையில் இருப்பது என்ன?",
+    "options_en": [
+      "A cup of judgment",
+      "A crown of gold",
+      "A sword of iron",
+      "A book of names"
+    ],
+    "options_ta": [
+      "நியாயத்தீர்ப்பின் பாத்திரம்",
+      "பொற்கிரீடம்",
+      "இரும்பு வாள்",
+      "பெயர்களின் புத்தகம்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Psalm 75:8",
+    "explanation_en": "The psalm describes a cup in the Lord's hand, a picture of His judgment upon wickedness.",
+    "explanation_ta": "கர்த்தருடைய கையில் ஒரு பாத்திரம் இருப்பதாக சங்கீதம் கூறுகிறது; அது துன்மார்க்கத்தின்மேல் வரும் அவருடைய நியாயத்தீர்ப்பைக் குறிக்கிறது."
+  },
+  {
+    "quiz_date": "2027-05-23",
+    "sort_order": 1,
+    "question_en": "Who was appointed commander of David's army after Joab's actions?",
+    "question_ta": "யோவாபின் செயல்களுக்குப் பிறகு தாவீதின் படைத்தலைவனாக நியமிக்கப்பட்டவர் யார்?",
+    "options_en": [
+      "Amasa",
+      "Abishai",
+      "Benaiah",
+      "Ittai"
+    ],
+    "options_ta": [
+      "அமாசா",
+      "அபிசாய்",
+      "பெனாயா",
+      "இத்தாய்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "2 Samuel 19:13",
+    "explanation_en": "David told Amasa that he would be commander of the army in place of Joab.",
+    "explanation_ta": "யோவாபுக்குப் பதிலாக அமாசா படைத்தலைவனாக இருப்பான் என்று தாவீது கூறினார்."
+  },
+  {
+    "quiz_date": "2027-05-23",
+    "sort_order": 2,
+    "question_en": "Who met David at the Jordan to help bring him back after Absalom's defeat?",
+    "question_ta": "அப்சலோம் தோற்கடிக்கப்பட்டபின் தாவீதைத் திரும்ப அழைத்துவர யோர்தானில் அவரைச் சந்தித்தவர் யார்?",
+    "options_en": [
+      "The men of Judah and a thousand men of Benjamin led by Shimei",
+      "The Philistines",
+      "The Egyptians",
+      "The priests of Bethel"
+    ],
+    "options_ta": [
+      "சிமெய் தலைமையிலான பென்யமீன் மனிதர்களும் யூதா மனிதர்களும்",
+      "பெலிஸ்தியர்",
+      "எகிப்தியர்",
+      "பெத்தேலின் ஆசாரியர்கள்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "2 Samuel 19:15-17",
+    "explanation_en": "Judah came to Gilgal to meet the king and bring him over the Jordan.",
+    "explanation_ta": "ராஜாவைச் சந்தித்து யோர்தானைக் கடந்து அழைத்துவர யூதா மக்கள் கில்காலுக்கு வந்தார்கள்."
+  },
+  {
+    "quiz_date": "2027-05-23",
+    "sort_order": 3,
+    "question_en": "What did David do when Shimei asked for forgiveness?",
+    "question_ta": "சிமெய் மன்னிப்புக் கேட்டபோது தாவீது என்ன செய்தார்?",
+    "options_en": [
+      "He ordered him to be stoned",
+      "He swore that Shimei would not be put to death that day",
+      "He sent him into exile",
+      "He refused to hear him"
+    ],
+    "options_ta": [
+      "அவனைக் கல்லெறிந்து கொல்லக் கட்டளையிட்டார்",
+      "அன்று சிமெய் கொல்லப்படமாட்டான் என்று ஆணையிட்டார்",
+      "அவனை நாடுகடத்தினார்",
+      "அவன் சொல்வதைக் கேட்க மறுத்தார்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "2 Samuel 19:19-23",
+    "explanation_en": "David spared Shimei's life and swore that he would not die.",
+    "explanation_ta": "தாவீது சிமெயின் உயிரைக் காப்பாற்றி, அவன் சாகமாட்டான் என்று ஆணையிட்டார்."
+  },
+  {
+    "quiz_date": "2027-05-23",
+    "sort_order": 4,
+    "question_en": "What does Psalm 76 say God does to the proud rulers of the earth?",
+    "question_ta": "சங்கீதம் 76-ன்படி பூமியின் பெருமையுள்ள அரசர்களுக்கு தேவன் என்ன செய்கிறார்?",
+    "options_en": [
+      "He makes them immortal",
+      "He humbles their pride and is to be feared",
+      "He gives them all kingdoms",
+      "He forgets their actions"
+    ],
+    "options_ta": [
+      "அவர்களை மரணமில்லாதவர்களாக்குகிறார்",
+      "அவர்களுடைய பெருமையைத் தாழ்த்தி, பயப்படத்தக்கவராக இருக்கிறார்",
+      "எல்லா ராஜ்யங்களையும் அவர்களுக்குக் கொடுக்கிறார்",
+      "அவர்களுடைய செயல்களை மறந்துவிடுகிறார்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Psalm 76:12",
+    "explanation_en": "God cuts off the spirit of princes and is feared by the kings of the earth.",
+    "explanation_ta": "தேவன் பிரபுக்களின் ஆவியை அடக்குகிறார்; பூமியின் ராஜாக்கள் அவருக்குப் பயப்படுகிறார்கள்."
+  },
+  {
+    "quiz_date": "2027-05-23",
+    "sort_order": 5,
+    "question_en": "Which tribe was especially involved in bringing David back, leading to tension with Israel?",
+    "question_ta": "தாவீதைத் திரும்ப அழைத்துவருவதில் முக்கியமாக ஈடுபட்டதால் இஸ்ரவேலருடன் கருத்து வேறுபாடு ஏற்பட்ட கோத்திரம் எது?",
+    "options_en": [
+      "Judah",
+      "Ephraim",
+      "Dan",
+      "Levi"
+    ],
+    "options_ta": [
+      "யூதா",
+      "எப்பிராயீம்",
+      "தாண்",
+      "லேவி"
+    ],
+    "correct_option": "A",
+    "bible_reference": "2 Samuel 19:40-43",
+    "explanation_en": "Judah brought the king over, and the other tribes questioned why they had not been consulted.",
+    "explanation_ta": "யூதா ராஜாவை அழைத்துவந்தது; தங்களிடம் ஆலோசிக்கப்படாததை மற்ற கோத்திரத்தார் கேள்வி எழுப்பினார்கள்."
+  },
+  {
+    "quiz_date": "2027-05-24",
+    "sort_order": 1,
+    "question_en": "Where were the disciples first called Christians?",
+    "question_ta": "சீஷர்கள் முதன்முதலில் கிறிஸ்தவர்கள் என்று அழைக்கப்பட்ட இடம் எது?",
+    "options_en": [
+      "Jerusalem",
+      "Antioch",
+      "Ephesus",
+      "Rome"
+    ],
+    "options_ta": [
+      "எருசலேம்",
+      "அந்தியோகியா",
+      "எபேசு",
+      "ரோமா"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Acts 11:26",
+    "explanation_en": "The disciples were first called Christians in Antioch.",
+    "explanation_ta": "சீஷர்கள் முதன்முதலில் அந்தியோகியாவில் கிறிஸ்தவர்கள் என்று அழைக்கப்பட்டார்கள்."
+  },
+  {
+    "quiz_date": "2027-05-24",
+    "sort_order": 2,
+    "question_en": "Who was sent from Jerusalem to encourage the believers in Antioch?",
+    "question_ta": "அந்தியோகியாவிலிருந்த விசுவாசிகளை ஊக்கப்படுத்த எருசலேமிலிருந்து அனுப்பப்பட்டவர் யார்?",
+    "options_en": [
+      "Barnabas",
+      "Silas",
+      "Timothy",
+      "Titus"
+    ],
+    "options_ta": [
+      "பர்னபா",
+      "சீலா",
+      "தீமோத்தேயு",
+      "தீத்து"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Acts 11:22-23",
+    "explanation_en": "Barnabas came, saw God's grace, and encouraged them to remain faithful to the Lord.",
+    "explanation_ta": "பர்னபா வந்து தேவனுடைய கிருபையைக் கண்டு, கர்த்தரிடத்தில் நிலைத்திருக்கும்படி அவர்களை ஊக்கப்படுத்தினார்."
+  },
+  {
+    "quiz_date": "2027-05-24",
+    "sort_order": 3,
+    "question_en": "In David's song, what did the Lord become for him?",
+    "question_ta": "தாவீதின் பாடலில் கர்த்தர் அவருக்கு எப்படிப்பட்டவராக இருந்தார்?",
+    "options_en": [
+      "His rock, fortress, and deliverer",
+      "His enemy",
+      "His earthly king",
+      "His judge alone"
+    ],
+    "options_ta": [
+      "அவருடைய கன்மலையும் கோட்டையும் இரட்சகரும்",
+      "அவருடைய சத்துரு",
+      "அவருடைய பூமிக்குரிய ராஜா",
+      "அவருடைய நியாயாதிபதி மட்டுமே"
+    ],
+    "correct_option": "A",
+    "bible_reference": "2 Samuel 22:2-3",
+    "explanation_en": "David praised the Lord as his rock, fortress, deliverer, and refuge.",
+    "explanation_ta": "கர்த்தர் தன் கன்மலையும் கோட்டையும் விடுவிப்பவரும் அடைக்கலமுமாயிருக்கிறார் என்று தாவீது துதித்தார்."
+  },
+  {
+    "quiz_date": "2027-05-24",
+    "sort_order": 4,
+    "question_en": "According to 2 Samuel 22, how did God respond when David called upon Him?",
+    "question_ta": "2 சாமுவேல் 22-ன்படி தாவீது கூப்பிட்டபோது தேவன் எவ்வாறு பதிலளித்தார்?",
+    "options_en": [
+      "He ignored his prayer",
+      "He heard his voice from His temple",
+      "He sent him away",
+      "He told him to trust in armies"
+    ],
+    "options_ta": [
+      "அவருடைய ஜெபத்தைப் புறக்கணித்தார்",
+      "தமது ஆலயத்திலிருந்து அவருடைய சத்தத்தைக் கேட்டார்",
+      "அவரை அனுப்பிவிட்டார்",
+      "படைகளை நம்பும்படி கூறினார்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "2 Samuel 22:7",
+    "explanation_en": "David said that in his distress he called upon the Lord, and God heard his voice.",
+    "explanation_ta": "துன்பத்தில் கர்த்தரை நோக்கிக் கூப்பிட்டபோது தேவன் தன் சத்தத்தைக் கேட்டார் என்று தாவீது கூறினார்."
+  },
+  {
+    "quiz_date": "2027-05-24",
+    "sort_order": 5,
+    "question_en": "What does Psalm 76 teach about God's dwelling and power?",
+    "question_ta": "தேவனுடைய வாசஸ்தலத்தையும் வல்லமையையும் குறித்து சங்கீதம் 76 என்ன கற்பிக்கிறது?",
+    "options_en": [
+      "He is known in Judah and His dwelling is in Zion",
+      "He dwells only in Egypt",
+      "He has no dwelling",
+      "He is weaker than earthly kings"
+    ],
+    "options_ta": [
+      "அவர் யூதாவில் அறியப்பட்டவர்; அவருடைய வாசஸ்தலம் சீயோனில் இருக்கிறது",
+      "அவர் எகிப்தில் மட்டுமே வாசம்பண்ணுகிறார்",
+      "அவருக்கு வாசஸ்தலம் இல்லை",
+      "பூமியின் ராஜாக்களைவிட பலவீனமானவர்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Psalm 76:1-2",
+    "explanation_en": "The psalm declares God's name great in Israel and His dwelling in Zion.",
+    "explanation_ta": "இஸ்ரவேலில் தேவனுடைய நாமம் மகத்தானது என்றும் அவருடைய வாசஸ்தலம் சீயோனில் இருக்கிறது என்றும் சங்கீதம் அறிவிக்கிறது."
+  },
+  {
+    "quiz_date": "2027-05-25",
+    "sort_order": 1,
+    "question_en": "Who was the first king of Israel's united monarchy after David?",
+    "question_ta": "தாவீதுக்குப் பிறகு இஸ்ரவேலின் ஒருங்கிணைந்த ராஜ்யத்தின் ராஜாவானவர் யார்?",
+    "options_en": [
+      "Solomon",
+      "Rehoboam",
+      "Adonijah",
+      "Jeroboam"
+    ],
+    "options_ta": [
+      "சாலொமோன்",
+      "ரெகொபெயாம்",
+      "அதோனியா",
+      "யெரொபெயாம்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "1 Kings 1:39",
+    "explanation_en": "Solomon was anointed king and succeeded David.",
+    "explanation_ta": "சாலொமோன் ராஜாவாக அபிஷேகம் செய்யப்பட்டு தாவீதுக்குப் பின் ராஜாவானார்."
+  },
+  {
+    "quiz_date": "2027-05-25",
+    "sort_order": 2,
+    "question_en": "Who tried to make himself king while David was old?",
+    "question_ta": "தாவீது முதிர்ந்திருந்தபோது தன்னை ராஜாவாக்க முயன்றவர் யார்?",
+    "options_en": [
+      "Nathan",
+      "Adonijah",
+      "Zadok",
+      "Benaiah"
+    ],
+    "options_ta": [
+      "நாத்தான்",
+      "அதோனியா",
+      "சாதோக்கு",
+      "பெனாயா"
+    ],
+    "correct_option": "B",
+    "bible_reference": "1 Kings 1:5",
+    "explanation_en": "Adonijah exalted himself and said that he would be king.",
+    "explanation_ta": "அதோனியா தன்னை உயர்த்திக்கொண்டு, தானே ராஜாவாவேன் என்று கூறினான்."
+  },
+  {
+    "quiz_date": "2027-05-25",
+    "sort_order": 3,
+    "question_en": "What instruction did David give Solomon concerning his walk with God?",
+    "question_ta": "தேவனோடு நடப்பதைக் குறித்து தாவீது சாலொமோனுக்கு என்ன அறிவுரை கூறினார்?",
+    "options_en": [
+      "Be strong and keep the Lord's commandments",
+      "Trust only in wealth",
+      "Avoid the law",
+      "Follow other nations' gods"
+    ],
+    "options_ta": [
+      "திடன்கொண்டு கர்த்தருடைய கட்டளைகளைக் கைக்கொள்",
+      "செல்வத்தை மட்டுமே நம்பு",
+      "நியாயப்பிரமாணத்தைத் தவிர்",
+      "மற்ற ஜாதிகளின் தெய்வங்களைப் பின்பற்று"
+    ],
+    "correct_option": "A",
+    "bible_reference": "1 Kings 2:2-3",
+    "explanation_en": "David urged Solomon to keep the Lord's ways and commandments.",
+    "explanation_ta": "கர்த்தருடைய வழிகளிலும் கட்டளைகளிலும் நடக்கும்படி தாவீது சாலொமோனை அறிவுறுத்தினார்."
+  },
+  {
+    "quiz_date": "2027-05-25",
+    "sort_order": 4,
+    "question_en": "What did Peter say when the apostles and elders discussed Gentile believers?",
+    "question_ta": "புறஜாதி விசுவாசிகளைப்பற்றி அப்போஸ்தலர்களும் மூப்பர்களும் ஆலோசித்தபோது பேதுரு என்ன வலியுறுத்தினார்?",
+    "options_en": [
+      "God made no distinction and cleansed their hearts by faith",
+      "Gentiles must first become Jews",
+      "Only circumcision saves",
+      "The gospel is only for Jerusalem"
+    ],
+    "options_ta": [
+      "தேவன் வித்தியாசம் பாராமல் விசுவாசத்தினால் அவர்களுடைய இருதயங்களைச் சுத்திகரித்தார்",
+      "புறஜாதியார் முதலில் யூதராக வேண்டும்",
+      "விருத்தசேதனம் மட்டுமே இரட்சிக்கிறது",
+      "சுவிசேஷம் எருசலேமுக்கே உரியது"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Acts 15:7-9",
+    "explanation_en": "Peter testified that God gave the Holy Spirit to Gentiles and cleansed their hearts by faith.",
+    "explanation_ta": "தேவன் புறஜாதியாருக்கும் பரிசுத்த ஆவியைக் கொடுத்து, விசுவாசத்தினால் அவர்களுடைய இருதயங்களைச் சுத்திகரித்தார் என்று பேதுரு சாட்சி கூறினார்."
+  },
+  {
+    "quiz_date": "2027-05-25",
+    "sort_order": 5,
+    "question_en": "What was the outcome of the Jerusalem council's letter to Gentile believers?",
+    "question_ta": "எருசலேம் ஆலோசனைச் சங்கத்தின் கடிதம் புறஜாதி விசுவாசிகளுக்கு என்ன விளைவைக் கொடுத்தது?",
+    "options_en": [
+      "It brought encouragement and joy",
+      "It ended all fellowship",
+      "It ordered them to leave the church",
+      "It forbade them to hear preaching"
+    ],
+    "options_ta": [
+      "அது உற்சாகத்தையும் மகிழ்ச்சியையும் அளித்தது",
+      "எல்லா ஐக்கியத்தையும் முடித்தது",
+      "சபையைவிட்டு வெளியேறும்படி கட்டளையிட்டது",
+      "பிரசங்கத்தைக் கேட்கத் தடை செய்தது"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Acts 15:30-31",
+    "explanation_en": "The believers read the letter and rejoiced for its encouragement.",
+    "explanation_ta": "விசுவாசிகள் அந்தக் கடிதத்தை வாசித்து அதனால் கிடைத்த ஆறுதலுக்காக மகிழ்ந்தார்கள்."
+  },
+  {
+    "quiz_date": "2027-05-26",
+    "sort_order": 1,
+    "question_en": "What disagreement led Paul and Barnabas to separate?",
+    "question_ta": "பவுலும் பர்னபாவும் பிரிந்து செல்லக் காரணமான கருத்து வேறுபாடு எது?",
+    "options_en": [
+      "Whether to take John Mark with them",
+      "Where to build a church",
+      "Who should preach first",
+      "Whether to return to Jerusalem"
+    ],
+    "options_ta": [
+      "யோவான் மாற்குவைத் தங்களுடன் அழைத்துச் செல்லலாமா என்பது",
+      "எங்கே சபை கட்டுவது என்பது",
+      "முதலில் யார் பிரசங்கிப்பது என்பது",
+      "எருசலேமுக்குத் திரும்பலாமா என்பது"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Acts 15:36-40",
+    "explanation_en": "Barnabas wanted to take John Mark, but Paul did not think it wise because Mark had left them earlier.",
+    "explanation_ta": "யோவான் மாற்குவை அழைத்துச் செல்ல பர்னபா விரும்பினார்; முன்பு அவர் பிரிந்துபோனதால் அது சரியல்ல என்று பவுல் எண்ணினார்."
+  },
+  {
+    "quiz_date": "2027-05-26",
+    "sort_order": 2,
+    "question_en": "What did the Lord give Solomon when he asked for wisdom?",
+    "question_ta": "சாலொமோன் ஞானம் கேட்டபோது கர்த்தர் அவருக்கு என்ன கொடுத்தார்?",
+    "options_en": [
+      "Wisdom and an understanding heart",
+      "A large army only",
+      "Long life only",
+      "A kingdom in Egypt"
+    ],
+    "options_ta": [
+      "ஞானத்தையும் விவேகமுள்ள இருதயத்தையும்",
+      "பெரிய படையை மட்டும்",
+      "நீண்ட ஆயுளை மட்டும்",
+      "எகிப்தில் ஒரு ராஜ்யத்தை"
+    ],
+    "correct_option": "A",
+    "bible_reference": "1 Kings 3:9-12",
+    "explanation_en": "God was pleased that Solomon asked for an understanding heart to judge the people.",
+    "explanation_ta": "ஜனங்களை நியாயந்தீர்க்க விவேகமுள்ள இருதயத்தைக் கேட்டதால் தேவன் பிரியப்பட்டார்."
+  },
+  {
+    "quiz_date": "2027-05-26",
+    "sort_order": 3,
+    "question_en": "How did Solomon decide which woman was the mother of the living child?",
+    "question_ta": "உயிரோடிருந்த குழந்தையின் தாய் யார் என்பதை சாலொமோன் எவ்வாறு கண்டறிந்தார்?",
+    "options_en": [
+      "He asked the people to vote",
+      "He proposed dividing the child, revealing the true mother's compassion",
+      "He sent both women away",
+      "He asked the soldiers to decide"
+    ],
+    "options_ta": [
+      "மக்களிடம் வாக்களிக்கச் சொன்னார்",
+      "குழந்தையைப் பிரிக்கச் சொல்வதன் மூலம் உண்மையான தாயின் இரக்கத்தை வெளிப்படுத்தினார்",
+      "இருவரையும் அனுப்பிவிட்டார்",
+      "படைவீரர்களிடம் முடிவெடுக்கச் சொன்னார்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "1 Kings 3:24-27",
+    "explanation_en": "The true mother pleaded for the child's life, and Solomon recognized her compassion.",
+    "explanation_ta": "உண்மையான தாய் குழந்தையின் உயிரைக் காப்பாற்றும்படி கெஞ்சினாள்; அவளுடைய இரக்கத்தை சாலொமோன் அறிந்தார்."
+  },
+  {
+    "quiz_date": "2027-05-26",
+    "sort_order": 4,
+    "question_en": "In Psalm 77, what does the psalmist choose to remember during distress?",
+    "question_ta": "சங்கீதம் 77-ல் துன்பத்தின் போது சங்கீதக்காரன் எதை நினைவுகூரத் தீர்மானிக்கிறார்?",
+    "options_en": [
+      "The years of the right hand of the Most High and God's mighty works",
+      "His enemies' wealth",
+      "His own achievements",
+      "The strength of kings"
+    ],
+    "options_ta": [
+      "உன்னதமானவருடைய வலதுகரத்தின் ஆண்டுகளையும் தேவனுடைய வல்லமையான செயல்களையும்",
+      "சத்துருக்களின் செல்வத்தை",
+      "தன் சாதனைகளை",
+      "ராஜாக்களின் வலிமையை"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Psalm 77:10-12",
+    "explanation_en": "He turns his thoughts to the years of God's power and meditates on His works.",
+    "explanation_ta": "தேவனுடைய வல்லமையின் ஆண்டுகளை நினைத்து, அவருடைய செயல்களைத் தியானிக்கிறார்."
+  },
+  {
+    "quiz_date": "2027-05-26",
+    "sort_order": 5,
+    "question_en": "What does Psalm 77 recall about God's way through the sea?",
+    "question_ta": "கடலின் வழியாக தேவன் நடத்தியதைப்பற்றி சங்கீதம் 77 எதை நினைவுகூருகிறது?",
+    "options_en": [
+      "God led His people through the sea, though His footprints were unseen",
+      "The sea stopped God's people forever",
+      "The people crossed without God's help",
+      "The sea became a desert"
+    ],
+    "options_ta": [
+      "தேவன் தமது ஜனங்களை கடலின் வழியாக நடத்தினார்; அவருடைய அடிச்சுவடுகள் காணப்படவில்லை",
+      "கடல் தேவனுடைய ஜனங்களை என்றென்றைக்கும் தடுத்தது",
+      "தேவனுடைய உதவியின்றி மக்கள் கடந்தார்கள்",
+      "கடல் பாலைவனமானது"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Psalm 77:19-20",
+    "explanation_en": "God made a way through the sea and led His people like a flock by Moses and Aaron.",
+    "explanation_ta": "தேவன் கடலில் வழி உண்டாக்கி, மோசேயாலும் ஆரோனாலும் தமது ஜனங்களை மந்தையைப்போல் நடத்தினார்."
+  },
+  {
+    "quiz_date": "2027-05-27",
+    "sort_order": 1,
+    "question_en": "What did Solomon build with Hiram's help?",
+    "question_ta": "ஈராமின் உதவியுடன் சாலொமோன் எதைக் கட்டினார்?",
+    "options_en": [
+      "The temple of the Lord",
+      "A wall around Egypt",
+      "A palace in Damascus",
+      "A shipyard in Rome"
+    ],
+    "options_ta": [
+      "கர்த்தருடைய ஆலயம்",
+      "எகிப்தைச் சுற்றி மதில்",
+      "தமஸ்குவில் அரண்மனை",
+      "ரோமில் கப்பல் கட்டும் தளம்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "1 Kings 5:1-5",
+    "explanation_en": "Solomon prepared to build a house for the name of the Lord, as God had promised David.",
+    "explanation_ta": "தாவீதுக்கு தேவன் வாக்குத்தத்தம் செய்தபடி கர்த்தருடைய நாமத்திற்காக ஆலயம் கட்ட சாலொமோன் ஆயத்தமானார்."
+  },
+  {
+    "quiz_date": "2027-05-27",
+    "sort_order": 2,
+    "question_en": "What material did Hiram's servants provide from Lebanon for the temple?",
+    "question_ta": "ஆலயத்திற்காக லெபனோனிலிருந்து ஈராமின் ஊழியர்கள் எந்தப் பொருளை வழங்கினார்கள்?",
+    "options_en": [
+      "Cedar and cypress timber",
+      "Gold statues",
+      "Marble from Egypt",
+      "Iron chariots"
+    ],
+    "options_ta": [
+      "கேதுரு மற்றும் தேவதாரு மரங்கள்",
+      "பொன் சிலைகள்",
+      "எகிப்திலிருந்து பளிங்குக்கற்கள்",
+      "இரும்பு இரதங்கள்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "1 Kings 5:6-10",
+    "explanation_en": "Hiram supplied timber from Lebanon for Solomon's building project.",
+    "explanation_ta": "சாலொமோனின் கட்டுமானப் பணிக்காக ஈராம் லெபனோனிலிருந்து மரங்களை வழங்கினார்."
+  },
+  {
+    "quiz_date": "2027-05-27",
+    "sort_order": 3,
+    "question_en": "What did Paul and Barnabas report to the church after their first missionary journey?",
+    "question_ta": "முதல் மிஷனரி பயணத்திற்குப் பிறகு பவுலும் பர்னபாவும் சபையிடம் என்ன அறிவித்தார்கள்?",
+    "options_en": [
+      "All that God had done and how He opened a door of faith to the Gentiles",
+      "That they had become kings",
+      "That the mission had failed",
+      "That they would never return"
+    ],
+    "options_ta": [
+      "தேவன் செய்த அனைத்தையும் புறஜாதியாருக்கு விசுவாசத்தின் வாசலைத் திறந்ததையும்",
+      "தாங்கள் ராஜாக்களானதையும்",
+      "ஊழியம் தோல்வியடைந்ததையும்",
+      "மீண்டும் வரமாட்டோம் என்பதையும்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Acts 14:27",
+    "explanation_en": "They gathered the church and reported how God had opened the door of faith to the Gentiles.",
+    "explanation_ta": "அவர்கள் சபையைக் கூட்டி, தேவன் புறஜாதியாருக்கு விசுவாசத்தின் வாசலைத் திறந்ததை அறிவித்தார்கள்."
+  },
+  {
+    "quiz_date": "2027-05-27",
+    "sort_order": 4,
+    "question_en": "What happened to Paul and Barnabas in Lystra?",
+    "question_ta": "லீஸ்திராவில் பவுலுக்கும் பர்னபாவுக்கும் என்ன நடந்தது?",
+    "options_en": [
+      "The people stoned Paul and dragged him outside the city",
+      "They were made kings",
+      "They were put in prison for years",
+      "They escaped by ship"
+    ],
+    "options_ta": [
+      "மக்கள் பவுலைக் கல்லெறிந்து நகரத்திற்கு வெளியே இழுத்துச் சென்றார்கள்",
+      "அவர்கள் ராஜாக்களாக்கப்பட்டார்கள்",
+      "பல ஆண்டுகள் சிறையில் அடைக்கப்பட்டார்கள்",
+      "கப்பலில் தப்பிச் சென்றார்கள்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Acts 14:19",
+    "explanation_en": "Some opponents persuaded the crowd, and Paul was stoned and dragged outside the city.",
+    "explanation_ta": "சில எதிரிகள் கூட்டத்தாரைத் தூண்டியதால் பவுல் கல்லெறியப்பட்டு நகரத்திற்கு வெளியே இழுத்துச் செல்லப்பட்டார்."
+  },
+  {
+    "quiz_date": "2027-05-27",
+    "sort_order": 5,
+    "question_en": "What quality of God's wisdom is shown in Solomon's early reign?",
+    "question_ta": "சாலொமோனின் ஆட்சியின் தொடக்கத்தில் தேவனுடைய ஞானத்தின் எந்தத் தன்மை வெளிப்பட்டது?",
+    "options_en": [
+      "It helped him discern and judge the people fairly",
+      "It made him refuse all responsibility",
+      "It taught him to trust idols",
+      "It removed the need for justice"
+    ],
+    "options_ta": [
+      "ஜனங்களைப் பகுத்தறிந்து நியாயமாகத் தீர்ப்பளிக்க உதவியது",
+      "எல்லாப் பொறுப்பையும் மறுக்கச் செய்தது",
+      "விக்கிரகங்களை நம்பக் கற்றுக்கொடுத்தது",
+      "நீதியின் தேவை இல்லாமல் செய்தது"
+    ],
+    "correct_option": "A",
+    "bible_reference": "1 Kings 3:28",
+    "explanation_en": "All Israel recognized that God's wisdom was in Solomon to administer justice.",
+    "explanation_ta": "நியாயம் செய்ய தேவனுடைய ஞானம் சாலொமோனுக்குள் இருப்பதை இஸ்ரவேலர் உணர்ந்தார்கள்."
   }
 ]
