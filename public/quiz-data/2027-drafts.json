@@ -23318,5 +23318,775 @@
     "bible_reference": "Ecclesiastes 11:5",
     "explanation_en": "Ecclesiastes teaches that we do not know the way of the Spirit or the full work of God.",
     "explanation_ta": "ஆவியின் வழியையும் தேவன் செய்கிற முழுக் கிரியையையும் நாம் அறியோம் என்று பிரசங்கி கற்பிக்கிறார்."
+  },
+  {
+    "quiz_date": "2027-08-06",
+    "sort_order": 1,
+    "question_en": "What does Paul urge believers not to be unequally joined with?",
+    "question_ta": "விசுவாசிகள் எதனுடன் இணைக்கப்படக்கூடாது என்று பவுல் அறிவுறுத்துகிறார்?",
+    "options_en": [
+      "Unbelievers",
+      "The poor",
+      "The sick",
+      "The elderly"
+    ],
+    "options_ta": [
+      "அவிசுவாசிகள்",
+      "ஏழைகள்",
+      "நோயாளிகள்",
+      "முதியவர்கள்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "2 Corinthians 6:14",
+    "explanation_en": "Paul warns believers against being unequally yoked with unbelievers.",
+    "explanation_ta": "அவிசுவாசிகளுடன் சமமற்ற பிணைப்பில் இருக்க வேண்டாம் என்று பவுல் எச்சரிக்கிறார்."
+  },
+  {
+    "quiz_date": "2027-08-06",
+    "sort_order": 2,
+    "question_en": "What does Paul call believers collectively in relation to God?",
+    "question_ta": "தேவனுடன் உள்ள உறவைக் குறித்து விசுவாசிகளைப் பவுல் எவ்வாறு அழைக்கிறார்?",
+    "options_en": [
+      "A royal army",
+      "A living temple of God",
+      "A trading company",
+      "A temporary kingdom"
+    ],
+    "options_ta": [
+      "ராஜரீக சேனை",
+      "தேவனுடைய ஜீவனுள்ள ஆலயம்",
+      "வியாபாரக் கூட்டம்",
+      "தற்காலிக ராஜ்யம்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "2 Corinthians 6:16",
+    "explanation_en": "Paul says that believers are the temple of the living God.",
+    "explanation_ta": "விசுவாசிகள் ஜீவனுள்ள தேவனுடைய ஆலயமாயிருக்கிறார்கள் என்று பவுல் கூறுகிறார்."
+  },
+  {
+    "quiz_date": "2027-08-06",
+    "sort_order": 3,
+    "question_en": "According to Psalm 115, what do idols have but cannot use?",
+    "question_ta": "சங்கீதம் 115-ன்படி விக்கிரகங்களுக்கு என்ன இருந்தும் அவற்றைப் பயன்படுத்த முடியாது?",
+    "options_en": [
+      "Wings, but they cannot fly",
+      "Feet, but they cannot walk",
+      "Mouths, but they cannot speak",
+      "Hands, but they cannot work"
+    ],
+    "options_ta": [
+      "செட்டைகள் உண்டு, பறக்கமாட்டா",
+      "கால்கள் உண்டு, நடக்கமாட்டா",
+      "வாய் உண்டு, பேசமாட்டா",
+      "கைகள் உண்டு, வேலைசெய்யமாட்டா"
+    ],
+    "correct_option": "C",
+    "bible_reference": "Psalm 115:5-7",
+    "explanation_en": "The psalm describes idols as having mouths, eyes, ears, and other features, yet being unable to act.",
+    "explanation_ta": "விக்கிரகங்களுக்கு வாய், கண், காது முதலியன இருந்தும் அவற்றால் செயல்பட முடியாது என்று சங்கீதம் விவரிக்கிறது."
+  },
+  {
+    "quiz_date": "2027-08-06",
+    "sort_order": 4,
+    "question_en": "What did Job's wife tell him to do after his suffering?",
+    "question_ta": "யோபுவின் துன்பத்திற்குப் பின் அவருடைய மனைவி என்ன செய்யும்படி கூறினாள்?",
+    "options_en": [
+      "Pray for his friends",
+      "Leave the country",
+      "Build another house",
+      "Curse God and die"
+    ],
+    "options_ta": [
+      "தன் நண்பர்களுக்காக ஜெபிக்க",
+      "தேசத்தைவிட்டு வெளியேற",
+      "மற்றொரு வீட்டைக் கட்ட",
+      "தேவனைத் தூஷித்து மரிக்க"
+    ],
+    "correct_option": "D",
+    "bible_reference": "Job 2:9",
+    "explanation_en": "Job's wife urged him to curse God and die, but Job did not follow her counsel.",
+    "explanation_ta": "தேவனைத் தூஷித்து மரிக்கும்படி யோபுவின் மனைவி கூறினாள்; ஆனால் யோபு அவளுடைய ஆலோசனையைப் பின்பற்றவில்லை."
+  },
+  {
+    "quiz_date": "2027-08-06",
+    "sort_order": 5,
+    "question_en": "How long did Job's three friends sit with him without speaking?",
+    "question_ta": "யோபுவின் மூன்று நண்பர்கள் அவருடன் பேசாமல் எவ்வளவு காலம் உட்கார்ந்திருந்தார்கள்?",
+    "options_en": [
+      "Seven days and seven nights",
+      "One day and one night",
+      "Three days",
+      "Forty days"
+    ],
+    "options_ta": [
+      "ஏழு நாட்களும் ஏழு இரவுகளும்",
+      "ஒரு பகலும் ஒரு இரவும்",
+      "மூன்று நாட்கள்",
+      "நாற்பது நாட்கள்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Job 2:13",
+    "explanation_en": "They sat with Job for seven days and seven nights because his grief was very great.",
+    "explanation_ta": "யோபுவின் துக்கம் மிகுதியாயிருந்ததால் அவர்கள் ஏழு நாட்களும் ஏழு இரவுகளும் அவருடன் உட்கார்ந்திருந்தார்கள்."
+  },
+  {
+    "quiz_date": "2027-08-07",
+    "sort_order": 1,
+    "question_en": "What kind of sorrow does Paul say produces repentance leading to salvation?",
+    "question_ta": "இரட்சிப்புக்கேதுவான மனந்திரும்புதலை உண்டாக்குவது எப்படிப்பட்ட துக்கம் என்று பவுல் கூறுகிறார்?",
+    "options_en": [
+      "Worldly sorrow",
+      "Godly sorrow",
+      "Anger",
+      "Fear of people"
+    ],
+    "options_ta": [
+      "உலகத்துக்குரிய துக்கம்",
+      "தேவனுக்கேற்ற துக்கம்",
+      "கோபம்",
+      "மனிதர்களுக்குப் பயம்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "2 Corinthians 7:10",
+    "explanation_en": "Godly sorrow produces repentance that leads to salvation, unlike worldly sorrow.",
+    "explanation_ta": "உலகத்துக்குரிய துக்கத்தைப்போலல்லாமல், தேவனுக்கேற்ற துக்கம் இரட்சிப்புக்கேதுவான மனந்திரும்புதலை உண்டாக்குகிறது."
+  },
+  {
+    "quiz_date": "2027-08-07",
+    "sort_order": 2,
+    "question_en": "What effect did Titus's arrival have on Paul?",
+    "question_ta": "தீத்துவின் வருகை பவுலுக்கு என்ன விளைவை ஏற்படுத்தியது?",
+    "options_en": [
+      "It increased his fear",
+      "It made him leave Macedonia",
+      "It comforted him",
+      "It ended his ministry"
+    ],
+    "options_ta": [
+      "அவருடைய பயத்தை அதிகரித்தது",
+      "மக்கெதோனியாவை விட்டுச் செல்லச் செய்தது",
+      "அவருக்கு ஆறுதலளித்தது",
+      "அவருடைய ஊழியத்தை முடித்தது"
+    ],
+    "correct_option": "C",
+    "bible_reference": "2 Corinthians 7:6-7",
+    "explanation_en": "God comforted Paul through the arrival of Titus and the good news Titus brought.",
+    "explanation_ta": "தீத்துவின் வருகையினாலும் அவன் கொண்டுவந்த நற்செய்தியினாலும் தேவன் பவுலுக்கு ஆறுதலளித்தார்."
+  },
+  {
+    "quiz_date": "2027-08-07",
+    "sort_order": 3,
+    "question_en": "In Job 4, who speaks to Job about a vision that came during the night?",
+    "question_ta": "யோபு 4-ல் இரவில் வந்த தரிசனத்தைக் குறித்து யார் யோபுவிடம் பேசுகிறார்?",
+    "options_en": [
+      "Bildad",
+      "Zophar",
+      "Elihu",
+      "Eliphaz"
+    ],
+    "options_ta": [
+      "பில்தாத்",
+      "சோப்பார்",
+      "எலிகூ",
+      "எலிப்பாஸ்"
+    ],
+    "correct_option": "D",
+    "bible_reference": "Job 4:1, 12-16",
+    "explanation_en": "Eliphaz begins speaking and recounts a frightening night vision.",
+    "explanation_ta": "எலிப்பாஸ் பேசத் தொடங்கி, இரவில் தனக்குக் கிடைத்த பயமுறுத்தும் தரிசனத்தை விவரிக்கிறான்."
+  },
+  {
+    "quiz_date": "2027-08-07",
+    "sort_order": 4,
+    "question_en": "What does Job 5 say God does after wounding?",
+    "question_ta": "யோபு 5-ன்படி தேவன் காயப்படுத்தினபின் என்ன செய்கிறார்?",
+    "options_en": [
+      "He binds up",
+      "He forgets the wounded",
+      "He sends them away",
+      "He refuses to hear them"
+    ],
+    "options_ta": [
+      "கட்டுகிறார்",
+      "காயப்பட்டவர்களை மறந்துவிடுகிறார்",
+      "அவர்களை அனுப்பிவிடுகிறார்",
+      "அவர்களுக்குச் செவிகொடுக்க மறுக்கிறார்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Job 5:18",
+    "explanation_en": "The passage says God wounds and also binds up; He smites and His hands make whole.",
+    "explanation_ta": "தேவன் காயப்படுத்தினாலும் கட்டுகிறார்; அடித்தாலும் அவருடைய கைகள் குணமாக்குகின்றன என்று அந்த வசனம் கூறுகிறது."
+  },
+  {
+    "quiz_date": "2027-08-07",
+    "sort_order": 5,
+    "question_en": "According to Eliphaz's speech in Job 5, whom does he call happy?",
+    "question_ta": "யோபு 5-ல் எலிப்பாஸின் பேச்சின்படி யாரை பாக்கியவான் என்று அழைக்கிறான்?",
+    "options_en": [
+      "The person who never works",
+      "The person whom God corrects",
+      "The person who gathers riches",
+      "The person who rules nations"
+    ],
+    "options_ta": [
+      "ஒருபோதும் வேலைசெய்யாதவர்",
+      "தேவன் சிட்சிக்கிறவர்",
+      "செல்வம் சேர்ப்பவர்",
+      "ஜாதிகளை ஆள்பவர்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Job 5:17",
+    "explanation_en": "Eliphaz says the person whom God corrects is happy; this is his speech in the dialogue.",
+    "explanation_ta": "தேவன் சிட்சிக்கிற மனிதன் பாக்கியவான் என்று எலிப்பாஸ் கூறுகிறான்; இது உரையாடலில் அவனுடைய கருத்தாகும்."
+  },
+  {
+    "quiz_date": "2027-08-08",
+    "sort_order": 1,
+    "question_en": "What did Job wish would be weighed together with his calamity?",
+    "question_ta": "தன் ஆபத்துடன் சேர்த்து எது நிறுக்கப்பட வேண்டும் என்று யோபு விரும்பினார்?",
+    "options_en": [
+      "His wealth",
+      "His years",
+      "His grief and calamity",
+      "His friends' words"
+    ],
+    "options_ta": [
+      "அவருடைய செல்வம்",
+      "அவருடைய ஆண்டுகள்",
+      "அவருடைய துக்கமும் ஆபத்தும்",
+      "அவருடைய நண்பர்களின் வார்த்தைகள்"
+    ],
+    "correct_option": "C",
+    "bible_reference": "Job 6:2-3",
+    "explanation_en": "Job wished that his grief and calamity could be weighed together, saying his suffering was very heavy.",
+    "explanation_ta": "தன் துக்கமும் ஆபத்தும் ஒன்றாக நிறுக்கப்பட்டால் தன் துன்பம் மிகப் பாரமானது என்று தெரியுமென யோபு விரும்பினார்."
+  },
+  {
+    "quiz_date": "2027-08-08",
+    "sort_order": 2,
+    "question_en": "In Job 7, what does Job compare human life on earth to?",
+    "question_ta": "யோபு 7-ல் பூமியிலுள்ள மனித வாழ்க்கையை யோபு எதற்கு ஒப்பிடுகிறார்?",
+    "options_en": [
+      "A king's feast",
+      "A long summer holiday",
+      "A merchant's journey",
+      "A soldier's hard service and a hired worker's days"
+    ],
+    "options_ta": [
+      "ராஜாவின் விருந்துக்கும்",
+      "நீண்ட கோடை விடுமுறைக்கும்",
+      "வியாபாரியின் பயணத்திற்கும்",
+      "போர்வீரனின் கடின உழைப்புக்கும் கூலிக்காரனின் நாட்களுக்கும்"
+    ],
+    "correct_option": "D",
+    "bible_reference": "Job 7:1-2",
+    "explanation_en": "Job compares human life to hard service and to the days of a hired worker longing for wages.",
+    "explanation_ta": "மனித வாழ்க்கையை கடினமான சேவைக்கும் கூலிக்காகக் காத்திருக்கும் கூலிக்காரனின் நாட்களுக்கும் யோபு ஒப்பிடுகிறார்."
+  },
+  {
+    "quiz_date": "2027-08-08",
+    "sort_order": 3,
+    "question_en": "According to Psalm 116, what is precious in the sight of the LORD?",
+    "question_ta": "சங்கீதம் 116-ன்படி கர்த்தருடைய பார்வையில் எது விலையேறப்பெற்றது?",
+    "options_en": [
+      "The death of His saints",
+      "The wealth of kings",
+      "The strength of armies",
+      "The praise of rulers"
+    ],
+    "options_ta": [
+      "அவருடைய பரிசுத்தவான்களின் மரணம்",
+      "ராஜாக்களின் செல்வம்",
+      "சேனைகளின் பெலன்",
+      "ஆளுநர்களின் புகழ்ச்சி"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Psalm 116:15",
+    "explanation_en": "The psalm declares that the death of the LORD's saints is precious in His sight.",
+    "explanation_ta": "கர்த்தருடைய பரிசுத்தவான்களின் மரணம் அவருடைய பார்வையில் விலையேறப்பெற்றது என்று சங்கீதம் கூறுகிறது."
+  },
+  {
+    "quiz_date": "2027-08-08",
+    "sort_order": 4,
+    "question_en": "What does the psalmist promise to lift up in Psalm 116?",
+    "question_ta": "சங்கீதம் 116-ல் சங்கீதக்காரன் எதை எடுத்துக்கொள்வதாக வாக்குறுதி அளிக்கிறார்?",
+    "options_en": [
+      "The sword of victory",
+      "The cup of salvation",
+      "A crown of gold",
+      "The staff of Moses"
+    ],
+    "options_ta": [
+      "வெற்றியின் பட்டயம்",
+      "இரட்சிப்பின் பாத்திரம்",
+      "பொன்னான கிரீடம்",
+      "மோசேயின் கோல்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Psalm 116:13",
+    "explanation_en": "The psalmist says he will take the cup of salvation and call upon the name of the LORD.",
+    "explanation_ta": "இரட்சிப்பின் பாத்திரத்தை எடுத்துக்கொண்டு கர்த்தருடைய நாமத்தைத் தொழுதுகொள்வேன் என்று சங்கீதக்காரன் கூறுகிறார்."
+  },
+  {
+    "quiz_date": "2027-08-08",
+    "sort_order": 5,
+    "question_en": "What does Psalm 116 say the LORD has done for the psalmist?",
+    "question_ta": "சங்கீதம் 116-ன்படி கர்த்தர் சங்கீதக்காரனுக்கு என்ன செய்திருக்கிறார்?",
+    "options_en": [
+      "Given him a palace",
+      "Made him ruler of Israel",
+      "Delivered his soul from death",
+      "Removed every enemy from the land"
+    ],
+    "options_ta": [
+      "அரண்மனை கொடுத்தார்",
+      "இஸ்ரவேலின் ஆளுநராக்கினார்",
+      "அவருடைய ஆத்துமாவை மரணத்திலிருந்து விடுவித்தார்",
+      "தேசத்திலுள்ள எல்லா சத்துருக்களையும் அகற்றினார்"
+    ],
+    "correct_option": "C",
+    "bible_reference": "Psalm 116:8",
+    "explanation_en": "The psalmist praises God for delivering his soul from death, his eyes from tears, and his feet from falling.",
+    "explanation_ta": "தன் ஆத்துமாவை மரணத்திலிருந்தும், கண்களைக் கண்ணீரிலிருந்தும், கால்களை இடறுதலிலிருந்தும் கர்த்தர் காத்ததற்காக சங்கீதக்காரன் அவரைத் துதிக்கிறார்."
+  },
+  {
+    "quiz_date": "2027-08-09",
+    "sort_order": 1,
+    "question_en": "Despite their deep poverty, what did the Macedonian churches show?",
+    "question_ta": "மிகுந்த தரித்திரத்திலும் மக்கெதோனியா சபைகள் எதை வெளிப்படுத்தின?",
+    "options_en": [
+      "Indifference",
+      "Anger toward Paul",
+      "A desire for power",
+      "Great generosity"
+    ],
+    "options_ta": [
+      "அலட்சியம்",
+      "பவுல்மேல் கோபம்",
+      "அதிகார ஆசை",
+      "மிகுந்த தாராளத்தன்மை"
+    ],
+    "correct_option": "D",
+    "bible_reference": "2 Corinthians 8:1-2",
+    "explanation_en": "The Macedonian believers showed abundant generosity even amid deep poverty and affliction.",
+    "explanation_ta": "மிகுந்த உபத்திரவத்திலும் தரித்திரத்திலும் மக்கெதோனிய விசுவாசிகள் மிகுந்த தாராளத்தன்மையைக் காட்டினார்கள்."
+  },
+  {
+    "quiz_date": "2027-08-09",
+    "sort_order": 2,
+    "question_en": "Why did Jesus become poor, according to 2 Corinthians 8?",
+    "question_ta": "2 கொரிந்தியர் 8-ன்படி இயேசு ஏன் தரித்திரரானார்?",
+    "options_en": [
+      "So that believers through His poverty might become rich",
+      "So that He could gain an earthly throne",
+      "So that He could avoid suffering",
+      "So that the disciples would become rulers"
+    ],
+    "options_ta": [
+      "அவருடைய தரித்திரத்தினால் விசுவாசிகள் ஐசுவரியவான்களாகும்படி",
+      "பூமிக்குரிய சிங்காசனத்தைப் பெறும்படி",
+      "துன்பத்தைத் தவிர்க்கும்படி",
+      "சீஷர்கள் ஆளுநர்களாகும்படி"
+    ],
+    "correct_option": "A",
+    "bible_reference": "2 Corinthians 8:9",
+    "explanation_en": "Christ became poor for our sake so that through His poverty we might become rich.",
+    "explanation_ta": "நாம் அவருடைய தரித்திரத்தினால் ஐசுவரியவான்களாகும்படி கிறிஸ்து நமக்காகத் தரித்திரரானார்."
+  },
+  {
+    "quiz_date": "2027-08-09",
+    "sort_order": 3,
+    "question_en": "What principle does Paul give concerning giving and equality?",
+    "question_ta": "கொடுத்தலையும் சமத்துவத்தையும் குறித்து பவுல் எந்தக் கொள்கையைக் கூறுகிறார்?",
+    "options_en": [
+      "One group should always carry every burden",
+      "There should be equality, with abundance helping need",
+      "Everyone must give the same amount",
+      "Only wealthy people should give"
+    ],
+    "options_ta": [
+      "ஒரு குழுவே எல்லாப் பாரத்தையும் எப்போதும் சுமக்க வேண்டும்",
+      "சமத்துவம் இருக்க வேண்டும்; மிகுதியானது குறைவுள்ளவருக்கு உதவ வேண்டும்",
+      "ஒவ்வொருவரும் ஒரே தொகையைக் கொடுக்க வேண்டும்",
+      "செல்வந்தர்கள் மட்டுமே கொடுக்க வேண்டும்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "2 Corinthians 8:13-14",
+    "explanation_en": "Paul seeks equality: present abundance can supply another's need, and the reverse may happen later.",
+    "explanation_ta": "சமத்துவம் உண்டாகும்படி இப்போது மிகுதியாயிருப்பது மற்றவர்களின் குறைவுக்கு உதவலாம்; பின்னர் அதற்கு மாறாகவும் நிகழலாம் என்று பவுல் கூறுகிறார்."
+  },
+  {
+    "quiz_date": "2027-08-09",
+    "sort_order": 4,
+    "question_en": "According to Job 8, what example does Bildad use to describe a godless person's hope?",
+    "question_ta": "யோபு 8-ல் தேவபக்தியற்றவனின் நம்பிக்கையை விவரிக்க பில்தாத் எந்த உதாரணத்தைப் பயன்படுத்துகிறான்?",
+    "options_en": [
+      "A cedar tree",
+      "A strong city",
+      "A spider's web",
+      "A deep well"
+    ],
+    "options_ta": [
+      "கேதுரு மரம்",
+      "பலமான நகரம்",
+      "சிலந்திக் கூடு",
+      "ஆழமான கிணறு"
+    ],
+    "correct_option": "C",
+    "bible_reference": "Job 8:13-15",
+    "explanation_en": "Bildad compares the hope of the godless to a spider's web, which cannot support its owner.",
+    "explanation_ta": "தேவபக்தியற்றவனின் நம்பிக்கை சிலந்திக் கூட்டைப்போல உறுதியற்றது என்று பில்தாத் ஒப்பிடுகிறான்."
+  },
+  {
+    "quiz_date": "2027-08-09",
+    "sort_order": 5,
+    "question_en": "In Job 9, what does Job say is lacking between God and himself?",
+    "question_ta": "யோபு 9-ல் தேவனுக்கும் தனக்கும் இடையில் எது இல்லை என்று யோபு கூறுகிறார்?",
+    "options_en": [
+      "A witness to wealth",
+      "A place to worship",
+      "A written law",
+      "A mediator who could lay a hand on both"
+    ],
+    "options_ta": [
+      "செல்வத்திற்கான சாட்சி",
+      "தொழுதுகொள்ளும் இடம்",
+      "எழுதப்பட்ட நியாயப்பிரமாணம்",
+      "இருவர்மேலும் கையை வைக்கக்கூடிய மத்தியஸ்தர்"
+    ],
+    "correct_option": "D",
+    "bible_reference": "Job 9:32-33",
+    "explanation_en": "Job longs for an umpire or mediator who could bring both parties together.",
+    "explanation_ta": "இரு தரப்பினரையும் ஒன்றிணைக்கக்கூடிய நடுவரோ மத்தியஸ்தரோ இல்லை என்று யோபு ஏங்குகிறார்."
+  },
+  {
+    "quiz_date": "2027-08-10",
+    "sort_order": 1,
+    "question_en": "What kind of giver does God love?",
+    "question_ta": "எப்படிப்பட்ட கொடுப்பவரை தேவன் விரும்புகிறார்?",
+    "options_en": [
+      "A cheerful giver",
+      "A reluctant giver",
+      "A giver seeking praise",
+      "A giver who expects repayment"
+    ],
+    "options_ta": [
+      "மனமகிழ்ச்சியுடன் கொடுப்பவர்",
+      "மனமில்லாமல் கொடுப்பவர்",
+      "புகழைத் தேடிக் கொடுப்பவர்",
+      "திரும்பப் பெற எதிர்பார்த்துக் கொடுப்பவர்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "2 Corinthians 9:7",
+    "explanation_en": "God loves a cheerful giver who gives willingly, not grudgingly or under compulsion.",
+    "explanation_ta": "மனமில்லாமலோ கட்டாயத்தினாலோ அல்லாமல் மனமகிழ்ச்சியுடன் கொடுப்பவரையே தேவன் நேசிக்கிறார்."
+  },
+  {
+    "quiz_date": "2027-08-10",
+    "sort_order": 2,
+    "question_en": "What happens to the person who sows bountifully, according to Paul?",
+    "question_ta": "பவுலின்படி தாராளமாய் விதைக்கிறவனுக்கு என்ன கிடைக்கும்?",
+    "options_en": [
+      "He will lose everything",
+      "He will reap bountifully",
+      "He will never harvest",
+      "He will receive only praise"
+    ],
+    "options_ta": [
+      "அவன் எல்லாவற்றையும் இழப்பான்",
+      "அவன் தாராளமாய் அறுப்பான்",
+      "அவன் ஒருபோதும் அறுவடை செய்யமாட்டான்",
+      "அவன் புகழ்ச்சியை மட்டுமே பெறுவான்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "2 Corinthians 9:6",
+    "explanation_en": "Paul uses the principle of sowing and reaping: the one who sows bountifully will reap bountifully.",
+    "explanation_ta": "தாராளமாய் விதைக்கிறவன் தாராளமாய் அறுப்பான் என்ற விதைத்தல்-அறுத்தல் கொள்கையைப் பவுல் கூறுகிறார்."
+  },
+  {
+    "quiz_date": "2027-08-10",
+    "sort_order": 3,
+    "question_en": "In Job 10, what does Job ask God not to do?",
+    "question_ta": "யோபு 10-ல் தேவன் எதைச் செய்யவேண்டாம் என்று யோபு வேண்டுகிறார்?",
+    "options_en": [
+      "Teach him wisdom",
+      "Give him food",
+      "Condemn him and show why He contends with him",
+      "Remember his birth"
+    ],
+    "options_ta": [
+      "அவருக்கு ஞானம் கற்பிக்க",
+      "அவருக்கு உணவு கொடுக்க",
+      "தம்மை ஆக்கினைக்குள்ளாக்கி ஏன் வழக்காடுகிறார் என்பதை வெளிப்படுத்த",
+      "அவருடைய பிறப்பை நினைக்க"
+    ],
+    "correct_option": "C",
+    "bible_reference": "Job 10:2",
+    "explanation_en": "Job asks God not to condemn him and to show him why He contends with him.",
+    "explanation_ta": "தம்மை ஆக்கினைக்குள்ளாக்காமல், தம்மோடு ஏன் வழக்காடுகிறார் என்பதைத் தெரிவிக்கும்படி யோபு வேண்டுகிறார்."
+  },
+  {
+    "quiz_date": "2027-08-10",
+    "sort_order": 4,
+    "question_en": "How many verses make up Psalm 117?",
+    "question_ta": "சங்கீதம் 117-ல் எத்தனை வசனங்கள் உள்ளன?",
+    "options_en": [
+      "One",
+      "Five",
+      "Ten",
+      "Two"
+    ],
+    "options_ta": [
+      "ஒன்று",
+      "ஐந்து",
+      "பத்து",
+      "இரண்டு"
+    ],
+    "correct_option": "D",
+    "bible_reference": "Psalm 117:1-2",
+    "explanation_en": "Psalm 117 has two verses and calls all nations to praise the LORD.",
+    "explanation_ta": "சங்கீதம் 117-ல் இரண்டு வசனங்கள் உள்ளன; கர்த்தரைத் துதிக்கும்படி எல்லா ஜாதிகளையும் அது அழைக்கிறது."
+  },
+  {
+    "quiz_date": "2027-08-10",
+    "sort_order": 5,
+    "question_en": "According to Psalm 117, why should the nations praise the LORD?",
+    "question_ta": "சங்கீதம் 117-ன்படி ஜாதிகள் ஏன் கர்த்தரைத் துதிக்க வேண்டும்?",
+    "options_en": [
+      "Because His mercy is great and His truth endures for ever",
+      "Because He gives every nation an army",
+      "Because all nations have the same king",
+      "Because they never experience trouble"
+    ],
+    "options_ta": [
+      "அவருடைய கிருபை பெரிதாயிருக்கிறது; அவருடைய சத்தியம் என்றென்றைக்கும் நிலைத்திருக்கிறது",
+      "ஒவ்வொரு ஜாதிக்கும் சேனையைக் கொடுக்கிறார்",
+      "எல்லா ஜாதிகளுக்கும் ஒரே ராஜா இருக்கிறார்",
+      "அவர்கள் ஒருபோதும் துன்பத்தை அனுபவிப்பதில்லை"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Psalm 117:2",
+    "explanation_en": "The psalm gives the LORD's great mercy and everlasting truth as reasons for praise.",
+    "explanation_ta": "கர்த்தருடைய மகா கிருபையும் என்றென்றைக்கும் நிலைத்திருக்கும் அவருடைய சத்தியமுமே துதிக்க வேண்டிய காரணங்கள் என்று சங்கீதம் கூறுகிறது."
+  },
+  {
+    "quiz_date": "2027-08-11",
+    "sort_order": 1,
+    "question_en": "According to Job 12, where are wisdom and strength found?",
+    "question_ta": "யோபு 12-ன்படி ஞானமும் வல்லமையும் எங்கே இருக்கின்றன?",
+    "options_en": [
+      "With kings alone",
+      "With God",
+      "With the aged alone",
+      "With wealthy merchants"
+    ],
+    "options_ta": [
+      "ராஜாக்களிடத்தில் மட்டுமே",
+      "தேவனிடத்தில்",
+      "முதியவர்களிடத்தில் மட்டுமே",
+      "செல்வந்த வியாபாரிகளிடத்தில்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Job 12:13",
+    "explanation_en": "Job declares that wisdom and strength belong to God, along with counsel and understanding.",
+    "explanation_ta": "ஆலோசனையும் புத்தியும் உட்பட ஞானமும் வல்லமையும் தேவனிடத்தில் இருக்கின்றன என்று யோபு அறிவிக்கிறார்."
+  },
+  {
+    "quiz_date": "2027-08-11",
+    "sort_order": 2,
+    "question_en": "What does Job 12 say can teach us about the LORD's hand?",
+    "question_ta": "கர்த்தருடைய கரத்தைக் குறித்து யோபு 12-ன்படி எவை நமக்குக் கற்பிக்க முடியும்?",
+    "options_en": [
+      "Only kings and priests",
+      "Only the stars",
+      "The animals and the earth",
+      "Only human inventions"
+    ],
+    "options_ta": [
+      "ராஜாக்களும் ஆசாரியர்களும் மட்டுமே",
+      "நட்சத்திரங்கள் மட்டுமே",
+      "மிருகங்களும் பூமியும்",
+      "மனித கண்டுபிடிப்புகள் மட்டுமே"
+    ],
+    "correct_option": "C",
+    "bible_reference": "Job 12:7-10",
+    "explanation_en": "Job says the animals, birds, earth, and sea creatures can teach that the LORD's hand has done these things.",
+    "explanation_ta": "மிருகங்களும் பறவைகளும் பூமியும் கடல்வாழ் உயிரினங்களும் கர்த்தருடைய கரம் இவற்றைச் செய்ததை அறிவிக்கின்றன என்று யோபு கூறுகிறார்."
+  },
+  {
+    "quiz_date": "2027-08-11",
+    "sort_order": 3,
+    "question_en": "What does Job say about his confidence in God in Job 13?",
+    "question_ta": "யோபு 13-ல் தேவன்மேல் தமக்குள்ள நம்பிக்கையைக் குறித்து யோபு என்ன கூறுகிறார்?",
+    "options_en": [
+      "He will trust only in his friends",
+      "He will never speak to God again",
+      "He will abandon his hope",
+      "He will trust in God even if God slays him"
+    ],
+    "options_ta": [
+      "தன் நண்பர்களை மட்டுமே நம்புவார்",
+      "இனி ஒருபோதும் தேவனிடம் பேசமாட்டார்",
+      "தன் நம்பிக்கையைக் கைவிடுவார்",
+      "தேவன் தம்மைக் கொன்றாலும் அவர்மேல் நம்பிக்கை வைப்பார்"
+    ],
+    "correct_option": "D",
+    "bible_reference": "Job 13:15",
+    "explanation_en": "Job expresses his determination to trust God even amid severe suffering.",
+    "explanation_ta": "கடுமையான துன்பத்தின் நடுவிலும் தேவன்மேல் நம்பிக்கை வைப்பேன் என்று யோபு உறுதியுடன் கூறுகிறார்."
+  },
+  {
+    "quiz_date": "2027-08-11",
+    "sort_order": 4,
+    "question_en": "What does Job ask his friends to do in Job 13?",
+    "question_ta": "யோபு 13-ல் தன் நண்பர்களிடம் யோபு என்ன செய்யும்படி கேட்கிறார்?",
+    "options_en": [
+      "Keep silent and let him speak",
+      "Bring him riches",
+      "Leave his home immediately",
+      "Call the king"
+    ],
+    "options_ta": [
+      "அமைதியாயிருந்து தன்னைப் பேசவிட",
+      "செல்வத்தைக் கொண்டுவர",
+      "உடனே தன் வீட்டைவிட்டு வெளியேற",
+      "ராஜாவை அழைக்க"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Job 13:5, 13",
+    "explanation_en": "Job says they would show wisdom if they kept silent, and asks them to hold their peace while he speaks.",
+    "explanation_ta": "அவர்கள் மௌனமாயிருந்தால் அது ஞானமாக இருக்கும் என்று யோபு கூறி, தான் பேசும்வரை அமைதியாயிருக்கும்படி கேட்கிறார்."
+  },
+  {
+    "quiz_date": "2027-08-11",
+    "sort_order": 5,
+    "question_en": "What does Job say he wants to present before God?",
+    "question_ta": "தேவனுக்கு முன்பாக எதை முன்வைக்க விரும்புவதாக யோபு கூறுகிறார்?",
+    "options_en": [
+      "A royal offering",
+      "His case or cause",
+      "A list of his friends' sins",
+      "A request for riches"
+    ],
+    "options_ta": [
+      "ராஜரீக காணிக்கை",
+      "தன் வழக்கை",
+      "தன் நண்பர்களின் பாவங்களின் பட்டியல்",
+      "செல்வத்திற்கான வேண்டுகோள்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Job 13:18",
+    "explanation_en": "Job says he has ordered his cause and knows that he will be justified.",
+    "explanation_ta": "தன் வழக்கை ஒழுங்குபடுத்தியிருக்கிறேன்; தான் நீதிமானாக விளங்குவேன் என்று நம்புகிறேன் என யோபு கூறுகிறார்."
+  },
+  {
+    "quiz_date": "2027-08-12",
+    "sort_order": 1,
+    "question_en": "What kind of weapons does Paul say believers use in spiritual warfare?",
+    "question_ta": "ஆவிக்குரிய போராட்டத்தில் விசுவாசிகள் எப்படிப்பட்ட ஆயுதங்களைப் பயன்படுத்துகிறார்கள் என்று பவுல் கூறுகிறார்?",
+    "options_en": [
+      "Weapons of worldly power",
+      "Weapons of human anger",
+      "Weapons that are mighty through God",
+      "Weapons of political influence"
+    ],
+    "options_ta": [
+      "உலக வல்லமையின் ஆயுதங்கள்",
+      "மனித கோபத்தின் ஆயுதங்கள்",
+      "தேவனால் வல்லமையுள்ளவைகளாகிய ஆயுதங்கள்",
+      "அரசியல் செல்வாக்கின் ஆயுதங்கள்"
+    ],
+    "correct_option": "C",
+    "bible_reference": "2 Corinthians 10:4",
+    "explanation_en": "The weapons of our warfare are not carnal but mighty through God for pulling down strongholds.",
+    "explanation_ta": "நம்முடைய போராயுதங்கள் மாம்சத்துக்குரியவைகளல்ல; அரண்களை இடித்துப்போட தேவனால் வல்லமையுள்ளவைகளாயிருக்கின்றன."
+  },
+  {
+    "quiz_date": "2027-08-12",
+    "sort_order": 2,
+    "question_en": "What does Paul say believers should bring into captivity?",
+    "question_ta": "விசுவாசிகள் எதைச் சிறைபிடித்து கீழ்ப்படியச் செய்ய வேண்டும் என்று பவுல் கூறுகிறார்?",
+    "options_en": [
+      "Every nation",
+      "Every earthly possession",
+      "Every enemy army",
+      "Every thought to the obedience of Christ"
+    ],
+    "options_ta": [
+      "ஒவ்வொரு ஜாதியையும்",
+      "ஒவ்வொரு உலகச் சொத்தையும்",
+      "ஒவ்வொரு சத்துரு சேனையையும்",
+      "ஒவ்வொரு சிந்தனையையும் கிறிஸ்துவுக்குக் கீழ்ப்படியச் செய்ய"
+    ],
+    "correct_option": "D",
+    "bible_reference": "2 Corinthians 10:5",
+    "explanation_en": "Paul teaches that every thought should be brought into captivity to the obedience of Christ.",
+    "explanation_ta": "ஒவ்வொரு சிந்தனையும் கிறிஸ்துவுக்குக் கீழ்ப்படியும்படி சிறைபிடிக்கப்பட வேண்டும் என்று பவுல் கற்பிக்கிறார்."
+  },
+  {
+    "quiz_date": "2027-08-12",
+    "sort_order": 3,
+    "question_en": "According to Job 14, what may happen to a tree that is cut down?",
+    "question_ta": "யோபு 14-ன்படி வெட்டப்பட்ட மரத்திற்கு என்ன நிகழலாம்?",
+    "options_en": [
+      "It may sprout again when it senses water",
+      "It can never change",
+      "It immediately becomes stone",
+      "It produces no roots"
+    ],
+    "options_ta": [
+      "தண்ணீரை உணரும்போது மீண்டும் துளிர்க்கலாம்",
+      "அது ஒருபோதும் மாறாது",
+      "அது உடனே கல்லாகிவிடும்",
+      "அதற்கு வேர்களே இருக்காது"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Job 14:7-9",
+    "explanation_en": "Job observes that a tree may sprout again and put forth branches when it receives water.",
+    "explanation_ta": "தண்ணீர் கிடைக்கும்போது வெட்டப்பட்ட மரமும் மீண்டும் துளிர்த்து கிளைகளை விடலாம் என்று யோபு கவனிக்கிறார்."
+  },
+  {
+    "quiz_date": "2027-08-12",
+    "sort_order": 4,
+    "question_en": "What does Psalm 118 call the stone rejected by the builders?",
+    "question_ta": "கட்டுகிறவர்கள் புறக்கணித்த கல்லை சங்கீதம் 118 எவ்வாறு அழைக்கிறது?",
+    "options_en": [
+      "A stone for the altar",
+      "The head stone of the corner",
+      "A stone of stumbling",
+      "A stone from the river"
+    ],
+    "options_ta": [
+      "பலிபீடத்திற்கான கல்",
+      "மூலைக்குத் தலைக்கல்லு",
+      "இடறுதலின் கல்",
+      "ஆற்றிலிருந்து வந்த கல்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Psalm 118:22",
+    "explanation_en": "The stone rejected by the builders has become the head of the corner.",
+    "explanation_ta": "கட்டுகிறவர்கள் புறக்கணித்த கல்லே மூலைக்குத் தலைக்கல்லாயிற்று என்று சங்கீதம் கூறுகிறது."
+  },
+  {
+    "quiz_date": "2027-08-12",
+    "sort_order": 5,
+    "question_en": "According to Psalm 118, which day should we rejoice in?",
+    "question_ta": "சங்கீதம் 118-ன்படி நாம் எந்த நாளில் களிகூர்ந்து மகிழ வேண்டும்?",
+    "options_en": [
+      "The day of a king's coronation",
+      "The day a city is built",
+      "The day the LORD has made",
+      "The day of harvest only"
+    ],
+    "options_ta": [
+      "ராஜாவின் முடிசூட்டு நாள்",
+      "ஒரு நகரம் கட்டப்பட்ட நாள்",
+      "கர்த்தர் உண்டாக்கின நாள்",
+      "அறுவடை நாள் மட்டுமே"
+    ],
+    "correct_option": "C",
+    "bible_reference": "Psalm 118:24",
+    "explanation_en": "The psalm says this is the day the LORD has made, and calls us to rejoice and be glad in it.",
+    "explanation_ta": "இது கர்த்தர் உண்டாக்கின நாள்; இதில் களிகூர்ந்து மகிழ்வோம் என்று சங்கீதம் அழைக்கிறது."
   }
 ]
