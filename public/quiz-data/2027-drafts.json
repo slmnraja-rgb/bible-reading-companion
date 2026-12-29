@@ -13088,5 +13088,775 @@
     "bible_reference": "1 Samuel 18:1-4",
     "explanation_en": "Jonathan's soul was knit to David's, and he made a covenant with him and gave him his robe and weapons.",
     "explanation_ta": "யோனத்தானின் ஆத்துமா தாவீதின் ஆத்துமாவோடு இசைந்தது; அவனுடன் உடன்படிக்கை செய்து தன் வஸ்திரத்தையும் ஆயுதங்களையும் கொடுத்தான்."
+  },
+  {
+    "quiz_date": "2027-05-07",
+    "sort_order": 1,
+    "question_en": "What instruction did Jesus give His disciples before His ascension?",
+    "question_ta": "தாம் பரமேறிச் செல்வதற்கு முன் இயேசு சீஷர்களுக்கு என்ன அறிவுரை கொடுத்தார்?",
+    "options_en": [
+      "Wait in Jerusalem for the promise of the Father",
+      "Return immediately to their homes",
+      "Build a temple in Galilee",
+      "Choose a new Roman ruler"
+    ],
+    "options_ta": [
+      "பிதாவின் வாக்குத்தத்தத்திற்காக எருசலேமில் காத்திருக்க",
+      "உடனே தங்கள் வீடுகளுக்குத் திரும்ப",
+      "கலிலேயாவில் ஆலயம் கட்ட",
+      "புதிய ரோம ஆட்சியாளரைத் தேர்ந்தெடுக்க"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Acts 1:4-5",
+    "explanation_en": "Jesus told them to wait for the Father's promise, the baptism of the Holy Spirit.",
+    "explanation_ta": "பிதாவின் வாக்குத்தத்தமாகிய பரிசுத்த ஆவியின் ஞானஸ்நானத்திற்காகக் காத்திருக்கும்படி இயேசு அவர்களிடம் கூறினார்."
+  },
+  {
+    "quiz_date": "2027-05-07",
+    "sort_order": 2,
+    "question_en": "What mission did Jesus give His followers in Acts 1:8?",
+    "question_ta": "அப்போஸ்தலர் 1:8-இல் இயேசு தமது சீஷர்களுக்கு அளித்த பணி என்ன?",
+    "options_en": [
+      "To be His witnesses to the ends of the earth",
+      "To become rulers in Jerusalem",
+      "To collect taxes for Rome",
+      "To build ships"
+    ],
+    "options_ta": [
+      "பூமியின் கடைசிபரியந்தமும் அவருக்குச் சாட்சிகளாயிருக்க",
+      "எருசலேமில் ஆட்சியாளர்களாக",
+      "ரோமுக்காக வரி வசூலிக்க",
+      "கப்பல்கள் கட்ட"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Acts 1:8",
+    "explanation_en": "Jesus promised the Spirit's power so His followers could be witnesses in Jerusalem, Judea, Samaria and to the ends of the earth.",
+    "explanation_ta": "எருசலேம், யூதேயா, சமாரியா, பூமியின் கடைசிபரியந்தமும் சாட்சிகளாயிருக்க பரிசுத்த ஆவியின் வல்லமையை இயேசு வாக்குத்தத்தம் செய்தார்."
+  },
+  {
+    "quiz_date": "2027-05-07",
+    "sort_order": 3,
+    "question_en": "What happened on the Day of Pentecost in Acts 2?",
+    "question_ta": "அப்போஸ்தலர் 2-இல் பெந்தெகொஸ்தே நாளில் என்ன நடந்தது?",
+    "options_en": [
+      "The Holy Spirit came upon the believers",
+      "The disciples returned to fishing",
+      "The temple was destroyed",
+      "Paul was converted"
+    ],
+    "options_ta": [
+      "விசுவாசிகள்மேல் பரிசுத்த ஆவியானவர் வந்தார்",
+      "சீஷர்கள் மீன்பிடிக்கத் திரும்பினார்கள்",
+      "ஆலயம் அழிக்கப்பட்டது",
+      "பவுல் மனந்திரும்பினார்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Acts 2:1-4",
+    "explanation_en": "The believers were filled with the Holy Spirit and began speaking in other languages as the Spirit enabled them.",
+    "explanation_ta": "விசுவாசிகள் பரிசுத்த ஆவியினால் நிரப்பப்பட்டு, ஆவியானவர் அருளியபடி வேறு பாஷைகளில் பேசத் தொடங்கினார்கள்."
+  },
+  {
+    "quiz_date": "2027-05-07",
+    "sort_order": 4,
+    "question_en": "What did Peter urge the people to do after his Pentecost sermon?",
+    "question_ta": "பெந்தெகொஸ்தே நாளில் பேதுருவின் பிரசங்கத்திற்குப் பின் மக்கள் என்ன செய்யும்படி அவர் வலியுறுத்தினார்?",
+    "options_en": [
+      "Repent and be baptized in the name of Jesus Christ",
+      "Travel to Rome",
+      "Offer a lamb every day",
+      "Stop meeting together"
+    ],
+    "options_ta": [
+      "மனந்திரும்பி இயேசு கிறிஸ்துவின் நாமத்தில் ஞானஸ்நானம் பெற",
+      "ரோமுக்குப் பயணம் செய்ய",
+      "தினமும் ஆட்டுக்குட்டியைப் பலியிட",
+      "ஒன்றுகூடுவதை நிறுத்த"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Acts 2:38",
+    "explanation_en": "Peter called the people to repent and be baptized, with the promise of forgiveness and the gift of the Holy Spirit.",
+    "explanation_ta": "மனந்திரும்பி ஞானஸ்நானம் பெறும்படி பேதுரு அழைத்தார்; பாவமன்னிப்பும் பரிசுத்த ஆவியின் வரமும் வாக்குத்தத்தமாக அளிக்கப்பட்டன."
+  },
+  {
+    "quiz_date": "2027-05-07",
+    "sort_order": 5,
+    "question_en": "What did Jonathan do to warn David that Saul was determined to kill him?",
+    "question_ta": "தாவீதைக் கொல்ல சவுல் தீர்மானித்திருந்ததை எச்சரிக்க யோனத்தான் என்ன செய்தான்?",
+    "options_en": [
+      "He sent a secret message using the agreed signal with arrows",
+      "He challenged Saul publicly",
+      "He sent David to Egypt",
+      "He hid the king's spear"
+    ],
+    "options_ta": [
+      "அம்புகளைக் குறியீடாகப் பயன்படுத்தி ஒப்புக்கொண்ட அடையாளத்துடன் இரகசியச் செய்தி அனுப்பினான்",
+      "சவாலைப் பொதுவாக எதிர்த்தான்",
+      "தாவீதை எகிப்துக்கு அனுப்பினான்",
+      "ராஜாவின் ஈட்டியை மறைத்தான்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "1 Samuel 20:18-22, 35-42",
+    "explanation_en": "Jonathan used the agreed signal with the arrows to let David know that he must flee.",
+    "explanation_ta": "தாவீது தப்பிச் செல்ல வேண்டும் என்பதை அறிவிக்க யோனத்தான் அம்புகளைக் கொண்டு முன்கூட்டியே ஒப்புக்கொண்ட அடையாளத்தைப் பயன்படுத்தினான்."
+  },
+  {
+    "quiz_date": "2027-05-08",
+    "sort_order": 1,
+    "question_en": "How many people were added to the believers after Peter's sermon on Pentecost?",
+    "question_ta": "பெந்தெகொஸ்தே நாளில் பேதுருவின் பிரசங்கத்திற்குப் பின் எத்தனை பேர் விசுவாசிகளுடன் சேர்க்கப்பட்டார்கள்?",
+    "options_en": [
+      "About three thousand",
+      "About five hundred",
+      "About twelve thousand",
+      "About seven thousand"
+    ],
+    "options_ta": [
+      "ஏறக்குறைய மூவாயிரம் பேர்",
+      "ஏறக்குறைய ஐந்நூறு பேர்",
+      "ஏறக்குறைய பன்னிரண்டாயிரம் பேர்",
+      "ஏறக்குறைய ஏழாயிரம் பேர்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Acts 2:41",
+    "explanation_en": "About three thousand people received the word and were baptized that day.",
+    "explanation_ta": "அந்நாளில் ஏறக்குறைய மூவாயிரம் பேர் வசனத்தை ஏற்றுக்கொண்டு ஞானஸ்நானம் பெற்றார்கள்."
+  },
+  {
+    "quiz_date": "2027-05-08",
+    "sort_order": 2,
+    "question_en": "What practices marked the early believers in Acts 2?",
+    "question_ta": "அப்போஸ்தலர் 2-இன்படி ஆரம்பகால விசுவாசிகளின் வாழ்க்கையில் காணப்பட்ட நடைமுறைகள் யாவை?",
+    "options_en": [
+      "Teaching, fellowship, breaking bread and prayers",
+      "Military training and trade",
+      "Building private houses only",
+      "Avoiding all gatherings"
+    ],
+    "options_ta": [
+      "உபதேசம், ஐக்கியம், அப்பம் பிட்குதல், ஜெபங்கள்",
+      "இராணுவப் பயிற்சியும் வியாபாரமும்",
+      "தனிப்பட்ட வீடுகளை மட்டும் கட்டுதல்",
+      "எல்லா ஒன்றுகூடுதல்களையும் தவிர்த்தல்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Acts 2:42",
+    "explanation_en": "The believers continued steadfastly in the apostles' teaching, fellowship, breaking of bread and prayers.",
+    "explanation_ta": "விசுவாசிகள் அப்போஸ்தலருடைய உபதேசத்திலும் ஐக்கியத்திலும் அப்பம் பிட்குதலிலும் ஜெபங்களிலும் உறுதியாய் நிலைத்திருந்தார்கள்."
+  },
+  {
+    "quiz_date": "2027-05-08",
+    "sort_order": 3,
+    "question_en": "What did David receive from Ahimelech when he came to Nob?",
+    "question_ta": "நோபுக்கு வந்த தாவீது அகிமெலேக்கிடமிருந்து எதைப் பெற்றான்?",
+    "options_en": [
+      "The holy bread and Goliath's sword",
+      "A horse and chariot",
+      "A royal robe",
+      "A letter from Saul"
+    ],
+    "options_ta": [
+      "பரிசுத்த அப்பத்தையும் கோலியாத்தின் பட்டயத்தையும்",
+      "குதிரையும் இரதமும்",
+      "ராஜ வஸ்திரம்",
+      "சவுலிடமிருந்து கடிதம்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "1 Samuel 21:3-9",
+    "explanation_en": "Ahimelech gave David the consecrated bread and the sword of Goliath, which had been kept behind the ephod.",
+    "explanation_ta": "அகிமெலேக்கு தாவீதுக்குப் படைக்கப்பட்ட அப்பத்தையும் ஏபோத்தின் பின்னால் வைக்கப்பட்டிருந்த கோலியாத்தின் பட்டயத்தையும் கொடுத்தான்."
+  },
+  {
+    "quiz_date": "2027-05-08",
+    "sort_order": 4,
+    "question_en": "Why did David pretend to be insane before Achish, king of Gath?",
+    "question_ta": "காத்தின் ராஜாவாகிய ஆகீசுக்கு முன்பாக தாவீது ஏன் பைத்தியக்காரனைப்போல் நடித்தான்?",
+    "options_en": [
+      "He was afraid of being recognized and harmed",
+      "He wanted to become a servant",
+      "He had forgotten his name",
+      "He was ordered by Samuel"
+    ],
+    "options_ta": [
+      "தன்னை அடையாளம் கண்டு தீங்கு செய்வார்கள் என்று பயந்தான்",
+      "வேலைக்காரனாக விரும்பினான்",
+      "தன் பெயரை மறந்துவிட்டான்",
+      "சாமுவேல் கட்டளையிட்டார்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "1 Samuel 21:10-15",
+    "explanation_en": "David feared Achish and acted like a madman so that he would be sent away.",
+    "explanation_ta": "ஆகீசுக்குப் பயந்த தாவீது பைத்தியக்காரனைப்போல் நடித்து அங்கிருந்து அனுப்பப்படும்படி செய்தான்."
+  },
+  {
+    "quiz_date": "2027-05-08",
+    "sort_order": 5,
+    "question_en": "What did David do for the people who joined him at the cave of Adullam?",
+    "question_ta": "அதுல்லாம் குகையில் தன்னுடன் சேர்ந்தவர்களுக்காக தாவீது என்ன செய்தான்?",
+    "options_en": [
+      "He became their leader",
+      "He sent them all to Saul",
+      "He made them priests",
+      "He abandoned them"
+    ],
+    "options_ta": [
+      "அவர்களுக்குத் தலைவனானான்",
+      "அவர்களை எல்லாரையும் சவுலிடம் அனுப்பினான்",
+      "அவர்களை ஆசாரியர்களாக்கினான்",
+      "அவர்களைக் கைவிட்டான்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "1 Samuel 22:1-2",
+    "explanation_en": "David became captain over the men who gathered to him, including those in distress and in debt.",
+    "explanation_ta": "துன்பப்பட்டவர்களும் கடன்பட்டவர்களும் உட்பட தன்னிடம் கூடியவர்களுக்கு தாவீது தலைவனானான்."
+  },
+  {
+    "quiz_date": "2027-05-09",
+    "sort_order": 1,
+    "question_en": "What did Peter and John say to the lame man at the temple gate?",
+    "question_ta": "ஆலய வாசலில் இருந்த சப்பாணியிடம் பேதுருவும் யோவானும் என்ன சொன்னார்கள்?",
+    "options_en": [
+      "In the name of Jesus Christ of Nazareth, rise up and walk",
+      "Wait here until evening",
+      "Ask the priest for money",
+      "Go to the pool of Siloam"
+    ],
+    "options_ta": [
+      "நசரேயனாகிய இயேசு கிறிஸ்துவின் நாமத்தினாலே எழுந்து நட",
+      "மாலைவரை இங்கே காத்திரு",
+      "ஆசாரியனிடம் பணம் கேள்",
+      "சீலோவாம் குளத்திற்குச் செல்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Acts 3:1-8",
+    "explanation_en": "Peter commanded the man in Jesus' name to rise and walk, and the man was healed.",
+    "explanation_ta": "இயேசுவின் நாமத்தில் எழுந்து நடக்கும்படி பேதுரு கட்டளையிட்டார்; அந்த மனிதன் குணமடைந்தான்."
+  },
+  {
+    "quiz_date": "2027-05-09",
+    "sort_order": 2,
+    "question_en": "After healing the lame man, what did Peter say was the source of the miracle?",
+    "question_ta": "சப்பாணி குணமடைந்தபின் அந்த அற்புதத்தின் ஆதாரம் எது என்று பேதுரு கூறினார்?",
+    "options_en": [
+      "Faith in the name of Jesus",
+      "The apostles' personal power",
+      "The man's wealth",
+      "The temple's stones"
+    ],
+    "options_ta": [
+      "இயேசுவின் நாமத்தின்மேல் வைத்த விசுவாசம்",
+      "அப்போஸ்தலர்களின் சொந்த வல்லமை",
+      "அந்த மனிதனின் செல்வம்",
+      "ஆலயத்தின் கற்கள்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Acts 3:12-16",
+    "explanation_en": "Peter directed attention away from human power and pointed to faith in Jesus' name.",
+    "explanation_ta": "மனித வல்லமையிலிருந்து கவனத்தைத் திருப்பி, இயேசுவின் நாமத்தின்மேல் வைத்த விசுவாசத்தையே பேதுரு சுட்டிக்காட்டினார்."
+  },
+  {
+    "quiz_date": "2027-05-09",
+    "sort_order": 3,
+    "question_en": "What did David do when he had an opportunity to kill Saul in the cave?",
+    "question_ta": "குகையில் சவுலைக் கொல்ல வாய்ப்பு கிடைத்தபோது தாவீது என்ன செய்தான்?",
+    "options_en": [
+      "He spared Saul and only cut off a piece of his robe",
+      "He killed Saul",
+      "He took Saul's crown",
+      "He captured Saul's army"
+    ],
+    "options_ta": [
+      "சவுலைக் கொல்லாமல் அவனுடைய வஸ்திரத்தின் ஓரத்தை மட்டும் அறுத்தான்",
+      "சவுலைக் கொன்றான்",
+      "சவுலின் கிரீடத்தை எடுத்தான்",
+      "சவுலின் படையைச் சிறைபிடித்தான்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "1 Samuel 24:3-7",
+    "explanation_en": "David refused to harm the Lord's anointed and restrained his men from attacking Saul.",
+    "explanation_ta": "கர்த்தரால் அபிஷேகம் செய்யப்பட்டவருக்குத் தீங்கு செய்ய தாவீது மறுத்து, சவுலைத் தாக்காமல் தன் ஆட்களைத் தடுத்தான்."
+  },
+  {
+    "quiz_date": "2027-05-09",
+    "sort_order": 4,
+    "question_en": "What did David show Saul as evidence that he had spared him?",
+    "question_ta": "தன்னைத் தாவீது கொல்லவில்லை என்பதற்குச் சான்றாக சவுலிடம் எதைக் காட்டினான்?",
+    "options_en": [
+      "A piece of Saul's robe",
+      "Saul's sword",
+      "A written treaty",
+      "A captured soldier"
+    ],
+    "options_ta": [
+      "சவுலின் வஸ்திரத்தின் ஒரு துண்டு",
+      "சவுலின் பட்டயம்",
+      "எழுதப்பட்ட உடன்படிக்கை",
+      "சிறைபிடிக்கப்பட்ட வீரன்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "1 Samuel 24:8-12",
+    "explanation_en": "David showed the piece of robe and explained that he had spared Saul's life.",
+    "explanation_ta": "வஸ்திரத்தின் துண்டைக் காட்டி, சவுலின் உயிரைத் தான் காப்பாற்றியதை தாவீது விளக்கினான்."
+  },
+  {
+    "quiz_date": "2027-05-09",
+    "sort_order": 5,
+    "question_en": "According to Psalm 68, what does God do for the fatherless and widows?",
+    "question_ta": "சங்கீதம் 68-இன்படி திக்கற்ற பிள்ளைகளுக்கும் விதவைகளுக்கும் தேவன் என்ன செய்கிறார்?",
+    "options_en": [
+      "He is a father and a judge who cares for them",
+      "He forgets them",
+      "He sends them away",
+      "He asks them to defend themselves"
+    ],
+    "options_ta": [
+      "அவர்களுக்குத் தகப்பனாகவும் நியாயாதிபதியாகவும் இருந்து பராமரிக்கிறார்",
+      "அவர்களை மறந்துவிடுகிறார்",
+      "அவர்களை அனுப்பிவிடுகிறார்",
+      "தங்களைக் காத்துக்கொள்ளும்படி சொல்கிறார்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Psalm 68:5",
+    "explanation_en": "God is described as a father to the fatherless and a defender of widows in His holy habitation.",
+    "explanation_ta": "தேவன் தமது பரிசுத்த வாசஸ்தலத்தில் திக்கற்ற பிள்ளைகளுக்குத் தகப்பனாகவும் விதவைகளுக்குத் துணையாகவும் இருக்கிறார்."
+  },
+  {
+    "quiz_date": "2027-05-10",
+    "sort_order": 1,
+    "question_en": "What did Peter tell the crowd to do so that their sins might be blotted out?",
+    "question_ta": "தங்கள் பாவங்கள் நிவிர்த்தி செய்யப்படும்படி மக்கள் என்ன செய்ய வேண்டும் என்று பேதுரு கூறினார்?",
+    "options_en": [
+      "Repent and turn to God",
+      "Pay money to the apostles",
+      "Travel to another country",
+      "Offer a Roman sacrifice"
+    ],
+    "options_ta": [
+      "மனந்திரும்பி தேவனிடத்தில் திரும்ப",
+      "அப்போஸ்தலர்களுக்குப் பணம் கொடுக்க",
+      "வேறொரு நாட்டிற்குப் பயணம் செய்ய",
+      "ரோம பலி செலுத்த"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Acts 3:19",
+    "explanation_en": "Peter urged the people to repent and turn to God so their sins might be blotted out.",
+    "explanation_ta": "தங்கள் பாவங்கள் நிவிர்த்தி செய்யப்படும்படி மனந்திரும்பி தேவனிடத்தில் திரும்புமாறு பேதுரு வலியுறுத்தினார்."
+  },
+  {
+    "quiz_date": "2027-05-10",
+    "sort_order": 2,
+    "question_en": "Whom did David ask to help him when he needed food and supplies?",
+    "question_ta": "உணவும் பொருட்களும் தேவைப்பட்டபோது தாவீது யாரிடம் உதவி கேட்டான்?",
+    "options_en": [
+      "Nabal",
+      "Goliath",
+      "Abner",
+      "Doeg"
+    ],
+    "options_ta": [
+      "நாபால்",
+      "கோலியாத்",
+      "அப்னேர்",
+      "தோவேக்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "1 Samuel 25:4-8",
+    "explanation_en": "David sent young men to Nabal to ask for provisions during the shearing season.",
+    "explanation_ta": "மயிர் கத்தரிக்கும் காலத்தில் உணவுப் பொருட்களைக் கேட்க தாவீது தன் இளைஞர்களை நாபாலிடம் அனுப்பினான்."
+  },
+  {
+    "quiz_date": "2027-05-10",
+    "sort_order": 3,
+    "question_en": "Who intervened to prevent David from taking revenge on Nabal?",
+    "question_ta": "நாபாலிடம் பழிவாங்குவதிலிருந்து தாவீதைத் தடுத்தவர் யார்?",
+    "options_en": [
+      "Abigail",
+      "Michal",
+      "Hannah",
+      "Merab"
+    ],
+    "options_ta": [
+      "அபிகாயில்",
+      "மீகாள்",
+      "அன்னாள்",
+      "மேராப்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "1 Samuel 25:18-35",
+    "explanation_en": "Abigail met David with gifts and wise words, and David praised God for sending her to stop him.",
+    "explanation_ta": "அபிகாயில் காணிக்கைகளுடனும் ஞானமான வார்த்தைகளுடனும் தாவீதைச் சந்தித்தாள்; தன்னைத் தடுக்க அவளை அனுப்பிய தேவனை தாவீது துதித்தான்."
+  },
+  {
+    "quiz_date": "2027-05-10",
+    "sort_order": 4,
+    "question_en": "What did David take from Saul's camp when he entered it at night?",
+    "question_ta": "இரவில் சவுலின் பாளயத்திற்குள் சென்றபோது தாவீது எதை எடுத்தான்?",
+    "options_en": [
+      "The spear and the water jug",
+      "The crown and robe",
+      "The ark and ephod",
+      "The king's horse"
+    ],
+    "options_ta": [
+      "ஈட்டியையும் தண்ணீர்க் குடத்தையும்",
+      "கிரீடத்தையும் வஸ்திரத்தையும்",
+      "பேழையையும் ஏபோத்தையும்",
+      "ராஜாவின் குதிரையையும்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "1 Samuel 26:7-12",
+    "explanation_en": "David took Saul's spear and water jug but did not harm the king.",
+    "explanation_ta": "தாவீது சவுலின் ஈட்டியையும் தண்ணீர்க் குடத்தையும் எடுத்தான்; ஆனால் ராஜாவுக்குத் தீங்கு செய்யவில்லை."
+  },
+  {
+    "quiz_date": "2027-05-10",
+    "sort_order": 5,
+    "question_en": "What did David say about the Lord's anointed in 1 Samuel 26?",
+    "question_ta": "1 சாமுவேல் 26-இல் கர்த்தரால் அபிஷேகம் செய்யப்பட்டவரைக் குறித்து தாவீது என்ன கூறினான்?",
+    "options_en": [
+      "He would not stretch out his hand against him",
+      "He should be killed immediately",
+      "He should be sold to the Philistines",
+      "He should be removed from Israel"
+    ],
+    "options_ta": [
+      "அவனுக்கு விரோதமாகத் தன் கையை நீட்டமாட்டான்",
+      "உடனே கொல்லப்பட வேண்டும்",
+      "பெலிஸ்தியருக்கு விற்கப்பட வேண்டும்",
+      "இஸ்ரவேலிலிருந்து அகற்றப்பட வேண்டும்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "1 Samuel 26:9-11",
+    "explanation_en": "David refused to destroy Saul because he regarded him as the Lord's anointed.",
+    "explanation_ta": "சவுல் கர்த்தரால் அபிஷேகம் செய்யப்பட்டவன் என்பதால் அவனை அழிக்க தாவீது மறுத்தான்."
+  },
+  {
+    "quiz_date": "2027-05-11",
+    "sort_order": 1,
+    "question_en": "What happened when Peter and John were questioned by the Jewish leaders?",
+    "question_ta": "யூதத் தலைவர்களால் விசாரிக்கப்பட்டபோது பேதுருவுக்கும் யோவானுக்கும் என்ன நடந்தது?",
+    "options_en": [
+      "They boldly testified about Jesus",
+      "They denied knowing Jesus",
+      "They agreed to stop believing",
+      "They left Jerusalem permanently"
+    ],
+    "options_ta": [
+      "இயேசுவைக் குறித்து தைரியமாகச் சாட்சி கூறினார்கள்",
+      "இயேசுவை அறியோம் என்று மறுத்தார்கள்",
+      "விசுவாசிப்பதை நிறுத்த ஒப்புக்கொண்டார்கள்",
+      "எருசலேமை நிரந்தரமாக விட்டுச் சென்றார்கள்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Acts 4:8-12",
+    "explanation_en": "Filled with the Holy Spirit, Peter declared that salvation is found in Jesus Christ.",
+    "explanation_ta": "பரிசுத்த ஆவியினால் நிரப்பப்பட்ட பேதுரு, இரட்சிப்பு இயேசு கிறிஸ்துவிலேயே உண்டு என்று அறிவித்தார்."
+  },
+  {
+    "quiz_date": "2027-05-11",
+    "sort_order": 2,
+    "question_en": "What did the believers ask God to grant them in Acts 4?",
+    "question_ta": "அப்போஸ்தலர் 4-இல் விசுவாசிகள் தேவனிடம் எதைக் கொடுக்கும்படி கேட்டார்கள்?",
+    "options_en": [
+      "Boldness to speak His word",
+      "Wealth and political power",
+      "Freedom from every responsibility",
+      "A larger temple"
+    ],
+    "options_ta": [
+      "அவருடைய வசனத்தைத் தைரியமாகப் பேசும் வல்லமை",
+      "செல்வமும் அரசியல் அதிகாரமும்",
+      "எல்லாப் பொறுப்புகளிலிருந்தும் விடுதலை",
+      "பெரிய ஆலயம்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Acts 4:29-31",
+    "explanation_en": "They prayed for boldness, and they were filled with the Holy Spirit and spoke God's word boldly.",
+    "explanation_ta": "தைரியத்திற்காக அவர்கள் ஜெபித்தார்கள்; பரிசுத்த ஆவியினால் நிரப்பப்பட்டு தேவனுடைய வசனத்தைத் தைரியமாகப் பேசினார்கள்."
+  },
+  {
+    "quiz_date": "2027-05-11",
+    "sort_order": 3,
+    "question_en": "Where did David and his men go after leaving Saul's territory in 1 Samuel 27?",
+    "question_ta": "1 சாமுவேல் 27-இல் சவுலின் நாட்டைவிட்டு வெளியேறியபின் தாவீதும் அவன் ஆட்களும் எங்கே சென்றார்கள்?",
+    "options_en": [
+      "To the land of the Philistines",
+      "To Egypt",
+      "To Babylon",
+      "To Jerusalem"
+    ],
+    "options_ta": [
+      "பெலிஸ்தியரின் தேசத்திற்கு",
+      "எகிப்துக்கு",
+      "பாபிலோனுக்கு",
+      "எருசலேமுக்கு"
+    ],
+    "correct_option": "A",
+    "bible_reference": "1 Samuel 27:1-4",
+    "explanation_en": "David went to Achish king of Gath and lived in the land of the Philistines.",
+    "explanation_ta": "தாவீது காத்தின் ராஜாவாகிய ஆகீசிடம் சென்று பெலிஸ்தியரின் தேசத்தில் குடியிருந்தான்."
+  },
+  {
+    "quiz_date": "2027-05-11",
+    "sort_order": 4,
+    "question_en": "Whom did Saul consult when he could not receive an answer from the Lord?",
+    "question_ta": "கர்த்தரிடமிருந்து பதில் கிடைக்காதபோது சவுல் யாரை அணுகினான்?",
+    "options_en": [
+      "A woman with a familiar spirit at Endor",
+      "Samuel in the temple",
+      "David at Ziklag",
+      "The high priest in Jerusalem"
+    ],
+    "options_ta": [
+      "எந்தோரிலிருந்த அஞ்சனம் பார்க்கிற ஒரு பெண்ணை",
+      "ஆலயத்திலிருந்த சாமுவேலை",
+      "சிக்லாகிலிருந்த தாவீதை",
+      "எருசலேமிலிருந்த பிரதான ஆசாரியனை"
+    ],
+    "correct_option": "A",
+    "bible_reference": "1 Samuel 28:6-8",
+    "explanation_en": "Saul went in disguise to a woman at Endor who practiced spirit consultation.",
+    "explanation_ta": "ஆவிகளுடன் தொடர்புகொள்வதாகக் கூறிய எந்தோரிலிருந்த ஒரு பெண்ணிடம் சவுல் வேடமிட்டு சென்றான்."
+  },
+  {
+    "quiz_date": "2027-05-11",
+    "sort_order": 5,
+    "question_en": "In Psalm 69, what does the psalmist say has consumed him?",
+    "question_ta": "சங்கீதம் 69-இல் சங்கீதக்காரனை எது பட்சித்துப்போட்டது என்று கூறப்படுகிறது?",
+    "options_en": [
+      "Zeal for God's house",
+      "Love of riches",
+      "Fear of travel",
+      "Desire for power"
+    ],
+    "options_ta": [
+      "தேவனுடைய வீட்டின்மேலுள்ள வைராக்கியம்",
+      "செல்வத்தின்மேலுள்ள ஆசை",
+      "பயணத்தின் பயம்",
+      "அதிகாரத்தின் ஆசை"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Psalm 69:9",
+    "explanation_en": "The psalmist says zeal for God's house has consumed him.",
+    "explanation_ta": "தேவனுடைய வீட்டின்மேலுள்ள வைராக்கியம் தன்னைப் பட்சித்துப்போட்டது என்று சங்கீதக்காரன் கூறுகிறார்."
+  },
+  {
+    "quiz_date": "2027-05-12",
+    "sort_order": 1,
+    "question_en": "What happened to Ananias and Sapphira in Acts 5 after they lied about the money?",
+    "question_ta": "பணத்தைக் குறித்து பொய் சொன்னபின் அப்போஸ்தலர் 5-இல் அனனியாவுக்கும் சப்பீராளுக்கும் என்ன நடந்தது?",
+    "options_en": [
+      "They fell down and died",
+      "They were made leaders",
+      "They left Jerusalem",
+      "They were given more money"
+    ],
+    "options_ta": [
+      "அவர்கள் விழுந்து மரித்தார்கள்",
+      "தலைவர்களாக்கப்பட்டார்கள்",
+      "எருசலேமை விட்டுச் சென்றார்கள்",
+      "மேலும் பணம் கொடுக்கப்பட்டது"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Acts 5:1-10",
+    "explanation_en": "Both died after lying to the Holy Spirit about the proceeds of the land.",
+    "explanation_ta": "நிலத்தின் விற்பனைப் பணத்தைக் குறித்து பரிசுத்த ஆவியினிடத்தில் பொய் சொன்னதால் இருவரும் மரித்தார்கள்."
+  },
+  {
+    "quiz_date": "2027-05-12",
+    "sort_order": 2,
+    "question_en": "What did the apostles say when ordered not to teach in Jesus' name?",
+    "question_ta": "இயேசுவின் நாமத்தில் போதிக்கக்கூடாது என்று கட்டளையிடப்பட்டபோது அப்போஸ்தலர்கள் என்ன சொன்னார்கள்?",
+    "options_en": [
+      "We ought to obey God rather than men",
+      "We will never speak again",
+      "We will leave the city",
+      "We will obey the rulers in everything"
+    ],
+    "options_ta": [
+      "மனுஷருக்குக் கீழ்ப்படிவதைவிட தேவனுக்குக் கீழ்ப்படிய வேண்டும்",
+      "இனி ஒருபோதும் பேசமாட்டோம்",
+      "பட்டணத்தை விட்டுச் செல்வோம்",
+      "எல்லாவற்றிலும் ஆட்சியாளர்களுக்குக் கீழ்ப்படிவோம்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Acts 5:27-29",
+    "explanation_en": "The apostles declared that obedience to God must come before obedience to human commands that oppose Him.",
+    "explanation_ta": "தேவனுக்கு விரோதமான மனிதக் கட்டளைகளுக்குக் கீழ்ப்படிவதைவிட தேவனுக்குக் கீழ்ப்படிதலே முதன்மையானது என்று அப்போஸ்தலர்கள் அறிவித்தார்கள்."
+  },
+  {
+    "quiz_date": "2027-05-12",
+    "sort_order": 3,
+    "question_en": "What happened to Saul's forces when the Philistines attacked at Aphek?",
+    "question_ta": "அப்பேக்கில் பெலிஸ்தியர் தாக்கியபோது சவுலின் படைகளுக்கு என்ன நடந்தது?",
+    "options_en": [
+      "Israel's army was defeated and fled",
+      "They captured the Philistine king",
+      "They won without fighting",
+      "They made a treaty immediately"
+    ],
+    "options_ta": [
+      "இஸ்ரவேலின் படை தோற்கடிக்கப்பட்டு ஓடியது",
+      "பெலிஸ்திய ராஜாவைக் கைப்பற்றினார்கள்",
+      "போரிடாமலேயே வென்றார்கள்",
+      "உடனே உடன்படிக்கை செய்தார்கள்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "1 Samuel 29:1-2",
+    "explanation_en": "The Philistine commanders gathered their forces, while David and his men were sent away from the battle.",
+    "explanation_ta": "பெலிஸ்தியத் தலைவர்கள் தங்கள் படைகளைச் சேர்த்தார்கள்; தாவீதும் அவன் ஆட்களும் போரிலிருந்து திருப்பி அனுப்பப்பட்டார்கள்."
+  },
+  {
+    "quiz_date": "2027-05-12",
+    "sort_order": 4,
+    "question_en": "What did David find when he and his men returned to Ziklag?",
+    "question_ta": "தாவீதும் அவன் ஆட்களும் சிக்லாகுக்குத் திரும்பியபோது என்ன கண்டார்கள்?",
+    "options_en": [
+      "The city burned and their families taken captive",
+      "A new palace built",
+      "Saul waiting for them",
+      "The city untouched"
+    ],
+    "options_ta": [
+      "பட்டணம் எரிக்கப்பட்டு குடும்பத்தினர் சிறைபிடிக்கப்பட்டிருந்தார்கள்",
+      "புதிய அரண்மனை கட்டப்பட்டிருந்தது",
+      "சவுல் அவர்களுக்காகக் காத்திருந்தான்",
+      "பட்டணம் பாதிக்கப்படாமல் இருந்தது"
+    ],
+    "correct_option": "A",
+    "bible_reference": "1 Samuel 30:1-3",
+    "explanation_en": "The Amalekites had burned Ziklag and carried away the women and others who were there.",
+    "explanation_ta": "அமலேக்கியர் சிக்லாகை எரித்து அங்கிருந்த பெண்களையும் மற்றவர்களையும் சிறைபிடித்துச் சென்றார்கள்."
+  },
+  {
+    "quiz_date": "2027-05-12",
+    "sort_order": 5,
+    "question_en": "What did David do before pursuing the Amalekites?",
+    "question_ta": "அமலேக்கியரைத் துரத்திச் செல்வதற்கு முன் தாவீது என்ன செய்தான்?",
+    "options_en": [
+      "He strengthened himself in the Lord and inquired of Him",
+      "He surrendered to Saul",
+      "He returned to Gath",
+      "He divided the army and went home"
+    ],
+    "options_ta": [
+      "கர்த்தருக்குள் தன்னைத் திடப்படுத்தி அவரிடம் விசாரித்தான்",
+      "சவுலிடம் சரணடைந்தான்",
+      "காத்துக்குத் திரும்பினான்",
+      "படையைப் பிரித்து வீட்டுக்குச் சென்றான்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "1 Samuel 30:6-8",
+    "explanation_en": "David found strength in the Lord and asked whether he should pursue the raiders.",
+    "explanation_ta": "தாவீது கர்த்தருக்குள் தன்னைத் திடப்படுத்திக்கொண்டு கொள்ளையடித்தவர்களைத் துரத்தலாமா என்று கர்த்தரிடம் கேட்டான்."
+  },
+  {
+    "quiz_date": "2027-05-13",
+    "sort_order": 1,
+    "question_en": "How did Saul die in the battle with the Philistines?",
+    "question_ta": "பெலிஸ்தியருடனான போரில் சவுல் எவ்வாறு மரித்தான்?",
+    "options_en": [
+      "He fell on his own sword",
+      "He was captured and taken to Egypt",
+      "He drowned in a river",
+      "He died in his palace"
+    ],
+    "options_ta": [
+      "தன் பட்டயத்தின்மேல் விழுந்து",
+      "கைப்பற்றப்பட்டு எகிப்துக்குக் கொண்டுசெல்லப்பட்டு",
+      "ஆற்றில் மூழ்கி",
+      "அரண்மனையில்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "1 Samuel 31:3-4",
+    "explanation_en": "Wounded and fearing capture, Saul fell on his sword and died.",
+    "explanation_ta": "காயமடைந்து பகைவரால் பிடிக்கப்படுவேன் என்று பயந்த சவுல் தன் பட்டயத்தின்மேல் விழுந்து மரித்தான்."
+  },
+  {
+    "quiz_date": "2027-05-13",
+    "sort_order": 2,
+    "question_en": "What did the men of Jabesh-gilead do when they heard what had happened to Saul?",
+    "question_ta": "சவுலுக்கு நேர்ந்ததை அறிந்த யாபேஸ்-கீலேயாத்தின் மனிதர்கள் என்ன செய்தார்கள்?",
+    "options_en": [
+      "They recovered and buried the bodies of Saul and his sons",
+      "They crowned David immediately",
+      "They joined the Philistines",
+      "They abandoned the city"
+    ],
+    "options_ta": [
+      "சவுலும் அவன் மகன்களும் அடக்கம் செய்யப்படும்படி அவர்களுடைய உடல்களை எடுத்துவந்தார்கள்",
+      "உடனே தாவீதை ராஜாவாக்கினார்கள்",
+      "பெலிஸ்தியருடன் சேர்ந்தார்கள்",
+      "பட்டணத்தைக் கைவிட்டார்கள்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "1 Samuel 31:11-13",
+    "explanation_en": "The valiant men of Jabesh-gilead recovered the bodies, burned them and buried the bones under a tree.",
+    "explanation_ta": "யாபேஸ்-கீலேயாத்தின் பராக்கிரமசாலிகள் உடல்களை எடுத்துவந்து தகனம் செய்து எலும்புகளை ஒரு மரத்தடியில் அடக்கம் செய்தார்கள்."
+  },
+  {
+    "quiz_date": "2027-05-13",
+    "sort_order": 3,
+    "question_en": "How did David respond when he heard of Saul and Jonathan's deaths?",
+    "question_ta": "சவுலும் யோனத்தானும் மரித்த செய்தியைக் கேட்டபோது தாவீது எவ்வாறு பதிலளித்தான்?",
+    "options_en": [
+      "He mourned, wept and fasted",
+      "He celebrated with a feast",
+      "He immediately attacked Israel",
+      "He ignored the message"
+    ],
+    "options_ta": [
+      "புலம்பி அழுது உபவாசித்தான்",
+      "விருந்துகொண்டாடினான்",
+      "உடனே இஸ்ரவேலைத் தாக்கினான்",
+      "செய்தியைப் பொருட்படுத்தவில்லை"
+    ],
+    "correct_option": "A",
+    "bible_reference": "2 Samuel 1:11-12",
+    "explanation_en": "David and his men mourned and wept for Saul, Jonathan and the people of Israel.",
+    "explanation_ta": "சவுல், யோனத்தான், இஸ்ரவேல் மக்கள் ஆகியோருக்காக தாவீதும் அவன் ஆட்களும் புலம்பி அழுதார்கள்."
+  },
+  {
+    "quiz_date": "2027-05-13",
+    "sort_order": 4,
+    "question_en": "What did David say about Jonathan in his lament?",
+    "question_ta": "தன் புலம்பலில் யோனத்தானைக் குறித்து தாவீது என்ன கூறினான்?",
+    "options_en": [
+      "Your love to me was wonderful",
+      "You were my greatest enemy",
+      "You never helped me",
+      "You took my kingdom"
+    ],
+    "options_ta": [
+      "உன் அன்பு எனக்கு அதிசயமாயிருந்தது",
+      "நீ என் மிகப்பெரிய எதிரி",
+      "நீ ஒருபோதும் எனக்கு உதவவில்லை",
+      "நீ என் ராஜ்யத்தை எடுத்துக்கொண்டாய்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "2 Samuel 1:26",
+    "explanation_en": "David described Jonathan's love as wonderful and deeply valued their friendship.",
+    "explanation_ta": "யோனத்தானின் அன்பு தனக்கு அதிசயமாயிருந்தது என்று தாவீது கூறி அவர்களுடைய நட்பை உயர்வாக மதித்தான்."
+  },
+  {
+    "quiz_date": "2027-05-13",
+    "sort_order": 5,
+    "question_en": "In Psalm 70, what urgent request does David make to God?",
+    "question_ta": "சங்கீதம் 70-இல் தாவீது தேவனிடம் அவசரமாக என்ன வேண்டுகிறார்?",
+    "options_en": [
+      "Make haste to deliver and help me",
+      "Give him a larger army",
+      "Build him a palace",
+      "Make his enemies wealthy"
+    ],
+    "options_ta": [
+      "தன்னை விடுவிக்கவும் உதவவும் விரைவாக வரும்படி",
+      "பெரிய படையைக் கொடுக்க",
+      "அரண்மனை கட்ட",
+      "எதிரிகளைச் செல்வந்தர்களாக்க"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Psalm 70:1",
+    "explanation_en": "David asks God to make haste to deliver him and come quickly to his help.",
+    "explanation_ta": "தன்னை விடுவித்து உதவுவதற்கு தேவன் விரைவாக வரும்படி தாவீது வேண்டுகிறார்."
   }
 ]
