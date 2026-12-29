@@ -1538,5 +1538,775 @@
     "correct_option": "D",
     "explanation_en": "The LORD is righteous and loves righteousness.",
     "explanation_ta": "கர்த்தர் நீதியுள்ளவர்; நீதியை நேசிக்கிறார்."
+  },
+  {
+    "quiz_date": "2027-01-22",
+    "sort_order": 1,
+    "question_en": "According to Jesus, what comes out of the heart and defiles a person?",
+    "question_ta": "இயேசுவின்படி, இருதயத்திலிருந்து புறப்பட்டு மனிதனைத் தீட்டுப்படுத்துவது எது?",
+    "options_en": [
+      "Washing hands",
+      "A person's clothing",
+      "Evil thoughts and actions",
+      "Clean food"
+    ],
+    "options_ta": [
+      "கைகளைக் கழுவுதல்",
+      "ஒருவருடைய உடை",
+      "தீய சிந்தனைகளும் செயல்களும்",
+      "சுத்தமான உணவு"
+    ],
+    "bible_reference": "Matthew 15:18-20",
+    "correct_option": "C",
+    "explanation_en": "Evil things that proceed from the heart defile a person.",
+    "explanation_ta": "இருதயத்திலிருந்து புறப்படும் தீமைகள் மனிதனைத் தீட்டுப்படுத்துகின்றன."
+  },
+  {
+    "quiz_date": "2027-01-22",
+    "sort_order": 2,
+    "question_en": "What did the Canaanite woman call Jesus when she pleaded for her daughter?",
+    "question_ta": "தன் மகளுக்காக வேண்டியபோது கானானிய ஸ்திரீ இயேசுவை எவ்வாறு அழைத்தாள்?",
+    "options_en": [
+      "Son of Joseph",
+      "Lord, Son of David",
+      "King of Israel",
+      "Teacher of Galilee"
+    ],
+    "options_ta": [
+      "யோசேப்பின் குமாரனே",
+      "ஆண்டவரே, தாவீதின் குமாரனே",
+      "இஸ்ரவேலின் ராஜாவே",
+      "கலிலேயாவின் போதகரே"
+    ],
+    "bible_reference": "Matthew 15:22",
+    "correct_option": "B",
+    "explanation_en": "She addressed Jesus as Lord, Son of David, and asked for mercy.",
+    "explanation_ta": "ஆண்டவரே, தாவீதின் குமாரனே என்று அழைத்து இரக்கம் வேண்டினாள்."
+  },
+  {
+    "quiz_date": "2027-01-22",
+    "sort_order": 3,
+    "question_en": "What did Joseph's brothers discover when they opened their sacks on the journey home?",
+    "question_ta": "வீட்டிற்குத் திரும்பும் வழியில் சகோதரர்கள் தங்கள் சாக்குகளைத் திறந்தபோது என்ன கண்டார்கள்?",
+    "options_en": [
+      "Each man's money was returned in his sack",
+      "A royal letter",
+      "A new garment",
+      "A golden cup in every sack"
+    ],
+    "options_ta": [
+      "ஒவ்வொருவனுடைய பணமும் அவன் சாக்கில் திரும்ப வைக்கப்பட்டிருந்தது",
+      "ராஜாவின் கடிதம்",
+      "புதிய வஸ்திரம்",
+      "ஒவ்வொரு சாக்கிலும் பொற்கிண்ணம்"
+    ],
+    "bible_reference": "Genesis 42:27-28",
+    "correct_option": "A",
+    "explanation_en": "They found their money in the mouth of their sacks and were afraid.",
+    "explanation_ta": "தங்கள் சாக்குகளின் வாயில் பணத்தைக் கண்டு அவர்கள் பயந்தார்கள்."
+  },
+  {
+    "quiz_date": "2027-01-22",
+    "sort_order": 4,
+    "question_en": "Why did Joseph keep Simeon in Egypt?",
+    "question_ta": "யோசேப்பு சிமியோனை எகிப்தில் ஏன் வைத்திருந்தான்?",
+    "options_en": [
+      "To make him a servant forever",
+      "Because Simeon was Pharaoh's enemy",
+      "To send him to Canaan alone",
+      "Until the brothers brought Benjamin"
+    ],
+    "options_ta": [
+      "அவனை எப்போதும் வேலைக்காரனாக்க",
+      "சிமியோன் பார்வோனின் சத்துருவாக இருந்ததால்",
+      "அவனைத் தனியாக கானானுக்கு அனுப்ப",
+      "சகோதரர்கள் பென்யமீனைக் கொண்டுவரும்வரை"
+    ],
+    "bible_reference": "Genesis 42:24",
+    "correct_option": "D",
+    "explanation_en": "Joseph bound Simeon while requiring the brothers to bring Benjamin.",
+    "explanation_ta": "பென்யமீனை அழைத்துவரும்படி கூறி யோசேப்பு சிமியோனைப் பிணைத்துவைத்தான்."
+  },
+  {
+    "quiz_date": "2027-01-22",
+    "sort_order": 5,
+    "question_en": "What did Joseph's steward tell the brothers about the money found in their sacks?",
+    "question_ta": "சாக்குகளில் கிடைத்த பணத்தைக் குறித்து யோசேப்பின் உக்கிராணக்காரன் சகோதரர்களிடம் என்ன சொன்னான்?",
+    "options_en": [
+      "The money belonged to Pharaoh",
+      "They should return to Canaan",
+      "Their God had given them treasure",
+      "They must pay double immediately"
+    ],
+    "options_ta": [
+      "அந்தப் பணம் பார்வோனுக்குச் சொந்தமானது",
+      "கானானுக்குத் திரும்பவேண்டும்",
+      "அவர்களுடைய தேவன் அவர்களுக்குப் பொக்கிஷம் கொடுத்தார்",
+      "உடனே இரட்டிப்பாகச் செலுத்தவேண்டும்"
+    ],
+    "bible_reference": "Genesis 43:23",
+    "correct_option": "C",
+    "explanation_en": "The steward reassured them that their God had given them treasure.",
+    "explanation_ta": "அவர்களுடைய தேவன் அவர்களுக்குப் பொக்கிஷம் கொடுத்தார் என்று உக்கிராணக்காரன் அவர்களைத் தேற்றினான்."
+  },
+  {
+    "quiz_date": "2027-01-23",
+    "sort_order": 1,
+    "question_en": "What did Peter confess about Jesus at Caesarea Philippi?",
+    "question_ta": "செசரியா பிலிப்பியில் பேதுரு இயேசுவைக் குறித்து என்ன அறிக்கையிட்டான்?",
+    "options_en": [
+      "Thou art one of the prophets",
+      "Thou art the Christ, the Son of the living God",
+      "Thou art Elijah",
+      "Thou art John the Baptist"
+    ],
+    "options_ta": [
+      "நீர் தீர்க்கதரிசிகளில் ஒருவர்",
+      "நீர் ஜீவனுள்ள தேவனுடைய குமாரனாகிய கிறிஸ்து",
+      "நீர் எலியா",
+      "நீர் யோவான் ஸ்நானகன்"
+    ],
+    "bible_reference": "Matthew 16:16",
+    "correct_option": "B",
+    "explanation_en": "Peter confessed Jesus as the Christ and Son of the living God.",
+    "explanation_ta": "இயேசுவே கிறிஸ்துவும் ஜீவனுள்ள தேவனுடைய குமாரனுமென்று பேதுரு அறிக்கையிட்டான்."
+  },
+  {
+    "quiz_date": "2027-01-23",
+    "sort_order": 2,
+    "question_en": "What did Jesus say a person must do to follow Him?",
+    "question_ta": "தம்மைப் பின்பற்ற விரும்புகிறவன் என்ன செய்யவேண்டும் என்று இயேசு கூறினார்?",
+    "options_en": [
+      "Deny himself, take up his cross, and follow Him",
+      "Seek earthly riches",
+      "Become famous",
+      "Avoid all people"
+    ],
+    "options_ta": [
+      "தன்னை வெறுத்து, தன் சிலுவையை எடுத்துக்கொண்டு தம்மைப் பின்பற்றவேண்டும்",
+      "பூமிக்குரிய செல்வத்தைத் தேடவேண்டும்",
+      "புகழ்பெறவேண்டும்",
+      "எல்லா மனிதர்களையும் தவிர்க்கவேண்டும்"
+    ],
+    "bible_reference": "Matthew 16:24",
+    "correct_option": "A",
+    "explanation_en": "Jesus calls His followers to self-denial and faithful discipleship.",
+    "explanation_ta": "தன்னலத்தை மறுத்து உண்மையுடன் சீஷத்துவத்தில் நடக்கும்படி இயேசு அழைக்கிறார்."
+  },
+  {
+    "quiz_date": "2027-01-23",
+    "sort_order": 3,
+    "question_en": "What did Joseph do when he revealed himself to his brothers?",
+    "question_ta": "தன் சகோதரர்களுக்குத் தன்னை வெளிப்படுத்தியபோது யோசேப்பு என்ன செய்தான்?",
+    "options_en": [
+      "He sent them to prison",
+      "He refused to speak",
+      "He immediately left Egypt",
+      "He wept aloud"
+    ],
+    "options_ta": [
+      "அவர்களைச் சிறையில் அடைத்தான்",
+      "பேச மறுத்தான்",
+      "உடனே எகிப்தைவிட்டுப் புறப்பட்டான்",
+      "சத்தமிட்டு அழுதான்"
+    ],
+    "bible_reference": "Genesis 45:1-2",
+    "correct_option": "D",
+    "explanation_en": "Joseph wept so loudly that the Egyptians and Pharaoh's household heard.",
+    "explanation_ta": "யோசேப்பு உரத்த சத்தமிட்டு அழுததால் எகிப்தியரும் பார்வோனின் வீட்டாரும் கேட்டார்கள்."
+  },
+  {
+    "quiz_date": "2027-01-23",
+    "sort_order": 4,
+    "question_en": "How many people of Jacob's family came to Egypt, according to Joseph's statement?",
+    "question_ta": "யோசேப்பின் கூற்றின்படி, யாக்கோபின் குடும்பத்தில் எத்தனை பேர் எகிப்துக்கு வந்தார்கள்?",
+    "options_en": [
+      "One hundred",
+      "Twelve",
+      "Seventy-five",
+      "Forty"
+    ],
+    "options_ta": [
+      "நூறு",
+      "பன்னிரண்டு",
+      "எழுபத்தைந்து",
+      "நாற்பது"
+    ],
+    "bible_reference": "Genesis 45:10-11; Acts 7:14",
+    "correct_option": "C",
+    "explanation_en": "Joseph arranged for his family to live in Goshen and be provided for.",
+    "explanation_ta": "கோசேனில் குடும்பத்தார் குடியிருக்கவும் அவர்களுக்கு உணவளிக்கவும் யோசேப்பு ஏற்பாடு செய்தான்."
+  },
+  {
+    "quiz_date": "2027-01-23",
+    "sort_order": 5,
+    "question_en": "According to Psalm 12, what are the words of the LORD like?",
+    "question_ta": "சங்கீதம் 12இன்படி, கர்த்தருடைய வார்த்தைகள் எப்படிப்பட்டவை?",
+    "options_en": [
+      "Like empty promises",
+      "Pure words, like silver tried in a furnace",
+      "Like fading grass",
+      "Like uncertain dreams"
+    ],
+    "options_ta": [
+      "வெற்றுவாக்குறுதிகளைப்போன்றவை",
+      "உலையில் ஏழு தடவை புடமிடப்பட்ட வெள்ளியைப்போன்ற சுத்தமான வார்த்தைகள்",
+      "உலர்ந்துபோகும் புல்லைப்போன்றவை",
+      "நிச்சயமற்ற கனவுகளைப்போன்றவை"
+    ],
+    "bible_reference": "Psalm 12:6",
+    "correct_option": "B",
+    "explanation_en": "The psalm describes the LORD's words as pure and thoroughly refined.",
+    "explanation_ta": "கர்த்தருடைய வார்த்தைகள் சுத்தமானவையும் முற்றிலும் புடமிடப்பட்டவையும் என்று சங்கீதம் கூறுகிறது."
+  },
+  {
+    "quiz_date": "2027-01-24",
+    "sort_order": 1,
+    "question_en": "At the Transfiguration, which two figures appeared and talked with Jesus?",
+    "question_ta": "மறுரூபமாதலின்போது இயேசுவுடன் தோன்றி பேசின இருவர் யார்?",
+    "options_en": [
+      "Moses and Elijah",
+      "Abraham and Isaac",
+      "David and Samuel",
+      "Peter and John"
+    ],
+    "options_ta": [
+      "மோசேயும் எலியாவும்",
+      "ஆபிரகாமும் ஈசாக்கும்",
+      "தாவீதும் சாமுவேலும்",
+      "பேதுருவும் யோவானும்"
+    ],
+    "bible_reference": "Matthew 17:1-3",
+    "correct_option": "A",
+    "explanation_en": "Moses and Elijah appeared and talked with Jesus.",
+    "explanation_ta": "மோசேயும் எலியாவும் தோன்றி இயேசுவுடன் பேசினார்கள்."
+  },
+  {
+    "quiz_date": "2027-01-24",
+    "sort_order": 2,
+    "question_en": "What did Jesus say could move a mountain if a person had faith?",
+    "question_ta": "ஒருவருக்கு விசுவாசம் இருந்தால் மலையை நகர்த்தக்கூடியது எது என்று இயேசு கூறினார்?",
+    "options_en": [
+      "Great wealth",
+      "Human strength",
+      "Political authority",
+      "Faith as a grain of mustard seed"
+    ],
+    "options_ta": [
+      "மிகுந்த செல்வம்",
+      "மனித பலம்",
+      "அரசியல் அதிகாரம்",
+      "கடுகு விதையளவு விசுவாசம்"
+    ],
+    "bible_reference": "Matthew 17:20",
+    "correct_option": "D",
+    "explanation_en": "Jesus taught that faith in God can accomplish what seems impossible.",
+    "explanation_ta": "தேவன்மேல் வைக்கும் விசுவாசம் முடியாததாகத் தோன்றுவதையும் செய்யக்கூடும் என்று இயேசு கற்பித்தார்."
+  },
+  {
+    "quiz_date": "2027-01-24",
+    "sort_order": 3,
+    "question_en": "What did Joseph instruct his brothers to tell Pharaoh about their occupation?",
+    "question_ta": "தங்கள் தொழிலைக் குறித்து பார்வோனிடம் என்ன சொல்லும்படி யோசேப்பு சகோதரர்களுக்குக் கூறினான்?",
+    "options_en": [
+      "They were soldiers",
+      "They were fishermen",
+      "They were keepers of livestock",
+      "They were builders"
+    ],
+    "options_ta": [
+      "அவர்கள் படைவீரர்கள்",
+      "அவர்கள் மீனவர்கள்",
+      "அவர்கள் மந்தைகளை மேய்ப்பவர்கள்",
+      "அவர்கள் கட்டிடத் தொழிலாளர்கள்"
+    ],
+    "bible_reference": "Genesis 46:31-34",
+    "correct_option": "C",
+    "explanation_en": "Joseph told them to explain that they were shepherds and keepers of cattle.",
+    "explanation_ta": "அவர்கள் மந்தை மேய்ப்பவர்களும் கால்நடை காப்பவர்களுமென்று சொல்லும்படி யோசேப்பு கூறினான்."
+  },
+  {
+    "quiz_date": "2027-01-24",
+    "sort_order": 4,
+    "question_en": "Which son did Jacob send ahead to Joseph?",
+    "question_ta": "யோசேப்பிடம் யாக்கோபு தனக்கு முன்னால் எந்த மகனை அனுப்பினான்?",
+    "options_en": [
+      "Levi",
+      "Judah",
+      "Reuben",
+      "Benjamin"
+    ],
+    "options_ta": [
+      "லேவி",
+      "யூதா",
+      "ரூபன்",
+      "பென்யமீன்"
+    ],
+    "bible_reference": "Genesis 46:28",
+    "correct_option": "B",
+    "explanation_en": "Jacob sent Judah ahead to direct the way to Goshen.",
+    "explanation_ta": "கோசேனுக்குப் போகும் வழியைக் காட்ட யாக்கோபு யூதாவைத் தனக்கு முன்னால் அனுப்பினான்."
+  },
+  {
+    "quiz_date": "2027-01-24",
+    "sort_order": 5,
+    "question_en": "What does Psalm 13 ask the LORD to do?",
+    "question_ta": "சங்கீதம் 13இல் கர்த்தரிடம் என்ன செய்யும்படி வேண்டப்படுகிறது?",
+    "options_en": [
+      "Consider and hear me, and lighten mine eyes",
+      "Give me riches",
+      "Make me ruler of nations",
+      "Remove every enemy immediately"
+    ],
+    "options_ta": [
+      "என்னை நோக்கிப்பார்த்து, என் விண்ணப்பத்தைக் கேட்டு, என் கண்களைப் பிரகாசிக்கப்பண்ணும்",
+      "எனக்குச் செல்வம் கொடும்",
+      "என்னை ஜாதிகளுக்கு ஆளுநராக்கும்",
+      "எல்லாச் சத்துருக்களையும் உடனே அகற்றும்"
+    ],
+    "bible_reference": "Psalm 13:3",
+    "correct_option": "A",
+    "explanation_en": "David asks God to hear him and give him renewed strength and life.",
+    "explanation_ta": "தம்மைக் கேட்டு, புத்துயிரும் பெலனும் அருளும்படி தாவீது தேவனிடம் வேண்டுகிறார்."
+  },
+  {
+    "quiz_date": "2027-01-25",
+    "sort_order": 1,
+    "question_en": "In Matthew 18, what did Jesus say about becoming like little children?",
+    "question_ta": "மத்தேயு 18இல் சிறு பிள்ளைகளைப்போல ஆவதைக் குறித்து இயேசு என்ன கூறினார்?",
+    "options_en": [
+      "Children cannot understand faith",
+      "Only adults can enter the kingdom",
+      "Children must become rulers",
+      "Unless you become as little children, you cannot enter the kingdom of heaven"
+    ],
+    "options_ta": [
+      "பிள்ளைகள் விசுவாசத்தைப் புரிந்துகொள்ள முடியாது",
+      "பெரியவர்கள் மட்டுமே ராஜ்யத்தில் பிரவேசிக்கலாம்",
+      "பிள்ளைகள் ஆளுநர்களாகவேண்டும்",
+      "சிறு பிள்ளைகளைப்போல் ஆகாவிட்டால் பரலோகராஜ்யத்தில் பிரவேசிக்க முடியாது"
+    ],
+    "bible_reference": "Matthew 18:3",
+    "correct_option": "D",
+    "explanation_en": "Jesus taught the need for childlike humility and dependence on God.",
+    "explanation_ta": "பிள்ளைகளைப்போன்ற தாழ்மையும் தேவன்மேல் சார்ந்திருத்தலும் அவசியம் என்று இயேசு கற்பித்தார்."
+  },
+  {
+    "quiz_date": "2027-01-25",
+    "sort_order": 2,
+    "question_en": "How many times did Jesus say we should forgive a brother who sins against us?",
+    "question_ta": "நமக்கு விரோதமாகப் பாவஞ்செய்யும் சகோதரனை எத்தனை தடவை மன்னிக்கவேண்டும் என்று இயேசு கூறினார்?",
+    "options_en": [
+      "Seven times only",
+      "Until he pays a debt",
+      "Seventy times seven",
+      "Only once"
+    ],
+    "options_ta": [
+      "ஏழுதரம் மட்டுமே",
+      "அவன் கடனைச் செலுத்தும்வரை",
+      "எழுபதுதரம் ஏழு",
+      "ஒரே ஒருமுறை"
+    ],
+    "bible_reference": "Matthew 18:21-22",
+    "correct_option": "C",
+    "explanation_en": "Jesus taught generous, continuing forgiveness rather than keeping count.",
+    "explanation_ta": "கணக்குப் பார்க்காமல் தாராளமாகத் தொடர்ந்து மன்னிக்கும்படி இயேசு கற்பித்தார்."
+  },
+  {
+    "quiz_date": "2027-01-25",
+    "sort_order": 3,
+    "question_en": "What did Jacob say God had done for him when he blessed Pharaoh?",
+    "question_ta": "பார்வோனை ஆசீர்வதித்தபோது தேவன் தனக்குச் செய்ததை யாக்கோபு எவ்வாறு கூறினான்?",
+    "options_en": [
+      "God had made him a soldier",
+      "God had cared for him throughout his life",
+      "God had made him Pharaoh",
+      "God had given him Egypt"
+    ],
+    "options_ta": [
+      "தேவன் தன்னைப் படைவீரனாக்கினார்",
+      "தன் வாழ்நாளெல்லாம் தேவன் தன்னைக் காத்துவந்தார்",
+      "தேவன் தன்னைப் பார்வோனாக்கினார்",
+      "தேவன் எகிப்தைத் தனக்குக் கொடுத்தார்"
+    ],
+    "bible_reference": "Genesis 47:7-10; 48:15",
+    "correct_option": "B",
+    "explanation_en": "Jacob spoke of God as the One who had shepherded him all his life.",
+    "explanation_ta": "தன் வாழ்நாளெல்லாம் தேவன் தன்னை மேய்த்துக் காத்தார் என்று யாக்கோபு கூறினான்."
+  },
+  {
+    "quiz_date": "2027-01-25",
+    "sort_order": 4,
+    "question_en": "What did Joseph require the Egyptians to give Pharaoh during the famine in exchange for food?",
+    "question_ta": "பஞ்சகாலத்தில் உணவுக்குப் பதிலாக எகிப்தியர் பார்வோனுக்குக் கொடுக்கவேண்டியது என்ன?",
+    "options_en": [
+      "One-fifth of the produce",
+      "All their livestock",
+      "Half their land each year",
+      "Their houses"
+    ],
+    "options_ta": [
+      "விளைச்சலில் ஐந்தில் ஒரு பங்கு",
+      "அவர்களுடைய எல்லா கால்நடைகளும்",
+      "ஒவ்வொரு ஆண்டும் நிலத்தில் பாதி",
+      "அவர்களுடைய வீடுகள்"
+    ],
+    "bible_reference": "Genesis 47:23-26",
+    "correct_option": "A",
+    "explanation_en": "Joseph established that a fifth of the harvest would belong to Pharaoh.",
+    "explanation_ta": "விளைச்சலில் ஐந்தில் ஒரு பங்கு பார்வோனுக்குச் சேரும் என்று யோசேப்பு ஏற்படுத்தினான்."
+  },
+  {
+    "quiz_date": "2027-01-25",
+    "sort_order": 5,
+    "question_en": "Which two sons did Jacob bless as his own?",
+    "question_ta": "யாக்கோபு தன் சொந்த மகன்களாக ஏற்றுக்கொண்டு ஆசீர்வதித்த யோசேப்பின் இரு மகன்கள் யார்?",
+    "options_en": [
+      "Reuben and Simeon",
+      "Judah and Levi",
+      "Dan and Naphtali",
+      "Ephraim and Manasseh"
+    ],
+    "options_ta": [
+      "ரூபனும் சிமியோனும்",
+      "யூதாவும் லேவியும்",
+      "தானும் நப்தலியும்",
+      "எப்பிராயீமும் மனாசேயும்"
+    ],
+    "bible_reference": "Genesis 48:5",
+    "correct_option": "D",
+    "explanation_en": "Jacob adopted Joseph's sons Ephraim and Manasseh as his own.",
+    "explanation_ta": "யோசேப்பின் மகன்களான எப்பிராயீமையும் மனாசேயையும் யாக்கோபு தன் மகன்களாக ஏற்றுக்கொண்டான்."
+  },
+  {
+    "quiz_date": "2027-01-26",
+    "sort_order": 1,
+    "question_en": "In Matthew 19, what did Jesus say about the rich entering the kingdom of heaven?",
+    "question_ta": "மத்தேயு 19இல் ஐசுவரியவான் பரலோகராஜ்யத்தில் பிரவேசிப்பதைக் குறித்து இயேசு என்ன கூறினார்?",
+    "options_en": [
+      "It requires no change",
+      "It is guaranteed by wealth",
+      "It is difficult",
+      "It is always easy"
+    ],
+    "options_ta": [
+      "எந்த மாற்றமும் தேவையில்லை",
+      "செல்வத்தினால் உறுதி செய்யப்படுகிறது",
+      "அது கடினம்",
+      "அது எப்போதும் எளிது"
+    ],
+    "bible_reference": "Matthew 19:23-24",
+    "correct_option": "C",
+    "explanation_en": "Jesus warned that trusting in riches can hinder entrance into God's kingdom.",
+    "explanation_ta": "செல்வத்தின்மேல் நம்பிக்கை வைப்பது தேவனுடைய ராஜ்யத்தில் பிரவேசிப்பதற்குத் தடையாகலாம் என்று இயேசு எச்சரித்தார்."
+  },
+  {
+    "quiz_date": "2027-01-26",
+    "sort_order": 2,
+    "question_en": "What did Jesus promise to those who left things for His name's sake?",
+    "question_ta": "தமது நாமத்தினிமித்தம் எல்லாவற்றையும் விட்டவர்களுக்கு இயேசு என்ன வாக்குத்தத்தம் செய்தார்?",
+    "options_en": [
+      "They would receive no reward",
+      "They would receive a hundredfold and inherit eternal life",
+      "They would become earthly kings",
+      "They would never face hardship"
+    ],
+    "options_ta": [
+      "எந்தப் பலனும் கிடைக்காது",
+      "நூறுமடங்கு பெற்று நித்தியஜீவனைச் சுதந்தரிப்பார்கள்",
+      "பூமிக்குரிய ராஜாக்களாவார்கள்",
+      "ஒருபோதும் துன்பத்தைச் சந்திக்கமாட்டார்கள்"
+    ],
+    "bible_reference": "Matthew 19:27-29",
+    "correct_option": "B",
+    "explanation_en": "Jesus promised abundant reward and eternal life to faithful followers.",
+    "explanation_ta": "உண்மையுள்ள சீஷர்களுக்கு மிகுந்த பலனையும் நித்தியஜீவனையும் இயேசு வாக்குத்தத்தம் செய்தார்."
+  },
+  {
+    "quiz_date": "2027-01-26",
+    "sort_order": 3,
+    "question_en": "What did Jacob do with his hands when blessing Joseph's sons?",
+    "question_ta": "யோசேப்பின் மகன்களை ஆசீர்வதிக்கும்போது யாக்கோபு தன் கைகளை எவ்வாறு வைத்தான்?",
+    "options_en": [
+      "He crossed his hands, placing his right hand on Ephraim",
+      "He raised both hands over Manasseh only",
+      "He placed both hands on Joseph",
+      "He refused to bless them"
+    ],
+    "options_ta": [
+      "தன் கைகளை மாற்றி, வலது கையை எப்பிராயீமின்மேல் வைத்தான்",
+      "மனாசேயின்மேல் மட்டும் இரு கைகளையும் உயர்த்தினான்",
+      "யோசேப்பின்மேல் இரு கைகளையும் வைத்தான்",
+      "அவர்களை ஆசீர்வதிக்க மறுத்தான்"
+    ],
+    "bible_reference": "Genesis 48:13-14",
+    "correct_option": "A",
+    "explanation_en": "Jacob deliberately crossed his hands, giving the right-hand blessing to Ephraim.",
+    "explanation_ta": "யாக்கோபு வேண்டுமென்றே கைகளை மாற்றி வலதுகை ஆசீர்வாதத்தை எப்பிராயீமுக்குக் கொடுத்தான்."
+  },
+  {
+    "quiz_date": "2027-01-26",
+    "sort_order": 4,
+    "question_en": "What did Jacob say would not depart from Judah?",
+    "question_ta": "யூதாவைவிட்டு நீங்காது என்று யாக்கோபு எதைக் குறித்துக் கூறினான்?",
+    "options_en": [
+      "The priestly ephod",
+      "The ark",
+      "The crown of Egypt",
+      "The sceptre"
+    ],
+    "options_ta": [
+      "ஆசாரியனுடைய ஏபோத்து",
+      "பெட்டகம்",
+      "எகிப்தின் கிரீடம்",
+      "செங்கோல்"
+    ],
+    "bible_reference": "Genesis 49:10",
+    "correct_option": "D",
+    "explanation_en": "Jacob's blessing spoke of the sceptre remaining with Judah until Shiloh comes.",
+    "explanation_ta": "சீலோ வருமளவும் செங்கோல் யூதாவைவிட்டு நீங்காது என்று யாக்கோபின் ஆசீர்வாதம் கூறியது."
+  },
+  {
+    "quiz_date": "2027-01-26",
+    "sort_order": 5,
+    "question_en": "What did Jacob request concerning his burial place?",
+    "question_ta": "தன்னை அடக்கம் செய்யும் இடத்தைக் குறித்து யாக்கோபு என்ன வேண்டிக்கொண்டான்?",
+    "options_en": [
+      "To be buried in Pharaoh's tomb",
+      "To be buried in Goshen",
+      "To be buried with his fathers in the cave of Machpelah",
+      "To be buried beside the Nile"
+    ],
+    "options_ta": [
+      "பார்வோனின் கல்லறையில் அடக்கம் செய்யப்படவேண்டும்",
+      "கோசேனில் அடக்கம் செய்யப்படவேண்டும்",
+      "மக்பேலா குகையில் தன் பிதாக்களுடன் அடக்கம் செய்யப்படவேண்டும்",
+      "நைல் நதியருகே அடக்கம் செய்யப்படவேண்டும்"
+    ],
+    "bible_reference": "Genesis 49:29-32",
+    "correct_option": "C",
+    "explanation_en": "Jacob asked to be buried in the family burial cave in Canaan.",
+    "explanation_ta": "கானானிலுள்ள குடும்பக் கல்லறைக் குகையில் தன்னை அடக்கம் செய்யும்படி யாக்கோபு கேட்டுக்கொண்டான்."
+  },
+  {
+    "quiz_date": "2027-01-27",
+    "sort_order": 1,
+    "question_en": "In Matthew 19, what did Jesus say about marriage?",
+    "question_ta": "மத்தேயு 19இல் திருமணத்தைக் குறித்து இயேசு என்ன கூறினார்?",
+    "options_en": [
+      "Marriage has no spiritual meaning",
+      "What God has joined together, let not man put asunder",
+      "Marriage is only a temporary agreement",
+      "A husband may leave without cause"
+    ],
+    "options_ta": [
+      "திருமணத்திற்கு ஆவிக்குரிய அர்த்தமில்லை",
+      "தேவன் இணைத்ததை மனுஷன் பிரிக்காதிருக்கக்கடவன்",
+      "திருமணம் தற்காலிக ஒப்பந்தம் மட்டுமே",
+      "காரணமின்றி கணவன் பிரியலாம்"
+    ],
+    "bible_reference": "Matthew 19:4-6",
+    "correct_option": "B",
+    "explanation_en": "Jesus affirmed God's design for marriage as a faithful union.",
+    "explanation_ta": "திருமணம் உண்மையுள்ள இணைப்பாக இருக்கவேண்டும் என்ற தேவனுடைய திட்டத்தை இயேசு உறுதிப்படுத்தினார்."
+  },
+  {
+    "quiz_date": "2027-01-27",
+    "sort_order": 2,
+    "question_en": "What did Jesus say the Son of man came to do?",
+    "question_ta": "மனுஷகுமாரன் வந்ததன் நோக்கம் என்ன என்று இயேசு கூறினார்?",
+    "options_en": [
+      "To minister and give His life a ransom for many",
+      "To be served by everyone",
+      "To establish an earthly army",
+      "To collect taxes"
+    ],
+    "options_ta": [
+      "ஊழியஞ்செய்யவும் அநேகரை மீட்கத் தமது ஜீவனைக் கொடுக்கவும்",
+      "எல்லாராலும் ஊழியம் பெறவும்",
+      "பூமிக்குரிய சேனையை அமைக்கவும்",
+      "வரி வசூலிக்கவும்"
+    ],
+    "bible_reference": "Matthew 20:28",
+    "correct_option": "A",
+    "explanation_en": "Jesus described His mission as serving others and giving His life for them.",
+    "explanation_ta": "மற்றவர்களுக்கு ஊழியம் செய்து அவர்களுக்காகத் தமது ஜீவனைக் கொடுப்பதே தமது ஊழியம் என்று இயேசு கூறினார்."
+  },
+  {
+    "quiz_date": "2027-01-27",
+    "sort_order": 3,
+    "question_en": "What did Jacob's sons do after their father died?",
+    "question_ta": "தங்கள் தகப்பன் மரித்தபின் யாக்கோபின் மகன்கள் என்ன செய்தார்கள்?",
+    "options_en": [
+      "They buried him in Egypt",
+      "They left him in Goshen",
+      "They placed him in Pharaoh's tomb",
+      "They carried him to Canaan and buried him"
+    ],
+    "options_ta": [
+      "எகிப்திலேயே அடக்கம் செய்தார்கள்",
+      "கோசேனிலேயே விட்டுவிட்டார்கள்",
+      "பார்வோனின் கல்லறையில் வைத்தார்கள்",
+      "அவனை கானானுக்குக் கொண்டுபோய் அடக்கம் செய்தார்கள்"
+    ],
+    "bible_reference": "Genesis 50:7-13",
+    "correct_option": "D",
+    "explanation_en": "Joseph and his brothers carried Jacob to Canaan and buried him in the cave of Machpelah.",
+    "explanation_ta": "யோசேப்பும் அவன் சகோதரர்களும் யாக்கோபைக் கானானுக்குக் கொண்டுபோய் மக்பேலா குகையில் அடக்கம் செய்தார்கள்."
+  },
+  {
+    "quiz_date": "2027-01-27",
+    "sort_order": 4,
+    "question_en": "What assurance did Joseph give his brothers after Jacob died?",
+    "question_ta": "யாக்கோபு மரித்தபின் யோசேப்பு தன் சகோதரர்களுக்கு என்ன உறுதி அளித்தான்?",
+    "options_en": [
+      "He would take revenge",
+      "He would imprison them",
+      "He would nourish and care for them",
+      "He would send them away"
+    ],
+    "options_ta": [
+      "பழிவாங்குவான்",
+      "சிறையில் அடைப்பான்",
+      "அவர்களைப் போஷித்து பராமரிப்பான்",
+      "அவர்களை வெளியேற்றுவான்"
+    ],
+    "bible_reference": "Genesis 50:19-21",
+    "correct_option": "C",
+    "explanation_en": "Joseph comforted them and promised to provide for them and their children.",
+    "explanation_ta": "யோசேப்பு அவர்களைத் தேற்றி அவர்களையும் அவர்களுடைய பிள்ளைகளையும் பராமரிப்பதாக உறுதியளித்தான்."
+  },
+  {
+    "quiz_date": "2027-01-27",
+    "sort_order": 5,
+    "question_en": "What did Joseph say God intended through the evil his brothers planned?",
+    "question_ta": "தன் சகோதரர்கள் தீமையாகத் திட்டமிட்டதை தேவன் எதற்காக நடத்தினார் என்று யோசேப்பு கூறினான்?",
+    "options_en": [
+      "It brought no good result",
+      "God meant it for good to save many people alive",
+      "God had forgotten the family",
+      "It was beyond God's control"
+    ],
+    "options_ta": [
+      "அதனால் எந்த நன்மையும் உண்டாகவில்லை",
+      "அநேகரை உயிரோடு காக்கும்படி தேவன் அதை நன்மையாக மாற்றினார்",
+      "தேவன் குடும்பத்தை மறந்துவிட்டார்",
+      "அது தேவனுடைய கட்டுப்பாட்டிற்கு அப்பாற்பட்டது"
+    ],
+    "bible_reference": "Genesis 50:20",
+    "correct_option": "B",
+    "explanation_en": "Joseph recognized God's providence in preserving many lives.",
+    "explanation_ta": "அநேகருடைய உயிரைக் காப்பதில் தேவனுடைய வழிநடத்துதலை யோசேப்பு உணர்ந்தான்."
+  },
+  {
+    "quiz_date": "2027-01-28",
+    "sort_order": 1,
+    "question_en": "In Matthew 20, what did the mother of Zebedee's sons request from Jesus?",
+    "question_ta": "மத்தேயு 20இல் செபெதேயுவின் குமாரருடைய தாய் இயேசுவிடம் என்ன கேட்டாள்?",
+    "options_en": [
+      "That her sons sit at His right and left in His kingdom",
+      "That they become fishermen again",
+      "That they receive land in Galilee",
+      "That they be sent to Rome"
+    ],
+    "options_ta": [
+      "அவருடைய ராஜ்யத்தில் தன் மகன்கள் வலதுபுறமும் இடதுபுறமும் உட்காரவேண்டும்",
+      "அவர்கள் மீண்டும் மீனவர்களாகவேண்டும்",
+      "கலிலேயாவில் நிலம் பெறவேண்டும்",
+      "ரோமாபுரிக்கு அனுப்பப்படவேண்டும்"
+    ],
+    "bible_reference": "Matthew 20:20-21",
+    "correct_option": "A",
+    "explanation_en": "She asked for places of honour for her two sons.",
+    "explanation_ta": "தன் இரு மகன்களுக்கும் கனமுள்ள இடங்கள் கிடைக்கவேண்டும் என்று அவள் கேட்டாள்."
+  },
+  {
+    "quiz_date": "2027-01-28",
+    "sort_order": 2,
+    "question_en": "What did Jesus teach about greatness among His followers?",
+    "question_ta": "தம்மைப் பின்பற்றுகிறவர்களுக்குள் பெரியவனாக இருப்பதைக் குறித்து இயேசு என்ன கற்பித்தார்?",
+    "options_en": [
+      "The greatest must rule over others",
+      "Greatness comes from wealth",
+      "Greatness comes from public praise",
+      "Whoever wants to be great must be a servant"
+    ],
+    "options_ta": [
+      "பெரியவன் மற்றவர்களை ஆளவேண்டும்",
+      "செல்வத்தினால் பெருமை கிடைக்கும்",
+      "பொது புகழ்ச்சியினால் பெருமை கிடைக்கும்",
+      "பெரியவனாக விரும்புகிறவன் ஊழியக்காரனாக இருக்கவேண்டும்"
+    ],
+    "bible_reference": "Matthew 20:26-27",
+    "correct_option": "D",
+    "explanation_en": "Jesus defined greatness through humble service.",
+    "explanation_ta": "தாழ்மையான ஊழியத்தின் மூலம் பெருமை வெளிப்படுகிறது என்று இயேசு கற்பித்தார்."
+  },
+  {
+    "quiz_date": "2027-01-28",
+    "sort_order": 3,
+    "question_en": "What did Pharaoh command the Egyptians to do when the Israelites' labour became harder?",
+    "question_ta": "இஸ்ரவேலரின் வேலை கடினமானபோது பார்வோன் எகிப்தியருக்குக் கொடுத்த கட்டளை என்ன?",
+    "options_en": [
+      "Send them back to Canaan",
+      "Provide them with more food",
+      "Make them work harder and give them no straw",
+      "Give them extra rest"
+    ],
+    "options_ta": [
+      "அவர்களை கானானுக்குத் திருப்பி அனுப்ப",
+      "அவர்களுக்கு அதிக உணவு கொடுக்க",
+      "அவர்களுக்குத் தாளைக் கொடுக்காமல் இன்னும் கடினமாக வேலை வாங்க",
+      "அவர்களுக்கு அதிக ஓய்வு கொடுக்க"
+    ],
+    "bible_reference": "Exodus 5:6-9",
+    "correct_option": "C",
+    "explanation_en": "Pharaoh ordered the taskmasters to increase the burden and stop supplying straw.",
+    "explanation_ta": "சுமையை அதிகரித்து தாளை வழங்குவதை நிறுத்தும்படி பார்வோன் கட்டளையிட்டான்."
+  },
+  {
+    "quiz_date": "2027-01-28",
+    "sort_order": 4,
+    "question_en": "What did Moses and Aaron ask Pharaoh to allow Israel to do?",
+    "question_ta": "இஸ்ரவேல் என்ன செய்ய அனுமதிக்கும்படி மோசேயும் ஆரோனும் பார்வோனிடம் கேட்டார்கள்?",
+    "options_en": [
+      "Trade with the neighbouring nations",
+      "Go three days' journey into the wilderness to sacrifice to the LORD",
+      "Build a city for Pharaoh",
+      "Move to the land of Midian"
+    ],
+    "options_ta": [
+      "அண்டை தேசங்களுடன் வியாபாரம் செய்ய",
+      "கர்த்தருக்குப் பலியிட வனாந்தரத்தில் மூன்று நாள் பிரயாணம் செய்ய",
+      "பார்வோனுக்காக ஒரு பட்டணம் கட்ட",
+      "மீதியான் தேசத்திற்குச் செல்ல"
+    ],
+    "bible_reference": "Exodus 5:1-3",
+    "correct_option": "B",
+    "explanation_en": "They asked Pharaoh to let the people go and hold a feast to the LORD in the wilderness.",
+    "explanation_ta": "ஜனங்கள் போய் வனாந்தரத்தில் கர்த்தருக்குப் பண்டிகை கொண்டாட அனுமதிக்கும்படி கேட்டார்கள்."
+  },
+  {
+    "quiz_date": "2027-01-28",
+    "sort_order": 5,
+    "question_en": "What did the Israelite officers say to Moses and Aaron after Pharaoh increased their burdens?",
+    "question_ta": "பார்வோன் சுமைகளை அதிகரித்தபின் இஸ்ரவேலின் அதிகாரிகள் மோசேயையும் ஆரோனையும் என்ன கூறி குற்றஞ்சாட்டினார்கள்?",
+    "options_en": [
+      "You have made us a stench to Pharaoh and put a sword in his hand to kill us",
+      "You have given us freedom",
+      "You have brought us food",
+      "You have defeated Egypt"
+    ],
+    "options_ta": [
+      "பார்வோனுக்கு முன்பாக எங்களை அருவருப்பாக்கி எங்களைக் கொல்ல அவன் கையில் பட்டயத்தைக் கொடுத்தீர்கள்",
+      "எங்களுக்கு விடுதலை பெற்றுத்தந்தீர்கள்",
+      "எங்களுக்கு உணவு கொண்டுவந்தீர்கள்",
+      "எகிப்தைத் தோற்கடித்தீர்கள்"
+    ],
+    "bible_reference": "Exodus 5:20-21",
+    "correct_option": "A",
+    "explanation_en": "The officers blamed Moses and Aaron because Pharaoh's oppression had increased.",
+    "explanation_ta": "பார்வோனின் ஒடுக்குதல் அதிகரித்ததால் அதிகாரிகள் மோசேயையும் ஆரோனையும் குற்றஞ்சாட்டினார்கள்."
   }
 ]
