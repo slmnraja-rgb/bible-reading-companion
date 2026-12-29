@@ -3,7 +3,7 @@ import { useEffect, useState } from 'react';
 const LETTERS = ['A','B','C','D'];
 const todayIndia = () => new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Kolkata',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
 
-export default function DailyBibleQuiz({ supabase, session, language='en' }) {
+export default function DailyBibleQuiz({ supabase, session, language='en', isAdmin=false }) {
   const ta = language === 'ta';
   const [questions,setQuestions] = useState([]);
   const [answers,setAnswers] = useState({});
@@ -11,7 +11,9 @@ export default function DailyBibleQuiz({ supabase, session, language='en' }) {
   const [result,setResult] = useState(null);
   const [busy,setBusy] = useState(false);
   const [message,setMessage] = useState('');
-  const quizDate = todayIndia();
+  const [selectedDate,setSelectedDate] = useState(todayIndia());
+  const quizDate = isAdmin ? selectedDate : todayIndia();
+  const isPreview = quizDate !== todayIndia();
 
   useEffect(() => { loadQuiz(); }, [quizDate, session?.user?.id]);
 
@@ -36,10 +38,12 @@ export default function DailyBibleQuiz({ supabase, session, language='en' }) {
     setResult(data);setAttempt({score:data.score,total_questions:data.total,submitted_at:new Date().toISOString()});
   }
 
-  const completed = Boolean(attempt);
+  const completed = Boolean(attempt) && !isPreview;
   return <section className="data-panel">
     <h2>{ta?'தினசரி வேதாகம வினாடி வினா':'Daily Bible Quiz'}</h2>
-    <p className="muted">{ta?'இன்றைய வேதாகம வாசிப்பிலிருந்து ஐந்து பல்தேர்வு கேள்விகள்.':'Five multiple-choice questions from today’s Bible reading.'} · {quizDate}</p>
+    {isAdmin && <div className="admin-form"><label htmlFor="quiz-preview-date">Preview quiz date</label><input id="quiz-preview-date" type="date" value={selectedDate} onChange={e=>{setSelectedDate(e.target.value);setAnswers({});setResult(null);setAttempt(null);setMessage('')}} /></div>}
+    <p className="muted">{ta?'வேதாகம வாசிப்பிலிருந்து ஐந்து பல்தேர்வு கேள்விகள்.':'Five multiple-choice questions from the Bible reading.'} · {quizDate}</p>
+    {isPreview && isAdmin && <p className="notice">{ta?'நிர்வாகி முன்னோட்டம்: இந்த தேதிக்கான வினாடி வினாவைப் பார்க்கலாம். பதில்களைச் சமர்ப்பிக்க முடியாது.':'Administrator preview: you can inspect this date’s quiz, but submissions are disabled.'}</p>}
     {questions.length!==5 && !completed && <p className="muted">{ta?'இன்றைய கேள்விகள் இன்னும் வெளியிடப்படவில்லை.':'Today’s five questions have not been published yet.'}</p>}
     {completed && <div className="quiz-score"><strong>{ta?'உங்கள் மதிப்பெண்':'Your score'}: {attempt.score} / {attempt.total_questions}</strong><p>{ta?'இன்றைய வினாடி வினாவை ஏற்கனவே சமர்ப்பித்துவிட்டீர்கள்.':'You have already submitted today’s quiz.'}</p></div>}
     {questions.map((q,index)=>{
@@ -50,14 +54,14 @@ export default function DailyBibleQuiz({ supabase, session, language='en' }) {
         <div className="quiz-options">{(options||[]).map((option,i)=>{
           const letter=LETTERS[i]; const selected=answers[q.id]===letter; const correct=review?.correct_option===letter;
           return <label className={'quiz-option '+(review&&correct?'quiz-correct':'')+(review&&selected&&!correct?'quiz-wrong':'')} key={letter}>
-            <input type="radio" name={'question-'+q.id} disabled={completed} checked={selected} onChange={()=>setAnswers(prev=>({...prev,[q.id]:letter}))}/>
+            <input type="radio" name={'question-'+q.id} disabled={completed || isPreview} checked={selected} onChange={()=>setAnswers(prev=>({...prev,[q.id]:letter}))}/>
             <span><b>{letter}.</b> {option}</span>
           </label>
         })}</div>
         {review&&<p className="muted quiz-explanation"><b>{ta?'வேதாகமக் குறிப்பு':'Bible reference'}:</b> {review.bible_reference}<br/>{ta?review.explanation_ta:review.explanation_en}</p>}
       </article>
     })}
-    {questions.length===5&&!completed&&<button className="primary-btn compact" disabled={busy} onClick={submitQuiz}>{busy?(ta?'சமர்ப்பிக்கிறது…':'Submitting…'):(ta?'பதில்களைச் சமர்ப்பிக்கவும்':'Submit answers')}</button>}
+    {questions.length===5&&!completed&&!isPreview&&<button className="primary-btn compact" disabled={busy} onClick={submitQuiz}>{busy?(ta?'சமர்ப்பிக்கிறது…':'Submitting…'):(ta?'பதில்களைச் சமர்ப்பிக்கவும்':'Submit answers')}</button>}
     {message&&<p className="notice">{message}</p>}
   </section>;
 }
