@@ -23127,14 +23127,14 @@
     "question_en": "What will God wipe away from His people?",
     "question_ta": "தம்முடைய ஜனங்களின் கண்களிலிருந்து தேவன் எதைத் துடைத்துவிடுவார்?",
     "options_en": [
-      "Every tear",
       "Every memory",
+      "Every tear",
       "Every responsibility",
       "Every friendship"
     ],
     "options_ta": [
-      "ஒவ்வொரு கண்ணீரையும்",
       "ஒவ்வொரு நினைவையும்",
+      "ஒவ்வொரு கண்ணீரையும்",
       "ஒவ்வொரு பொறுப்பையும்",
       "ஒவ்வொரு நட்பையும்"
     ],
@@ -23149,15 +23149,15 @@
     "question_en": "What is the name of the holy city coming down from God out of heaven?",
     "question_ta": "தேவனிடத்திலிருந்து பரலோகத்தைவிட்டு இறங்கிவரும் பரிசுத்த நகரத்தின் பெயர் என்ன?",
     "options_en": [
-      "Babylon",
       "Jericho",
       "New Jerusalem",
+      "Babylon",
       "Nazareth"
     ],
     "options_ta": [
-      "பாபிலோன்",
       "எரிகோ",
       "புதிய எருசலேம்",
+      "பாபிலோன்",
       "நாசரேத்"
     ],
     "correct_option": "C",
@@ -23171,16 +23171,16 @@
     "question_en": "In Zechariah 14, what will be king over all the earth?",
     "question_ta": "சகரியா 14-ன்படி பூமியனைத்தின்மேலும் யார் ராஜாவாயிருப்பார்?",
     "options_en": [
-      "The nations",
       "The priests",
       "The house of David",
-      "The LORD"
+      "The LORD",
+      "The nations"
     ],
     "options_ta": [
-      "ஜாதிகள்",
       "ஆசாரியர்கள்",
       "தாவீதின் வீடு",
-      "கர்த்தர்"
+      "கர்த்தர்",
+      "ஜாதிகள்"
     ],
     "correct_option": "D",
     "bible_reference": "Zechariah 14:9",
@@ -23215,14 +23215,14 @@
     "question_en": "What is written on the foreheads of God's servants in the holy city?",
     "question_ta": "பரிசுத்த நகரத்தில் தேவனுடைய ஊழியக்காரர்களின் நெற்றிகளில் என்ன எழுதப்பட்டிருக்கும்?",
     "options_en": [
-      "The name of Babylon",
       "His name",
+      "The name of Babylon",
       "The name of an earthly king",
       "A number of years"
     ],
     "options_ta": [
-      "பாபிலோனின் பெயர்",
       "அவருடைய நாமம்",
+      "பாபிலோனின் பெயர்",
       "பூமிக்குரிய ராஜாவின் பெயர்",
       "ஆண்டுகளின் எண்ணிக்கை"
     ],
@@ -23237,15 +23237,15 @@
     "question_en": "What invitation is given to the one who is thirsty in Revelation 22?",
     "question_ta": "வெளிப்படுத்தின விசேஷம் 22-ல் தாகமுள்ளவனுக்கு என்ன அழைப்பு கொடுக்கப்படுகிறது?",
     "options_en": [
-      "Go and buy without money",
       "Wait until tomorrow",
       "Come and take the water of life freely",
+      "Go and buy without money",
       "Return to the old city"
     ],
     "options_ta": [
-      "பணமில்லாமல் போய் வாங்கு",
       "நாளைவரை காத்திரு",
       "வந்து ஜீவத்தண்ணீரை இலவசமாய் எடுத்துக்கொள்",
+      "பணமில்லாமல் போய் வாங்கு",
       "பழைய நகரத்திற்குத் திரும்பு"
     ],
     "correct_option": "C",
@@ -23259,16 +23259,16 @@
     "question_en": "What does the LORD say He will do to the proud and those who do wickedly, in Malachi 4?",
     "question_ta": "மல்கியா 4-ல் அகந்தையுள்ளவர்களுக்கும் அக்கிரமஞ்செய்கிறவர்களுக்கும் கர்த்தர் என்ன செய்வார் என்று கூறுகிறார்?",
     "options_en": [
-      "He will give them great honor",
       "He will make them rulers",
       "He will hide them forever",
-      "They will be like stubble on the day that comes"
+      "They will be like stubble on the day that comes",
+      "He will give them great honor"
     ],
     "options_ta": [
-      "அவர்களுக்கு மிகுந்த கனத்தைக் கொடுப்பார்",
       "அவர்களை ஆளுநர்களாக்குவார்",
       "அவர்களை என்றென்றும் மறைப்பார்",
-      "வரப்போகிற நாளில் அவர்கள் தாளடிபோலாவார்கள்"
+      "வரப்போகிற நாளில் அவர்கள் தாளடிபோலாவார்கள்",
+      "அவர்களுக்கு மிகுந்த கனத்தைக் கொடுப்பார்"
     ],
     "correct_option": "D",
     "bible_reference": "Malachi 4:1",
@@ -23303,14 +23303,14 @@
     "question_en": "What lesson does Ecclesiastes give about the work of God?",
     "question_ta": "தேவனுடைய கிரியையைக் குறித்து பிரசங்கி என்ன பாடத்தைக் கற்பிக்கிறார்?",
     "options_en": [
-      "People can fully understand everything God does",
       "We cannot find out all the work God does from beginning to end",
+      "People can fully understand everything God does",
       "God does not act in human life",
       "Only the wise can change God's plans"
     ],
     "options_ta": [
-      "தேவன் செய்கிற எல்லாவற்றையும் மனிதர்கள் முழுமையாகப் புரிந்துகொள்ள முடியும்",
       "தேவன் ஆதிமுதல் அந்தமட்டும் செய்கிற கிரியையை மனிதனால் ஆராய்ந்து அறிய முடியாது",
+      "தேவன் செய்கிற எல்லாவற்றையும் மனிதர்கள் முழுமையாகப் புரிந்துகொள்ள முடியும்",
       "மனித வாழ்க்கையில் தேவன் செயல்படுவதில்லை",
       "ஞானிகள் மட்டுமே தேவனுடைய திட்டங்களை மாற்ற முடியும்"
     ],
