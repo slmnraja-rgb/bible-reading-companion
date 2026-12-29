@@ -16168,5 +16168,775 @@
     "bible_reference": "1 Kings 19:18",
     "explanation_en": "God assured Elijah that seven thousand in Israel had not bowed to Baal or kissed him.",
     "explanation_ta": "இஸ்ரவேலில் பாகாலுக்கு முன்பாக முழங்காற்படியிடாமலும் அவனை முத்தஞ்செய்யாமலும் இருந்த ஏழாயிரம் பேரை தேவன் வைத்திருந்தார்."
+  },
+  {
+    "quiz_date": "2027-06-04",
+    "sort_order": 1,
+    "question_en": "What warning did the disciples give Paul as he prepared to go to Jerusalem?",
+    "question_ta": "பவுல் எருசலேமுக்குச் செல்ல ஆயத்தமானபோது சீஷர்கள் என்ன எச்சரிக்கை கொடுத்தார்கள்?",
+    "options_en": [
+      "That he would face suffering and imprisonment",
+      "That he would become king",
+      "That he must return to Tarsus",
+      "That the journey would be cancelled"
+    ],
+    "options_ta": [
+      "அவர் உபத்திரவத்தையும் சிறையையும் சந்திப்பார்",
+      "அவர் ராஜாவாவார்",
+      "அவர் தர்சுக்குத் திரும்ப வேண்டும்",
+      "பயணம் ரத்துசெய்யப்படும்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Acts 21:10-13",
+    "explanation_en": "Agabus foretold that the Jews would bind Paul and hand him over to the Gentiles; Paul was willing to suffer for the Lord.",
+    "explanation_ta": "யூதர்கள் பவுலைக் கட்டி புறஜாதியாரிடம் ஒப்புக்கொடுப்பார்கள் என்று ஆகபு முன்னறிவித்தார்; கர்த்தருக்காகத் துன்பப்படவும் பவுல் ஆயத்தமாக இருந்தார்."
+  },
+  {
+    "quiz_date": "2027-06-04",
+    "sort_order": 2,
+    "question_en": "What did Ahab do after Ben-hadad was delivered into his hand?",
+    "question_ta": "பெனாதாத் அகாபின் கையில் ஒப்புக்கொடுக்கப்பட்டபின் அகாப் என்ன செய்தான்?",
+    "options_en": [
+      "He immediately executed him",
+      "He made a covenant with him and let him go",
+      "He sent him to Egypt",
+      "He gave him the throne"
+    ],
+    "options_ta": [
+      "அவனை உடனே கொன்றான்",
+      "அவனுடன் உடன்படிக்கை செய்து அவனைப் போகவிட்டான்",
+      "அவனை எகிப்துக்கு அனுப்பினான்",
+      "அவனுக்குச் சிங்காசனத்தைக் கொடுத்தான்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "1 Kings 20:32-34",
+    "explanation_en": "Ahab made a covenant with Ben-hadad and released him, although the Lord had given victory.",
+    "explanation_ta": "கர்த்தர் வெற்றியைக் கொடுத்திருந்தும் அகாப் பெனாதாதுடன் உடன்படிக்கை செய்து அவனை விடுதலை செய்தான்."
+  },
+  {
+    "quiz_date": "2027-06-04",
+    "sort_order": 3,
+    "question_en": "Why did Ahab become troubled after hearing Naboth's answer?",
+    "question_ta": "நாபோத்தின் பதிலைக் கேட்டபின் அகாப் ஏன் மனக்கலக்கமடைந்தான்?",
+    "options_en": [
+      "Naboth refused to sell his ancestral inheritance",
+      "Naboth took his crown",
+      "Naboth left the country",
+      "Naboth joined the army"
+    ],
+    "options_ta": [
+      "தன் பிதாக்களின் சுதந்தரத்தை விற்க நாபோத் மறுத்ததால்",
+      "நாபோத் அவனுடைய கிரீடத்தை எடுத்ததால்",
+      "நாபோத் நாட்டைவிட்டுச் சென்றதால்",
+      "நாபோத் படையில் சேர்ந்ததால்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "1 Kings 21:2-4",
+    "explanation_en": "Naboth would not give up the inheritance of his fathers, and Ahab went home displeased.",
+    "explanation_ta": "தன் பிதாக்களின் சுதந்தரத்தைத் தர நாபோத் மறுத்ததால் அகாப் துக்கமும் கோபமும் அடைந்து வீட்டுக்குச் சென்றான்."
+  },
+  {
+    "quiz_date": "2027-06-04",
+    "sort_order": 4,
+    "question_en": "Who arranged false witnesses against Naboth?",
+    "question_ta": "நாபோத்துக்கு விரோதமாகப் பொய்சாட்சிகளை ஏற்பாடு செய்தது யார்?",
+    "options_en": [
+      "Athaliah",
+      "Jezebel",
+      "Micaiah",
+      "Abigail"
+    ],
+    "options_ta": [
+      "அத்தாலியா",
+      "யேசபேல்",
+      "மிகாயா",
+      "அபிகாயில்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "1 Kings 21:8-13",
+    "explanation_en": "Jezebel wrote letters in Ahab's name and arranged false testimony against Naboth.",
+    "explanation_ta": "அகாபின் பெயரில் யேசபேல் கடிதங்களை எழுதி நாபோத்துக்கு விரோதமாகப் பொய்சாட்சிகளை ஏற்பாடு செய்தாள்."
+  },
+  {
+    "quiz_date": "2027-06-04",
+    "sort_order": 5,
+    "question_en": "What did Elijah announce would happen to Ahab's house because of its evil?",
+    "question_ta": "அகாபின் தீமையினிமித்தம் அவன் வீட்டுக்கு என்ன நேரிடும் என்று எலியா அறிவித்தார்?",
+    "options_en": [
+      "It would rule forever",
+      "It would be cut off",
+      "It would move to Judah",
+      "It would build the temple"
+    ],
+    "options_ta": [
+      "அது என்றென்றும் ஆளும்",
+      "அது அழிக்கப்படும்",
+      "அது யூதாவுக்குக் குடிபெயரும்",
+      "அது ஆலயத்தைக் கட்டும்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "1 Kings 21:20-24",
+    "explanation_en": "Elijah pronounced judgment on Ahab's house because Ahab had sold himself to do evil.",
+    "explanation_ta": "தீமைசெய்யத் தன்னை விற்றுப்போட்ட அகாபின் வீட்டின்மேல் எலியா நியாயத்தீர்ப்பை அறிவித்தார்."
+  },
+  {
+    "quiz_date": "2027-06-05",
+    "sort_order": 1,
+    "question_en": "In what language did Paul speak to the crowd in Jerusalem?",
+    "question_ta": "எருசலேமில் கூடியிருந்த மக்களிடம் பவுல் எந்த மொழியில் பேசினார்?",
+    "options_en": [
+      "Greek",
+      "Latin",
+      "Hebrew",
+      "Egyptian"
+    ],
+    "options_ta": [
+      "கிரேக்கம்",
+      "லத்தீன்",
+      "எபிரெயம்",
+      "எகிப்தியம்"
+    ],
+    "correct_option": "C",
+    "bible_reference": "Acts 22:1-2",
+    "explanation_en": "When the crowd heard Paul speaking in the Hebrew language, they became quieter.",
+    "explanation_ta": "பவுல் எபிரெய மொழியில் பேசுவதைக் கேட்ட மக்கள் அதிக அமைதியானார்கள்."
+  },
+  {
+    "quiz_date": "2027-06-05",
+    "sort_order": 2,
+    "question_en": "What did Paul reveal about his Roman citizenship?",
+    "question_ta": "தனக்கிருந்த ரோமக் குடியுரிமையைப் பற்றி பவுல் என்ன வெளிப்படுத்தினார்?",
+    "options_en": [
+      "He had purchased it recently",
+      "He was born a Roman citizen",
+      "He received it from Festus",
+      "He had no citizenship"
+    ],
+    "options_ta": [
+      "அதை அண்மையில் விலைக்கு வாங்கினார்",
+      "அவர் பிறப்பிலேயே ரோமக் குடிமகன்",
+      "பெஸ்துவிடமிருந்து பெற்றார்",
+      "அவருக்குக் குடியுரிமை இல்லை"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Acts 22:25-28",
+    "explanation_en": "Paul told the commander that he was a Roman citizen by birth.",
+    "explanation_ta": "தான் பிறப்பிலேயே ரோமக் குடிமகன் என்று பவுல் தளபதியிடம் கூறினார்."
+  },
+  {
+    "quiz_date": "2027-06-05",
+    "sort_order": 3,
+    "question_en": "What did Micaiah say he saw concerning the Lord's throne?",
+    "question_ta": "கர்த்தருடைய சிங்காசனத்தைக் குறித்து மிகாயா என்ன கண்டதாகச் சொன்னார்?",
+    "options_en": [
+      "The Lord sitting on His throne with the heavenly host",
+      "Ahab sitting beside the Lord",
+      "The temple falling down",
+      "A great army surrounding Jerusalem"
+    ],
+    "options_ta": [
+      "கர்த்தர் தமது சிங்காசனத்தில் அமர்ந்திருக்க, பரலோக சேனை அவரருகில் நின்றது",
+      "அகாப் கர்த்தரருகில் அமர்ந்திருந்தான்",
+      "ஆலயம் இடிந்தது",
+      "பெரிய படை எருசலேமைச் சூழ்ந்தது"
+    ],
+    "correct_option": "A",
+    "bible_reference": "1 Kings 22:19",
+    "explanation_en": "Micaiah described the Lord on His throne with the host of heaven standing around Him.",
+    "explanation_ta": "கர்த்தர் தமது சிங்காசனத்தில் அமர்ந்திருக்க, பரலோக சேனை அவரைச் சூழ்ந்து நின்றதாக மிகாயா விவரித்தார்."
+  },
+  {
+    "quiz_date": "2027-06-05",
+    "sort_order": 4,
+    "question_en": "Whom did Ahaziah seek to consult after his injury?",
+    "question_ta": "காயமடைந்தபின் அகசியா யாரிடம் விசாரிக்க ஆட்களை அனுப்பினான்?",
+    "options_en": [
+      "The prophet Elisha",
+      "Baal-zebub, the god of Ekron",
+      "The king of Judah",
+      "The priests in Jerusalem"
+    ],
+    "options_ta": [
+      "எலிசா தீர்க்கதரிசி",
+      "எக்ரோனின் தெய்வமாகிய பாகால்சேபூப்",
+      "யூதாவின் ராஜா",
+      "எருசலேமின் ஆசாரியர்கள்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "2 Kings 1:2",
+    "explanation_en": "Ahaziah sent messengers to inquire of Baal-zebub whether he would recover.",
+    "explanation_ta": "தான் பிழைப்பானா என்று விசாரிக்க அகசியா எக்ரோனின் பாகால்சேபூபிடம் தூதர்களை அனுப்பினான்."
+  },
+  {
+    "quiz_date": "2027-06-05",
+    "sort_order": 5,
+    "question_en": "According to Psalm 82, what responsibility do judges have?",
+    "question_ta": "சங்கீதம் 82-ன்படி நியாயாதிபதிகளுக்கு என்ன பொறுப்பு உண்டு?",
+    "options_en": [
+      "To favour the rich",
+      "To defend the weak and the fatherless",
+      "To increase their own wealth",
+      "To ignore the poor"
+    ],
+    "options_ta": [
+      "ஐசுவரியவான்களுக்குச் சாதகமாக இருப்பது",
+      "பலவீனரையும் திக்கற்றவரையும் காப்பது",
+      "தங்கள் செல்வத்தைப் பெருக்குவது",
+      "ஏழைகளைப் புறக்கணிப்பது"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Psalm 82:3-4",
+    "explanation_en": "The psalm calls judges to defend the poor, the fatherless, and those in need.",
+    "explanation_ta": "ஏழைகளையும் திக்கற்றவர்களையும் எளியவர்களையும் காப்பாற்றும்படி இந்தச் சங்கீதம் நியாயாதிபதிகளை அழைக்கிறது."
+  },
+  {
+    "quiz_date": "2027-06-06",
+    "sort_order": 1,
+    "question_en": "How was Elijah taken up from Elisha?",
+    "question_ta": "எலியா எலிசாவிடமிருந்து எவ்வாறு எடுத்துக்கொள்ளப்பட்டார்?",
+    "options_en": [
+      "In a chariot of fire with horses of fire",
+      "In a ship",
+      "By a great earthquake",
+      "By soldiers"
+    ],
+    "options_ta": [
+      "அக்கினி ரதத்திலும் அக்கினிக் குதிரைகளிலும்",
+      "ஒரு கப்பலில்",
+      "பெரிய பூமியதிர்ச்சியால்",
+      "படைவீரர்களால்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "2 Kings 2:11",
+    "explanation_en": "A chariot of fire and horses of fire appeared, and Elijah went up by a whirlwind into heaven.",
+    "explanation_ta": "அக்கினி ரதமும் அக்கினிக் குதிரைகளும் தோன்றின; சுழற்காற்றில் எலியா வானத்திற்கு எடுத்துக்கொள்ளப்பட்டார்."
+  },
+  {
+    "quiz_date": "2027-06-06",
+    "sort_order": 2,
+    "question_en": "What did Elisha receive when Elijah was taken away?",
+    "question_ta": "எலியா எடுத்துக்கொள்ளப்பட்டபோது எலிசா எதைப் பெற்றுக்கொண்டார்?",
+    "options_en": [
+      "Elijah's mantle",
+      "A golden crown",
+      "A sword",
+      "A written law"
+    ],
+    "options_ta": [
+      "எலியாவின் சால்வை",
+      "பொற்கிரீடம்",
+      "ஒரு பட்டயம்",
+      "எழுதப்பட்ட நியாயப்பிரமாணம்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "2 Kings 2:13-14",
+    "explanation_en": "Elisha picked up Elijah's mantle and used it when he struck the Jordan.",
+    "explanation_ta": "எலியா போட்டுவிட்ட சால்வையை எலிசா எடுத்துக்கொண்டு யோர்தானை அடித்தார்."
+  },
+  {
+    "quiz_date": "2027-06-06",
+    "sort_order": 3,
+    "question_en": "What did Elisha ask the kings to do before the Lord brought water?",
+    "question_ta": "கர்த்தர் தண்ணீரைக் கொடுப்பதற்கு முன் எலிசா ராஜாக்களை என்ன செய்யச் சொன்னார்?",
+    "options_en": [
+      "Dig many ditches in the valley",
+      "Build a high wall",
+      "Return to Samaria",
+      "Plant vineyards"
+    ],
+    "options_ta": [
+      "பள்ளத்தாக்கில் பல பள்ளங்களை வெட்டுங்கள்",
+      "உயரமான மதிலைக் கட்டுங்கள்",
+      "சமாரியாவுக்குத் திரும்புங்கள்",
+      "திராட்சத்தோட்டங்களை நடுங்கள்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "2 Kings 3:16-17",
+    "explanation_en": "Elisha instructed them to make the valley full of ditches, though no wind or rain would be seen.",
+    "explanation_ta": "காற்றையும் மழையையும் காணாவிட்டாலும் பள்ளத்தாக்கை பள்ளங்களால் நிரப்பும்படி எலிசா கூறினார்."
+  },
+  {
+    "quiz_date": "2027-06-06",
+    "sort_order": 4,
+    "question_en": "What did the widow's small jar of oil do after Elisha's instruction?",
+    "question_ta": "எலிசாவின் அறிவுரைக்குப் பிறகு விதவையின் சிறிய எண்ணெய்க் குடம் என்ன செய்தது?",
+    "options_en": [
+      "It became empty immediately",
+      "It kept filling the borrowed vessels",
+      "It turned into water",
+      "It disappeared"
+    ],
+    "options_ta": [
+      "உடனே காலியானது",
+      "கடன் வாங்கிய பாத்திரங்கள் நிரம்பும்வரை எண்ணெய் ஊறியது",
+      "தண்ணீராக மாறியது",
+      "மறைந்துபோனது"
+    ],
+    "correct_option": "B",
+    "bible_reference": "2 Kings 4:1-7",
+    "explanation_en": "The oil continued flowing until all the available vessels were filled.",
+    "explanation_ta": "கிடைத்த எல்லாப் பாத்திரங்களும் நிரம்பும்வரை எண்ணெய் ஊறிக்கொண்டிருந்தது."
+  },
+  {
+    "quiz_date": "2027-06-06",
+    "sort_order": 5,
+    "question_en": "What does Psalm 83 ask God to do?",
+    "question_ta": "சங்கீதம் 83-ல் தேவனிடம் என்ன செய்யும்படி வேண்டப்படுகிறது?",
+    "options_en": [
+      "Forget His people",
+      "Remain silent forever",
+      "Arise and act against the enemies who oppose His people",
+      "Give the enemies the temple"
+    ],
+    "options_ta": [
+      "தமது ஜனங்களை மறந்துவிட",
+      "என்றென்றும் மௌனமாக இருக்க",
+      "தமது ஜனங்களுக்கு விரோதமான சத்துருக்களுக்கு எதிராக எழுந்தருள",
+      "சத்துருக்களுக்கு ஆலயத்தைக் கொடுக்க"
+    ],
+    "correct_option": "C",
+    "bible_reference": "Psalm 83:1-2",
+    "explanation_en": "The psalmist pleads with God not to remain silent while enemies conspire against His people.",
+    "explanation_ta": "தமது ஜனங்களுக்கு விரோதமாகச் சத்துருக்கள் கூடிவரும்போது மௌனமாயிராமல் செயல்படும்படி சங்கீதக்காரன் தேவனை வேண்டுகிறார்."
+  },
+  {
+    "quiz_date": "2027-06-07",
+    "sort_order": 1,
+    "question_en": "What did Paul say was the main reason he was being judged?",
+    "question_ta": "தான் விசாரிக்கப்படுவதற்கான முக்கிய காரணம் என்னவென்று பவுல் கூறினார்?",
+    "options_en": [
+      "His teaching about the resurrection of the dead",
+      "His refusal to pay taxes",
+      "His disagreement with the Roman emperor",
+      "His ownership of land"
+    ],
+    "options_ta": [
+      "மரித்தோரின் உயிர்த்தெழுதலைக் குறித்த போதனை",
+      "வரி செலுத்த மறுத்தது",
+      "ரோமப் பேரரசருடன் கருத்து வேறுபாடு",
+      "நிலம் வைத்திருந்தது"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Acts 23:6",
+    "explanation_en": "Paul declared that he was being judged concerning the hope and resurrection of the dead.",
+    "explanation_ta": "மரித்தோரின் நம்பிக்கையையும் உயிர்த்தெழுதலையும் குறித்து தான் விசாரிக்கப்படுவதாக பவுல் அறிவித்தார்."
+  },
+  {
+    "quiz_date": "2027-06-07",
+    "sort_order": 2,
+    "question_en": "How did the Lord encourage Paul during the night?",
+    "question_ta": "இரவில் கர்த்தர் பவுலை எவ்வாறு தைரியப்படுத்தினார்?",
+    "options_en": [
+      "He told him to leave the faith",
+      "He said he would testify in Rome also",
+      "He promised immediate release",
+      "He told him to return to Tarsus"
+    ],
+    "options_ta": [
+      "விசுவாசத்தை விட்டுவிடச் சொன்னார்",
+      "ரோம் பட்டணத்திலும் சாட்சி கொடுக்க வேண்டும் என்றார்",
+      "உடனே விடுதலை செய்வதாக வாக்களித்தார்",
+      "தர்சுக்குத் திரும்பச் சொன்னார்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Acts 23:11",
+    "explanation_en": "The Lord stood by Paul and assured him that he would bear witness in Rome.",
+    "explanation_ta": "கர்த்தர் பவுலுக்கு அருகில் நின்று, ரோமாபுரியிலும் அவர் சாட்சிகொடுக்க வேண்டும் என்று உறுதியளித்தார்."
+  },
+  {
+    "quiz_date": "2027-06-07",
+    "sort_order": 3,
+    "question_en": "What happened when Elisha threw flour into the poisonous stew?",
+    "question_ta": "எலிசா நஞ்சான கூழில் மாவைப் போட்டபோது என்ன நடந்தது?",
+    "options_en": [
+      "The stew became safe to eat",
+      "The pot broke",
+      "The stew turned to oil",
+      "The food vanished"
+    ],
+    "options_ta": [
+      "கூழ் சாப்பிடத்தக்கதாக மாறியது",
+      "பானை உடைந்தது",
+      "கூழ் எண்ணெயாக மாறியது",
+      "உணவு மறைந்துபோனது"
+    ],
+    "correct_option": "A",
+    "bible_reference": "2 Kings 4:38-41",
+    "explanation_en": "Elisha put flour into the pot, and the harmful effect was removed.",
+    "explanation_ta": "எலிசா பானையில் மாவைப் போட்டார்; அதினால் தீங்கு நீங்கியது."
+  },
+  {
+    "quiz_date": "2027-06-07",
+    "sort_order": 4,
+    "question_en": "What did Elisha use to heal Naaman's leprosy?",
+    "question_ta": "நாகமானின் குஷ்டரோகத்தைக் குணமாக்க எலிசா என்ன செய்யும்படி கூறினார்?",
+    "options_en": [
+      "Wash seven times in the Jordan",
+      "Drink water from Samaria",
+      "Touch the temple altar",
+      "Offer a golden crown"
+    ],
+    "options_ta": [
+      "யோர்தானில் ஏழுமுறை முழுகுதல்",
+      "சமாரியாவின் தண்ணீரைக் குடித்தல்",
+      "ஆலயப் பலிபீடத்தைத் தொடுதல்",
+      "பொற்கிரீடத்தைப் படைத்தல்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "2 Kings 5:10-14",
+    "explanation_en": "Naaman obeyed the instruction to wash seven times in the Jordan and was cleansed.",
+    "explanation_ta": "யோர்தானில் ஏழுமுறை முழுகும்படி கூறிய அறிவுரைக்குக் கீழ்ப்படிந்த நாகமான் சுத்தமானான்."
+  },
+  {
+    "quiz_date": "2027-06-07",
+    "sort_order": 5,
+    "question_en": "What did Gehazi receive because of his greed and deceit?",
+    "question_ta": "பேராசையினாலும் வஞ்சகத்தினாலும் கேயாசி எதைப் பெற்றான்?",
+    "options_en": [
+      "Naaman's leprosy",
+      "A position as king",
+      "A gift of land",
+      "A prophetic mantle"
+    ],
+    "options_ta": [
+      "நாகமானின் குஷ்டரோகம்",
+      "ராஜ பதவி",
+      "நிலம் பரிசாக",
+      "தீர்க்கதரிசியின் சால்வை"
+    ],
+    "correct_option": "A",
+    "bible_reference": "2 Kings 5:20-27",
+    "explanation_en": "Elisha declared that Naaman's leprosy would cling to Gehazi and his descendants.",
+    "explanation_ta": "நாகமானின் குஷ்டரோகம் கேயாசிக்கும் அவன் சந்ததிக்கும் பற்றிக்கொள்ளும் என்று எலிசா அறிவித்தார்."
+  },
+  {
+    "quiz_date": "2027-06-08",
+    "sort_order": 1,
+    "question_en": "What did Paul say to Felix about righteousness, self-control, and what else?",
+    "question_ta": "நீதியையும் இச்சையடக்கத்தையும் தவிர வேறு எதைக் குறித்து பவுல் பெலிக்சிடம் பேசினார்?",
+    "options_en": [
+      "The coming judgment",
+      "The building of a palace",
+      "The price of grain",
+      "The history of Egypt"
+    ],
+    "options_ta": [
+      "வரப்போகும் நியாயத்தீர்ப்பு",
+      "அரண்மனை கட்டுதல்",
+      "தானியத்தின் விலை",
+      "எகிப்தின் வரலாறு"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Acts 24:25",
+    "explanation_en": "Paul reasoned about righteousness, self-control, and the judgment to come.",
+    "explanation_ta": "நீதியையும் இச்சையடக்கத்தையும் வரப்போகும் நியாயத்தீர்ப்பையும் குறித்து பவுல் பேசினார்."
+  },
+  {
+    "quiz_date": "2027-06-08",
+    "sort_order": 2,
+    "question_en": "What floated after Elisha threw a stick into the water?",
+    "question_ta": "எலிசா ஒரு குச்சியைத் தண்ணீரில் போட்டபின் எது மிதந்தது?",
+    "options_en": [
+      "An iron axe head",
+      "A gold coin",
+      "A wooden bowl",
+      "A stone"
+    ],
+    "options_ta": [
+      "இரும்புக் கோடரியின் தலை",
+      "ஒரு பொற்காசு",
+      "மரக்கிண்ணம்",
+      "ஒரு கல்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "2 Kings 6:5-7",
+    "explanation_en": "The iron axe head floated, and the man was able to take it.",
+    "explanation_ta": "இரும்புக் கோடரியின் தலை மிதந்தது; அந்த மனிதன் அதை எடுத்துக்கொண்டான்."
+  },
+  {
+    "quiz_date": "2027-06-08",
+    "sort_order": 3,
+    "question_en": "What did the Lord do to the Syrian army surrounding Elisha?",
+    "question_ta": "எலிசாவைச் சூழ்ந்திருந்த சீரியர் படைக்கு கர்த்தர் என்ன செய்தார்?",
+    "options_en": [
+      "He struck them with blindness",
+      "He made them invisible",
+      "He sent them back by ship",
+      "He turned them into shepherds"
+    ],
+    "options_ta": [
+      "அவர்களைக் குருடாக்கினார்",
+      "அவர்களை மறையச்செய்தார்",
+      "கப்பலில் திருப்பி அனுப்பினார்",
+      "மேய்ப்பர்களாக மாற்றினார்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "2 Kings 6:18",
+    "explanation_en": "At Elisha's prayer, the Lord struck the Syrian soldiers with blindness.",
+    "explanation_ta": "எலிசாவின் ஜெபத்தின்பேரில் கர்த்தர் சீரியர் படையைக் குருடாக்கினார்."
+  },
+  {
+    "quiz_date": "2027-06-08",
+    "sort_order": 4,
+    "question_en": "Who first discovered that the Syrian camp had been abandoned?",
+    "question_ta": "சீரியர் பாளயம் கைவிடப்பட்டிருந்ததை முதலில் கண்டுபிடித்தவர்கள் யார்?",
+    "options_en": [
+      "Four lepers",
+      "The king's guards",
+      "The priests",
+      "The merchants"
+    ],
+    "options_ta": [
+      "நான்கு குஷ்டரோகிகள்",
+      "ராஜாவின் காவலர்கள்",
+      "ஆசாரியர்கள்",
+      "வியாபாரிகள்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "2 Kings 7:3-8",
+    "explanation_en": "Four lepers went to the Syrian camp and found that the army had fled.",
+    "explanation_ta": "நான்கு குஷ்டரோகிகள் சீரியர் பாளயத்திற்குச் சென்றபோது படையினர் ஓடிப்போயிருந்ததைக் கண்டார்கள்."
+  },
+  {
+    "quiz_date": "2027-06-08",
+    "sort_order": 5,
+    "question_en": "According to Psalm 84, what is better than a thousand elsewhere?",
+    "question_ta": "சங்கீதம் 84-ன்படி வேறெங்கும் ஆயிரம் நாட்களிருப்பதைவிட எது சிறந்தது?",
+    "options_en": [
+      "One day in God's courts",
+      "A royal feast",
+      "A journey to Egypt",
+      "A place among warriors"
+    ],
+    "options_ta": [
+      "தேவனுடைய பிராகாரங்களில் ஒருநாள்",
+      "ராஜ விருந்து",
+      "எகிப்துக்குப் பயணம்",
+      "போர்வீரர்களிடையே ஓர் இடம்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Psalm 84:10",
+    "explanation_en": "The psalmist values one day in the Lord's courts above a thousand elsewhere.",
+    "explanation_ta": "வேறெங்கும் ஆயிரம் நாட்களிருப்பதைவிட கர்த்தருடைய பிராகாரங்களில் ஒருநாள் சிறந்தது என்று சங்கீதக்காரன் கூறுகிறார்."
+  },
+  {
+    "quiz_date": "2027-06-09",
+    "sort_order": 1,
+    "question_en": "What did the Shunammite woman ask the king to restore to her?",
+    "question_ta": "சூனேமிய ஸ்திரீ ராஜாவிடம் தனக்கு எதைத் திரும்பக் கொடுக்கும்படி கேட்டாள்?",
+    "options_en": [
+      "Her house and land",
+      "A new army",
+      "A position in the palace",
+      "A herd of camels"
+    ],
+    "options_ta": [
+      "அவளுடைய வீட்டையும் நிலத்தையும்",
+      "புதிய படையை",
+      "அரண்மனையில் பதவியை",
+      "ஒட்டகக் கூட்டத்தை"
+    ],
+    "correct_option": "A",
+    "bible_reference": "2 Kings 8:3-6",
+    "explanation_en": "She appealed to the king for her house and land, and they were restored to her.",
+    "explanation_ta": "தன் வீட்டையும் நிலத்தையும் குறித்து ராஜாவிடம் முறையிட்டாள்; அவை அவளுக்குத் திரும்பக் கொடுக்கப்பட்டன."
+  },
+  {
+    "quiz_date": "2027-06-09",
+    "sort_order": 2,
+    "question_en": "What did Elisha tell Hazael about the harm he would bring upon Israel?",
+    "question_ta": "இஸ்ரவேலுக்குத் தான் செய்யப்போகும் தீமையைக் குறித்து எலிசா ஆசகேலிடம் என்ன சொன்னார்?",
+    "options_en": [
+      "He would do great harm to the Israelites",
+      "He would rebuild the temple",
+      "He would become a prophet",
+      "He would make peace forever"
+    ],
+    "options_ta": [
+      "அவன் இஸ்ரவேலருக்குப் பெரிய தீங்கு செய்வான்",
+      "அவன் ஆலயத்தைக் கட்டுவான்",
+      "அவன் தீர்க்கதரிசியாவான்",
+      "அவன் என்றென்றும் சமாதானம் செய்வான்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "2 Kings 8:12",
+    "explanation_en": "Elisha wept because he knew the terrible things Hazael would do to Israel.",
+    "explanation_ta": "ஆசகேல் இஸ்ரவேலருக்குச் செய்யப்போகும் கொடிய செயல்களை அறிந்ததால் எலிசா அழுதார்."
+  },
+  {
+    "quiz_date": "2027-06-09",
+    "sort_order": 3,
+    "question_en": "Who anointed Jehu to be king over Israel?",
+    "question_ta": "இஸ்ரவேலின்மேல் ராஜாவாக இருக்க யேகூவை அபிஷேகம் செய்தது யார்?",
+    "options_en": [
+      "A young prophet sent by Elisha",
+      "Elijah himself",
+      "The king of Judah",
+      "The high priest"
+    ],
+    "options_ta": [
+      "எலிசா அனுப்பிய ஒரு இளம் தீர்க்கதரிசி",
+      "எலியா தாமே",
+      "யூதாவின் ராஜா",
+      "பிரதான ஆசாரியன்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "2 Kings 9:1-6",
+    "explanation_en": "A young prophet carried out Elisha's instruction and anointed Jehu king.",
+    "explanation_ta": "எலிசாவின் கட்டளையின்படி ஒரு இளம் தீர்க்கதரிசி யேகூவை ராஜாவாக அபிஷேகம் செய்தான்."
+  },
+  {
+    "quiz_date": "2027-06-09",
+    "sort_order": 4,
+    "question_en": "What happened to Jezebel when Jehu arrived at Jezreel?",
+    "question_ta": "யேகூ யெஸ்ரயேலுக்கு வந்தபோது யேசபேலுக்கு என்ன நடந்தது?",
+    "options_en": [
+      "She was thrown down from the window",
+      "She escaped to Egypt",
+      "She became queen of Judah",
+      "She hid in the temple"
+    ],
+    "options_ta": [
+      "அவள் ஜன்னலிலிருந்து கீழே தள்ளப்பட்டாள்",
+      "அவள் எகிப்துக்குத் தப்பியோடினாள்",
+      "யூதாவின் ராஜஸ்திரீயானாள்",
+      "ஆலயத்தில் மறைந்துகொண்டாள்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "2 Kings 9:30-33",
+    "explanation_en": "At Jehu's command, Jezebel was thrown down from the window.",
+    "explanation_ta": "யேகூவின் கட்டளையின்படி யேசபேல் ஜன்னலிலிருந்து கீழே தள்ளப்பட்டாள்."
+  },
+  {
+    "quiz_date": "2027-06-09",
+    "sort_order": 5,
+    "question_en": "What did the Lord promise concerning the Shunammite woman's son?",
+    "question_ta": "சூனேமிய ஸ்திரீயின் மகனைக் குறித்து கர்த்தர் என்ன செய்திருந்தார்?",
+    "options_en": [
+      "He had restored him to life through Elisha",
+      "He made him king",
+      "He sent him to Egypt",
+      "He made him a priest"
+    ],
+    "options_ta": [
+      "எலிசாவின் மூலம் அவனை உயிரோடு எழுப்பினார்",
+      "அவனை ராஜாவாக்கினார்",
+      "அவனை எகிப்துக்கு அனுப்பினார்",
+      "அவனை ஆசாரியனாக்கினார்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "2 Kings 8:1",
+    "explanation_en": "Elisha had told the woman to leave during the famine, recalling the son whom God had restored to life.",
+    "explanation_ta": "பஞ்சத்தின்போது வெளியேறும்படி எலிசா அந்த ஸ்திரீயிடம் கூறினார்; தேவன் உயிரோடு எழுப்பிய அவளுடைய மகனின் சம்பவமும் இங்கு நினைவுகூரப்படுகிறது."
+  },
+  {
+    "quiz_date": "2027-06-10",
+    "sort_order": 1,
+    "question_en": "To whom did Paul appeal when Festus asked whether he would go to Jerusalem for trial?",
+    "question_ta": "எருசலேமில் விசாரிக்கப்படச் செல்ல விரும்புகிறாயா என்று பெஸ்து கேட்டபோது பவுல் யாரிடம் முறையிட்டார்?",
+    "options_en": [
+      "Caesar",
+      "Herod",
+      "The high priest",
+      "The king of Judah"
+    ],
+    "options_ta": [
+      "இராயன்",
+      "ஏரோது",
+      "பிரதான ஆசாரியன்",
+      "யூதாவின் ராஜா"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Acts 25:9-12",
+    "explanation_en": "Paul appealed to Caesar, so Festus said he would be sent to Caesar.",
+    "explanation_ta": "பவுல் இராயனிடத்தில் முறையிட்டதால், அவரை இராயனிடத்திற்கு அனுப்புவதாக பெஸ்து கூறினான்."
+  },
+  {
+    "quiz_date": "2027-06-10",
+    "sort_order": 2,
+    "question_en": "What did Jehu do to the worship of Baal in Israel?",
+    "question_ta": "இஸ்ரவேலில் பாகால் வழிபாட்டிற்கு யேகூ என்ன செய்தான்?",
+    "options_en": [
+      "He destroyed the worship of Baal",
+      "He built a larger temple for Baal",
+      "He appointed more Baal priests",
+      "He made Baal worship the national law"
+    ],
+    "options_ta": [
+      "பாகால் வழிபாட்டை அழித்தான்",
+      "பாகாலுக்குப் பெரிய ஆலயத்தைக் கட்டினான்",
+      "மேலும் பாகால் ஆசாரியர்களை நியமித்தான்",
+      "பாகால் வழிபாட்டை நாட்டின் சட்டமாக்கினான்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "2 Kings 10:18-28",
+    "explanation_en": "Jehu gathered the worshippers of Baal and destroyed the Baal temple and its worship.",
+    "explanation_ta": "யேகூ பாகால் வழிபாட்டாரைக் கூட்டி, பாகாலின் ஆலயத்தையும் அந்த வழிபாட்டையும் அழித்தான்."
+  },
+  {
+    "quiz_date": "2027-06-10",
+    "sort_order": 3,
+    "question_en": "Who hid the young Joash from Athaliah?",
+    "question_ta": "இளம் யோவாசை அத்தாலியாவிடமிருந்து மறைத்து வைத்தது யார்?",
+    "options_en": [
+      "Jehosheba",
+      "Jezebel",
+      "The Shunammite woman",
+      "Micaiah"
+    ],
+    "options_ta": [
+      "யோசேபாள்",
+      "யேசபேல்",
+      "சூனேமிய ஸ்திரீ",
+      "மிகாயா"
+    ],
+    "correct_option": "A",
+    "bible_reference": "2 Kings 11:2-3",
+    "explanation_en": "Jehosheba took Joash away and hid him with his nurse in the house of the Lord.",
+    "explanation_ta": "யோசேபாள் யோவாசை எடுத்துக்கொண்டு அவனுடைய தாதியுடன் கர்த்தருடைய ஆலயத்தில் மறைத்து வைத்தாள்."
+  },
+  {
+    "quiz_date": "2027-06-10",
+    "sort_order": 4,
+    "question_en": "How old was Joash when he began to reign?",
+    "question_ta": "யோவாஸ் ராஜாவாக ஆளத் தொடங்கியபோது அவனுக்கு எத்தனை வயது?",
+    "options_en": [
+      "Seven years old",
+      "Twelve years old",
+      "Twenty years old",
+      "Thirty years old"
+    ],
+    "options_ta": [
+      "ஏழு வயது",
+      "பன்னிரண்டு வயது",
+      "இருபது வயது",
+      "முப்பது வயது"
+    ],
+    "correct_option": "A",
+    "bible_reference": "2 Kings 11:21",
+    "explanation_en": "Joash was seven years old when he began to reign.",
+    "explanation_ta": "யோவாஸ் ராஜாவாக ஆளத் தொடங்கியபோது அவனுக்கு ஏழு வயது."
+  },
+  {
+    "quiz_date": "2027-06-10",
+    "sort_order": 5,
+    "question_en": "What was the result after Jehoiada made a covenant between the Lord, the king, and the people?",
+    "question_ta": "கர்த்தருக்கும் ராஜாவுக்கும் ஜனங்களுக்கும் இடையில் யோய்தா உடன்படிக்கை செய்தபின் என்ன நடந்தது?",
+    "options_en": [
+      "The people went to the temple of Baal",
+      "The people became the Lord's people and destroyed the house of Baal",
+      "The people left Jerusalem",
+      "The king gave up the throne"
+    ],
+    "options_ta": [
+      "ஜனங்கள் பாகாலின் ஆலயத்திற்குச் சென்றார்கள்",
+      "ஜனங்கள் கர்த்தருடைய ஜனங்களாகி பாகாலின் ஆலயத்தை அழித்தார்கள்",
+      "ஜனங்கள் எருசலேமைவிட்டுச் சென்றார்கள்",
+      "ராஜா சிங்காசனத்தை விட்டுக்கொடுத்தான்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "2 Kings 11:17-18",
+    "explanation_en": "The covenant renewed the people's commitment to the Lord, and they destroyed Baal's temple.",
+    "explanation_ta": "அந்த உடன்படிக்கை ஜனங்கள் கர்த்தருக்குச் சொந்தமானவர்கள் என்ற உறுதியை ஏற்படுத்தியது; அவர்கள் பாகாலின் ஆலயத்தை அழித்தார்கள்."
   }
 ]
