@@ -10782,90 +10782,90 @@
   {
     "quiz_date": "2027-04-16",
     "sort_order": 1,
-    "question_en": "What did Jesus say would set people free?",
-    "question_ta": "எது மக்களை விடுதலையாக்கும் என்று இயேசு கூறினார்?",
+    "question_en": "What did Jesus promise to those who thirst and come to Him?",
+    "question_ta": "தாகமாயிருந்து தம்மிடத்தில் வருகிறவர்களுக்கு இயேசு என்ன வாக்குத்தத்தம் செய்தார்?",
     "options_en": [
-      "The truth",
-      "Earthly riches",
-      "Political power",
-      "Human traditions"
+      "Rivers of living water would flow from within them",
+      "They would receive earthly riches",
+      "They would never need food",
+      "They would become rulers"
     ],
     "options_ta": [
-      "சத்தியம்",
-      "பூமிக்குரிய செல்வம்",
-      "அரசியல் அதிகாரம்",
-      "மனித பாரம்பரியங்கள்"
+      "அவர்களுடைய உள்ளத்திலிருந்து ஜீவத்தண்ணீருள்ள நதிகள் ஓடும்",
+      "அவர்கள் பூமிக்குரிய செல்வத்தைப் பெறுவார்கள்",
+      "அவர்களுக்கு இனி உணவு தேவையில்லை",
+      "அவர்கள் ஆட்சியாளர்களாவார்கள்"
     ],
-    "bible_reference": "John 8:31–32",
+    "bible_reference": "John 7:37–39",
     "correct_option": "A",
-    "explanation_en": "Jesus taught that abiding in His word leads to knowing the truth, and the truth makes people free.",
-    "explanation_ta": "தம்முடைய வசனத்தில் நிலைத்திருப்பதால் சத்தியத்தை அறியலாம்; அந்தச் சத்தியம் விடுதலையாக்கும் என்று இயேசு கற்பித்தார்."
+    "explanation_en": "Jesus spoke of the Spirit, whom believers would receive.",
+    "explanation_ta": "விசுவாசிகள் பெற்றுக்கொள்ளப்போகிற ஆவியைக் குறித்தே இயேசு பேசினார்."
   },
   {
     "quiz_date": "2027-04-16",
     "sort_order": 2,
-    "question_en": "What did Jesus say about Abraham's response to seeing His day?",
-    "question_ta": "தம்முடைய நாளைக் கண்டபோது ஆபிரகாம் எவ்வாறு பதிலளித்ததாக இயேசு கூறினார்?",
+    "question_en": "What did the officers say when they returned without arresting Jesus?",
+    "question_ta": "இயேசுவைப் பிடிக்காமல் திரும்பிவந்த சேவகர் என்ன கூறினார்கள்?",
     "options_en": [
-      "He was afraid",
-      "He rejoiced",
-      "He turned away",
-      "He remained silent"
+      "He has no authority",
+      "Never man spake like this man",
+      "We could not find Him",
+      "The crowd was too large"
     ],
     "options_ta": [
-      "அவன் பயந்தான்",
-      "அவன் மகிழ்ச்சியடைந்தான்",
-      "அவன் திரும்பிப்போனான்",
-      "அவன் மௌனமாக இருந்தான்"
+      "அவருக்கு அதிகாரமில்லை",
+      "இந்த மனிதன் பேசுகிறதுபோல ஒருவனும் ஒருக்காலும் பேசினதில்லை",
+      "அவரைக் காணவில்லை",
+      "கூட்டம் மிகப்பெரிதாக இருந்தது"
     ],
-    "bible_reference": "John 8:56",
+    "bible_reference": "John 7:45–46",
     "correct_option": "B",
-    "explanation_en": "Jesus said Abraham rejoiced to see His day and was glad.",
-    "explanation_ta": "தம்முடைய நாளைக் காண ஆபிரகாம் மகிழ்ச்சியடைந்து சந்தோஷப்பட்டான் என்று இயேசு கூறினார்."
+    "explanation_en": "The officers were amazed by Jesus' words and returned without arresting Him.",
+    "explanation_ta": "இயேசுவின் வார்த்தைகளைக் கேட்டு ஆச்சரியப்பட்ட சேவகர் அவரைப் பிடிக்காமல் திரும்பிவந்தார்கள்."
   },
   {
     "quiz_date": "2027-04-16",
     "sort_order": 3,
-    "question_en": "Who was the first judge mentioned in Judges after Israel cried to the Lord?",
-    "question_ta": "இஸ்ரவேலர் கர்த்தரை நோக்கிக் கூப்பிட்டபின் நியாயாதிபதிகள் புத்தகத்தில் முதலில் குறிப்பிடப்படும் நியாயாதிபதி யார்?",
+    "question_en": "Where did the angel of the Lord go from Gilgal to rebuke Israel?",
+    "question_ta": "இஸ்ரவேலைக் கடிந்துகொள்ள கர்த்தருடைய தூதன் கில்காலிலிருந்து எங்கே சென்றான்?",
     "options_en": [
-      "Ehud",
-      "Shamgar",
-      "Othniel",
-      "Gideon"
+      "Jericho",
+      "Bethel",
+      "Bochim",
+      "Shiloh"
     ],
     "options_ta": [
-      "ஏகூத்",
-      "சம்கார்",
-      "ஒத்தினியேல்",
-      "கிதியோன்"
+      "எரிகோ",
+      "பெத்தேல்",
+      "போகீம்",
+      "சீலோ"
     ],
-    "bible_reference": "Judges 3:9–11",
+    "bible_reference": "Judges 2:1",
     "correct_option": "C",
-    "explanation_en": "The Lord raised up Othniel to deliver Israel, and the land had rest.",
-    "explanation_ta": "இஸ்ரவேலை விடுவிக்க கர்த்தர் ஒத்தினியேலை எழும்பப்பண்ணினார்; தேசம் இளைப்பாறிற்று."
+    "explanation_en": "The angel of the Lord came from Gilgal to Bochim and reminded Israel of its disobedience.",
+    "explanation_ta": "கர்த்தருடைய தூதன் கில்காலிலிருந்து போகீமுக்கு வந்து இஸ்ரவேலரின் கீழ்ப்படியாமையை நினைப்பூட்டினான்."
   },
   {
     "quiz_date": "2027-04-16",
     "sort_order": 4,
-    "question_en": "What did Ehud use to strike down Eglon king of Moab?",
-    "question_ta": "மோவாபின் ராஜாவாகிய எக்லோனை வீழ்த்த ஏகூத் எதைப் பயன்படுத்தினான்?",
+    "question_en": "How did the people respond when they heard the words of the angel of the Lord at Bochim?",
+    "question_ta": "போகீமில் கர்த்தருடைய தூதனுடைய வார்த்தைகளைக் கேட்ட ஜனங்கள் எவ்வாறு பதிலளித்தார்கள்?",
     "options_en": [
-      "A sling",
-      "A spear",
-      "A bow",
-      "A double-edged sword"
+      "They celebrated with dancing",
+      "They returned to Egypt",
+      "They built a golden image",
+      "They lifted up their voices and wept"
     ],
     "options_ta": [
-      "கவண்",
-      "ஈட்டி",
-      "வில்",
-      "இருபுறமும் கருக்குள்ள பட்டயம்"
+      "நடனமாடிக் கொண்டாடினார்கள்",
+      "எகிப்துக்குத் திரும்பினார்கள்",
+      "பொற்சிலையைச் செய்தார்கள்",
+      "தங்கள் சத்தத்தை உயர்த்தி அழுதார்கள்"
     ],
-    "bible_reference": "Judges 3:16–21",
+    "bible_reference": "Judges 2:4–5",
     "correct_option": "D",
-    "explanation_en": "Ehud made a double-edged sword and used it to strike Eglon.",
-    "explanation_ta": "ஏகூத் இருபுறமும் கருக்குள்ள பட்டயத்தைச் செய்து எக்லோனை அதினால் வெட்டினான்."
+    "explanation_en": "The people wept and offered sacrifices to the Lord at Bochim.",
+    "explanation_ta": "ஜனங்கள் அழுது போகீமில் கர்த்தருக்குப் பலிகளைச் செலுத்தினார்கள்."
   },
   {
     "quiz_date": "2027-04-16",
@@ -11156,46 +11156,46 @@
   {
     "quiz_date": "2027-04-19",
     "sort_order": 3,
-    "question_en": "What did Gideon ask God to confirm with the fleece?",
-    "question_ta": "கம்பளியைக் கொண்டு எதை உறுதிப்படுத்தும்படி கிதியோன் தேவனிடம் கேட்டான்?",
+    "question_en": "How many men did Gideon take down to the water before the battle against Midian?",
+    "question_ta": "மீதியானுக்கு விரோதமான யுத்தத்திற்கு முன் கிதியோன் எத்தனை பேரைத் தண்ணீரண்டைக்கு அழைத்துச் சென்றான்?",
     "options_en": [
-      "That God would save Israel by his hand",
-      "That he would become king",
-      "That Midian would become peaceful",
-      "That the Jordan would part"
+      "Ten thousand",
+      "Three hundred",
+      "One thousand",
+      "Thirty thousand"
     ],
     "options_ta": [
-      "தன் கையினால் இஸ்ரவேலை இரட்சிப்பார் என்பதை",
-      "தான் ராஜாவாவதை",
-      "மீதியான் சமாதானமாக மாறுவதை",
-      "யோர்தான் பிளவுபடுவதை"
+      "பத்தாயிரம் பேர்",
+      "முந்நூறு பேர்",
+      "ஆயிரம் பேர்",
+      "முப்பதாயிரம் பேர்"
     ],
-    "bible_reference": "Judges 6:36–40",
+    "bible_reference": "Judges 7:4–7",
     "correct_option": "A",
-    "explanation_en": "Gideon asked for signs with the fleece to confirm God's promise of deliverance.",
-    "explanation_ta": "விடுதலை அளிப்பதாகிய தேவனுடைய வாக்குத்தத்தத்தை உறுதிப்படுத்த கிதியோன் கம்பளியைக் கொண்டு அடையாளங்களைக் கேட்டான்."
+    "explanation_en": "God tested the men at the water and chose three hundred for the battle.",
+    "explanation_ta": "தண்ணீரண்டையில் மனிதர்களைச் சோதித்து யுத்தத்திற்காக முந்நூறு பேரை தேவன் தெரிந்துகொண்டார்."
   },
   {
     "quiz_date": "2027-04-19",
     "sort_order": 4,
-    "question_en": "What did Gideon do to the altar of Baal in his father's household?",
-    "question_ta": "தன் தகப்பனுடைய வீட்டிலிருந்த பாகாலின் பலிபீடத்திற்கு கிதியோன் என்ன செய்தான்?",
+    "question_en": "Which two Midianite princes did Gideon capture and kill?",
+    "question_ta": "கிதியோன் பிடித்து கொன்ற மீதியானின் இரண்டு பிரபுக்கள் யார்?",
     "options_en": [
-      "He decorated it",
-      "He tore it down",
-      "He offered a lamb on it",
-      "He moved it to Shiloh"
+      "Zebah and Zalmunna",
+      "Oreb and Zeeb",
+      "Sihon and Og",
+      "Jabin and Sisera"
     ],
     "options_ta": [
-      "அதை அலங்கரித்தான்",
-      "அதை இடித்துப்போட்டான்",
-      "அதின்மேல் ஆட்டுக்குட்டியைப் பலியிட்டான்",
-      "அதை சீலோவுக்கு மாற்றினான்"
+      "செபா, சல்முன்னா",
+      "ஓரேப், சேப்",
+      "சீகோன், ஓக்",
+      "யாபீன், சிசெரா"
     ],
-    "bible_reference": "Judges 6:25–27",
+    "bible_reference": "Judges 7:24–25",
     "correct_option": "B",
-    "explanation_en": "God commanded Gideon to tear down his father's altar to Baal and build an altar to the Lord.",
-    "explanation_ta": "தன் தகப்பனுடைய பாகாலின் பலிபீடத்தை இடித்து கர்த்தருக்குப் பலிபீடம் கட்டும்படி தேவன் கிதியோனுக்குக் கட்டளையிட்டார்."
+    "explanation_en": "The men of Ephraim captured Oreb and Zeeb and brought their heads to Gideon.",
+    "explanation_ta": "எப்பிராயீமியர் ஓரேப்பையும் சேப்பையும் பிடித்து அவர்களுடைய தலைகளை கிதியோனிடத்தில் கொண்டுவந்தார்கள்."
   },
   {
     "quiz_date": "2027-04-19",
