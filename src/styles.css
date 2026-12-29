@@ -38,3 +38,6 @@
 
 /* Answered prayer status */
 .prayer-status{display:inline-flex;align-items:center;margin:5px 0 0;padding:4px 9px;border-radius:999px;background:#edf5ee;color:#315c45;font-size:10px;font-weight:700}
+
+
+.quiz-question{margin:18px 0}.quiz-question h3{line-height:1.55}.quiz-options{display:grid;gap:9px;margin-top:14px}.quiz-option{display:flex;align-items:flex-start;gap:10px;padding:12px 14px;border:1px solid #e4ebe5;border-radius:11px;background:#fbfcfa;cursor:pointer;line-height:1.5}.quiz-option input{margin-top:4px;accent-color:#315c45}.quiz-correct{border-color:#72a889;background:#eff8f1}.quiz-wrong{border-color:#d98c8c;background:#fff3f2}.quiz-explanation{line-height:1.7;margin-top:12px}.quiz-score{padding:16px;border-radius:12px;background:#edf6ef;margin:16px 0}.quiz-score strong{font-size:18px}.quiz-score p{margin-bottom:0}.quiz-admin-options{display:grid;gap:8px}.quiz-admin-options label{font-weight:600}
