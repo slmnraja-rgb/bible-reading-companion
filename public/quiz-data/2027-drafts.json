@@ -16810,24 +16810,24 @@
   {
     "quiz_date": "2027-06-09",
     "sort_order": 5,
-    "question_en": "What did the Lord promise concerning the Shunammite woman's son?",
-    "question_ta": "சூனேமிய ஸ்திரீயின் மகனைக் குறித்து கர்த்தர் என்ன செய்திருந்தார்?",
+    "question_en": "What did Elisha tell the Shunammite woman to do because a famine was coming?",
+    "question_ta": "பஞ்சம் வரப்போகிறதென்று எலிசா சூனேமிய ஸ்திரீயிடம் என்ன செய்யும்படி கூறினார்?",
     "options_en": [
-      "He had restored him to life through Elisha",
-      "He made him king",
-      "He sent him to Egypt",
-      "He made him a priest"
+      "Leave with her household and stay wherever she could",
+      "Move into the king's palace",
+      "Travel to Egypt permanently",
+      "Gather the people for battle"
     ],
     "options_ta": [
-      "எலிசாவின் மூலம் அவனை உயிரோடு எழுப்பினார்",
-      "அவனை ராஜாவாக்கினார்",
-      "அவனை எகிப்துக்கு அனுப்பினார்",
-      "அவனை ஆசாரியனாக்கினார்"
+      "தன் வீட்டாருடன் புறப்பட்டு தங்கக்கூடிய இடத்தில் தங்கும்படி",
+      "ராஜாவின் அரண்மனைக்குச் செல்லும்படி",
+      "நிரந்தரமாக எகிப்துக்குப் பயணிக்கும்படி",
+      "போருக்காக ஜனங்களைக் கூட்டும்படி"
     ],
     "correct_option": "A",
-    "bible_reference": "2 Kings 8:1",
-    "explanation_en": "Elisha had told the woman to leave during the famine, recalling the son whom God had restored to life.",
-    "explanation_ta": "பஞ்சத்தின்போது வெளியேறும்படி எலிசா அந்த ஸ்திரீயிடம் கூறினார்; தேவன் உயிரோடு எழுப்பிய அவளுடைய மகனின் சம்பவமும் இங்கு நினைவுகூரப்படுகிறது."
+    "bible_reference": "2 Kings 8:1-2",
+    "explanation_en": "Elisha warned her of the coming famine and told her to leave with her household for seven years.",
+    "explanation_ta": "வரப்போகும் பஞ்சத்தைக் குறித்து எலிசா எச்சரித்து, தன் வீட்டாருடன் ஏழு வருஷங்கள் வேறிடத்தில் தங்கும்படி கூறினார்."
   },
   {
     "quiz_date": "2027-06-10",
