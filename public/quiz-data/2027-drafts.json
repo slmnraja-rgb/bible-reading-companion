@@ -7966,24 +7966,24 @@
   {
     "quiz_date": "2027-03-21",
     "sort_order": 3,
-    "question_en": "What did Jesus say the leaven of the Pharisees is?",
-    "question_ta": "பரிசேயருடைய புளித்தமாவு எது என்று இயேசு கூறினார்?",
+    "question_en": "What does Deuteronomy 7 say the Lord keeps with those who love Him and keep His commandments?",
+    "question_ta": "தம்மை நேசித்து தமது கட்டளைகளைக் கைக்கொள்ளுகிறவர்களிடம் கர்த்தர் எதைக் காக்கிறார் என்று உபாகமம் 7 கூறுகிறது?",
     "options_en": [
-      "Faith",
-      "Compassion",
-      "Hypocrisy",
-      "Wisdom"
+      "Their earthly possessions",
+      "Their military victories",
+      "His covenant and mercy",
+      "Their political influence"
     ],
     "options_ta": [
-      "விசுவாசம்",
-      "இரக்கம்",
-      "மாய்மாலம்",
-      "ஞானம்"
+      "அவர்களுடைய பூமிக்குரிய உடைமைகளை",
+      "அவர்களுடைய இராணுவ வெற்றிகளை",
+      "தமது உடன்படிக்கையையும் கிருபையையும்",
+      "அவர்களுடைய அரசியல் செல்வாக்கை"
     ],
-    "bible_reference": "Luke 12:1",
+    "bible_reference": "Deuteronomy 7:9",
     "correct_option": "C",
-    "explanation_en": "A",
-    "explanation_ta": "Jesus warned His disciples to beware of the hypocrisy of the Pharisees."
+    "explanation_en": "The Lord is faithful and keeps covenant and mercy with those who love Him and keep His commandments.",
+    "explanation_ta": "தம்மை நேசித்து தமது கட்டளைகளைக் கைக்கொள்ளுகிறவர்களிடம் கர்த்தர் உடன்படிக்கையையும் கிருபையையும் காக்கிற உண்மையுள்ள தேவன்."
   },
   {
     "quiz_date": "2027-03-21",
@@ -8450,23 +8450,23 @@
   {
     "quiz_date": "2027-03-25",
     "sort_order": 5,
-    "question_en": "What did Moses say Israel must not do when the Lord blessed them with prosperity?",
-    "question_ta": "கர்த்தர் செழிப்பைக் கொடுக்கும்போது இஸ்ரவேலர் என்ன செய்யக்கூடாது என்று மோசே கூறினார்?",
+    "question_en": "What did Moses command Israel's judges to do?",
+    "question_ta": "இஸ்ரவேலின் நியாயாதிபதிகள் என்ன செய்யும்படி மோசே கட்டளையிட்டார்?",
     "options_en": [
-      "Care for the poor",
-      "Forget the Lord and turn to other gods",
-      "Remember their deliverance",
-      "Give thanks to God"
+      "Accept gifts from the wealthy",
+      "Show favour to powerful families",
+      "Judge the people fairly without partiality",
+      "Delay every difficult case"
     ],
     "options_ta": [
-      "ஏழைகளைக் கவனிக்க வேண்டும்",
-      "கர்த்தரை மறந்து வேறு தேவர்களிடம் திரும்பக்கூடாது",
-      "தங்கள் விடுதலையை நினைவுகூர வேண்டும்",
-      "தேவனுக்கு நன்றி செலுத்த வேண்டும்"
+      "செல்வந்தர்களிடமிருந்து பரிசுகளை ஏற்றுக்கொள்ள",
+      "வல்லமையுள்ள குடும்பங்களுக்கு ஆதரவுகாட்ட",
+      "பட்சபாதமின்றி ஜனங்களுக்கு நியாயமாகத் தீர்ப்பளிக்க",
+      "கடினமான ஒவ்வொரு வழக்கையும் தாமதப்படுத்த"
     ],
-    "bible_reference": "Deuteronomy 8:11–14",
-    "correct_option": "B",
-    "explanation_en": "A",
-    "explanation_ta": "Moses warned that prosperity could lead them to forget the Lord who had delivered them."
+    "bible_reference": "Deuteronomy 16:18–20",
+    "correct_option": "C",
+    "explanation_en": "Moses commanded judges to judge fairly, show no partiality, and take no bribes.",
+    "explanation_ta": "நியாயாதிபதிகள் நியாயமாகத் தீர்ப்பளித்து பட்சபாதம் காட்டாமலும் பரிதானம் வாங்காமலும் இருக்கும்படி மோசே கட்டளையிட்டார்."
   }
 ]
