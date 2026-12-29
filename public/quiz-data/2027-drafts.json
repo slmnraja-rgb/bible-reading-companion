@@ -22468,17 +22468,17 @@
     "question_ta": "ஜனங்களோடு பேசியபின் மோசே தன் முகத்தின்மேல் எதைப் போட்டுக்கொண்டார்?",
     "options_en": [
       "A crown",
-      "A veil",
       "A helmet",
+      "A veil",
       "A priestly robe"
     ],
     "options_ta": [
       "கிரீடம்",
-      "முக்காடு",
       "தலைக்கவசம்",
+      "முக்காடு",
       "ஆசாரிய வஸ்திரம்"
     ],
-    "correct_option": "B",
+    "correct_option": "C",
     "bible_reference": "2 Corinthians 3:13",
     "explanation_en": "Moses put a veil over his face.",
     "explanation_ta": "மோசே தன் முகத்தின்மேல் முக்காடு போட்டுக்கொண்டார்."
@@ -22489,18 +22489,18 @@
     "question_en": "According to Paul, where the Spirit of the Lord is, what is there?",
     "question_ta": "கர்த்தருடைய ஆவி எங்கே இருக்கிறாரோ அங்கே என்ன இருக்கிறது என்று பவுல் கூறுகிறார்?",
     "options_en": [
-      "Liberty",
+      "Political power",
       "Fear of people",
       "Earthly riches",
-      "Political power"
+      "Liberty"
     ],
     "options_ta": [
-      "விடுதலை",
+      "அரசியல் அதிகாரம்",
       "மனித பயம்",
       "உலகச் செல்வம்",
-      "அரசியல் அதிகாரம்"
+      "விடுதலை"
     ],
-    "correct_option": "A",
+    "correct_option": "D",
     "bible_reference": "2 Corinthians 3:17",
     "explanation_en": "Paul declares that where the Lord's Spirit is, there is liberty.",
     "explanation_ta": "கர்த்தருடைய ஆவி இருக்குமிடத்தில் விடுதலை உண்டு என்று பவுல் அறிவிக்கிறார்."
@@ -22511,18 +22511,18 @@
     "question_en": "Who was Esther's cousin and guardian who brought her up?",
     "question_ta": "எஸ்தரை வளர்த்த அவளுடைய உறவினரும் பாதுகாவலரும் யார்?",
     "options_en": [
-      "Haman",
       "Mordecai",
+      "Haman",
       "Ahasuerus",
       "Hegai"
     ],
     "options_ta": [
-      "ஆமான்",
       "மொர்தெகாய்",
+      "ஆமான்",
       "அகாஸ்வேரு",
       "கேகாய்"
     ],
-    "correct_option": "B",
+    "correct_option": "A",
     "bible_reference": "Esther 2:5-7",
     "explanation_en": "Mordecai brought up Esther, who was also called Hadassah.",
     "explanation_ta": "எஸ்தர் என்றும் அத்சாள் என்றும் அழைக்கப்பட்ட அவளை மொர்தெகாய் வளர்த்தார்."
@@ -22533,18 +22533,18 @@
     "question_en": "What did Esther do before going in to the king when Mordecai asked her to act?",
     "question_ta": "மொர்தெகாய் கேட்டுக்கொண்டபடி ராஜாவிடம் செல்லும்முன் எஸ்தர் என்ன செய்தாள்?",
     "options_en": [
-      "She gathered the Jews to fast for her",
       "She gathered an army",
+      "She gathered the Jews to fast for her",
       "She sent Haman away",
       "She left the palace"
     ],
     "options_ta": [
-      "தனக்காக உபவாசிக்க யூதர்களைக் கூட்டினாள்",
       "ஒரு சேனையைக் கூட்டினாள்",
+      "தனக்காக உபவாசிக்க யூதர்களைக் கூட்டினாள்",
       "ஆமானை அனுப்பிவிட்டாள்",
       "அரண்மனையை விட்டுச் சென்றாள்"
     ],
-    "correct_option": "A",
+    "correct_option": "B",
     "bible_reference": "Esther 4:15-16",
     "explanation_en": "Esther asked the Jews to fast for her before she approached the king.",
     "explanation_ta": "ராஜாவிடம் செல்லும்முன் தனக்காக உபவாசிக்கும்படி எஸ்தர் யூதர்களைக் கேட்டாள்."
@@ -22578,17 +22578,17 @@
     "question_ta": "மொர்தெகாய்க்காக ஆமான் எதை ஆயத்தப்படுத்தினான்?",
     "options_en": [
       "A royal banquet",
-      "A high gallows",
+      "A golden chariot",
       "A new palace",
-      "A golden chariot"
+      "A high gallows"
     ],
     "options_ta": [
       "ராஜ விருந்து",
-      "உயரமான தூக்கு மரம்",
+      "பொன் இரதம்",
       "புதிய அரண்மனை",
-      "பொன் இரதம்"
+      "உயரமான தூக்கு மரம்"
     ],
-    "correct_option": "B",
+    "correct_option": "D",
     "bible_reference": "Esther 5:14",
     "explanation_en": "Haman's household advised him to prepare a gallows for Mordecai.",
     "explanation_ta": "மொர்தெகாயைத் தூக்கிப்போடும்படி ஆமானின் வீட்டார் தூக்கு மரத்தை ஆயத்தப்படுத்த ஆலோசனை கூறினர்."
@@ -22622,17 +22622,17 @@
     "question_ta": "அழிக்க விரும்பிய ஜனங்களைக் குறித்து ஆமான் ராஜாவிடம் என்ன கூறினான்?",
     "options_en": [
       "They had no laws",
-      "They were richer than the king",
       "Their customs were different and they did not keep the king's laws",
+      "They were richer than the king",
       "They had already left the kingdom"
     ],
     "options_ta": [
       "அவர்களுக்கு நியாயப்பிரமாணம் இல்லை",
-      "அவர்கள் ராஜாவைவிட செல்வந்தர்கள்",
       "அவர்களுடைய வழக்கங்கள் வேறுபட்டவை; ராஜாவின் சட்டங்களைக் கைக்கொள்ளவில்லை",
+      "அவர்கள் ராஜாவைவிட செல்வந்தர்கள்",
       "அவர்கள் ராஜ்யத்தைவிட்டு ஏற்கெனவே சென்றுவிட்டார்கள்"
     ],
-    "correct_option": "C",
+    "correct_option": "B",
     "bible_reference": "Esther 3:8",
     "explanation_en": "Haman misrepresented the Jews to persuade the king to issue a decree.",
     "explanation_ta": "யூதர்களைக் குறித்து தவறாகக் கூறி அழிவுக்கான கட்டளையைப் பிறப்பிக்க ஆமான் ராஜாவைத் தூண்டினான்."
@@ -22644,17 +22644,17 @@
     "question_ta": "எஸ்தர் முதலில் அரண்மனைக்குக் கொண்டுவரப்பட்டபோது அவளுடைய அடையாளம் குறித்து என்ன மறைக்கப்பட்டிருந்தது?",
     "options_en": [
       "Her royal ancestry",
-      "Her Jewish people and family background",
       "Her language",
+      "Her Jewish people and family background",
       "Her age"
     ],
     "options_ta": [
       "அவளுடைய ராஜ வம்சம்",
-      "அவளுடைய யூத இனமும் குடும்பப் பின்னணியும்",
       "அவளுடைய மொழி",
+      "அவளுடைய யூத இனமும் குடும்பப் பின்னணியும்",
       "அவளுடைய வயது"
     ],
-    "correct_option": "B",
+    "correct_option": "C",
     "bible_reference": "Esther 2:10",
     "explanation_en": "Mordecai had instructed Esther not to reveal her people or kindred.",
     "explanation_ta": "தன் ஜனத்தையும் குடும்பத்தையும் வெளிப்படுத்த வேண்டாம் என்று மொர்தெகாய் எஸ்தருக்குக் கட்டளையிட்டிருந்தார்."
@@ -22665,18 +22665,18 @@
     "question_en": "What did Paul say the Lord's glory does to believers as they behold it?",
     "question_ta": "கர்த்தருடைய மகிமையைக் காணும்போது விசுவாசிகளுக்கு என்ன நிகழ்கிறது என்று பவுல் கூறுகிறார்?",
     "options_en": [
-      "They are transformed into the same image",
+      "They become angels",
       "They become earthly rulers",
       "They no longer need faith",
-      "They become angels"
+      "They are transformed into the same image"
     ],
     "options_ta": [
-      "அதே சாயலாக மறுரூபப்படுகிறார்கள்",
+      "தூதர்களாகிறார்கள்",
       "உலக ஆளுநர்களாகிறார்கள்",
       "அவர்களுக்கு இனி விசுவாசம் தேவையில்லை",
-      "தூதர்களாகிறார்கள்"
+      "அதே சாயலாக மறுரூபப்படுகிறார்கள்"
     ],
-    "correct_option": "A",
+    "correct_option": "D",
     "bible_reference": "2 Corinthians 3:18",
     "explanation_en": "The Spirit transforms believers into the Lord's image from glory to glory.",
     "explanation_ta": "ஆவியானவர் விசுவாசிகளை மகிமையிலிருந்து மகிமைக்கு கர்த்தருடைய சாயலாக மாற்றுகிறார்."
@@ -22687,18 +22687,18 @@
     "question_en": "What did Paul say he preached, rather than himself?",
     "question_ta": "தன்னைத்தானே அல்ல, எதைப் பிரசங்கித்ததாக பவுல் கூறுகிறார்?",
     "options_en": [
-      "The traditions of elders",
       "Jesus Christ as Lord",
+      "The traditions of elders",
       "The wisdom of Greece",
       "The greatness of Rome"
     ],
     "options_ta": [
-      "மூப்பர்களின் பாரம்பரியங்கள்",
       "கர்த்தராகிய இயேசு கிறிஸ்து",
+      "மூப்பர்களின் பாரம்பரியங்கள்",
       "கிரேக்க ஞானம்",
       "ரோமின் மகத்துவம்"
     ],
-    "correct_option": "B",
+    "correct_option": "A",
     "bible_reference": "2 Corinthians 4:5",
     "explanation_en": "Paul preached Christ Jesus as Lord and himself as a servant for Jesus' sake.",
     "explanation_ta": "இயேசுவினிமித்தம் தன்னை ஊழியக்காரனாகவும் இயேசு கிறிஸ்துவைக் கர்த்தராகவும் பவுல் பிரசங்கித்தார்."
@@ -22709,18 +22709,18 @@
     "question_en": "What treasure do believers have in earthen vessels?",
     "question_ta": "மண்பாண்டங்களில் விசுவாசிகள் கொண்டிருக்கும் பொக்கிஷம் எது?",
     "options_en": [
-      "The knowledge of God's glory in Christ",
       "Gold from Jerusalem",
+      "The knowledge of God's glory in Christ",
       "The wisdom of rulers",
       "The power of armies"
     ],
     "options_ta": [
-      "கிறிஸ்துவில் தேவனுடைய மகிமையை அறியும் அறிவு",
       "எருசலேமின் பொன்",
+      "கிறிஸ்துவில் தேவனுடைய மகிமையை அறியும் அறிவு",
       "ஆளுநர்களின் ஞானம்",
       "சேனைகளின் வல்லமை"
     ],
-    "correct_option": "A",
+    "correct_option": "B",
     "bible_reference": "2 Corinthians 4:6-7",
     "explanation_en": "The light of the knowledge of God's glory in Christ is the treasure in fragile human vessels.",
     "explanation_ta": "கிறிஸ்துவில் தேவனுடைய மகிமையை அறியும் அறிவின் ஒளியே பலவீனமான மனிதர்களாகிய மண்பாண்டங்களில் உள்ள பொக்கிஷம்."
@@ -22732,17 +22732,17 @@
     "question_ta": "யூதர்களுக்கு விரோதமான கட்டளையைக் கேட்டபோது மொர்தெகாய் என்ன செய்தார்?",
     "options_en": [
       "He celebrated",
-      "He put on sackcloth and ashes and mourned",
       "He left Persia immediately",
+      "He put on sackcloth and ashes and mourned",
       "He joined Haman"
     ],
     "options_ta": [
       "கொண்டாடினார்",
-      "இரட்டுடுத்தி சாம்பல் பூசி துக்கித்தார்",
       "உடனே பெர்சியாவை விட்டுச் சென்றார்",
+      "இரட்டுடுத்தி சாம்பல் பூசி துக்கித்தார்",
       "ஆமானுடன் சேர்ந்தார்"
     ],
-    "correct_option": "B",
+    "correct_option": "C",
     "bible_reference": "Esther 4:1-3",
     "explanation_en": "Mordecai and many Jews mourned and fasted after hearing the decree.",
     "explanation_ta": "கட்டளையைக் கேட்டபின் மொர்தெகாயும் பல யூதர்களும் துக்கித்து உபவாசித்தார்கள்."
@@ -22753,18 +22753,18 @@
     "question_en": "What did Esther ask the Jews in Susa to do for three days?",
     "question_ta": "சூசானிலிருந்த யூதர்கள் மூன்று நாட்கள் என்ன செய்யும்படி எஸ்தர் கேட்டாள்?",
     "options_en": [
-      "Fast, with no food or drink",
+      "Celebrate a feast",
       "Prepare weapons",
       "Leave the city",
-      "Celebrate a feast"
+      "Fast, with no food or drink"
     ],
     "options_ta": [
-      "உணவும் பானமும் இல்லாமல் உபவாசிக்க",
+      "விருந்து கொண்டாட",
       "ஆயுதங்களை ஆயத்தப்படுத்த",
       "நகரத்தைவிட்டு வெளியேற",
-      "விருந்து கொண்டாட"
+      "உணவும் பானமும் இல்லாமல் உபவாசிக்க"
     ],
-    "correct_option": "A",
+    "correct_option": "D",
     "bible_reference": "Esther 4:16",
     "explanation_en": "Esther asked the Jews to fast for her before she went to the king.",
     "explanation_ta": "ராஜாவிடம் செல்லும்முன் தனக்காக யூதர்கள் உபவாசிக்கும்படி எஸ்தர் கேட்டாள்."
@@ -22819,18 +22819,18 @@
     "question_en": "What did the king order to be done for Mordecai after hearing the royal records?",
     "question_ta": "ராஜ சரித்திரப் புத்தகத்தைக் கேட்டபின் மொர்தெகாய்க்காக ராஜா என்ன செய்யக் கட்டளையிட்டார்?",
     "options_en": [
-      "Haman should honor him publicly",
-      "He should be sent away",
       "He should pay a fine",
+      "He should be sent away",
+      "Haman should honor him publicly",
       "He should be imprisoned"
     ],
     "options_ta": [
-      "ஆமான் அவரைப் பொதுவாகக் கனம்பண்ண வேண்டும்",
-      "அவர் வெளியே அனுப்பப்பட வேண்டும்",
       "அவர் அபராதம் செலுத்த வேண்டும்",
+      "அவர் வெளியே அனுப்பப்பட வேண்டும்",
+      "ஆமான் அவரைப் பொதுவாகக் கனம்பண்ண வேண்டும்",
       "அவர் சிறையில் அடைக்கப்பட வேண்டும்"
     ],
-    "correct_option": "A",
+    "correct_option": "C",
     "bible_reference": "Esther 6:6-11",
     "explanation_en": "The king ordered Haman to honor Mordecai publicly in royal clothing and on the king's horse.",
     "explanation_ta": "ராஜ வஸ்திரமும் குதிரையும் கொண்டு மொர்தெகாயைக் கனம்பண்ணும்படி ராஜா ஆமானுக்குக் கட்டளையிட்டார்."
@@ -22842,17 +22842,17 @@
     "question_ta": "எஸ்தர் ஆமானின் சதியை வெளிப்படுத்தியபின் விருந்தில் ஆமானுக்கு என்ன நேர்ந்தது?",
     "options_en": [
       "The king promoted him",
-      "The king ordered him to be hanged on the gallows prepared for Mordecai",
+      "He became governor",
       "He escaped to Egypt",
-      "He became governor"
+      "The king ordered him to be hanged on the gallows prepared for Mordecai"
     ],
     "options_ta": [
       "ராஜா அவனைப் பதவி உயர்த்தினார்",
-      "மொர்தெகாய்க்காக ஆயத்தப்படுத்திய தூக்கு மரத்தில் அவனைத் தூக்க ராஜா கட்டளையிட்டார்",
+      "ஆளுநரானான்",
       "எகிப்துக்குத் தப்பிச் சென்றான்",
-      "ஆளுநரானான்"
+      "மொர்தெகாய்க்காக ஆயத்தப்படுத்திய தூக்கு மரத்தில் அவனைத் தூக்க ராஜா கட்டளையிட்டார்"
     ],
-    "correct_option": "B",
+    "correct_option": "D",
     "bible_reference": "Esther 7:3-10",
     "explanation_en": "The king ordered Haman to be hanged on the gallows he had prepared for Mordecai.",
     "explanation_ta": "மொர்தெகாய்க்காக ஆமான் ஆயத்தப்படுத்திய தூக்கு மரத்திலேயே அவனைத் தூக்க ராஜா கட்டளையிட்டார்."
@@ -22863,18 +22863,18 @@
     "question_en": "What did Paul say believers should look at: the things seen or the things unseen?",
     "question_ta": "காணப்படுகிறவைகளையா காணப்படாதவைகளையா நோக்க வேண்டும் என்று பவுல் கூறுகிறார்?",
     "options_en": [
-      "Only the things seen",
       "The things unseen",
+      "Only the things seen",
       "Only earthly possessions",
       "The approval of people"
     ],
     "options_ta": [
-      "காணப்படுகிறவைகளை மட்டும்",
       "காணப்படாதவைகளை",
+      "காணப்படுகிறவைகளை மட்டும்",
       "உலகச் சொத்துகளை மட்டும்",
       "மனிதர்களின் அங்கீகாரத்தை"
     ],
-    "correct_option": "B",
+    "correct_option": "A",
     "bible_reference": "2 Corinthians 4:18",
     "explanation_en": "The unseen things are eternal, while the seen things are temporary.",
     "explanation_ta": "காணப்படாதவைகள் நித்தியமானவை; காணப்படுகிறவைகள் தற்காலிகமானவை."
@@ -22885,18 +22885,18 @@
     "question_en": "What did Esther ask the king to grant concerning the Jews?",
     "question_ta": "யூதர்களைக் குறித்து ராஜா தங்களுக்கு என்ன அருளும்படி எஸ்தர் கேட்டாள்?",
     "options_en": [
-      "Permission to defend themselves",
       "Permission to leave the earth",
+      "Permission to defend themselves",
       "A new king",
       "An end to all taxes"
     ],
     "options_ta": [
-      "தங்களைப் பாதுகாத்துக்கொள்ள அனுமதி",
       "பூமியை விட்டுச் செல்ல அனுமதி",
+      "தங்களைப் பாதுகாத்துக்கொள்ள அனுமதி",
       "புதிய ராஜா",
       "எல்லா வரிகளையும் நீக்குதல்"
     ],
-    "correct_option": "A",
+    "correct_option": "B",
     "bible_reference": "Esther 8:3-8",
     "explanation_en": "Esther pleaded for the king to reverse the plan against the Jews; a new decree allowed them to defend themselves.",
     "explanation_ta": "யூதர்களுக்கு விரோதமான திட்டத்தை மாற்றும்படி எஸ்தர் வேண்டினாள்; தங்களைப் பாதுகாக்கும் புதிய கட்டளை வழங்கப்பட்டது."
@@ -22908,17 +22908,17 @@
     "question_ta": "தங்கள் துக்கம் சந்தோஷமாக மாறியபோது யூதர்கள் என்ன செய்தார்கள்?",
     "options_en": [
       "They mourned longer",
-      "They celebrated with feasting and gladness",
       "They left the kingdom",
+      "They celebrated with feasting and gladness",
       "They destroyed the temple"
     ],
     "options_ta": [
       "மேலும் துக்கித்தார்கள்",
-      "விருந்துண்டு சந்தோஷமாகக் கொண்டாடினார்கள்",
       "ராஜ்யத்தைவிட்டு வெளியேறினார்கள்",
+      "விருந்துண்டு சந்தோஷமாகக் கொண்டாடினார்கள்",
       "ஆலயத்தை அழித்தார்கள்"
     ],
-    "correct_option": "B",
+    "correct_option": "C",
     "bible_reference": "Esther 8:16-17",
     "explanation_en": "The Jews had light, gladness, joy, and honor and celebrated.",
     "explanation_ta": "யூதர்களுக்கு வெளிச்சமும் சந்தோஷமும் மகிழ்ச்சியும் கனமும் உண்டாயிற்று; அவர்கள் கொண்டாடினார்கள்."
@@ -22930,17 +22930,17 @@
     "question_ta": "யூதர்களின் விடுதலையை நினைவுகூர எந்த வருடாந்திர ஆசரிப்பு ஏற்படுத்தப்பட்டது?",
     "options_en": [
       "Passover",
-      "Purim",
+      "Tabernacles",
       "Pentecost",
-      "Tabernacles"
+      "Purim"
     ],
     "options_ta": [
       "பஸ்கா",
-      "பூரிம்",
+      "கூடாரப்பண்டிகை",
       "பெந்தெகொஸ்தே",
-      "கூடாரப்பண்டிகை"
+      "பூரிம்"
     ],
-    "correct_option": "B",
+    "correct_option": "D",
     "bible_reference": "Esther 9:20-22",
     "explanation_en": "Mordecai established Purim as a time of feasting, gladness, and giving gifts.",
     "explanation_ta": "விருந்துண்டு மகிழ்ந்து பரிசுகளைப் பகிரும் நாளாக மொர்தெகாய் பூரிம் பண்டிகையை ஏற்படுத்தினார்."
@@ -22951,18 +22951,18 @@
     "question_en": "What happened to the Jews' enemies in Esther 9?",
     "question_ta": "எஸ்தர் 9-ல் யூதர்களின் சத்துருக்களுக்கு என்ன நேர்ந்தது?",
     "options_en": [
-      "They defeated the Jews",
       "The Jews gained the upper hand over those who sought their harm",
+      "They defeated the Jews",
       "They all became priests",
       "They took the throne"
     ],
     "options_ta": [
-      "யூதர்களைத் தோற்கடித்தார்கள்",
       "தீங்கு செய்யத் தேடியவர்கள்மேல் யூதர்கள் மேலோங்கினார்கள்",
+      "யூதர்களைத் தோற்கடித்தார்கள்",
       "எல்லாரும் ஆசாரியர்களானார்கள்",
       "சிங்காசனத்தைக் கைப்பற்றினார்கள்"
     ],
-    "correct_option": "B",
+    "correct_option": "A",
     "bible_reference": "Esther 9:1-5",
     "explanation_en": "The Jews defended themselves and overcame those who sought to harm them.",
     "explanation_ta": "யூதர்கள் தங்களைப் பாதுகாத்து, அவர்களுக்குத் தீங்கு செய்யத் தேடியவர்களை மேற்கொண்டார்கள்."
@@ -22973,18 +22973,18 @@
     "question_en": "What does Psalm 114 say happened when Israel came out of Egypt?",
     "question_ta": "இஸ்ரவேல் எகிப்திலிருந்து புறப்பட்டபோது என்ன நடந்ததாக சங்கீதம் 114 கூறுகிறது?",
     "options_en": [
-      "The sea fled and the Jordan turned back",
       "The sun stopped forever",
+      "The sea fled and the Jordan turned back",
       "The mountains disappeared",
       "The river dried for seven years"
     ],
     "options_ta": [
-      "சமுத்திரம் ஓடியது; யோர்தான் திரும்பிப் பாய்ந்தது",
       "சூரியன் என்றென்றும் நின்றது",
+      "சமுத்திரம் ஓடியது; யோர்தான் திரும்பிப் பாய்ந்தது",
       "மலைகள் மறைந்தன",
       "நதி ஏழு ஆண்டுகள் வறண்டது"
     ],
-    "correct_option": "A",
+    "correct_option": "B",
     "bible_reference": "Psalm 114:1-5",
     "explanation_en": "The psalm poetically recalls the sea fleeing and the Jordan turning back before the Lord.",
     "explanation_ta": "கர்த்தருக்கு முன்பாகச் சமுத்திரம் ஓடியதையும் யோர்தான் திரும்பிப் பாய்ந்ததையும் சங்கீதம் கவிதையாக நினைவுகூருகிறது."
@@ -22995,18 +22995,18 @@
     "question_en": "What does Paul say will happen to the earthly house of our body?",
     "question_ta": "நம்முடைய சரீரமாகிய பூமிக்குரிய வீடு அழிந்துபோனால் என்ன உண்டு என்று பவுல் கூறுகிறார்?",
     "options_en": [
-      "A building from God, eternal in the heavens",
-      "A palace made by kings",
       "A second earthly body",
+      "A palace made by kings",
+      "A building from God, eternal in the heavens",
       "No hope beyond death"
     ],
     "options_ta": [
-      "தேவனால் உண்டான, பரலோகத்தில் நித்தியமான வீடு",
-      "ராஜாக்கள் கட்டிய அரண்மனை",
       "மற்றொரு பூமிக்குரிய சரீரம்",
+      "ராஜாக்கள் கட்டிய அரண்மனை",
+      "தேவனால் உண்டான, பரலோகத்தில் நித்தியமான வீடு",
       "மரணத்திற்குப் பின் நம்பிக்கை இல்லை"
     ],
-    "correct_option": "A",
+    "correct_option": "C",
     "bible_reference": "2 Corinthians 5:1",
     "explanation_en": "Paul points to an eternal dwelling from God in the heavens.",
     "explanation_ta": "பரலோகத்தில் தேவனால் உண்டான நித்திய வாசஸ்தலத்தைப் பவுல் சுட்டிக்காட்டுகிறார்."
@@ -23017,18 +23017,18 @@
     "question_en": "What is the earnest or guarantee of our future hope, according to Paul?",
     "question_ta": "நம்முடைய எதிர்கால நம்பிக்கைக்கு அச்சாரமாக இருப்பது எது என்று பவுல் கூறுகிறார்?",
     "options_en": [
-      "The Holy Spirit",
+      "A temple building",
       "Earthly wealth",
       "Human strength",
-      "A temple building"
+      "The Holy Spirit"
     ],
     "options_ta": [
-      "பரிசுத்த ஆவி",
+      "ஆலயக் கட்டிடம்",
       "உலகச் செல்வம்",
       "மனித வல்லமை",
-      "ஆலயக் கட்டிடம்"
+      "பரிசுத்த ஆவி"
     ],
-    "correct_option": "A",
+    "correct_option": "D",
     "bible_reference": "2 Corinthians 5:5",
     "explanation_en": "God has given the Spirit as the guarantee of what is to come.",
     "explanation_ta": "வரப்போகிறவற்றிற்கு அச்சாரமாக தேவன் ஆவியானவரைக் கொடுத்திருக்கிறார்."
@@ -23084,17 +23084,17 @@
     "question_ta": "தன் பிள்ளைகள் மரித்த செய்தியைக் கேட்டபின் யோபு என்ன செய்தார்?",
     "options_en": [
       "He cursed God",
-      "He arose, worshiped, and blessed the name of the LORD",
       "He attacked the messengers",
+      "He arose, worshiped, and blessed the name of the LORD",
       "He abandoned his faith"
     ],
     "options_ta": [
       "தேவனைச் சபித்தார்",
-      "எழுந்து தொழுதுகொண்டு கர்த்தருடைய நாமத்தை ஸ்தோத்திரித்தார்",
       "தூதர்களைத் தாக்கினார்",
+      "எழுந்து தொழுதுகொண்டு கர்த்தருடைய நாமத்தை ஸ்தோத்திரித்தார்",
       "தன் விசுவாசத்தைக் கைவிட்டார்"
     ],
-    "correct_option": "B",
+    "correct_option": "C",
     "bible_reference": "Job 1:18-22",
     "explanation_en": "In deep grief Job worshiped and blessed the LORD, refusing to charge God foolishly.",
     "explanation_ta": "ஆழ்ந்த துக்கத்திலும் யோபு கர்த்தரைத் தொழுதுகொண்டு ஸ்தோத்திரித்தார்; தேவன்மேல் புத்தியீனமாகக் குற்றஞ்சாட்டவில்லை."
