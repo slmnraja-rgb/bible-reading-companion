@@ -18909,10 +18909,10 @@
       "They hear the word through someone preaching"
     ],
     "options_ta": [
-      "விசுவாசத்தைத் தானாகவே наследிக்கிறார்கள்",
+      "ஒருவர் பிரசங்கிப்பதன் மூலம் வார்த்தையைக் கேட்கிறார்கள்",
+      "விசுவாசத்தைத் தானாகவே பெற்றுக்கொள்கிறார்கள்",
       "உலகச் செல்வத்தைக் காண்கிறார்கள்",
-      "மனித மரபுகளை மட்டுமே படிக்கிறார்கள்",
-      "ஒருவர் பிரசங்கிப்பதன் மூலம் வார்த்தையைக் கேட்கிறார்கள்"
+      "மனித மரபுகளை மட்டுமே படிக்கிறார்கள்"
     ],
     "correct_option": "D",
     "bible_reference": "Romans 10:14-17",
@@ -19098,24 +19098,24 @@
   {
     "quiz_date": "2027-06-30",
     "sort_order": 4,
-    "question_en": "Which family was appointed over the treasures of the house of God?",
-    "question_ta": "தேவனுடைய ஆலயத்தின் பொக்கிஷங்கள்மேல் எந்தக் குடும்பம் நியமிக்கப்பட்டது?",
+    "question_en": "Who, with his brothers, was entrusted with the treasures of the house of God?",
+    "question_ta": "தன் சகோதரர்களுடன் தேவனுடைய ஆலயத்தின் பொக்கிஷங்கள் ஒப்படைக்கப்பட்டவர் யார்?",
     "options_en": [
-      "The Gershonites and other appointed Levites, including Shelomith's family",
-      "The Philistines",
-      "The descendants of Pharaoh",
-      "The Moabites"
+      "Shelomith",
+      "Joab",
+      "Asaph",
+      "Heman"
     ],
     "options_ta": [
-      "சேலோமித்தின் குடும்பம் உட்பட நியமிக்கப்பட்ட கெர்சோனியரும் பிற லேவியரும்",
-      "பெலிஸ்தியர்",
-      "பார்வோனின் சந்ததியினர்",
-      "மோவாபியர்"
+      "சேலோமித்",
+      "யோவாப்",
+      "ஆசாப்",
+      "ஏமான்"
     ],
     "correct_option": "A",
-    "bible_reference": "1 Chronicles 26:20-26",
-    "explanation_en": "The records describe Levites entrusted with the treasures and dedicated things of the house of God.",
-    "explanation_ta": "தேவனுடைய ஆலயத்தின் பொக்கிஷங்களும் பிரதிஷ்டை செய்யப்பட்ட பொருட்களும் லேவியர்களிடம் ஒப்படைக்கப்பட்டதாகப் பதிவு கூறுகிறது."
+    "bible_reference": "1 Chronicles 26:26-28",
+    "explanation_en": "Shelomith and his brothers were in charge of the treasures of the dedicated things.",
+    "explanation_ta": "பிரதிஷ்டை செய்யப்பட்ட பொருட்களின் பொக்கிஷங்கள்மேல் சேலோமித்தும் அவனுடைய சகோதரர்களும் பொறுப்பாளர்களாக இருந்தார்கள்."
   },
   {
     "quiz_date": "2027-06-30",
