@@ -12696,28 +12696,6 @@
   {
     "quiz_date": "2027-05-03",
     "sort_order": 3,
-    "question_en": "What did the Israelites do when Samuel presented Saul as king?",
-    "question_ta": "சவுலை ராஜாவாக சாமுவேல் அறிமுகப்படுத்தியபோது இஸ்ரவேலர் என்ன செய்தார்கள்?",
-    "options_en": [
-      "They shouted, 'Long live the king!'",
-      "They immediately left the assembly",
-      "They chose another king",
-      "They returned to Egypt"
-    ],
-    "options_ta": [
-      "ராஜா வாழ்க என்று ஆர்ப்பரித்தார்கள்",
-      "உடனே கூட்டத்திலிருந்து சென்றார்கள்",
-      "வேறொரு ராஜாவைத் தேர்ந்தெடுத்தார்கள்",
-      "எகிப்துக்குத் திரும்பினார்கள்"
-    ],
-    "correct_option": "A",
-    "bible_reference": "1 Samuel 10:24",
-    "explanation_en": "The people shouted and acknowledged Saul as king.",
-    "explanation_ta": "ஜனங்கள் ஆர்ப்பரித்து சவுலை ராஜாவாக ஏற்றுக்கொண்டார்கள்."
-  },
-  {
-    "quiz_date": "2027-05-03",
-    "sort_order": 4,
     "question_en": "What did Saul do when Nahash the Ammonite threatened Jabesh-gilead?",
     "question_ta": "அம்மோனியனாகிய நாகாஸ் யாபேஸ்-கீலேயாத்தை அச்சுறுத்தியபோது சவுல் என்ன செய்தான்?",
     "options_en": [
@@ -12739,7 +12717,7 @@
   },
   {
     "quiz_date": "2027-05-03",
-    "sort_order": 5,
+    "sort_order": 4,
     "question_en": "What warning did Samuel give Israel in 1 Samuel 12 about turning aside from the Lord?",
     "question_ta": "கர்த்தரை விட்டுத் திரும்பிப்போவதைக் குறித்து 1 சாமுவேல் 12-இல் சாமுவேல் இஸ்ரவேலுக்கு என்ன எச்சரிக்கை கொடுத்தார்?",
     "options_en": [
@@ -12761,7 +12739,7 @@
   },
   {
     "quiz_date": "2027-05-03",
-    "sort_order": 6,
+    "sort_order": 5,
     "question_en": "What does Psalm 65 say God does for the earth?",
     "question_ta": "சங்கீதம் 65-இன்படி தேவன் பூமிக்காக என்ன செய்கிறார்?",
     "options_en": [
