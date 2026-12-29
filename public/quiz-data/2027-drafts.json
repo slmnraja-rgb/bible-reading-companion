@@ -3078,5 +3078,775 @@
     "correct_option": "A",
     "explanation_en": "As Moses' hands were upheld, Israel prevailed; the scene highlights dependence on God.",
     "explanation_ta": "மோசேயின் கைகள் தாங்கப்பட்டபோது இஸ்ரவேல் வெற்றிபெற்றது; இது தேவனைச் சார்ந்திருப்பதை உணர்த்துகிறது."
+  },
+  {
+    "quiz_date": "2027-02-05",
+    "sort_order": 1,
+    "question_en": "In Matthew 25, what did the wise virgins take with their lamps?",
+    "question_ta": "மத்தேயு 25-ல் புத்தியுள்ள கன்னிகைகள் தங்கள் விளக்குகளுடன் எதைக் கொண்டுபோனார்கள்?",
+    "options_en": [
+      "Extra oil in vessels",
+      "Extra garments",
+      "Food for the guests",
+      "Coins for the bridegroom"
+    ],
+    "options_ta": [
+      "பாத்திரங்களில் கூடுதலான எண்ணெய்",
+      "கூடுதலான வஸ்திரங்கள்",
+      "விருந்தினருக்கான உணவு",
+      "மணவாளனுக்கான காசுகள்"
+    ],
+    "bible_reference": "Matthew 25:1-4",
+    "correct_option": "A",
+    "explanation_en": "The wise virgins were prepared because they carried oil in addition to their lamps.",
+    "explanation_ta": "புத்தியுள்ள கன்னிகைகள் விளக்குகளோடு கூடுதலான எண்ணெயையும் எடுத்துச் சென்றதால் ஆயத்தமாக இருந்தார்கள்."
+  },
+  {
+    "quiz_date": "2027-02-05",
+    "sort_order": 2,
+    "question_en": "What did the master give his servants in the parable of the talents?",
+    "question_ta": "தாலந்துகளின் உவமையில் எஜமான் தன் ஊழியக்காரருக்கு எதைக் கொடுத்தான்?",
+    "options_en": [
+      "The same amount to everyone",
+      "Talents according to each one's ability",
+      "Only instructions, no resources",
+      "A fixed salary"
+    ],
+    "options_ta": [
+      "எல்லாருக்கும் ஒரே அளவு",
+      "அவனவனுடைய திறமைக்குத்தக்க தாலந்துகள்",
+      "வளங்கள் இல்லாத கட்டளைகள் மட்டும்",
+      "நிலையான சம்பளம்"
+    ],
+    "bible_reference": "Matthew 25:14-15",
+    "correct_option": "B",
+    "explanation_en": "The master entrusted different amounts according to each servant's ability.",
+    "explanation_ta": "ஒவ்வொரு ஊழியக்காரனுடைய திறமைக்கேற்ப எஜமான் வெவ்வேறு அளவு தாலந்துகளை ஒப்படைத்தான்."
+  },
+  {
+    "quiz_date": "2027-02-05",
+    "sort_order": 3,
+    "question_en": "In the judgment scene, what did the King say about helping the hungry and the stranger?",
+    "question_ta": "நியாயத்தீர்ப்பின் காட்சியில் பசியுள்ளவர்களுக்கும் அந்நியருக்கும் உதவியதைப்பற்றி ராஜா என்ன சொன்னார்?",
+    "options_en": [
+      "It was done to Him",
+      "It was unnecessary",
+      "It mattered only if publicly praised",
+      "It replaced faith completely"
+    ],
+    "options_ta": [
+      "அவருக்கே செய்ததாகும்",
+      "அது தேவையற்றது",
+      "பொதுவில் புகழப்பட்டால்தான் முக்கியம்",
+      "அது விசுவாசத்தை முற்றிலும் மாற்றிவிடும்"
+    ],
+    "bible_reference": "Matthew 25:35-40",
+    "correct_option": "A",
+    "explanation_en": "Jesus identifies Himself with those in need; acts of compassion reveal love for Him.",
+    "explanation_ta": "தேவையுள்ளவர்களோடு இயேசு தம்மை ஒன்றாகக் கருதுகிறார்; இரக்கச் செயல்கள் அவர்மீதுள்ள அன்பை வெளிப்படுத்துகின்றன."
+  },
+  {
+    "quiz_date": "2027-02-05",
+    "sort_order": 4,
+    "question_en": "What did the wise virgins refuse to share when the bridegroom was delayed?",
+    "question_ta": "மணவாளன் தாமதித்தபோது புத்தியுள்ள கன்னிகைகள் எதைப் பகிர்ந்துகொடுக்க மறுத்தார்கள்?",
+    "options_en": [
+      "Their lamps",
+      "Their oil",
+      "Their garments",
+      "Their food"
+    ],
+    "options_ta": [
+      "தங்கள் விளக்குகளை",
+      "தங்கள் எண்ணெயை",
+      "தங்கள் வஸ்திரங்களை",
+      "தங்கள் உணவை"
+    ],
+    "bible_reference": "Matthew 25:8-9",
+    "correct_option": "B",
+    "explanation_en": "The parable emphasizes personal readiness that cannot simply be borrowed at the last moment.",
+    "explanation_ta": "கடைசி நேரத்தில் பிறரிடமிருந்து கடன் வாங்க முடியாத தனிப்பட்ட ஆயத்தத்தை இந்த உவமை வலியுறுத்துகிறது."
+  },
+  {
+    "quiz_date": "2027-02-05",
+    "sort_order": 5,
+    "question_en": "According to Psalm 19, what do the heavens declare?",
+    "question_ta": "சங்கீதம் 19-ன்படி வானங்கள் எதை அறிவிக்கின்றன?",
+    "options_en": [
+      "The glory of God",
+      "The power of kings",
+      "The wisdom of nations",
+      "The strength of armies"
+    ],
+    "options_ta": [
+      "தேவனுடைய மகிமையை",
+      "ராஜாக்களின் வல்லமையை",
+      "ஜாதிகளின் ஞானத்தை",
+      "சேனைகளின் பெலனை"
+    ],
+    "bible_reference": "Psalm 19:1",
+    "correct_option": "A",
+    "explanation_en": "Creation bears witness to God's glory and handiwork.",
+    "explanation_ta": "சிருஷ்டிப்பு தேவனுடைய மகிமைக்கும் அவருடைய கரத்தின் கிரியைக்கும் சாட்சியாக இருக்கிறது."
+  },
+  {
+    "quiz_date": "2027-02-06",
+    "sort_order": 1,
+    "question_en": "At the Last Supper, what did Jesus say the cup represented?",
+    "question_ta": "கடைசி இராப்போஜனத்தில் பாத்திரம் எதைக் குறிக்கிறது என்று இயேசு கூறினார்?",
+    "options_en": [
+      "His blood of the covenant, shed for many",
+      "The water of the Jordan",
+      "The tears of the disciples",
+      "The wine of the wedding feast"
+    ],
+    "options_ta": [
+      "அநேகருக்காகச் சிந்தப்படும் உடன்படிக்கையின் தமது இரத்தம்",
+      "யோர்தானின் தண்ணீர்",
+      "சீஷர்களின் கண்ணீர்",
+      "கலியாண விருந்தின் திராட்சரசம்"
+    ],
+    "bible_reference": "Matthew 26:27-28",
+    "correct_option": "A",
+    "explanation_en": "Jesus connected the cup with His sacrificial blood and forgiveness of sins.",
+    "explanation_ta": "தமது பலியான இரத்தத்தையும் பாவமன்னிப்பையும் இயேசு பாத்திரத்துடன் தொடர்புபடுத்தினார்."
+  },
+  {
+    "quiz_date": "2027-02-06",
+    "sort_order": 2,
+    "question_en": "What did Jesus ask the disciples to do with Him in Gethsemane?",
+    "question_ta": "கெத்செமனே தோட்டத்தில் தம்மோடு சீஷர்கள் என்ன செய்யும்படி இயேசு கேட்டார்?",
+    "options_en": [
+      "Watch with Him",
+      "Prepare a meal",
+      "Return to Jerusalem",
+      "Call the priests"
+    ],
+    "options_ta": [
+      "தம்மோடு விழித்திருக்க",
+      "ஒரு விருந்தை ஆயத்தப்படுத்த",
+      "எருசலேமுக்குத் திரும்ப",
+      "ஆசாரியர்களை அழைக்க"
+    ],
+    "bible_reference": "Matthew 26:38, 40",
+    "correct_option": "A",
+    "explanation_en": "Jesus asked them to watch with Him during His deep sorrow and prayer.",
+    "explanation_ta": "தமது மிகுந்த துக்கத்திலும் ஜெபத்திலும் தம்மோடு விழித்திருக்கும்படி இயேசு கேட்டார்."
+  },
+  {
+    "quiz_date": "2027-02-06",
+    "sort_order": 3,
+    "question_en": "What did Jesus say to Peter after Peter struck the servant of the high priest?",
+    "question_ta": "பேதுரு பிரதான ஆசாரியனுடைய ஊழியக்காரனை வெட்டினபின் இயேசு அவனிடம் என்ன சொன்னார்?",
+    "options_en": [
+      "Put your sword back in its place",
+      "Strike again",
+      "Run away",
+      "Call for more swords"
+    ],
+    "options_ta": [
+      "உன் பட்டயத்தை அதினுடைய உறையிலே போடு",
+      "மறுபடியும் வெட்டு",
+      "ஓடிப்போ",
+      "இன்னும் பட்டயங்களைக் கொண்டுவா"
+    ],
+    "bible_reference": "Matthew 26:52",
+    "correct_option": "A",
+    "explanation_en": "Jesus rejected violent resistance and submitted to the Father's purpose.",
+    "explanation_ta": "வன்முறையான எதிர்ப்பை இயேசு மறுத்து பிதாவின் சித்தத்திற்கு ஒப்புக்கொடுத்தார்."
+  },
+  {
+    "quiz_date": "2027-02-06",
+    "sort_order": 4,
+    "question_en": "What did Peter do after remembering Jesus' prediction about his denial?",
+    "question_ta": "தன்னை மறுதலிப்பதைப்பற்றி இயேசு சொன்னதை நினைத்தபின் பேதுரு என்ன செய்தான்?",
+    "options_en": [
+      "He wept bitterly",
+      "He celebrated",
+      "He returned to the palace",
+      "He denied knowing Jesus again"
+    ],
+    "options_ta": [
+      "மிகவும் மனங்கசந்து அழுதான்",
+      "கொண்டாடினான்",
+      "அரண்மனைக்குத் திரும்பினான்",
+      "இயேசுவை அறியேன் என்று மீண்டும் சொன்னான்"
+    ],
+    "bible_reference": "Matthew 26:75",
+    "correct_option": "A",
+    "explanation_en": "Peter's tears showed deep sorrow after he realized he had denied Jesus.",
+    "explanation_ta": "இயேசுவை மறுதலித்ததை உணர்ந்த பேதுருவின் கண்ணீர் ஆழ்ந்த துக்கத்தை வெளிப்படுத்தியது."
+  },
+  {
+    "quiz_date": "2027-02-06",
+    "sort_order": 5,
+    "question_en": "What did the chief priests give Judas for betraying Jesus?",
+    "question_ta": "இயேசுவைக் காட்டிக்கொடுத்ததற்காக பிரதான ஆசாரியர்கள் யூதாசுக்கு எவ்வளவு கொடுத்தார்கள்?",
+    "options_en": [
+      "Thirty pieces of silver",
+      "Ten gold coins",
+      "One hundred denarii",
+      "A field"
+    ],
+    "options_ta": [
+      "முப்பது வெள்ளிக்காசுகள்",
+      "பத்து பொற்காசுகள்",
+      "நூறு பணம்",
+      "ஒரு வயல்"
+    ],
+    "bible_reference": "Matthew 26:14-15",
+    "correct_option": "A",
+    "explanation_en": "Judas agreed to betray Jesus for thirty pieces of silver.",
+    "explanation_ta": "முப்பது வெள்ளிக்காசுகளுக்காக இயேசுவைக் காட்டிக்கொடுக்க யூதாஸ் ஒப்புக்கொண்டான்."
+  },
+  {
+    "quiz_date": "2027-02-07",
+    "sort_order": 1,
+    "question_en": "What did the soldiers place on Jesus' head before mocking Him?",
+    "question_ta": "இயேசுவைப் பரியாசம்பண்ணுவதற்கு முன்பு போர்ச்சேவகர் அவருடைய தலையில் எதை வைத்தார்கள்?",
+    "options_en": [
+      "A crown of thorns",
+      "A crown of gold",
+      "A helmet of bronze",
+      "A wreath of flowers"
+    ],
+    "options_ta": [
+      "முள்முடி",
+      "பொன்முடி",
+      "வெண்கலத் தலைக்கவசம்",
+      "பூமாலை"
+    ],
+    "bible_reference": "Matthew 27:29",
+    "correct_option": "A",
+    "explanation_en": "The crown of thorns was part of the soldiers' cruel mockery of Jesus as King.",
+    "explanation_ta": "ராஜாவாகிய இயேசுவைப் போர்ச்சேவகர் கொடூரமாகப் பரியாசம்பண்ணியதன் ஒரு பகுதியாக முள்முடி சூட்டினார்கள்."
+  },
+  {
+    "quiz_date": "2027-02-07",
+    "sort_order": 2,
+    "question_en": "Who was compelled to carry Jesus' cross?",
+    "question_ta": "இயேசுவின் சிலுவையைச் சுமக்கக் கட்டாயப்படுத்தப்பட்டவர் யார்?",
+    "options_en": [
+      "Simon of Cyrene",
+      "Joseph of Arimathea",
+      "Barabbas",
+      "John the Baptist"
+    ],
+    "options_ta": [
+      "சிரேனே ஊரானாகிய சீமோன்",
+      "அரிமத்தியா ஊரானாகிய யோசேப்பு",
+      "பரபாஸ்",
+      "யோவான் ஸ்நானன்"
+    ],
+    "bible_reference": "Matthew 27:32",
+    "correct_option": "A",
+    "explanation_en": "Simon of Cyrene was compelled to carry the cross on the way to Golgotha.",
+    "explanation_ta": "கொல்கொத்தாவுக்குச் செல்லும் வழியில் சிரேனே ஊரானாகிய சீமோன் சிலுவையைச் சுமக்கக் கட்டாயப்படுத்தப்பட்டான்."
+  },
+  {
+    "quiz_date": "2027-02-07",
+    "sort_order": 3,
+    "question_en": "What happened to the veil of the temple when Jesus died?",
+    "question_ta": "இயேசு மரித்தபோது ஆலயத்தின் திரைக்கு என்ன சம்பவித்தது?",
+    "options_en": [
+      "It was torn in two from top to bottom",
+      "It was burned",
+      "It was taken away by the priests",
+      "It became white"
+    ],
+    "options_ta": [
+      "அது மேலிருந்து கீழ்வரை இரண்டாகக் கிழிந்தது",
+      "அது எரிக்கப்பட்டது",
+      "ஆசாரியர்கள் அதை எடுத்துச் சென்றார்கள்",
+      "அது வெண்மையானது"
+    ],
+    "bible_reference": "Matthew 27:51",
+    "correct_option": "A",
+    "explanation_en": "The torn veil signified a profound change in access to God through Jesus' sacrifice.",
+    "explanation_ta": "கிழிந்த திரை இயேசுவின் பலியினால் தேவனிடத்தில் அணுகுவதில் ஏற்பட்ட முக்கிய மாற்றத்தை உணர்த்தியது."
+  },
+  {
+    "quiz_date": "2027-02-07",
+    "sort_order": 4,
+    "question_en": "What did the centurion and those with him confess after witnessing the events at the cross?",
+    "question_ta": "சிலுவையருகே நடந்தவற்றைக் கண்ட நூற்றுக்கதிபதியும் அவனோடிருந்தவர்களும் என்ன அறிக்கையிட்டார்கள்?",
+    "options_en": [
+      "Truly this was the Son of God",
+      "Jesus was only a prophet",
+      "The disciples had won",
+      "The temple was greater"
+    ],
+    "options_ta": [
+      "மெய்யாகவே இவர் தேவனுடைய குமாரன்",
+      "இயேசு ஒரு தீர்க்கதரிசி மட்டுமே",
+      "சீஷர்கள் வெற்றிபெற்றார்கள்",
+      "ஆலயமே பெரியது"
+    ],
+    "bible_reference": "Matthew 27:54",
+    "correct_option": "A",
+    "explanation_en": "The events surrounding Jesus' death led them to recognize His divine identity.",
+    "explanation_ta": "இயேசுவின் மரணத்தைச் சுற்றி நடந்த சம்பவங்கள் அவருடைய தெய்வீக அடையாளத்தை அவர்கள் உணரச் செய்தன."
+  },
+  {
+    "quiz_date": "2027-02-07",
+    "sort_order": 5,
+    "question_en": "According to Psalm 20, in what should God's people trust rather than chariots and horses?",
+    "question_ta": "சங்கீதம் 20-ன்படி இரதங்களிலும் குதிரைகளிலும் அல்லாமல் தேவனுடைய ஜனங்கள் எதில் நம்பிக்கை வைக்க வேண்டும்?",
+    "options_en": [
+      "In the name of the Lord their God",
+      "In their own strength",
+      "In foreign armies",
+      "In earthly treasures"
+    ],
+    "options_ta": [
+      "தங்கள் தேவனாகிய கர்த்தருடைய நாமத்தில்",
+      "தங்கள் சொந்த பெலத்தில்",
+      "அந்நிய சேனைகளில்",
+      "பூமிக்குரிய செல்வங்களில்"
+    ],
+    "bible_reference": "Psalm 20:7",
+    "correct_option": "A",
+    "explanation_en": "The psalm contrasts reliance on military power with trust in the Lord.",
+    "explanation_ta": "இராணுவ வல்லமையைச் சார்ந்திருப்பதற்கும் கர்த்தரை நம்புவதற்கும் உள்ள வேறுபாட்டை இந்தச் சங்கீதம் காட்டுகிறது."
+  },
+  {
+    "quiz_date": "2027-02-08",
+    "sort_order": 1,
+    "question_en": "What was the main purpose of the altar of burnt offering described in Exodus 27?",
+    "question_ta": "யாத்திராகமம் 27-ல் கூறப்பட்ட சர்வாங்க தகனபலிபீடத்தின் முக்கிய நோக்கம் என்ன?",
+    "options_en": [
+      "To offer sacrifices to the Lord",
+      "To store the manna",
+      "To keep the covenant tablets",
+      "To burn incense only"
+    ],
+    "options_ta": [
+      "கர்த்தருக்குப் பலிகளைச் செலுத்த",
+      "மன்னாவைச் சேமிக்க",
+      "உடன்படிக்கைப் பலகைகளை வைக்க",
+      "தூபம் மட்டும் காட்ட"
+    ],
+    "bible_reference": "Exodus 27:1-8",
+    "correct_option": "A",
+    "explanation_en": "The altar was the place for offering sacrifices in the sanctuary service.",
+    "explanation_ta": "பரிசுத்த ஸ்தல ஆராதனையில் பலிகளைச் செலுத்தும் இடமாக அந்தப் பலிபீடம் இருந்தது."
+  },
+  {
+    "quiz_date": "2027-02-08",
+    "sort_order": 2,
+    "question_en": "What material was used for the lampstand in the sanctuary?",
+    "question_ta": "பரிசுத்த ஸ்தலத்திலிருந்த விளக்குத்தண்டைச் செய்ய எந்தப் பொருள் பயன்படுத்தப்பட்டது?",
+    "options_en": [
+      "Pure gold",
+      "Silver",
+      "Acacia wood alone",
+      "Bronze"
+    ],
+    "options_ta": [
+      "பசும்பொன்",
+      "வெள்ளி",
+      "சித்தீம் மரம் மட்டும்",
+      "வெண்கலம்"
+    ],
+    "bible_reference": "Exodus 25:31",
+    "correct_option": "A",
+    "explanation_en": "The lampstand was made of pure gold according to God's instructions.",
+    "explanation_ta": "தேவனுடைய கட்டளையின்படி விளக்குத்தண்டு பசும்பொன்னால் செய்யப்பட்டது."
+  },
+  {
+    "quiz_date": "2027-02-08",
+    "sort_order": 3,
+    "question_en": "What were the names of the two stones on the high priest's shoulder pieces?",
+    "question_ta": "பிரதான ஆசாரியனுடைய தோள்பட்டைகளிலிருந்த இரண்டு கற்களில் எவை பொறிக்கப்பட்டிருந்தன?",
+    "options_en": [
+      "The names of the twelve tribes of Israel",
+      "The names of Moses and Aaron",
+      "The Ten Commandments",
+      "The names of the Egyptian cities"
+    ],
+    "options_ta": [
+      "இஸ்ரவேலின் பன்னிரண்டு கோத்திரங்களின் பெயர்கள்",
+      "மோசேயின் ஆரோனின் பெயர்கள்",
+      "பத்துக் கற்பனைகள்",
+      "எகிப்திய பட்டணங்களின் பெயர்கள்"
+    ],
+    "bible_reference": "Exodus 28:9-12",
+    "correct_option": "A",
+    "explanation_en": "The high priest bore the names of Israel's tribes before the Lord.",
+    "explanation_ta": "பிரதான ஆசாரியன் இஸ்ரவேலின் கோத்திரங்களின் பெயர்களைக் கர்த்தருக்கு முன்பாகச் சுமந்தான்."
+  },
+  {
+    "quiz_date": "2027-02-08",
+    "sort_order": 4,
+    "question_en": "What was written on the gold plate attached to the high priest's turban?",
+    "question_ta": "பிரதான ஆசாரியனுடைய தலைப்பாகையில் இணைக்கப்பட்ட பொற்பட்டயத்தில் என்ன எழுதப்பட்டிருந்தது?",
+    "options_en": [
+      "HOLINESS TO THE LORD",
+      "KING OF ISRAEL",
+      "THE LAW OF MOSES",
+      "PRINCE OF PEACE"
+    ],
+    "options_ta": [
+      "கர்த்தருக்குப் பரிசுத்தம்",
+      "இஸ்ரவேலின் ராஜா",
+      "மோசேயின் நியாயப்பிரமாணம்",
+      "சமாதானப் பிரபு"
+    ],
+    "bible_reference": "Exodus 28:36",
+    "correct_option": "A",
+    "explanation_en": "The inscription declared the high priest's sacred dedication to the Lord.",
+    "explanation_ta": "அந்த எழுத்து பிரதான ஆசாரியன் கர்த்தருக்கென்று பரிசுத்தமாக அர்ப்பணிக்கப்பட்டிருப்பதை அறிவித்தது."
+  },
+  {
+    "quiz_date": "2027-02-08",
+    "sort_order": 5,
+    "question_en": "What was the purpose of the court of the tabernacle?",
+    "question_ta": "ஆசரிப்புக் கூடாரத்தின் பிராகாரத்தின் நோக்கம் என்ன?",
+    "options_en": [
+      "It formed the enclosed area around the sanctuary",
+      "It served as a royal palace",
+      "It stored weapons",
+      "It was a place for trading"
+    ],
+    "options_ta": [
+      "பரிசுத்த ஸ்தலத்தைச் சுற்றியுள்ள மூடப்பட்ட இடமாக அமைவது",
+      "ராஜ அரண்மனையாகப் பயன்படுவது",
+      "ஆயுதங்களைச் சேமிப்பது",
+      "வியாபாரம் செய்யும் இடமாக இருப்பது"
+    ],
+    "bible_reference": "Exodus 27:9-19",
+    "correct_option": "A",
+    "explanation_en": "The court marked the sacred space surrounding the tabernacle.",
+    "explanation_ta": "பிராகாரம் ஆசரிப்புக் கூடாரத்தைச் சுற்றிய பரிசுத்தமான இடத்தை வரையறுத்தது."
+  },
+  {
+    "quiz_date": "2027-02-09",
+    "sort_order": 1,
+    "question_en": "What was placed inside the ark of the testimony according to Exodus 25?",
+    "question_ta": "யாத்திராகமம் 25-ன்படி சாட்சிப் பெட்டிக்குள் எது வைக்கப்பட வேண்டியிருந்தது?",
+    "options_en": [
+      "The testimony that God would give Moses",
+      "A golden lampstand",
+      "The altar of incense",
+      "The priests' garments"
+    ],
+    "options_ta": [
+      "தேவன் மோசேக்குக் கொடுக்கப்போகும் சாட்சிப்பலகைகள்",
+      "பொன் விளக்குத்தண்டு",
+      "தூபபீடம்",
+      "ஆசாரியர்களின் வஸ்திரங்கள்"
+    ],
+    "bible_reference": "Exodus 25:16",
+    "correct_option": "A",
+    "explanation_en": "The ark was to contain the testimony that God gave to Moses.",
+    "explanation_ta": "தேவன் மோசேக்குக் கொடுத்த சாட்சியைப் பெட்டிக்குள் வைக்கும்படி கட்டளையிட்டார்."
+  },
+  {
+    "quiz_date": "2027-02-09",
+    "sort_order": 2,
+    "question_en": "What did the cloud cover on Mount Sinai when the Lord's glory rested there?",
+    "question_ta": "சீனாய் மலையில் கர்த்தருடைய மகிமை தங்கியபோது மேகம் எதை மூடியது?",
+    "options_en": [
+      "The mountain",
+      "The Red Sea",
+      "The tabernacle court",
+      "The camp of Midian"
+    ],
+    "options_ta": [
+      "மலையை",
+      "செங்கடலை",
+      "ஆசரிப்புக் கூடாரப் பிராகாரத்தை",
+      "மீதியான் பாளயத்தை"
+    ],
+    "bible_reference": "Exodus 24:15-16",
+    "correct_option": "A",
+    "explanation_en": "The cloud covered Sinai, and the glory of the Lord rested on it.",
+    "explanation_ta": "மேகம் சீனாய் மலையை மூடியது; கர்த்தருடைய மகிமை அதின்மேல் தங்கியது."
+  },
+  {
+    "quiz_date": "2027-02-09",
+    "sort_order": 3,
+    "question_en": "How long was Moses on the mountain with the Lord?",
+    "question_ta": "மோசே கர்த்தரோடு மலையில் எவ்வளவு காலம் இருந்தார்?",
+    "options_en": [
+      "Forty days and forty nights",
+      "Seven days",
+      "Three months",
+      "One year"
+    ],
+    "options_ta": [
+      "நாற்பது பகலும் நாற்பது இரவும்",
+      "ஏழு நாட்கள்",
+      "மூன்று மாதங்கள்",
+      "ஒரு வருடம்"
+    ],
+    "bible_reference": "Exodus 24:18",
+    "correct_option": "A",
+    "explanation_en": "Moses remained on the mountain forty days and forty nights.",
+    "explanation_ta": "மோசே மலையில் நாற்பது பகலும் நாற்பது இரவும் இருந்தார்."
+  },
+  {
+    "quiz_date": "2027-02-09",
+    "sort_order": 4,
+    "question_en": "What promise did the people make when Moses read the book of the covenant?",
+    "question_ta": "உடன்படிக்கைப் புத்தகத்தை மோசே வாசித்தபோது ஜனங்கள் என்ன வாக்குறுதி அளித்தார்கள்?",
+    "options_en": [
+      "All that the Lord has spoken we will do and be obedient",
+      "We will return to Egypt",
+      "We will choose another god",
+      "We will build a king's palace"
+    ],
+    "options_ta": [
+      "கர்த்தர் சொன்னதையெல்லாம் செய்து கீழ்ப்படிவோம்",
+      "எகிப்துக்குத் திரும்புவோம்",
+      "வேறொரு தேவனைத் தேர்ந்தெடுப்போம்",
+      "ராஜாவின் அரண்மனையைக் கட்டுவோம்"
+    ],
+    "bible_reference": "Exodus 24:7",
+    "correct_option": "A",
+    "explanation_en": "The people publicly affirmed their willingness to obey the Lord's covenant.",
+    "explanation_ta": "கர்த்தருடைய உடன்படிக்கைக்குக் கீழ்ப்படிவோம் என்று ஜனங்கள் வெளிப்படையாக உறுதியளித்தார்கள்."
+  },
+  {
+    "quiz_date": "2027-02-09",
+    "sort_order": 5,
+    "question_en": "What does the sanctuary pattern teach about God's desire?",
+    "question_ta": "பரிசுத்த ஸ்தலத்தின் மாதிரி தேவனுடைய விருப்பத்தைப்பற்றி என்ன கற்பிக்கிறது?",
+    "options_en": [
+      "That He desired to dwell among His people",
+      "That He wanted to remain far away",
+      "That worship should be hidden from everyone",
+      "That only kings could approach Him"
+    ],
+    "options_ta": [
+      "தமது ஜனங்களின் நடுவில் வாசம்பண்ண விரும்பினார்",
+      "தூரமாகவே இருக்க விரும்பினார்",
+      "ஆராதனை எல்லாரிடமிருந்தும் மறைக்கப்பட வேண்டும்",
+      "ராஜாக்கள் மட்டுமே அவரை அணுகலாம்"
+    ],
+    "bible_reference": "Exodus 25:8-9",
+    "correct_option": "A",
+    "explanation_en": "God instructed Israel to make a sanctuary so He could dwell among them.",
+    "explanation_ta": "தமது ஜனங்களின் நடுவில் வாசம்பண்ணும்படி பரிசுத்த ஸ்தலத்தை உண்டாக்க தேவன் கட்டளையிட்டார்."
+  },
+  {
+    "quiz_date": "2027-02-10",
+    "sort_order": 1,
+    "question_en": "What did Jesus command His disciples to do in the Great Commission?",
+    "question_ta": "மகத்தான கட்டளையில் சீஷர்கள் என்ன செய்யும்படி இயேசு கட்டளையிட்டார்?",
+    "options_en": [
+      "Make disciples of all nations",
+      "Build a temple in Jerusalem",
+      "Become rulers of Rome",
+      "Return to fishing"
+    ],
+    "options_ta": [
+      "சகல ஜாதிகளையும் சீஷராக்க",
+      "எருசலேமில் ஆலயத்தைக் கட்ட",
+      "ரோமாவின் ஆளுநர்களாக",
+      "மீண்டும் மீன்பிடிக்க"
+    ],
+    "bible_reference": "Matthew 28:18-20",
+    "correct_option": "A",
+    "explanation_en": "Jesus sent His followers to make disciples, baptize, and teach all nations.",
+    "explanation_ta": "சகல ஜாதிகளையும் சீஷராக்கி, ஞானஸ்நானம் கொடுத்து, போதிக்கும்படி இயேசு தமது சீஷர்களை அனுப்பினார்."
+  },
+  {
+    "quiz_date": "2027-02-10",
+    "sort_order": 2,
+    "question_en": "What assurance did Jesus give at the end of Matthew's Gospel?",
+    "question_ta": "மத்தேயு சுவிசேஷத்தின் முடிவில் இயேசு என்ன உறுதியளித்தார்?",
+    "options_en": [
+      "I am with you always, even to the end of the age",
+      "You will never face difficulty",
+      "You will become wealthy",
+      "You will rule every nation"
+    ],
+    "options_ta": [
+      "உலகத்தின் முடிவுபரியந்தம் சகல நாட்களிலும் உங்களுடனேகூட இருக்கிறேன்",
+      "நீங்கள் ஒருபோதும் கஷ்டத்தைச் சந்திக்கமாட்டீர்கள்",
+      "நீங்கள் செல்வந்தர்களாவீர்கள்",
+      "சகல ஜாதிகளையும் ஆள்வீர்கள்"
+    ],
+    "bible_reference": "Matthew 28:20",
+    "correct_option": "A",
+    "explanation_en": "Jesus promised His continuing presence with His disciples.",
+    "explanation_ta": "தமது சீஷர்களோடு தொடர்ந்து இருப்பதாக இயேசு வாக்குத்தத்தம் அளித்தார்."
+  },
+  {
+    "quiz_date": "2027-02-10",
+    "sort_order": 3,
+    "question_en": "What did the women find when they came to Jesus' tomb?",
+    "question_ta": "இயேசுவின் கல்லறைக்கு வந்த பெண்கள் எதைக் கண்டார்கள்?",
+    "options_en": [
+      "The stone rolled away and the tomb empty",
+      "The soldiers worshipping",
+      "The tomb sealed with new stones",
+      "The disciples hiding inside"
+    ],
+    "options_ta": [
+      "கல் புரட்டப்பட்டு கல்லறை காலியாக இருந்தது",
+      "போர்ச்சேவகர் ஆராதித்துக்கொண்டிருந்தார்கள்",
+      "கல்லறை புதிய கற்களால் முத்திரையிடப்பட்டிருந்தது",
+      "சீஷர்கள் உள்ளே மறைந்திருந்தார்கள்"
+    ],
+    "bible_reference": "Matthew 28:1-6",
+    "correct_option": "A",
+    "explanation_en": "The angel announced that Jesus had risen, just as He had said.",
+    "explanation_ta": "இயேசு தாம் சொன்னபடியே உயிர்த்தெழுந்தார் என்று தூதன் அறிவித்தான்."
+  },
+  {
+    "quiz_date": "2027-02-10",
+    "sort_order": 4,
+    "question_en": "What did the people do when Aaron made the golden calf?",
+    "question_ta": "ஆரோன் பொற்கன்றுக்குட்டியைச் செய்தபோது ஜனங்கள் என்ன செய்தார்கள்?",
+    "options_en": [
+      "They worshipped it and offered sacrifices",
+      "They immediately destroyed it",
+      "They carried it to Sinai's summit",
+      "They hid it in the ark"
+    ],
+    "options_ta": [
+      "அதை வணங்கி பலிகளைச் செலுத்தினார்கள்",
+      "உடனே அதை அழித்தார்கள்",
+      "சீனாய் மலையின் உச்சிக்குக் கொண்டுசென்றார்கள்",
+      "பெட்டிக்குள் மறைத்தார்கள்"
+    ],
+    "bible_reference": "Exodus 32:4-6",
+    "correct_option": "A",
+    "explanation_en": "Israel turned to an idol and violated the covenant soon after receiving God's law.",
+    "explanation_ta": "தேவனுடைய நியாயப்பிரமாணத்தைப் பெற்ற சிறிது காலத்திலேயே இஸ்ரவேல் விக்கிரகத்திடம் திரும்பி உடன்படிக்கையை மீறியது."
+  },
+  {
+    "quiz_date": "2027-02-10",
+    "sort_order": 5,
+    "question_en": "What did Moses do when he saw the golden calf and the dancing?",
+    "question_ta": "பொற்கன்றுக்குட்டியையும் நடனத்தையும் கண்டபோது மோசே என்ன செய்தார்?",
+    "options_en": [
+      "He threw down and broke the tablets",
+      "He crowned Aaron king",
+      "He joined the celebration",
+      "He left without speaking"
+    ],
+    "options_ta": [
+      "பலகைகளை எறிந்து உடைத்தார்",
+      "ஆரோனை ராஜாவாக்கினார்",
+      "கொண்டாட்டத்தில் சேர்ந்தார்",
+      "ஒன்றும் பேசாமல் சென்றார்"
+    ],
+    "bible_reference": "Exodus 32:19",
+    "correct_option": "A",
+    "explanation_en": "Moses broke the tablets as a sign of Israel's breaking of the covenant.",
+    "explanation_ta": "இஸ்ரவேல் உடன்படிக்கையை மீறியதைக் குறிக்கும் அடையாளமாக மோசே பலகைகளை உடைத்தார்."
+  },
+  {
+    "quiz_date": "2027-02-11",
+    "sort_order": 1,
+    "question_en": "What did the Lord proclaim about Himself to Moses in Exodus 34?",
+    "question_ta": "யாத்திராகமம் 34-ல் கர்த்தர் தம்மைப்பற்றி மோசேக்கு எவ்வாறு அறிவித்தார்?",
+    "options_en": [
+      "Merciful, gracious, longsuffering, and abundant in goodness and truth",
+      "Unwilling to forgive",
+      "Powerful but without compassion",
+      "Indifferent to His people"
+    ],
+    "options_ta": [
+      "இரக்கமும் கிருபையும் நீடிய பொறுமையும் மிகுந்த தயையும் சத்தியமுமுள்ளவர்",
+      "மன்னிக்க விரும்பாதவர்",
+      "இரக்கமில்லாத வல்லமையுள்ளவர்",
+      "தமது ஜனங்கள்மேல் அக்கறையில்லாதவர்"
+    ],
+    "bible_reference": "Exodus 34:6",
+    "correct_option": "A",
+    "explanation_en": "God revealed His compassionate and faithful character to Moses.",
+    "explanation_ta": "தேவன் தமது இரக்கமும் உண்மையும் நிறைந்த குணத்தை மோசேக்கு வெளிப்படுத்தினார்."
+  },
+  {
+    "quiz_date": "2027-02-11",
+    "sort_order": 2,
+    "question_en": "What did Moses' face reflect after speaking with the Lord?",
+    "question_ta": "கர்த்தரோடு பேசியபின் மோசேயின் முகம் எதைப் பிரதிபலித்தது?",
+    "options_en": [
+      "The glory of God",
+      "The light of the sun only",
+      "The fire of the altar",
+      "The brightness of the moon"
+    ],
+    "options_ta": [
+      "தேவனுடைய மகிமையை",
+      "சூரியனுடைய ஒளியை மட்டும்",
+      "பலிபீடத்தின் அக்கினியை",
+      "சந்திரனுடைய பிரகாசத்தை"
+    ],
+    "bible_reference": "Exodus 34:29",
+    "correct_option": "A",
+    "explanation_en": "Moses' face shone because he had been speaking with the Lord.",
+    "explanation_ta": "கர்த்தரோடு பேசியிருந்ததால் மோசேயின் முகம் பிரகாசித்தது."
+  },
+  {
+    "quiz_date": "2027-02-11",
+    "sort_order": 3,
+    "question_en": "What did Moses do with his face when he finished speaking to the people?",
+    "question_ta": "ஜனங்களோடு பேசி முடித்தபோது மோசே தன் முகத்திற்கு என்ன செய்தார்?",
+    "options_en": [
+      "He put a veil over it",
+      "He washed it with oil",
+      "He covered it with ashes",
+      "He turned away permanently"
+    ],
+    "options_ta": [
+      "அதின்மேல் முக்காடு போட்டார்",
+      "எண்ணெயால் கழுவினார்",
+      "சாம்பலால் மூடினார்",
+      "என்றென்றும் திரும்பிக்கொண்டார்"
+    ],
+    "bible_reference": "Exodus 34:33",
+    "correct_option": "A",
+    "explanation_en": "Moses put a veil over his face after delivering God's words to the people.",
+    "explanation_ta": "தேவனுடைய வார்த்தைகளை ஜனங்களுக்குச் சொல்லி முடித்தபின் மோசே தன் முகத்தின்மேல் முக்காடு போட்டார்."
+  },
+  {
+    "quiz_date": "2027-02-11",
+    "sort_order": 4,
+    "question_en": "In Psalm 22, what did the psalmist say people did to his hands and feet?",
+    "question_ta": "சங்கீதம் 22-ல் தன் கைகளையும் கால்களையும் ஜனங்கள் என்ன செய்தார்கள் என்று சங்கீதக்காரன் கூறுகிறார்?",
+    "options_en": [
+      "They pierced them",
+      "They washed them",
+      "They bound them with gold",
+      "They anointed them"
+    ],
+    "options_ta": [
+      "அவற்றைக் குத்தினார்கள்",
+      "அவற்றைக் கழுவினார்கள்",
+      "பொன்னால் கட்டினார்கள்",
+      "அவற்றில் அபிஷேகம் செய்தார்கள்"
+    ],
+    "bible_reference": "Psalm 22:16",
+    "correct_option": "A",
+    "explanation_en": "The psalm's suffering imagery is echoed in the Gospel accounts of Jesus' crucifixion.",
+    "explanation_ta": "இந்தச் சங்கீதத்தின் பாடுகளைக் குறிக்கும் வார்த்தைகள் இயேசுவின் சிலுவை மரணச் சுவிசேஷ விவரங்களில் எதிரொலிக்கின்றன."
+  },
+  {
+    "quiz_date": "2027-02-11",
+    "sort_order": 5,
+    "question_en": "What does Psalm 22 say about the Lord's kingdom?",
+    "question_ta": "சங்கீதம் 22-ன்படி கர்த்தருடைய ராஜ்யத்தைப்பற்றி என்ன கூறப்படுகிறது?",
+    "options_en": [
+      "He rules among the nations",
+      "He rules only one city",
+      "His kingdom will end quickly",
+      "He has no authority over nations"
+    ],
+    "options_ta": [
+      "அவர் ஜாதிகளின்மேல் ஆளுகை செய்கிறார்",
+      "ஒரு பட்டணத்தை மட்டும் ஆளுகிறார்",
+      "அவருடைய ராஜ்யம் விரைவில் முடியும்",
+      "ஜாதிகளின்மேல் அவருக்கு அதிகாரமில்லை"
+    ],
+    "bible_reference": "Psalm 22:28",
+    "correct_option": "A",
+    "explanation_en": "The psalm declares that dominion belongs to the Lord and He rules over the nations.",
+    "explanation_ta": "ஆளுகை கர்த்தருக்குரியது; அவர் ஜாதிகளின்மேல் ஆளுகை செய்கிறார் என்று சங்கீதம் அறிவிக்கிறது."
   }
 ]
