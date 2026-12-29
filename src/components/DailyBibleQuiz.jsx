@@ -20,7 +20,7 @@ export default function DailyBibleQuiz({ supabase, session, language='en', isAdm
   async function loadQuiz() {
     setMessage(''); setResult(null); setAnswers({});
     const [{data: qs,error:qError},{data: old,error:aError}] = await Promise.all([
-      supabase.from('daily_quiz_questions').select('id,quiz_date,question_en,question_ta,options_en,options_ta,bible_reference,sort_order').eq('quiz_date',quizDate).eq('published',true).order('sort_order'),
+      (() => { let query = supabase.from('daily_quiz_questions').select('id,quiz_date,question_en,question_ta,options_en,options_ta,bible_reference,sort_order,published').eq('quiz_date',quizDate).order('sort_order'); if (!isAdmin) query = query.eq('published',true); return query; })(),
       supabase.from('daily_quiz_attempts').select('score,total_questions,submitted_at').eq('user_id',session.user.id).eq('quiz_date',quizDate).maybeSingle()
     ]);
     if(qError){setMessage(qError.message);return}
