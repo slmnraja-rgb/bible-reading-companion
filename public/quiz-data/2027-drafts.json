@@ -6158,5 +6158,775 @@
     "correct_option": "B",
     "explanation_en": "Human plans may fail, but the counsel of the Lord stands through all generations.",
     "explanation_ta": "மனிதரின் திட்டங்கள் தோல்வியடையலாம்; ஆனால் கர்த்தருடைய ஆலோசனை எல்லாத் தலைமுறைகளிலும் நிலைத்திருக்கும்."
+  },
+  {
+    "quiz_date": "2027-03-05",
+    "sort_order": 1,
+    "question_en": "What message did the angel Gabriel bring to Zechariah?",
+    "question_ta": "சகரியாவிடம் காபிரியேல் தூதன் கொண்டுவந்த செய்தி என்ன?",
+    "options_en": [
+      "He and Elizabeth would have a son named John",
+      "He would become king of Israel",
+      "He would lead Israel out of Egypt",
+      "He would build a new temple"
+    ],
+    "options_ta": [
+      "அவருக்கும் எலிசபெத்துக்கும் யோவான் என்னும் மகன் பிறப்பான்",
+      "அவர் இஸ்ரவேலின் ராஜாவாவார்",
+      "அவர் இஸ்ரவேலை எகிப்திலிருந்து நடத்துவார்",
+      "அவர் புதிய ஆலயத்தைக் கட்டுவார்"
+    ],
+    "bible_reference": "Luke 1:11–17",
+    "correct_option": "A",
+    "explanation_en": "Gabriel announced that their son would be named John and prepare people for the Lord.",
+    "explanation_ta": "அவர்களுடைய மகனுக்கு யோவான் என்று பெயரிட்டு, அவர் கர்த்தருக்காக ஜனங்களை ஆயத்தப்படுத்துவார் என்று காபிரியேல் அறிவித்தார்."
+  },
+  {
+    "quiz_date": "2027-03-05",
+    "sort_order": 2,
+    "question_en": "What happened to Miriam after she and Aaron spoke against Moses?",
+    "question_ta": "மோசேக்கு விரோதமாக மிரியாமும் ஆரோனும் பேசியபின் மிரியாமுக்கு என்ன நேர்ந்தது?",
+    "options_en": [
+      "She was made high priest",
+      "She became leprous, white as snow",
+      "She was sent to Egypt",
+      "She became the leader of the camp"
+    ],
+    "options_ta": [
+      "அவள் பிரதான ஆசாரியராக்கப்பட்டாள்",
+      "அவள் பனியைப்போல் வெண்மையான குஷ்டரோகியானாள்",
+      "அவள் எகிப்துக்கு அனுப்பப்பட்டாள்",
+      "அவள் பாளயத்தின் தலைவியானாள்"
+    ],
+    "bible_reference": "Numbers 12:1–10",
+    "correct_option": "B",
+    "explanation_en": "The Lord rebuked the challenge against Moses, and Miriam became leprous.",
+    "explanation_ta": "மோசேக்கு விரோதமான பேச்சை கர்த்தர் கண்டித்தார்; மிரியாம் குஷ்டரோகியானாள்."
+  },
+  {
+    "quiz_date": "2027-03-05",
+    "sort_order": 3,
+    "question_en": "What did Moses ask God to do when the people complained about the burden of leading them?",
+    "question_ta": "ஜனங்களை நடத்தும் பாரம் குறித்து அவர்கள் முறுமுறுத்தபோது மோசே தேவனிடம் என்ன கேட்டார்?",
+    "options_en": [
+      "Send him back to Egypt",
+      "Give him a crown",
+      "Help him by appointing elders to share the burden",
+      "Remove all the tribes"
+    ],
+    "options_ta": [
+      "தன்னை எகிப்துக்குத் திருப்பி அனுப்ப வேண்டும்",
+      "தனக்கு ஒரு கிரீடம் தர வேண்டும்",
+      "பாரத்தைப் பகிர்ந்துகொள்ள மூப்பர்களை நியமித்து உதவ வேண்டும்",
+      "எல்லாக் கோத்திரங்களையும் அகற்ற வேண்டும்"
+    ],
+    "bible_reference": "Numbers 11:11–17",
+    "correct_option": "C",
+    "explanation_en": "God instructed Moses to gather elders so they could share the responsibility.",
+    "explanation_ta": "பொறுப்பைப் பகிர்ந்துகொள்ள மூப்பர்களைக் கூட்டும்படி தேவன் மோசேக்குக் கட்டளையிட்டார்."
+  },
+  {
+    "quiz_date": "2027-03-05",
+    "sort_order": 4,
+    "question_en": "What was the name of the son promised to Zechariah and Elizabeth?",
+    "question_ta": "சகரியாவுக்கும் எலிசபெத்துக்கும் வாக்குத்தத்தம் செய்யப்பட்ட மகனின் பெயர் என்ன?",
+    "options_en": [
+      "Samuel",
+      "Jesus",
+      "James",
+      "John"
+    ],
+    "options_ta": [
+      "சாமுவேல்",
+      "இயேசு",
+      "யாக்கோபு",
+      "யோவான்"
+    ],
+    "bible_reference": "Luke 1:13",
+    "correct_option": "D",
+    "explanation_en": "The angel specifically instructed Zechariah to call the child John.",
+    "explanation_ta": "பிள்ளைக்கு யோவான் என்று பெயரிடும்படி தூதன் சகரியாவிடம் குறிப்பாகக் கூறினான்."
+  },
+  {
+    "quiz_date": "2027-03-05",
+    "sort_order": 5,
+    "question_en": "What did God provide when the Israelites longed for meat in the wilderness?",
+    "question_ta": "வனாந்தரத்தில் இஸ்ரவேலர் இறைச்சிக்காக ஏங்கியபோது தேவன் எதை அளித்தார்?",
+    "options_en": [
+      "Fish from the Nile",
+      "Quail",
+      "Cattle from Egypt",
+      "Bread from Midian"
+    ],
+    "options_ta": [
+      "நைல் நதியிலிருந்து மீன்கள்",
+      "காடைகள்",
+      "எகிப்திலிருந்து மாடுகள்",
+      "மீதியானிலிருந்து அப்பம்"
+    ],
+    "bible_reference": "Numbers 11:31–32",
+    "correct_option": "B",
+    "explanation_en": "The Lord brought quail from the sea for the people to eat.",
+    "explanation_ta": "ஜனங்கள் புசிப்பதற்காக கர்த்தர் கடலிலிருந்து காடைகளைக் கொண்டுவந்தார்."
+  },
+  {
+    "quiz_date": "2027-03-06",
+    "sort_order": 1,
+    "question_en": "Where was Jesus born?",
+    "question_ta": "இயேசு எங்கே பிறந்தார்?",
+    "options_en": [
+      "Jerusalem",
+      "Nazareth",
+      "Bethlehem",
+      "Capernaum"
+    ],
+    "options_ta": [
+      "எருசலேம்",
+      "நாசரேத்",
+      "பெத்லகேம்",
+      "கப்பர்நகூம்"
+    ],
+    "bible_reference": "Luke 2:4–7",
+    "correct_option": "C",
+    "explanation_en": "Jesus was born in Bethlehem and laid in a manger.",
+    "explanation_ta": "இயேசு பெத்லகேமில் பிறந்து முன்னணையில் கிடத்தப்பட்டார்."
+  },
+  {
+    "quiz_date": "2027-03-06",
+    "sort_order": 2,
+    "question_en": "What report did the spies bring after exploring Canaan?",
+    "question_ta": "கானான் தேசத்தை உளவுபார்த்தபின் ஒற்றர்கள் என்ன செய்தி கொண்டுவந்தார்கள்?",
+    "options_en": [
+      "They asked to return to Egypt together",
+      "All agreed to enter immediately",
+      "They reported that the land had no inhabitants",
+      "Most discouraged the people, though Joshua and Caleb urged trust in God"
+    ],
+    "options_ta": [
+      "அனைவரும் எகிப்துக்குத் திரும்பக் கேட்டனர்",
+      "அனைவரும் உடனே பிரவேசிக்க ஒப்புக்கொண்டனர்",
+      "அந்த தேசத்தில் குடிகள் இல்லை என்று அறிவித்தனர்",
+      "யோசுவாவும் காலேபும் தேவனை நம்பும்படி ஊக்குவித்தபோதும் மற்றவர்கள் ஜனங்களைச் சோர்வடையச் செய்தனர்"
+    ],
+    "bible_reference": "Numbers 13:25–33; 14:6–9",
+    "correct_option": "D",
+    "explanation_en": "Joshua and Caleb trusted God's promise, while the other spies spread fear.",
+    "explanation_ta": "யோசுவாவும் காலேபும் தேவனுடைய வாக்குத்தத்தத்தை நம்பினர்; மற்ற ஒற்றர்கள் பயத்தைப் பரப்பினர்."
+  },
+  {
+    "quiz_date": "2027-03-06",
+    "sort_order": 3,
+    "question_en": "What sign did the shepherds receive to identify the newborn Saviour?",
+    "question_ta": "புதிதாகப் பிறந்த இரட்சகரை அடையாளம் காண மேய்ப்பர்களுக்கு என்ன அடையாளம் கொடுக்கப்பட்டது?",
+    "options_en": [
+      "A baby wrapped in swaddling clothes and lying in a manger",
+      "A child seated on a throne",
+      "A bright star above the temple",
+      "A child in the palace"
+    ],
+    "options_ta": [
+      "துணிகளில் சுற்றப்பட்டு முன்னணையில் கிடக்கும் குழந்தை",
+      "சிங்காசனத்தில் அமர்ந்திருக்கும் குழந்தை",
+      "ஆலயத்தின் மேல் பிரகாசிக்கும் நட்சத்திரம்",
+      "அரண்மனையிலுள்ள குழந்தை"
+    ],
+    "bible_reference": "Luke 2:10–12",
+    "correct_option": "A",
+    "explanation_en": "The angel gave the shepherds the manger as the identifying sign.",
+    "explanation_ta": "முன்னணையில் கிடக்கும் குழந்தையே அடையாளம் என்று தூதன் மேய்ப்பர்களுக்குச் சொன்னான்."
+  },
+  {
+    "quiz_date": "2027-03-06",
+    "sort_order": 4,
+    "question_en": "What did Caleb say about entering the promised land?",
+    "question_ta": "வாக்குத்தத்த தேசத்தில் பிரவேசிப்பதைப் பற்றி காலேப் என்ன கூறினான்?",
+    "options_en": [
+      "The land cannot be taken by anyone",
+      "We must return to Egypt",
+      "We are well able to overcome it with the Lord's help",
+      "We should wait another forty years"
+    ],
+    "options_ta": [
+      "அந்த தேசத்தை யாராலும் கைப்பற்ற முடியாது",
+      "நாம் எகிப்துக்குத் திரும்ப வேண்டும்",
+      "கர்த்தருடைய உதவியால் அதை வெல்ல நம்மால் முடியும்",
+      "இன்னும் நாற்பது ஆண்டுகள் காத்திருக்க வேண்டும்"
+    ],
+    "bible_reference": "Numbers 13:30; 14:8–9",
+    "correct_option": "C",
+    "explanation_en": "Caleb urged the people to trust the Lord rather than fear the inhabitants.",
+    "explanation_ta": "குடிகளைப் பார்த்துப் பயப்படாமல் கர்த்தரை நம்பும்படி காலேப் ஜனங்களை ஊக்குவித்தான்."
+  },
+  {
+    "quiz_date": "2027-03-06",
+    "sort_order": 5,
+    "question_en": "According to Psalm 34, what should a person do to enjoy life and see good days?",
+    "question_ta": "சங்கீதம் 34-ன்படி வாழ்வை விரும்பி நன்மையான நாட்களைக் காண ஒருவர் என்ன செய்ய வேண்டும்?",
+    "options_en": [
+      "Speak harshly to enemies",
+      "Seek revenge quickly",
+      "Trust in riches",
+      "Keep the tongue from evil and the lips from deceit"
+    ],
+    "options_ta": [
+      "சத்துருக்களிடம் கடுமையாகப் பேச வேண்டும்",
+      "விரைவாகப் பழிவாங்க வேண்டும்",
+      "செல்வத்தை நம்ப வேண்டும்",
+      "நாவைத் தீமைக்கும் உதடுகளை வஞ்சகத்திற்கும் விலக்க வேண்டும்"
+    ],
+    "bible_reference": "Psalm 34:12–14",
+    "correct_option": "D",
+    "explanation_en": "The psalm calls people to guard their speech, turn from evil, and pursue peace.",
+    "explanation_ta": "பேச்சைக் காத்து, தீமையை விட்டு விலகி, சமாதானத்தைத் தேடும்படி சங்கீதம் அழைக்கிறது."
+  },
+  {
+    "quiz_date": "2027-03-07",
+    "sort_order": 1,
+    "question_en": "Who baptized Jesus in the Jordan River?",
+    "question_ta": "யோர்தான் நதியில் இயேசுவுக்கு ஞானஸ்நானம் கொடுத்தவர் யார்?",
+    "options_en": [
+      "John the Baptist",
+      "Peter",
+      "Andrew",
+      "Zechariah"
+    ],
+    "options_ta": [
+      "ஸ்நானகன் யோவான்",
+      "பேதுரு",
+      "அந்திரேயா",
+      "சகரியா"
+    ],
+    "bible_reference": "Luke 3:21; 3:15–16",
+    "correct_option": "A",
+    "explanation_en": "John was preaching and baptizing, and Jesus was baptized by him.",
+    "explanation_ta": "யோவான் பிரசங்கித்து ஞானஸ்நானம் கொடுத்துக்கொண்டிருந்தபோது இயேசுவும் அவரால் ஞானஸ்நானம் பெற்றார்."
+  },
+  {
+    "quiz_date": "2027-03-07",
+    "sort_order": 2,
+    "question_en": "What were the Israelites commanded to do with the fringes on their garments?",
+    "question_ta": "தங்கள் வஸ்திரங்களின் ஓரங்களில் உள்ள குஞ்சங்களை இஸ்ரவேலர் எதற்காக அணியும்படி கட்டளையிடப்பட்டனர்?",
+    "options_en": [
+      "To show their tribe's wealth",
+      "To remember and obey the Lord's commandments",
+      "To mark their age",
+      "To identify their occupation"
+    ],
+    "options_ta": [
+      "தங்கள் கோத்திரத்தின் செல்வத்தைக் காட்ட",
+      "கர்த்தருடைய கட்டளைகளை நினைத்து அவற்றைக் கைக்கொள்ள",
+      "தங்கள் வயதைக் குறிக்க",
+      "தங்கள் தொழிலை அடையாளப்படுத்த"
+    ],
+    "bible_reference": "Numbers 15:37–40",
+    "correct_option": "B",
+    "explanation_en": "The tassels were a reminder to remember God's commandments and be holy to Him.",
+    "explanation_ta": "தேவனுடைய கட்டளைகளை நினைத்து அவருக்குப் பரிசுத்தமாயிருக்க அந்தக் குஞ்சங்கள் நினைவூட்டின."
+  },
+  {
+    "quiz_date": "2027-03-07",
+    "sort_order": 3,
+    "question_en": "What happened to Korah and the men who joined his rebellion?",
+    "question_ta": "கோராவும் அவனுடன் கலகத்தில் சேர்ந்தவர்களும் என்ன ஆனார்கள்?",
+    "options_en": [
+      "They were appointed as judges",
+      "They became priests",
+      "They crossed the Jordan",
+      "The earth opened and swallowed them"
+    ],
+    "options_ta": [
+      "அவர்கள் நியாயாதிபதிகளாக நியமிக்கப்பட்டார்கள்",
+      "அவர்கள் ஆசாரியர்களானார்கள்",
+      "அவர்கள் யோர்தானைக் கடந்தார்கள்",
+      "பூமி பிளந்து அவர்களை விழுங்கியது"
+    ],
+    "bible_reference": "Numbers 16:31–35",
+    "correct_option": "D",
+    "explanation_en": "The Lord judged the rebellion, and the earth opened beneath the rebels.",
+    "explanation_ta": "கர்த்தர் அந்தக் கலகத்திற்குத் தீர்ப்பளித்தார்; கலகக்காரர்களின் கீழே பூமி பிளந்தது."
+  },
+  {
+    "quiz_date": "2027-03-07",
+    "sort_order": 4,
+    "question_en": "What did John the Baptist preach to the people?",
+    "question_ta": "ஸ்நானகன் யோவான் ஜனங்களுக்குப் பிரசங்கித்தது என்ன?",
+    "options_en": [
+      "A baptism of repentance for the forgiveness of sins",
+      "A message to build a palace",
+      "A command to join the Roman army",
+      "A promise of earthly riches"
+    ],
+    "options_ta": [
+      "பாவமன்னிப்புக்கேற்ற மனந்திரும்புதலின் ஞானஸ்நானம்",
+      "அரண்மனை கட்டும் செய்தி",
+      "ரோமப் படையில் சேரும் கட்டளை",
+      "பூமிக்குரிய செல்வத்தின் வாக்குத்தத்தம்"
+    ],
+    "bible_reference": "Luke 3:3",
+    "correct_option": "A",
+    "explanation_en": "John called people to repentance and baptism in preparation for the Lord.",
+    "explanation_ta": "கர்த்தருக்காக ஆயத்தப்படும்படி யோவான் ஜனங்களை மனந்திரும்புதலுக்கும் ஞானஸ்நானத்திற்கும் அழைத்தார்."
+  },
+  {
+    "quiz_date": "2027-03-07",
+    "sort_order": 5,
+    "question_en": "What did Moses and Aaron do when the congregation gathered against them?",
+    "question_ta": "சபையார் மோசேக்கும் ஆரோனுக்கும் விரோதமாகக் கூடிவந்தபோது அவர்கள் என்ன செய்தார்கள்?",
+    "options_en": [
+      "They fled to Egypt",
+      "They fell on their faces before the Lord",
+      "They appointed a new king",
+      "They hid the tabernacle"
+    ],
+    "options_ta": [
+      "எகிப்துக்குத் தப்பியோடினார்கள்",
+      "கர்த்தருக்கு முன்பாக முகங்குப்புற விழுந்தார்கள்",
+      "புதிய ராஜாவை நியமித்தார்கள்",
+      "ஆசரிப்புக் கூடாரத்தை மறைத்தார்கள்"
+    ],
+    "bible_reference": "Numbers 16:4, 22",
+    "correct_option": "B",
+    "explanation_en": "Moses and Aaron sought the Lord in humility when the people rebelled.",
+    "explanation_ta": "ஜனங்கள் கலகம் செய்தபோது மோசேயும் ஆரோனும் தாழ்மையுடன் கர்த்தரை நாடினார்கள்."
+  },
+  {
+    "quiz_date": "2027-03-08",
+    "sort_order": 1,
+    "question_en": "What sign confirmed Aaron's choice for the priesthood?",
+    "question_ta": "ஆசாரியத்துவத்திற்காக ஆரோன் தேர்ந்தெடுக்கப்பட்டதை உறுதிப்படுத்திய அடையாளம் என்ன?",
+    "options_en": [
+      "His rod became gold",
+      "His staff turned into a serpent",
+      "His rod budded, blossomed, and produced almonds",
+      "His staff divided the Jordan"
+    ],
+    "options_ta": [
+      "அவருடைய கோல் பொன்னாக மாறியது",
+      "அவருடைய கோல் சர்ப்பமாக மாறியது",
+      "அவருடைய கோல் துளிர்த்து பூத்து வாதுமைப் பழங்களைத் தந்தது",
+      "அவருடைய கோல் யோர்தானைப் பிரித்தது"
+    ],
+    "bible_reference": "Numbers 17:8",
+    "correct_option": "C",
+    "explanation_en": "Aaron's rod miraculously budded and bore almonds as God's confirmation.",
+    "explanation_ta": "தேவனுடைய உறுதிப்படுத்துதலாக ஆரோனின் கோல் அற்புதமாகத் துளிர்த்து வாதுமைப் பழங்களைத் தந்தது."
+  },
+  {
+    "quiz_date": "2027-03-08",
+    "sort_order": 2,
+    "question_en": "What portion did the Levites receive as their inheritance?",
+    "question_ta": "லேவியர் தங்கள் சுதந்தரமாக எதைப் பெற்றார்கள்?",
+    "options_en": [
+      "The Lord Himself was their inheritance",
+      "The largest territory in Canaan",
+      "The royal palace",
+      "The land east of Egypt"
+    ],
+    "options_ta": [
+      "கர்த்தரே அவர்களுடைய சுதந்தரம்",
+      "கானானிலுள்ள மிகப்பெரிய நிலப்பகுதி",
+      "ராஜ அரண்மனை",
+      "எகிப்துக்குக் கிழக்கிலுள்ள நிலம்"
+    ],
+    "bible_reference": "Numbers 18:20",
+    "correct_option": "A",
+    "explanation_en": "God told Aaron that the Lord Himself was the Levites' portion and inheritance.",
+    "explanation_ta": "கர்த்தரே லேவியரின் பங்கும் சுதந்தரமுமாக இருப்பார் என்று தேவன் ஆரோனிடம் கூறினார்."
+  },
+  {
+    "quiz_date": "2027-03-08",
+    "sort_order": 3,
+    "question_en": "What did the Lord promise to do for the person who seeks Him in Psalm 35?",
+    "question_ta": "சங்கீதம் 35-ன்படி கர்த்தரைத் தேடுகிறவர்களுக்காக அவர் என்ன செய்வதாகக் கூறப்படுகிறது?",
+    "options_en": [
+      "Remove the need for prayer",
+      "Give every person an earthly throne",
+      "Let those who love His salvation continually say, The Lord be magnified",
+      "Make enemies praise evil"
+    ],
+    "options_ta": [
+      "ஜெபத்தின் தேவையை நீக்குவார்",
+      "ஒவ்வொருவருக்கும் பூமிக்குரிய சிங்காசனம் தருவார்",
+      "அவருடைய இரட்சிப்பை நேசிப்பவர்கள் கர்த்தர் மகிமைப்படுவாராக என்று எப்போதும் சொல்லும்படி செய்வார்",
+      "சத்துருக்கள் தீமையைப் புகழச் செய்வார்"
+    ],
+    "bible_reference": "Psalm 35:27",
+    "correct_option": "C",
+    "explanation_en": "The psalm calls those who delight in God's righteousness to rejoice and magnify Him.",
+    "explanation_ta": "தேவனுடைய நீதியில் மகிழ்கிறவர்கள் களிகூர்ந்து அவரை மகிமைப்படுத்தும்படி சங்கீதம் அழைக்கிறது."
+  },
+  {
+    "quiz_date": "2027-03-08",
+    "sort_order": 4,
+    "question_en": "Who was responsible for the sanctuary service and its holy objects among the Levites?",
+    "question_ta": "லேவியரில் பரிசுத்த ஸ்தல ஊழியத்திற்கும் அதன் பரிசுத்தப் பொருட்களுக்கும் யார் பொறுப்பானவர்கள்?",
+    "options_en": [
+      "Every Israelite family equally",
+      "The priests and Levites according to their appointed duties",
+      "The king alone",
+      "Foreign visitors"
+    ],
+    "options_ta": [
+      "ஒவ்வொரு இஸ்ரவேல் குடும்பமும் சமமாக",
+      "தங்களுக்கு நியமிக்கப்பட்ட பணிகளின்படி ஆசாரியர்களும் லேவியரும்",
+      "ராஜா மட்டுமே",
+      "அந்நிய பார்வையாளர்கள்"
+    ],
+    "bible_reference": "Numbers 18:1–7",
+    "correct_option": "B",
+    "explanation_en": "God assigned distinct responsibilities to Aaron, his sons, and the Levites.",
+    "explanation_ta": "ஆரோனுக்கும் அவருடைய குமாரர்களுக்கும் லேவியருக்கும் தேவன் தனித்தனி பொறுப்புகளை அளித்தார்."
+  },
+  {
+    "quiz_date": "2027-03-08",
+    "sort_order": 5,
+    "question_en": "Why were the Levites given tithes from Israel?",
+    "question_ta": "இஸ்ரவேலரிடமிருந்து தசமபாகங்கள் லேவியருக்கு ஏன் கொடுக்கப்பட்டன?",
+    "options_en": [
+      "To build private houses outside Israel",
+      "To make them kings",
+      "To pay for the army's horses",
+      "As provision for their service because they had no land inheritance"
+    ],
+    "options_ta": [
+      "இஸ்ரவேலுக்கு வெளியே தனி வீடுகள் கட்ட",
+      "அவர்களை ராஜாக்களாக்க",
+      "படையின் குதிரைகளுக்குப் பணம் செலுத்த",
+      "அவர்களுக்கு நிலச் சுதந்தரம் இல்லாததால் ஊழியத்திற்கான ஆதரவாக"
+    ],
+    "bible_reference": "Numbers 18:21–24",
+    "correct_option": "D",
+    "explanation_en": "The tithe supported the Levites in their assigned service to the Lord.",
+    "explanation_ta": "கர்த்தருக்காக நியமிக்கப்பட்ட ஊழியத்தைச் செய்ய தசமபாகம் லேவியருக்கு ஆதரவாக அளிக்கப்பட்டது."
+  },
+  {
+    "quiz_date": "2027-03-09",
+    "sort_order": 1,
+    "question_en": "What did Jesus read in the synagogue at Nazareth?",
+    "question_ta": "நாசரேத்தின் ஜெபஆலயத்தில் இயேசு எதை வாசித்தார்?",
+    "options_en": [
+      "The genealogy of David",
+      "The passage from Isaiah about the Spirit of the Lord and good news to the poor",
+      "The laws about the tabernacle",
+      "The song of Moses"
+    ],
+    "options_ta": [
+      "தாவீதின் வம்சவரலாறு",
+      "கர்த்தருடைய ஆவியும் ஏழைகளுக்கு நற்செய்தியும் பற்றிய ஏசாயாவின் பகுதி",
+      "ஆசரிப்புக் கூடாரத்தின் சட்டங்கள்",
+      "மோசேயின் பாடல்"
+    ],
+    "bible_reference": "Luke 4:16–19",
+    "correct_option": "B",
+    "explanation_en": "Jesus read the prophetic passage describing His Spirit-anointed mission.",
+    "explanation_ta": "தம்முடைய ஆவியால் அபிஷேகிக்கப்பட்ட ஊழியத்தை விவரிக்கும் தீர்க்கதரிசனப் பகுதியை இயேசு வாசித்தார்."
+  },
+  {
+    "quiz_date": "2027-03-09",
+    "sort_order": 2,
+    "question_en": "What was the water of purification in Numbers 19 made from?",
+    "question_ta": "எண்ணாகமம் 19-ல் சுத்திகரிப்புக்கான தண்ணீர் எதிலிருந்து ஆயத்தப்படுத்தப்பட்டது?",
+    "options_en": [
+      "Water from the Nile",
+      "Olive oil and flour",
+      "The blood of a lamb only",
+      "The ashes of a red heifer mixed with water"
+    ],
+    "options_ta": [
+      "நைல் நதியின் தண்ணீர்",
+      "ஒலிவ எண்ணெயும் மாவும்",
+      "ஆட்டுக்குட்டியின் இரத்தம் மட்டுமே",
+      "சிவப்பான கிடாரியின் சாம்பலைத் தண்ணீருடன் கலந்து"
+    ],
+    "bible_reference": "Numbers 19:1–9",
+    "correct_option": "D",
+    "explanation_en": "The ashes of the red heifer were kept for the water of purification.",
+    "explanation_ta": "சுத்திகரிப்புக்கான தண்ணீருக்காக சிவப்பான கிடாரியின் சாம்பல் வைக்கப்பட்டது."
+  },
+  {
+    "quiz_date": "2027-03-09",
+    "sort_order": 3,
+    "question_en": "What came out when Moses struck the rock at Meribah?",
+    "question_ta": "மெரிபாவில் மோசே கன்மலையை அடித்தபோது அதிலிருந்து என்ன வந்தது?",
+    "options_en": [
+      "Manna",
+      "Oil",
+      "Water",
+      "Fire"
+    ],
+    "options_ta": [
+      "மன்னா",
+      "எண்ணெய்",
+      "தண்ணீர்",
+      "அக்கினி"
+    ],
+    "bible_reference": "Numbers 20:7–11",
+    "correct_option": "C",
+    "explanation_en": "Water came abundantly from the rock for the congregation and their animals.",
+    "explanation_ta": "சபையாருக்கும் அவர்களுடைய மிருகங்களுக்கும் கன்மலையிலிருந்து மிகுதியான தண்ணீர் வந்தது."
+  },
+  {
+    "quiz_date": "2027-03-09",
+    "sort_order": 4,
+    "question_en": "Why did Jesus say the Spirit of the Lord had anointed Him?",
+    "question_ta": "கர்த்தருடைய ஆவி தம்மை அபிஷேகம் செய்ததன் நோக்கம் என்ன என்று இயேசு கூறினார்?",
+    "options_en": [
+      "To preach good news, proclaim liberty, and give sight to the blind",
+      "To become a political ruler",
+      "To collect taxes",
+      "To build a fortress"
+    ],
+    "options_ta": [
+      "நற்செய்தியை அறிவிக்கவும் விடுதலையைப் பிரசங்கிக்கவும் குருடருக்குப் பார்வை அளிக்கவும்",
+      "அரசியல் ஆட்சியாளராக ஆக",
+      "வரி வசூலிக்க",
+      "கோட்டை கட்ட"
+    ],
+    "bible_reference": "Luke 4:18–19",
+    "correct_option": "A",
+    "explanation_en": "Jesus described His mission as bringing good news, freedom, and healing.",
+    "explanation_ta": "நற்செய்தி, விடுதலை, சுகம் ஆகியவற்றைக் கொண்டுவருவதே தமது ஊழியம் என்று இயேசு விவரித்தார்."
+  },
+  {
+    "quiz_date": "2027-03-09",
+    "sort_order": 5,
+    "question_en": "What did the people do when Moses and Aaron failed to honour God at the waters of Meribah?",
+    "question_ta": "மெரிபாவின் தண்ணீரருகே மோசேயும் ஆரோனும் தேவனை மகிமைப்படுத்தத் தவறியதால் அவர்களுக்கு என்ன நேர்ந்தது?",
+    "options_en": [
+      "They were sent to Egypt",
+      "They were made kings",
+      "They were told they would not bring the congregation into the promised land",
+      "They were given a new tabernacle"
+    ],
+    "options_ta": [
+      "அவர்கள் எகிப்துக்கு அனுப்பப்பட்டார்கள்",
+      "அவர்கள் ராஜாக்களாக்கப்பட்டார்கள்",
+      "சபையாரை வாக்குத்தத்த தேசத்திற்குள் அழைத்துச் செல்லமாட்டார்கள் என்று அவர்களிடம் கூறப்பட்டது",
+      "அவர்களுக்கு புதிய ஆசரிப்புக் கூடாரம் கொடுக்கப்பட்டது"
+    ],
+    "bible_reference": "Numbers 20:12",
+    "correct_option": "C",
+    "explanation_en": "God said Moses and Aaron had not trusted Him to honour Him before Israel.",
+    "explanation_ta": "இஸ்ரவேலருக்கு முன்பாகத் தம்மைப் பரிசுத்தப்படுத்தும்படி மோசேயும் ஆரோனும் தம்மை நம்பவில்லை என்று தேவன் கூறினார்."
+  },
+  {
+    "quiz_date": "2027-03-10",
+    "sort_order": 1,
+    "question_en": "What did Jesus do when Simon Peter said he was a sinful man?",
+    "question_ta": "தான் பாவியான மனிதன் என்று சீமோன் பேதுரு கூறியபோது இயேசு என்ன செய்தார்?",
+    "options_en": [
+      "He told him not to fear and that he would catch people",
+      "He sent him away permanently",
+      "He asked him to become a tax collector",
+      "He refused to speak to him"
+    ],
+    "options_ta": [
+      "பயப்படாதே; இனிமேல் மனிதரைப் பிடிப்பாய் என்று கூறினார்",
+      "அவரை நிரந்தரமாக அனுப்பிவிட்டார்",
+      "அவரை வரிவசூலிப்பவராக மாறச் சொன்னார்",
+      "அவருடன் பேச மறுத்தார்"
+    ],
+    "bible_reference": "Luke 5:8–10",
+    "correct_option": "A",
+    "explanation_en": "Jesus called Peter from fishing to a mission of gathering people.",
+    "explanation_ta": "மீன்பிடித்துக்கொண்டிருந்த பேதுருவை ஜனங்களைச் சேர்க்கும் ஊழியத்திற்கு இயேசு அழைத்தார்."
+  },
+  {
+    "quiz_date": "2027-03-10",
+    "sort_order": 2,
+    "question_en": "What did Moses make at God's command to provide healing for those bitten by serpents?",
+    "question_ta": "சர்ப்பங்களால் கடிக்கப்பட்டவர்களுக்கு சுகம் கிடைக்க தேவனுடைய கட்டளையின்படி மோசே எதைச் செய்தார்?",
+    "options_en": [
+      "A wooden ark",
+      "A golden calf",
+      "A silver crown",
+      "A bronze serpent set on a pole"
+    ],
+    "options_ta": [
+      "மரத்தினால் செய்யப்பட்ட பேழை",
+      "பொன்னான கன்றுக்குட்டி",
+      "வெள்ளிக் கிரீடம்",
+      "கம்பத்தின் மேல் வைக்கப்பட்ட வெண்கலச் சர்ப்பம்"
+    ],
+    "bible_reference": "Numbers 21:8–9",
+    "correct_option": "D",
+    "explanation_en": "Those who looked at the bronze serpent lived, according to God's instruction.",
+    "explanation_ta": "தேவனுடைய கட்டளையின்படி வெண்கலச் சர்ப்பத்தைப் பார்த்தவர்கள் உயிர்பிழைத்தார்கள்."
+  },
+  {
+    "quiz_date": "2027-03-10",
+    "sort_order": 3,
+    "question_en": "Who was summoned by Balak to curse Israel?",
+    "question_ta": "இஸ்ரவேலைச் சபிக்கும்படி பாலாக் யாரை அழைத்தான்?",
+    "options_en": [
+      "Moses",
+      "Balaam",
+      "Aaron",
+      "Joshua"
+    ],
+    "options_ta": [
+      "மோசே",
+      "பிலேயாம்",
+      "ஆரோன்",
+      "யோசுவா"
+    ],
+    "bible_reference": "Numbers 22:5–6",
+    "correct_option": "B",
+    "explanation_en": "Balak sent for Balaam because he wanted Israel cursed.",
+    "explanation_ta": "இஸ்ரவேலைச் சபிக்க விரும்பியதால் பாலாக் பிலேயாமை அழைத்தான்."
+  },
+  {
+    "quiz_date": "2027-03-10",
+    "sort_order": 4,
+    "question_en": "What did the friends of the paralysed man do to bring him to Jesus?",
+    "question_ta": "திமிர்வாதக்காரனை இயேசுவிடம் கொண்டுவர அவனுடைய நண்பர்கள் என்ன செய்தார்கள்?",
+    "options_en": [
+      "They waited outside the city",
+      "They carried him across the sea",
+      "They asked him to walk alone",
+      "They lowered him through the roof"
+    ],
+    "options_ta": [
+      "நகரத்திற்கு வெளியே காத்திருந்தார்கள்",
+      "அவனை கடல் வழியாகச் சுமந்துவந்தார்கள்",
+      "அவனைத் தனியாக நடக்கச் சொன்னார்கள்",
+      "கூரையைப் பிரித்து அவனை உள்ளே இறக்கினார்கள்"
+    ],
+    "bible_reference": "Luke 5:18–20",
+    "correct_option": "D",
+    "explanation_en": "The men opened the roof and lowered their friend before Jesus because of their faith.",
+    "explanation_ta": "தங்கள் விசுவாசத்தினால் அந்த மனிதர்கள் கூரையைத் திறந்து நண்பனை இயேசுவுக்கு முன்பாக இறக்கினார்கள்."
+  },
+  {
+    "quiz_date": "2027-03-10",
+    "sort_order": 5,
+    "question_en": "What does Psalm 36 say is the fountain of life?",
+    "question_ta": "சங்கீதம் 36-ன்படி ஜீவ ஊற்று எது?",
+    "options_en": [
+      "In human wisdom",
+      "With God",
+      "In earthly riches",
+      "In military strength"
+    ],
+    "options_ta": [
+      "மனித ஞானத்தில்",
+      "தேவனிடத்தில்",
+      "பூமிக்குரிய செல்வத்தில்",
+      "இராணுவ வல்லமையில்"
+    ],
+    "bible_reference": "Psalm 36:9",
+    "correct_option": "B",
+    "explanation_en": "The psalm declares that with God is the fountain of life and in His light we see light.",
+    "explanation_ta": "ஜீவ ஊற்று தேவனிடத்தில் இருக்கிறது; அவருடைய வெளிச்சத்தில் நாம் வெளிச்சத்தைக் காண்கிறோம் என்று சங்கீதம் அறிவிக்கிறது."
+  },
+  {
+    "quiz_date": "2027-03-11",
+    "sort_order": 1,
+    "question_en": "What did Balaam's donkey do when it saw the angel of the Lord?",
+    "question_ta": "கர்த்தருடைய தூதனைக் கண்டபோது பிலேயாமின் கழுதை என்ன செய்தது?",
+    "options_en": [
+      "It turned aside and later lay down under Balaam",
+      "It ran into the sea",
+      "It carried Balaam to Egypt",
+      "It spoke to Balak"
+    ],
+    "options_ta": [
+      "விலகிச் சென்று பின்னர் பிலேயாமின் கீழே படுத்துக்கொண்டது",
+      "கடலுக்குள் ஓடியது",
+      "பிலேயாமை எகிப்துக்குக் கொண்டுசென்றது",
+      "பாலாக்கிடம் பேசியது"
+    ],
+    "bible_reference": "Numbers 22:22–27",
+    "correct_option": "A",
+    "explanation_en": "The donkey saw the angel blocking the way and refused to continue.",
+    "explanation_ta": "வழியை மறித்திருந்த தூதனைக் கழுதை கண்டு தொடர்ந்து செல்ல மறுத்தது."
+  },
+  {
+    "quiz_date": "2027-03-11",
+    "sort_order": 2,
+    "question_en": "What did Balaam finally say about Israel when God put a word in his mouth?",
+    "question_ta": "தேவன் தமது வார்த்தையை பிலேயாமின் வாயில் வைத்தபோது அவன் இஸ்ரவேலைப் பற்றி இறுதியில் என்ன கூறினான்?",
+    "options_en": [
+      "He told them to return to Egypt",
+      "He cursed Israel as Balak requested",
+      "He blessed Israel instead of cursing them",
+      "He declared that Israel had no future"
+    ],
+    "options_ta": [
+      "அவர்கள் எகிப்துக்குத் திரும்பும்படி சொன்னான்",
+      "பாலாக் கேட்டபடி இஸ்ரவேலைச் சபித்தான்",
+      "பாலாக் கேட்டபடி சபிக்காமல் இஸ்ரவேலை ஆசீர்வதித்தான்",
+      "இஸ்ரவேலுக்கு எதிர்காலம் இல்லை என்று அறிவித்தான்"
+    ],
+    "bible_reference": "Numbers 23:7–12",
+    "correct_option": "C",
+    "explanation_en": "God caused Balaam to speak blessing rather than the curse Balak desired.",
+    "explanation_ta": "பாலாக் விரும்பிய சாபத்திற்குப் பதிலாக ஆசீர்வாதத்தைப் பேசும்படி தேவன் பிலேயாமை நடத்தினார்."
+  },
+  {
+    "quiz_date": "2027-03-11",
+    "sort_order": 3,
+    "question_en": "According to Psalm 37, what should believers commit to the Lord?",
+    "question_ta": "சங்கீதம் 37-ன்படி விசுவாசிகள் எதை கர்த்தரிடம் ஒப்புக்கொடுக்க வேண்டும்?",
+    "options_en": [
+      "Their way",
+      "Their enemies' wealth",
+      "Their neighbours' property",
+      "Their past achievements only"
+    ],
+    "options_ta": [
+      "தங்கள் வழியை",
+      "சத்துருக்களின் செல்வத்தை",
+      "அயலாரின் சொத்தை",
+      "கடந்த சாதனைகளை மட்டும்"
+    ],
+    "bible_reference": "Psalm 37:5",
+    "correct_option": "A",
+    "explanation_en": "The psalm calls believers to commit their way to the Lord and trust Him.",
+    "explanation_ta": "தங்கள் வழியை கர்த்தரிடம் ஒப்புக்கொடுத்து அவரை நம்பும்படி சங்கீதம் விசுவாசிகளை அழைக்கிறது."
+  },
+  {
+    "quiz_date": "2027-03-11",
+    "sort_order": 4,
+    "question_en": "What happened when Aaron's staff was kept before the testimony?",
+    "question_ta": "சாட்சிப்பெட்டிக்கு முன்பாக ஆரோனின் கோல் வைக்கப்பட்டபோது என்ன நடந்தது?",
+    "options_en": [
+      "It caught fire",
+      "It became a stone",
+      "It disappeared",
+      "It budded and produced almonds"
+    ],
+    "options_ta": [
+      "அது தீப்பற்றியது",
+      "அது கல்லாக மாறியது",
+      "அது மறைந்துபோனது",
+      "அது துளிர்த்து வாதுமைப் பழங்களைத் தந்தது"
+    ],
+    "bible_reference": "Numbers 17:8",
+    "correct_option": "D",
+    "explanation_en": "The budding staff was a sign of God's chosen priesthood.",
+    "explanation_ta": "துளிர்த்த கோல் தேவனால் தேர்ந்தெடுக்கப்பட்ட ஆசாரியத்துவத்தின் அடையாளமாக இருந்தது."
+  },
+  {
+    "quiz_date": "2027-03-11",
+    "sort_order": 5,
+    "question_en": "What is the promise in Psalm 37 about those who delight themselves in the Lord?",
+    "question_ta": "கர்த்தரிடத்தில் மனமகிழ்ச்சியாயிருப்பவர்களைப் பற்றி சங்கீதம் 37-ல் உள்ள வாக்குத்தத்தம் என்ன?",
+    "options_en": [
+      "They will never need to work",
+      "He will give them the desires of their heart",
+      "They will rule every nation",
+      "They will never face opposition"
+    ],
+    "options_ta": [
+      "அவர்கள் ஒருபோதும் வேலை செய்யத் தேவையில்லை",
+      "அவர்களுடைய இருதயத்தின் விருப்பங்களை அவர் நிறைவேற்றுவார்",
+      "அவர்கள் எல்லா ஜாதிகளையும் ஆள்வார்கள்",
+      "அவர்கள் ஒருபோதும் எதிர்ப்பைச் சந்திக்கமாட்டார்கள்"
+    ],
+    "bible_reference": "Psalm 37:4",
+    "correct_option": "B",
+    "explanation_en": "The verse calls people to delight in the Lord, who shapes and fulfils their desires.",
+    "explanation_ta": "கர்த்தரிடத்தில் மனமகிழ்ச்சியாயிருக்கும்படி வசனம் அழைக்கிறது; அவர் அவர்களுடைய விருப்பங்களை உருவாக்கி நிறைவேற்றுகிறார்."
   }
 ]
