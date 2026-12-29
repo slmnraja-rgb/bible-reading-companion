@@ -11548,5 +11548,775 @@
     "correct_option": "B",
     "explanation_en": "David praised God as his defence, strength, and refuge in trouble.",
     "explanation_ta": "துன்பத்தில் தேவனைத் தன் அரணாகவும் பெலனாகவும் அடைக்கலமாகவும் தாவீது துதித்தார்."
+  },
+  {
+    "quiz_date": "2027-04-23",
+    "sort_order": 1,
+    "question_en": "In John 12, what did Mary use to anoint Jesus' feet?",
+    "question_ta": "யோவான 12-ஆம் அதிகாரத்தில் மரியாள் இயேசுவின் பாதங்களை எதினால் அபிஷேகம் செய்தாள்?",
+    "options_en": [
+      "A jar of costly perfume",
+      "Olive oil",
+      "Water",
+      "Spices mixed with wine"
+    ],
+    "options_ta": [
+      "விலையுயர்ந்த நறுமணத் தைலம்",
+      "ஒலிவ எண்ணெய்",
+      "தண்ணீர்",
+      "திராட்சரசத்துடன் கலந்த வாசனைப்பொருட்கள்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "John 12:3",
+    "explanation_en": "Mary poured costly perfume on Jesus' feet and wiped them with her hair.",
+    "explanation_ta": "மரியாள் விலையுயர்ந்த நறுமணத் தைலத்தை இயேசுவின் பாதங்களில் ஊற்றி, தன் தலைமயிரால் துடைத்தாள்."
+  },
+  {
+    "quiz_date": "2027-04-23",
+    "sort_order": 2,
+    "question_en": "What did Jesus say would happen if a grain of wheat falls into the ground and dies?",
+    "question_ta": "கோதுமை மணி நிலத்தில் விழுந்து செத்தால் என்ன விளையும் என்று இயேசு கூறினார்?",
+    "options_en": [
+      "It remains alone",
+      "It produces much fruit",
+      "It becomes a tree immediately",
+      "It is carried away"
+    ],
+    "options_ta": [
+      "அது தனியாகவே இருக்கும்",
+      "அது மிகுந்த பலனைத் தரும்",
+      "உடனே மரமாகிவிடும்",
+      "அது அடித்துச் செல்லப்படும்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "John 12:24",
+    "explanation_en": "Jesus used the grain of wheat to explain that life and fruitfulness come through surrender and death.",
+    "explanation_ta": "கோதுமை மணியின் உவமையால், தன்னை ஒப்புக்கொடுத்தலின் வழியாகவே வாழ்வும் பலனும் உண்டாகும் என்று இயேசு விளக்கினார்."
+  },
+  {
+    "quiz_date": "2027-04-23",
+    "sort_order": 3,
+    "question_en": "In Judges 15, what did Samson use to strike down the Philistines?",
+    "question_ta": "நியாயாதிபதிகள் 15-ஆம் அதிகாரத்தில் பெலிஸ்தியரை முறியடிக்க சிம்சோன் எதைப் பயன்படுத்தினான்?",
+    "options_en": [
+      "A bronze sword",
+      "A shepherd's staff",
+      "A fresh jawbone of a donkey",
+      "A sling"
+    ],
+    "options_ta": [
+      "வெண்கல வாள்",
+      "மேய்ப்பனின் கோல்",
+      "கழுதையின் பச்சைத் தாடை எலும்பு",
+      "கவண்"
+    ],
+    "correct_option": "C",
+    "bible_reference": "Judges 15:15",
+    "explanation_en": "Samson found a fresh jawbone of a donkey and used it in the battle.",
+    "explanation_ta": "சிம்சோன் ஒரு கழுதையின் பச்சைத் தாடை எலும்பைக் கண்டெடுத்து போரில் பயன்படுத்தினான்."
+  },
+  {
+    "quiz_date": "2027-04-23",
+    "sort_order": 4,
+    "question_en": "What name did Samson give to the place where he called on the Lord for water?",
+    "question_ta": "தண்ணீருக்காக கர்த்தரை நோக்கிக் கூப்பிட்ட இடத்திற்கு சிம்சோன் என்ன பெயரிட்டான்?",
+    "options_en": [
+      "Bethlehem",
+      "Zorah",
+      "En-hakkore",
+      "Mizpah"
+    ],
+    "options_ta": [
+      "பெத்லெகேம்",
+      "சோரா",
+      "ஏன்-அக்கோரே",
+      "மிஸ்பா"
+    ],
+    "correct_option": "C",
+    "bible_reference": "Judges 15:18-19",
+    "explanation_en": "The place was called En-hakkore because Samson called to the Lord there.",
+    "explanation_ta": "அங்கே சிம்சோன் கர்த்தரை நோக்கிக் கூப்பிட்டதால் அந்த இடம் ஏன்-அக்கோரே என்று அழைக்கப்பட்டது."
+  },
+  {
+    "quiz_date": "2027-04-23",
+    "sort_order": 5,
+    "question_en": "What was the source of Samson's great strength, as the story repeatedly shows?",
+    "question_ta": "சிம்சோனின் மிகுந்த பெலத்தின் ஆதாரம் எது என்பதை அந்தச் சம்பவங்கள் காட்டுகின்றன?",
+    "options_en": [
+      "His own military training",
+      "The Spirit of the Lord coming upon him",
+      "His physical size alone",
+      "The strength of his family"
+    ],
+    "options_ta": [
+      "அவனுடைய இராணுவப் பயிற்சி",
+      "கர்த்தருடைய ஆவி அவன்மேல் வந்தது",
+      "அவனுடைய உடல் வலிமை மட்டும்",
+      "அவனுடைய குடும்பத்தின் பலம்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Judges 15:14; 16:20",
+    "explanation_en": "The narrative connects Samson's strength with the Lord's empowering Spirit, not merely human ability.",
+    "explanation_ta": "சிம்சோனின் பெலத்தை மனிதத் திறமையுடன் மட்டும் அல்ல, கர்த்தருடைய ஆவியின் வல்லமையுடன் வேதாகமம் தொடர்புபடுத்துகிறது."
+  },
+  {
+    "quiz_date": "2027-04-24",
+    "sort_order": 1,
+    "question_en": "At the Last Supper, what did Jesus do to teach His disciples humble service?",
+    "question_ta": "இறுதி இராப்போஜனத்தின்போது தாழ்மையான சேவையைப் போதிக்க இயேசு என்ன செய்தார்?",
+    "options_en": [
+      "He washed the disciples' feet",
+      "He gave each disciple a crown",
+      "He asked them to leave the room",
+      "He prepared a feast alone"
+    ],
+    "options_ta": [
+      "சீஷர்களின் கால்களைக் கழுவினார்",
+      "ஒவ்வொரு சீஷருக்கும் கிரீடம் கொடுத்தார்",
+      "அறையை விட்டு வெளியேறச் சொன்னார்",
+      "தனியாக விருந்தை ஆயத்தப்படுத்தினார்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "John 13:4-5",
+    "explanation_en": "Jesus took the servant's place and washed His disciples' feet.",
+    "explanation_ta": "இயேசு வேலைக்காரனின் நிலையை ஏற்று தமது சீஷர்களின் கால்களைக் கழுவினார்."
+  },
+  {
+    "quiz_date": "2027-04-24",
+    "sort_order": 2,
+    "question_en": "According to Jesus, how would people recognize His disciples?",
+    "question_ta": "இயேசுவின் சீஷர்களை மக்கள் எதினால் அடையாளம் காண்பார்கள் என்று அவர் கூறினார்?",
+    "options_en": [
+      "By their wealth",
+      "By their knowledge of Roman law",
+      "By their love for one another",
+      "By their public ceremonies"
+    ],
+    "options_ta": [
+      "அவர்களுடைய செல்வத்தினால்",
+      "ரோம சட்ட அறிவினால்",
+      "ஒருவரிடத்தில் ஒருவர் கொண்டிருக்கும் அன்பினால்",
+      "பொது சடங்குகளினால்"
+    ],
+    "correct_option": "C",
+    "bible_reference": "John 13:34-35",
+    "explanation_en": "Mutual love would be the visible mark of Jesus' disciples.",
+    "explanation_ta": "ஒருவருக்கொருவர் காட்டும் அன்பே இயேசுவின் சீஷர்களுக்கான வெளிப்படையான அடையாளமாக இருக்கும்."
+  },
+  {
+    "quiz_date": "2027-04-24",
+    "sort_order": 3,
+    "question_en": "In Judges 17, what did Micah make and place in his house?",
+    "question_ta": "நியாயாதிபதிகள் 17-ஆம் அதிகாரத்தில் மீகா தன் வீட்டில் எதைச் செய்து வைத்தான்?",
+    "options_en": [
+      "A bronze altar only",
+      "A carved image and other religious objects",
+      "A royal throne",
+      "A tabernacle for the whole nation"
+    ],
+    "options_ta": [
+      "வெண்கல பலிபீடம் மட்டும்",
+      "செதுக்கப்பட்ட விக்கிரகமும் பிற மதப் பொருட்களும்",
+      "அரச சிங்காசனம்",
+      "முழு தேசத்திற்கான ஆசரிப்புக்கூடாரம்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Judges 17:4-5",
+    "explanation_en": "Micah made a carved image and an ephod and household gods, revealing Israel's spiritual confusion.",
+    "explanation_ta": "மீகா ஒரு செதுக்கப்பட்ட விக்கிரகத்தையும் ஏபோத்தையும் வீட்டுத் தெய்வங்களையும் செய்தான்; இது இஸ்ரவேலின் ஆவிக்குரிய குழப்பத்தைக் காட்டுகிறது."
+  },
+  {
+    "quiz_date": "2027-04-24",
+    "sort_order": 4,
+    "question_en": "What did the people of Dan take from Micah in Judges 18?",
+    "question_ta": "நியாயாதிபதிகள் 18-ஆம் அதிகாரத்தில் தாணியர் மீகாவிடமிருந்து எதை எடுத்துச் சென்றார்கள்?",
+    "options_en": [
+      "His fields and cattle",
+      "His silver and clothing",
+      "His carved image, ephod and household gods",
+      "His house and family"
+    ],
+    "options_ta": [
+      "அவனுடைய வயல்களையும் கால்நடைகளையும்",
+      "அவனுடைய வெள்ளியையும் ஆடைகளையும்",
+      "அவனுடைய விக்கிரகம், ஏபோத்து, வீட்டுத் தெய்வங்கள் ஆகியவற்றை",
+      "அவனுடைய வீட்டையும் குடும்பத்தையும்"
+    ],
+    "correct_option": "C",
+    "bible_reference": "Judges 18:17-20",
+    "explanation_en": "The Danites took Micah's religious objects and persuaded the young Levite to go with them.",
+    "explanation_ta": "தாணியர் மீகாவின் மதப் பொருட்களை எடுத்துக்கொண்டு, அந்த இளம் லேவியனையும் தங்களுடன் வரச் செய்தார்கள்."
+  },
+  {
+    "quiz_date": "2027-04-24",
+    "sort_order": 5,
+    "question_en": "What did David ask God to do in Psalm 60 after describing the nation's trouble?",
+    "question_ta": "சங்கீதம் 60-இல் தேசத்தின் துன்பத்தைச் சொன்னபின் தாவீது தேவனிடம் என்ன வேண்டினார்?",
+    "options_en": [
+      "Restore and help the people",
+      "Give him a palace",
+      "Make him famous among nations",
+      "Remove every enemy forever"
+    ],
+    "options_ta": [
+      "ஜனங்களைச் சீர்ப்படுத்தி உதவும்படி",
+      "தனக்கு அரண்மனை கொடுக்கும்படி",
+      "தேசங்களுக்குள் புகழ்பெறச் செய்யும்படி",
+      "எல்லா எதிரிகளையும் என்றென்றும் அகற்றும்படி"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Psalm 60:1-5",
+    "explanation_en": "David pleaded for God to restore His people and save them with His right hand.",
+    "explanation_ta": "தேவன் தமது ஜனங்களைச் சீர்ப்படுத்தி, தமது வலதுகரத்தால் இரட்சிக்க வேண்டும் என்று தாவீது வேண்டினார்."
+  },
+  {
+    "quiz_date": "2027-04-25",
+    "sort_order": 1,
+    "question_en": "In Judges 19, which town did the Levite initially avoid staying in because it was not an Israelite town?",
+    "question_ta": "நியாயாதிபதிகள் 19-ஆம் அதிகாரத்தில் இஸ்ரவேலரல்லாத ஊர் என்பதால் லேவியன் முதலில் தங்க விரும்பாத ஊர் எது?",
+    "options_en": [
+      "Jerusalem",
+      "Gibeah",
+      "Jebus",
+      "Shiloh"
+    ],
+    "options_ta": [
+      "எருசலேம்",
+      "கிபியா",
+      "எபூஸ்",
+      "சீலோ"
+    ],
+    "correct_option": "C",
+    "bible_reference": "Judges 19:10-12",
+    "explanation_en": "The servant suggested staying in Jebus, but the Levite preferred to continue to an Israelite town.",
+    "explanation_ta": "வேலைக்காரன் எபூசில் தங்கலாம் என்றான்; ஆனால் லேவியன் இஸ்ரவேலரின் ஊருக்குச் செல்ல விரும்பினான்."
+  },
+  {
+    "quiz_date": "2027-04-25",
+    "sort_order": 2,
+    "question_en": "What terrible event in Gibeah led the Levite to send a message throughout Israel?",
+    "question_ta": "கிபியாவில் நடந்த எந்தக் கொடூரச் சம்பவம் இஸ்ரவேல் முழுவதும் செய்தி அனுப்ப லேவியனைத் தூண்டியது?",
+    "options_en": [
+      "The theft of the ark",
+      "The abuse and death of his concubine",
+      "The destruction of the temple",
+      "The capture of the king"
+    ],
+    "options_ta": [
+      "பேழை திருடப்பட்டது",
+      "அவனுடைய மறுமனையாட்டி கொடுமைப்படுத்தப்பட்டு இறந்தது",
+      "ஆலயம் அழிக்கப்பட்டது",
+      "ராஜா சிறைபிடிக்கப்பட்டது"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Judges 19:25-29",
+    "explanation_en": "The grievous crime against the Levite's concubine was reported to the tribes of Israel.",
+    "explanation_ta": "லேவியனுடைய மறுமனையாட்டிக்கு எதிராக நடந்த கொடூரம் இஸ்ரவேல் கோத்திரங்களுக்கு அறிவிக்கப்பட்டது."
+  },
+  {
+    "quiz_date": "2027-04-25",
+    "sort_order": 3,
+    "question_en": "In Judges 20, what did the Israelites ask before going to battle against Benjamin?",
+    "question_ta": "நியாயாதிபதிகள் 20-ஆம் அதிகாரத்தில் பென்யமீனுக்கு எதிராகப் போரிடுவதற்கு முன் இஸ்ரவேலர் என்ன கேட்டார்கள்?",
+    "options_en": [
+      "Which tribe should go up first",
+      "Who should become king",
+      "Where to build a new temple",
+      "How many cities to capture"
+    ],
+    "options_ta": [
+      "முதலில் எந்தக் கோத்திரம் போக வேண்டும்",
+      "யார் ராஜாவாக வேண்டும்",
+      "புதிய ஆலயத்தை எங்கே கட்ட வேண்டும்",
+      "எத்தனை பட்டணங்களைக் கைப்பற்ற வேண்டும்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Judges 20:18",
+    "explanation_en": "They asked the Lord which tribe should go up first, and Judah was named.",
+    "explanation_ta": "முதலில் எந்தக் கோத்திரம் போக வேண்டும் என்று அவர்கள் கர்த்தரிடம் கேட்டார்கள்; யூதா என்று பதில் கிடைத்தது."
+  },
+  {
+    "quiz_date": "2027-04-25",
+    "sort_order": 4,
+    "question_en": "After the first two defeats, what did Israel do before the next battle?",
+    "question_ta": "முதல் இரண்டு தோல்விகளுக்குப் பிறகு அடுத்த போருக்கு முன் இஸ்ரவேலர் என்ன செய்தார்கள்?",
+    "options_en": [
+      "They made peace with Benjamin",
+      "They fasted, offered sacrifices and sought the Lord",
+      "They returned to their homes",
+      "They chose a new high priest"
+    ],
+    "options_ta": [
+      "பென்யமீனுடன் சமாதானம் செய்தார்கள்",
+      "உபவாசித்து பலி செலுத்தி கர்த்தரைத் தேடினார்கள்",
+      "தங்கள் வீடுகளுக்குத் திரும்பினார்கள்",
+      "புதிய பிரதான ஆசாரியனைத் தேர்ந்தெடுத்தார்கள்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Judges 20:26-28",
+    "explanation_en": "Israel humbled itself, fasted, offered offerings and inquired of the Lord.",
+    "explanation_ta": "இஸ்ரவேலர் தங்களைத் தாழ்த்தி, உபவாசித்து, பலிகளைச் செலுத்தி, கர்த்தரிடம் விசாரித்தார்கள்."
+  },
+  {
+    "quiz_date": "2027-04-25",
+    "sort_order": 5,
+    "question_en": "What does the repeated statement in Judges 21 reveal about Israel at that time?",
+    "question_ta": "அந்தக் காலத்தில் இஸ்ரவேலின் நிலையை நியாயாதிபதிகள் 21-இல் மீண்டும் வரும் கூற்று எதை வெளிப்படுத்துகிறது?",
+    "options_en": [
+      "Everyone followed the written law carefully",
+      "There was no king, and people did what seemed right to them",
+      "All tribes lived in perfect unity",
+      "The nation had no enemies"
+    ],
+    "options_ta": [
+      "எல்லாரும் எழுதப்பட்ட நியாயப்பிரமாணத்தை கவனமாகக் கடைப்பிடித்தார்கள்",
+      "ராஜா இல்லை; ஒவ்வொருவரும் தங்கள் பார்வைக்கு சரியானதைச் செய்தார்கள்",
+      "எல்லாக் கோத்திரங்களும் முழுமையான ஒற்றுமையுடன் வாழ்ந்தன",
+      "தேசத்திற்கு எதிரிகள் இல்லை"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Judges 21:25",
+    "explanation_en": "The closing statement describes a time of moral and spiritual disorder in Israel.",
+    "explanation_ta": "இந்த இறுதிக் கூற்று இஸ்ரவேலில் ஒழுக்க மற்றும் ஆவிக்குரிய சீர்கேடு நிலவிய காலத்தை விவரிக்கிறது."
+  },
+  {
+    "quiz_date": "2027-04-26",
+    "sort_order": 1,
+    "question_en": "What promise did Jesus give His disciples about the Father's house?",
+    "question_ta": "பிதாவின் வீட்டைக் குறித்து இயேசு தமது சீஷர்களுக்கு என்ன வாக்குத்தத்தம் கொடுத்தார்?",
+    "options_en": [
+      "There are many mansions, and He would prepare a place for them",
+      "They would never face trouble",
+      "They would rule over Rome",
+      "They would remain in Jerusalem forever"
+    ],
+    "options_ta": [
+      "அங்கே அநேக வாசஸ்தலங்கள் உண்டு; அவர்களுக்காக இடத்தை ஆயத்தப்படுத்தப் போகிறார்",
+      "அவர்கள் ஒருபோதும் துன்பத்தைச் சந்திக்கமாட்டார்கள்",
+      "அவர்கள் ரோமின் மேல் ஆட்சி செய்வார்கள்",
+      "அவர்கள் என்றென்றும் எருசலேமில் இருப்பார்கள்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "John 14:2-3",
+    "explanation_en": "Jesus promised to prepare a place and to come again to receive His followers.",
+    "explanation_ta": "தமக்குச் சொந்தமானவர்கள் இருக்கும்படி இடத்தை ஆயத்தப்படுத்தி, மீண்டும் வந்து அவர்களைச் சேர்த்துக்கொள்வதாக இயேசு வாக்குத்தத்தம் செய்தார்."
+  },
+  {
+    "quiz_date": "2027-04-26",
+    "sort_order": 2,
+    "question_en": "How did Jesus describe Himself in relation to the Father?",
+    "question_ta": "பிதாவுடன் தமக்குள்ள உறவைப் பற்றி இயேசு எவ்வாறு கூறினார்?",
+    "options_en": [
+      "The servant, the prophet and the king",
+      "The way, the truth and the life",
+      "The vine, the branch and the fruit",
+      "The shepherd, the gate and the field"
+    ],
+    "options_ta": [
+      "ஊழியக்காரன், தீர்க்கதரிசி, ராஜா",
+      "வழி, சத்தியம், ஜீவன்",
+      "திராட்சச்செடி, கொடி, கனி",
+      "மேய்ப்பன், வாசல், வயல்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "John 14:6",
+    "explanation_en": "Jesus declared that He is the way, the truth and the life, and that no one comes to the Father except through Him.",
+    "explanation_ta": "தாமே வழியும் சத்தியமும் ஜீவனுமாயிருக்கிறேன் என்றும் தம்மாலேயல்லாமல் ஒருவனும் பிதாவினிடத்தில் வரான் என்றும் இயேசு கூறினார்."
+  },
+  {
+    "quiz_date": "2027-04-26",
+    "sort_order": 3,
+    "question_en": "Which tribe was nearly wiped out in the events described in Judges 20–21?",
+    "question_ta": "நியாயாதிபதிகள் 20–21-ஆம் அதிகாரங்களில் விவரிக்கப்படும் சம்பவங்களில் ஏறக்குறைய அழிந்துபோன கோத்திரம் எது?",
+    "options_en": [
+      "Judah",
+      "Ephraim",
+      "Benjamin",
+      "Dan"
+    ],
+    "options_ta": [
+      "யூதா",
+      "எப்பிராயீம்",
+      "பென்யமீன்",
+      "தாண்"
+    ],
+    "correct_option": "C",
+    "bible_reference": "Judges 20:46-48; 21:6",
+    "explanation_en": "The tribe of Benjamin suffered devastating losses in the conflict with the other Israelites.",
+    "explanation_ta": "மற்ற இஸ்ரவேலருடனான போரில் பென்யமீன் கோத்திரம் மிகப்பெரிய இழப்பைச் சந்தித்தது."
+  },
+  {
+    "quiz_date": "2027-04-26",
+    "sort_order": 4,
+    "question_en": "When Naomi returned to Bethlehem, who accompanied her?",
+    "question_ta": "நகோமி பெத்லெகேமுக்குத் திரும்பியபோது அவளுடன் வந்தவர் யார்?",
+    "options_en": [
+      "Orpah",
+      "Ruth",
+      "Deborah",
+      "Hannah"
+    ],
+    "options_ta": [
+      "ஓர்பாள்",
+      "ரூத்",
+      "தேபோராள்",
+      "அன்னாள்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Ruth 1:16-19",
+    "explanation_en": "Ruth chose to remain with Naomi and travel with her to Bethlehem.",
+    "explanation_ta": "ரூத் நகோமியைவிட்டு பிரியாமல் அவளுடன் பெத்லெகேமுக்குச் செல்லத் தீர்மானித்தாள்."
+  },
+  {
+    "quiz_date": "2027-04-26",
+    "sort_order": 5,
+    "question_en": "In Psalm 61, what does David ask God to lead him to when his heart is overwhelmed?",
+    "question_ta": "சங்கீதம் 61-இல் தன் இருதயம் தளரும்போது தன்னை எதற்குக் கொண்டுபோகும்படி தாவீது தேவனிடம் கேட்கிறார்?",
+    "options_en": [
+      "A higher rock than himself",
+      "A wealthy city",
+      "A place of entertainment",
+      "A battlefield"
+    ],
+    "options_ta": [
+      "தன்னைவிட உயர்ந்த கன்மலைக்கு",
+      "செல்வமுள்ள பட்டணத்திற்கு",
+      "பொழுதுபோக்கு இடத்திற்கு",
+      "போர்க்களத்திற்கு"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Psalm 61:2",
+    "explanation_en": "David asks God to lead him to the rock that is higher than he is.",
+    "explanation_ta": "தன்னைவிட உயர்ந்த கன்மலையினிடத்திற்கு தன்னை நடத்தும்படி தாவீது தேவனிடம் வேண்டுகிறார்."
+  },
+  {
+    "quiz_date": "2027-04-27",
+    "sort_order": 1,
+    "question_en": "In John 15, what illustration does Jesus use to describe the relationship between Himself and His disciples?",
+    "question_ta": "யோவான் 15-ஆம் அதிகாரத்தில் தமக்கும் சீஷர்களுக்கும் உள்ள உறவை விளக்க இயேசு எந்த உவமையைப் பயன்படுத்துகிறார்?",
+    "options_en": [
+      "A king and his soldiers",
+      "A vine and its branches",
+      "A shepherd and his sheep",
+      "A builder and his house"
+    ],
+    "options_ta": [
+      "ராஜாவும் படைவீரர்களும்",
+      "திராட்சச்செடியும் அதன் கொடிகளும்",
+      "மேய்ப்பனும் ஆடுகளும்",
+      "கட்டிடக்காரனும் அவன் வீடும்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "John 15:1-5",
+    "explanation_en": "Jesus is the true vine, and His disciples are branches that must remain in Him to bear fruit.",
+    "explanation_ta": "இயேசு மெய்யான திராட்சச்செடி; அவருடைய சீஷர்கள் கனிகொடுக்க அவரில் நிலைத்திருக்க வேண்டிய கொடிகள்."
+  },
+  {
+    "quiz_date": "2027-04-27",
+    "sort_order": 2,
+    "question_en": "According to Jesus, what happens to a branch that remains in Him?",
+    "question_ta": "இயேசுவில் நிலைத்திருக்கும் கொடிக்கு என்ன நிகழும் என்று அவர் கூறினார்?",
+    "options_en": [
+      "It bears much fruit",
+      "It becomes independent",
+      "It no longer needs the vine",
+      "It produces fruit only once"
+    ],
+    "options_ta": [
+      "அது மிகுந்த கனிகொடுக்கும்",
+      "அது தனித்துச் செயல்படும்",
+      "அதற்கு திராட்சச்செடி இனி தேவையில்லை",
+      "ஒரே முறை மட்டுமே கனி கொடுக்கும்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "John 15:5",
+    "explanation_en": "Those who abide in Christ bear much fruit; apart from Him they can do nothing.",
+    "explanation_ta": "கிறிஸ்துவில் நிலைத்திருப்பவர்கள் மிகுந்த கனிகொடுப்பார்கள்; அவரைத் தவிர அவர்களால் ஒன்றும் செய்ய முடியாது."
+  },
+  {
+    "quiz_date": "2027-04-27",
+    "sort_order": 3,
+    "question_en": "What did Boaz tell Ruth to do while gathering grain?",
+    "question_ta": "கதிர்களைப் பொறுக்கும்போது ரூத்திடம் போவாஸ் என்ன செய்யச் சொன்னான்?",
+    "options_en": [
+      "Go to another field",
+      "Stay close to his young women and remain in his field",
+      "Work only at night",
+      "Take grain without asking"
+    ],
+    "options_ta": [
+      "வேறொரு வயலுக்குச் செல்ல",
+      "அவனுடைய வேலைக்காரப் பெண்களோடு இருந்து அவனுடைய வயலில் பொறுக்க",
+      "இரவில் மட்டும் வேலை செய்ய",
+      "கேட்காமல் தானியத்தை எடுத்துக்கொள்ள"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Ruth 2:8-9",
+    "explanation_en": "Boaz instructed Ruth to stay in his field near his young women and provided protection for her.",
+    "explanation_ta": "தன் வேலைக்காரப் பெண்களுக்கு அருகில் தன் வயலிலேயே இருக்கும்படி போவாஸ் ரூத்திடம் கூறி அவளுக்குப் பாதுகாப்பளித்தான்."
+  },
+  {
+    "quiz_date": "2027-04-27",
+    "sort_order": 4,
+    "question_en": "What did Ruth ask Boaz to spread over her in Ruth 3?",
+    "question_ta": "ரூத் 3-ஆம் அதிகாரத்தில் தன் மேல் எதை விரிக்கும்படி ரூத் போவாஸிடம் கேட்டாள்?",
+    "options_en": [
+      "His garment",
+      "A blanket from the harvest",
+      "A royal robe",
+      "A tent curtain"
+    ],
+    "options_ta": [
+      "அவனுடைய வஸ்திரத்தின் ஓரத்தை",
+      "அறுவடைக்கான போர்வையை",
+      "ராஜ வஸ்திரத்தை",
+      "கூடாரத் திரையை"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Ruth 3:9",
+    "explanation_en": "Ruth asked Boaz to spread the corner of his garment over her as a close relative who could redeem her.",
+    "explanation_ta": "தன்னை மீட்கக்கூடிய நெருங்கிய உறவினராக, தன் வஸ்திரத்தின் ஓரத்தைத் தன் மேல் விரிக்கும்படி ரூத் போவாஸிடம் கேட்டாள்."
+  },
+  {
+    "quiz_date": "2027-04-27",
+    "sort_order": 5,
+    "question_en": "What does Jesus command His disciples to do in John 15:12?",
+    "question_ta": "யோவான் 15:12-இல் இயேசு தமது சீஷர்களுக்குக் கொடுத்த கட்டளை என்ன?",
+    "options_en": [
+      "Compete with one another",
+      "Love one another as He loved them",
+      "Avoid all people",
+      "Seek honour from rulers"
+    ],
+    "options_ta": [
+      "ஒருவரோடொருவர் போட்டியிட",
+      "அவர் அவர்களை நேசித்ததுபோல் ஒருவரையொருவர் நேசிக்க",
+      "எல்லா மக்களையும் தவிர்க்க",
+      "ஆட்சியாளர்களிடமிருந்து கனத்தைத் தேட"
+    ],
+    "correct_option": "B",
+    "bible_reference": "John 15:12",
+    "explanation_en": "Jesus commands His followers to love one another in the same self-giving way He loved them.",
+    "explanation_ta": "இயேசு தம்முடையவர்களை நேசித்ததுபோல் தியாக அன்புடன் ஒருவரையொருவர் நேசிக்கும்படி கட்டளையிடுகிறார்."
+  },
+  {
+    "quiz_date": "2027-04-28",
+    "sort_order": 1,
+    "question_en": "In John 16, what did Jesus promise the Holy Spirit would do regarding truth?",
+    "question_ta": "யோவான் 16-ஆம் அதிகாரத்தில் சத்தியத்தைக் குறித்து பரிசுத்த ஆவியானவர் என்ன செய்வார் என்று இயேசு வாக்குத்தத்தம் செய்தார்?",
+    "options_en": [
+      "Guide the disciples into all truth",
+      "Replace the Scriptures",
+      "Make every decision for them",
+      "Remove every memory"
+    ],
+    "options_ta": [
+      "சீஷர்களை எல்லாச் சத்தியத்திற்குள்ளும் நடத்துவார்",
+      "வேதவசனங்களை மாற்றுவார்",
+      "அவர்களுக்குப் பதிலாக எல்லா முடிவுகளையும் எடுப்பார்",
+      "எல்லா நினைவுகளையும் நீக்குவார்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "John 16:13",
+    "explanation_en": "The Spirit of truth would guide the disciples into all truth and declare what He hears.",
+    "explanation_ta": "சத்திய ஆவியானவர் சீஷர்களை எல்லாச் சத்தியத்திற்குள்ளும் நடத்தி, தாம் கேட்பதை அறிவிப்பார்."
+  },
+  {
+    "quiz_date": "2027-04-28",
+    "sort_order": 2,
+    "question_en": "What did Jesus say about the disciples' sorrow?",
+    "question_ta": "சீஷர்களுடைய துக்கத்தைக் குறித்து இயேசு என்ன கூறினார்?",
+    "options_en": [
+      "It would last forever",
+      "It would be turned into joy",
+      "It proved God had abandoned them",
+      "It could never be understood"
+    ],
+    "options_ta": [
+      "அது என்றென்றும் நீடிக்கும்",
+      "அது சந்தோஷமாக மாறும்",
+      "தேவன் அவர்களைக் கைவிட்டார் என்பதை அது நிரூபித்தது",
+      "அதை ஒருபோதும் புரிந்துகொள்ள முடியாது"
+    ],
+    "correct_option": "B",
+    "bible_reference": "John 16:20-22",
+    "explanation_en": "Jesus promised that their sorrow would become joy, like the joy after childbirth.",
+    "explanation_ta": "பிள்ளை பெற்றபின் உண்டாகும் சந்தோஷத்தைப்போல அவர்களுடைய துக்கம் சந்தோஷமாக மாறும் என்று இயேசு வாக்குத்தத்தம் செய்தார்."
+  },
+  {
+    "quiz_date": "2027-04-28",
+    "sort_order": 3,
+    "question_en": "In Ruth 4, what did Boaz do at the town gate to settle the matter of redemption?",
+    "question_ta": "ரூத் 4-ஆம் அதிகாரத்தில் மீட்பின் காரியத்தைத் தீர்மானிக்க போவாஸ் பட்டண வாசலில் என்ன செய்தான்?",
+    "options_en": [
+      "He spoke privately with Ruth only",
+      "He gathered elders and witnesses and settled the redemption publicly",
+      "He left Bethlehem",
+      "He asked the king to decide"
+    ],
+    "options_ta": [
+      "ரூத்துடன் மட்டும் இரகசியமாகப் பேசினான்",
+      "மூப்பர்களையும் சாட்சிகளையும் கூட்டி மீட்பின் காரியத்தைப் பொதுவாகத் தீர்மானித்தான்",
+      "பெத்லெகேமை விட்டுச் சென்றான்",
+      "ராஜா தீர்மானிக்கும்படி கேட்டான்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Ruth 4:1-10",
+    "explanation_en": "Boaz followed the public legal custom, confirmed the nearer relative's decision and redeemed the family property.",
+    "explanation_ta": "பொதுவான சட்டமுறையின்படி போவாஸ் நெருங்கிய உறவினரின் முடிவை உறுதிப்படுத்தி குடும்பச் சொத்தை மீட்டுக்கொண்டான்."
+  },
+  {
+    "quiz_date": "2027-04-28",
+    "sort_order": 4,
+    "question_en": "Who was the son born to Ruth and Boaz?",
+    "question_ta": "ரூத்துக்கும் போவாஸுக்கும் பிறந்த மகன் யார்?",
+    "options_en": [
+      "Jesse",
+      "Obed",
+      "David",
+      "Eli"
+    ],
+    "options_ta": [
+      "ஈசாய்",
+      "ஓபேத்",
+      "தாவீது",
+      "ஏலி"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Ruth 4:13-17",
+    "explanation_en": "Ruth gave birth to Obed, who became the grandfather of David.",
+    "explanation_ta": "ரூத் ஓபேத்தைப் பெற்றாள்; அவன் தாவீதின் தாத்தாவானான்."
+  },
+  {
+    "quiz_date": "2027-04-28",
+    "sort_order": 5,
+    "question_en": "What did Hannah do after Samuel was weaned?",
+    "question_ta": "சாமுவேல் பால்மறந்தபின் அன்னாள் என்ன செய்தாள்?",
+    "options_en": [
+      "She brought him to the house of the Lord at Shiloh",
+      "She sent him to live with Eli's family",
+      "She took him to Bethlehem",
+      "She kept him hidden at home"
+    ],
+    "options_ta": [
+      "சீலோவிலுள்ள கர்த்தருடைய ஆலயத்திற்குக் கொண்டுவந்தாள்",
+      "ஏலியின் குடும்பத்துடன் வாழ அனுப்பினாள்",
+      "பெத்லெகேமுக்குக் கொண்டுபோனாள்",
+      "வீட்டில் மறைத்து வைத்தாள்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "1 Samuel 1:24-28",
+    "explanation_en": "Hannah brought Samuel to the house of the Lord and dedicated him to the Lord as she had promised.",
+    "explanation_ta": "அன்னாள் தன் வாக்குத்தத்தத்தின்படி சாமுவேலைக் கர்த்தருடைய ஆலயத்திற்குக் கொண்டுவந்து கர்த்தருக்கு ஒப்புக்கொடுத்தாள்."
+  },
+  {
+    "quiz_date": "2027-04-29",
+    "sort_order": 1,
+    "question_en": "What did Hannah say the Lord had done for her in 1 Samuel 2?",
+    "question_ta": "1 சாமுவேல் 2-ஆம் அதிகாரத்தில் கர்த்தர் தனக்குச் செய்ததைப் பற்றி அன்னாள் என்ன கூறினாள்?",
+    "options_en": [
+      "He made her proud over others",
+      "Her heart rejoiced in the Lord, and her strength was lifted up",
+      "He gave her a kingdom",
+      "He removed every difficulty from Israel"
+    ],
+    "options_ta": [
+      "மற்றவர்களைவிட அவளைப் பெருமைப்படுத்தினார்",
+      "அவளுடைய இருதயம் கர்த்தருக்குள் களிகூர்ந்தது; அவளுடைய கொம்பு உயர்ந்தது",
+      "அவளுக்கு ஒரு ராஜ்யத்தைக் கொடுத்தார்",
+      "இஸ்ரவேலின் எல்லாத் துன்பங்களையும் நீக்கினார்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "1 Samuel 2:1",
+    "explanation_en": "Hannah rejoiced in the Lord because He had answered her prayer and changed her situation.",
+    "explanation_ta": "தன் ஜெபத்திற்குக் கர்த்தர் பதிலளித்து தன் நிலையை மாற்றியதால் அன்னாள் கர்த்தருக்குள் மகிழ்ந்தாள்."
+  },
+  {
+    "quiz_date": "2027-04-29",
+    "sort_order": 2,
+    "question_en": "What were the names of Eli's two sons who served as priests?",
+    "question_ta": "ஆசாரியர்களாகப் பணியாற்றிய ஏலியின் இரண்டு மகன்களின் பெயர்கள் என்ன?",
+    "options_en": [
+      "Hophni and Phinehas",
+      "Nadab and Abihu",
+      "Gershom and Eliezer",
+      "Joel and Abijah"
+    ],
+    "options_ta": [
+      "ஒப்னியும் பினெகாசும்",
+      "நாதாபும் அபியூவும்",
+      "கெர்சோமும் எலியேசரும்",
+      "யோவேலும் அபியாவும்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "1 Samuel 2:12, 22",
+    "explanation_en": "Eli's sons were Hophni and Phinehas, and the chapter describes their wicked conduct.",
+    "explanation_ta": "ஏலியின் மகன்கள் ஒப்னியும் பினெகாசும் ஆவர்; அவர்கள் செய்த தீய செயல்களை இந்த அதிகாரம் விவரிக்கிறது."
+  },
+  {
+    "quiz_date": "2027-04-29",
+    "sort_order": 3,
+    "question_en": "What did the young Samuel hear while lying down in the house of the Lord?",
+    "question_ta": "கர்த்தருடைய ஆலயத்தில் படுத்திருந்த இளம் சாமுவேல் எதைக் கேட்டான்?",
+    "options_en": [
+      "A trumpet from the city",
+      "A voice calling his name",
+      "The sound of an army",
+      "A song from the people"
+    ],
+    "options_ta": [
+      "பட்டணத்திலிருந்து எக்காளச் சத்தம்",
+      "தன் பெயரை அழைக்கும் ஒரு குரல்",
+      "படையின் சத்தம்",
+      "ஜனங்களின் பாடல்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "1 Samuel 3:3-5",
+    "explanation_en": "The Lord called Samuel by name, but Samuel initially thought Eli was calling him.",
+    "explanation_ta": "கர்த்தர் சாமுவேலைப் பெயர்சொல்லி அழைத்தார்; ஆனால் முதலில் ஏலிதான் அழைக்கிறார் என்று சாமுவேல் நினைத்தான்."
+  },
+  {
+    "quiz_date": "2027-04-29",
+    "sort_order": 4,
+    "question_en": "What instruction did Eli give Samuel when he realized the Lord was calling him?",
+    "question_ta": "கர்த்தர்தான் சாமுவேலை அழைக்கிறார் என்று உணர்ந்தபின் ஏலி அவனுக்கு என்ன அறிவுரை கூறினார்?",
+    "options_en": [
+      "Say, 'Speak, Lord, for Your servant hears'",
+      "Run outside immediately",
+      "Remain silent and go back to sleep",
+      "Call the other priests"
+    ],
+    "options_ta": [
+      "'கர்த்தாவே சொல்லும், அடியேன் கேட்கிறேன்' என்று சொல்",
+      "உடனே வெளியே ஓடு",
+      "அமைதியாக இருந்து மீண்டும் தூங்கு",
+      "மற்ற ஆசாரியர்களை அழை"
+    ],
+    "correct_option": "A",
+    "bible_reference": "1 Samuel 3:8-10",
+    "explanation_en": "Eli told Samuel to answer the Lord with a listening and obedient heart.",
+    "explanation_ta": "கர்த்தர் பேசும்போது கேட்டு கீழ்ப்படியும் இருதயத்துடன் பதிலளிக்கும்படி ஏலி சாமுவேலிடம் கூறினார்."
+  },
+  {
+    "quiz_date": "2027-04-29",
+    "sort_order": 5,
+    "question_en": "What did the Lord reveal to Samuel about Eli's household?",
+    "question_ta": "ஏலியின் குடும்பத்தைக் குறித்து கர்த்தர் சாமுவேலுக்கு எதை வெளிப்படுத்தினார்?",
+    "options_en": [
+      "That Eli's sons would become kings",
+      "That judgment would come because of the household's sin and Eli's failure to restrain his sons",
+      "That the family would move to Egypt",
+      "That Eli would rebuild the tabernacle"
+    ],
+    "options_ta": [
+      "ஏலியின் மகன்கள் ராஜாக்களாவார்கள்",
+      "குடும்பத்தின் பாவத்தினாலும் மகன்களை ஏலி தடுக்காததினாலும் நியாயத்தீர்ப்பு வரும்",
+      "அந்தக் குடும்பம் எகிப்துக்குச் செல்லும்",
+      "ஏலி ஆசரிப்புக்கூடாரத்தை மீண்டும் கட்டுவார்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "1 Samuel 3:11-14",
+    "explanation_en": "The Lord announced judgment on Eli's house because of the sins of his sons and Eli's failure to restrain them.",
+    "explanation_ta": "ஏலியின் மகன்களின் பாவங்களையும் அவர்களைத் தடுக்கத் தவறிய ஏலியின் செயலையும் காரணமாகக் கொண்டு அவன் குடும்பத்தின்மேல் நியாயத்தீர்ப்பு வரும் என்று கர்த்தர் அறிவித்தார்."
   }
 ]
