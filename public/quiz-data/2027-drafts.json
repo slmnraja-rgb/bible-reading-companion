@@ -19248,5 +19248,775 @@
     "bible_reference": "Romans 12:14",
     "explanation_en": "Paul commands believers to bless those who persecute them and not to curse.",
     "explanation_ta": "தங்களைத் துன்பப்படுத்துகிறவர்களை ஆசீர்வதிக்கவும் சபிக்காமலிருக்கவும் பவுல் கட்டளையிடுகிறார்."
+  },
+  {
+    "quiz_date": "2027-07-02",
+    "sort_order": 1,
+    "question_en": "What does Romans 13 say about the purpose of governing authorities?",
+    "question_ta": "ஆளுகை செய்கிற அதிகாரிகளின் நோக்கத்தைக் குறித்து ரோமர் 13 என்ன கூறுகிறது?",
+    "options_en": [
+      "To restrain wrongdoing and uphold what is good",
+      "To replace God's authority",
+      "To make everyone wealthy",
+      "To remove the need for conscience"
+    ],
+    "options_ta": [
+      "தீமையைத் தடுத்து நன்மையை நிலைநிறுத்த",
+      "தேவனுடைய அதிகாரத்தை மாற்ற",
+      "எல்லாரையும் செல்வந்தராக்க",
+      "மனச்சாட்சியின் தேவையை நீக்க"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Romans 13:3-4",
+    "explanation_en": "Paul describes authority as a servant for good and a restraint against wrongdoing.",
+    "explanation_ta": "அதிகாரம் நன்மைக்கான ஊழியக்காரனாகவும் தீமைக்கு எதிரான தடையாகவும் இருப்பதாக பவுல் விவரிக்கிறார்."
+  },
+  {
+    "quiz_date": "2027-07-02",
+    "sort_order": 2,
+    "question_en": "What did David give generously for the building of the temple?",
+    "question_ta": "ஆலயத்தைக் கட்டுவதற்காக தாவீது மனப்பூர்வமாக எதைக் கொடுத்தான்?",
+    "options_en": [
+      "The ark of the covenant",
+      "His own treasure of gold and silver",
+      "The land of Egypt",
+      "The king of Tyre's crown"
+    ],
+    "options_ta": [
+      "உடன்படிக்கைப் பெட்டி",
+      "தன்னுடைய பொன்னும் வெள்ளியுமான பொக்கிஷம்",
+      "எகிப்து தேசம்",
+      "தீரு ராஜாவின் கிரீடம்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "1 Chronicles 29:3-5",
+    "explanation_en": "David gave from his personal treasure because of his devotion to the house of God.",
+    "explanation_ta": "தேவனுடைய ஆலயத்தின்மேலிருந்த பக்தியினால் தன்னுடைய பொக்கிஷத்திலிருந்தும் தாவீது கொடுத்தான்."
+  },
+  {
+    "quiz_date": "2027-07-02",
+    "sort_order": 3,
+    "question_en": "What did David say belongs to God in 1 Chronicles 29?",
+    "question_ta": "1 நாளாகமம் 29-ல் எல்லாம் யாருக்குச் சொந்தம் என்று தாவீது கூறினான்?",
+    "options_en": [
+      "Only the temple gold",
+      "Only the land of Israel",
+      "Greatness, power, glory, victory, and majesty",
+      "Only the priesthood"
+    ],
+    "options_ta": [
+      "ஆலயத்தின் பொன் மட்டுமே",
+      "இஸ்ரவேல் தேசம் மட்டுமே",
+      "மகத்துவம், வல்லமை, மகிமை, வெற்றி, மேன்மை அனைத்தும்",
+      "ஆசாரியத்துவம் மட்டுமே"
+    ],
+    "correct_option": "C",
+    "bible_reference": "1 Chronicles 29:11",
+    "explanation_en": "David acknowledges that everything in heaven and earth belongs to the Lord.",
+    "explanation_ta": "வானத்திலும் பூமியிலும் உள்ள அனைத்தும் கர்த்தருக்கே சொந்தம் என்று தாவீது ஒப்புக்கொள்கிறான்."
+  },
+  {
+    "quiz_date": "2027-07-02",
+    "sort_order": 4,
+    "question_en": "Who became king after David?",
+    "question_ta": "தாவீதுக்குப் பிறகு யார் ராஜாவானார்?",
+    "options_en": [
+      "Absalom",
+      "Adonijah",
+      "Rehoboam",
+      "Solomon"
+    ],
+    "options_ta": [
+      "அப்சலோம்",
+      "அதோனியா",
+      "ரெகொபெயாம்",
+      "சாலொமோன்"
+    ],
+    "correct_option": "D",
+    "bible_reference": "1 Chronicles 29:22-23",
+    "explanation_en": "Solomon sat on the throne of the Lord as king in place of David his father.",
+    "explanation_ta": "தன் தகப்பனாகிய தாவீதுக்குப் பதிலாக சாலொமோன் கர்த்தருடைய சிங்காசனத்தில் ராஜாவாக அமர்ந்தான்."
+  },
+  {
+    "quiz_date": "2027-07-02",
+    "sort_order": 5,
+    "question_en": "What did Solomon ask God to give him for governing the people?",
+    "question_ta": "ஜனங்களை ஆளுவதற்காக சாலொமோன் தேவனிடம் எதைக் கேட்டான்?",
+    "options_en": [
+      "Wisdom and knowledge",
+      "Long life only",
+      "Many horses",
+      "Victory over every neighbouring nation"
+    ],
+    "options_ta": [
+      "ஞானமும் அறிவும்",
+      "நீண்ட ஆயுள் மட்டுமே",
+      "அநேக குதிரைகள்",
+      "அண்டை தேசங்கள்மேல் எல்லா வெற்றியும்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "2 Chronicles 1:10",
+    "explanation_en": "Solomon asked for wisdom and knowledge to lead God's people.",
+    "explanation_ta": "தேவனுடைய ஜனங்களை நடத்த ஞானத்தையும் அறிவையும் சாலொமோன் கேட்டான்."
+  },
+  {
+    "quiz_date": "2027-07-03",
+    "sort_order": 1,
+    "question_en": "How should believers treat one another when they differ over disputable matters?",
+    "question_ta": "கருத்து வேறுபாடுள்ள காரியங்களில் விசுவாசிகள் ஒருவரையொருவர் எவ்வாறு நடத்தவேண்டும்?",
+    "options_en": [
+      "Despise those who disagree",
+      "Welcome one another without judging",
+      "Force everyone to have the same opinion",
+      "Separate into hostile groups"
+    ],
+    "options_ta": [
+      "மாறுபடுகிறவர்களை அற்பமாக எண்ண",
+      "ஒருவரையொருவர் நியாயந்தீர்க்காமல் ஏற்றுக்கொள்ள",
+      "எல்லாரும் ஒரே கருத்தைக் கட்டாயப்படுத்த",
+      "பகைமையான குழுக்களாகப் பிரிய"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Romans 14:1-4",
+    "explanation_en": "Paul urges believers not to despise or judge one another over disputable matters.",
+    "explanation_ta": "கருத்து வேறுபாடுள்ள காரியங்களுக்காக ஒருவரையொருவர் அற்பமாக எண்ணாமலும் நியாயந்தீர்க்காமலும் இருக்க பவுல் அறிவுறுத்துகிறார்."
+  },
+  {
+    "quiz_date": "2027-07-03",
+    "sort_order": 2,
+    "question_en": "What was the most holy place in Solomon's temple overlaid with?",
+    "question_ta": "சாலொமோனின் ஆலயத்திலுள்ள மகா பரிசுத்த ஸ்தலம் எதனால் மூடப்பட்டிருந்தது?",
+    "options_en": [
+      "Bronze",
+      "Silver",
+      "Pure gold",
+      "Cedar wood only"
+    ],
+    "options_ta": [
+      "வெண்கலம்",
+      "வெள்ளி",
+      "பசும்பொன்",
+      "கேதுரு மரம் மட்டும்"
+    ],
+    "correct_option": "C",
+    "bible_reference": "2 Chronicles 3:8",
+    "explanation_en": "The inner sanctuary was overlaid with fine gold.",
+    "explanation_ta": "உள் பரிசுத்த ஸ்தலம் பசும்பொன்னால் மூடப்பட்டிருந்தது."
+  },
+  {
+    "quiz_date": "2027-07-03",
+    "sort_order": 3,
+    "question_en": "What did Paul say the kingdom of God is not about?",
+    "question_ta": "தேவனுடைய ராஜ்யம் எதைப்பற்றியது அல்ல என்று பவுல் கூறுகிறார்?",
+    "options_en": [
+      "Righteousness",
+      "Peace",
+      "Joy in the Holy Spirit",
+      "Eating and drinking"
+    ],
+    "options_ta": [
+      "நீதி",
+      "சமாதானம்",
+      "பரிசுத்த ஆவிக்குள் சந்தோஷம்",
+      "போஜனமும் பானமும்"
+    ],
+    "correct_option": "D",
+    "bible_reference": "Romans 14:17",
+    "explanation_en": "God's kingdom is not about food and drink, but righteousness, peace, and joy in the Holy Spirit.",
+    "explanation_ta": "தேவனுடைய ராஜ்யம் போஜனத்தையும் பானத்தையும் பற்றியது அல்ல; நீதியும் சமாதானமும் பரிசுத்த ஆவிக்குள் சந்தோஷமுமாகும்."
+  },
+  {
+    "quiz_date": "2027-07-03",
+    "sort_order": 4,
+    "question_en": "What stood in the inner sanctuary of the temple?",
+    "question_ta": "ஆலயத்தின் உள் பரிசுத்த ஸ்தலத்தில் எவை வைக்கப்பட்டிருந்தன?",
+    "options_en": [
+      "The cherubim",
+      "The bronze altar",
+      "The twelve loaves",
+      "The king's throne"
+    ],
+    "options_ta": [
+      "கேரூபீன்கள்",
+      "வெண்கலப் பலிபீடம்",
+      "பன்னிரண்டு அப்பங்கள்",
+      "ராஜாவின் சிங்காசனம்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "2 Chronicles 3:10-13",
+    "explanation_en": "Solomon made two large cherubim for the inner sanctuary.",
+    "explanation_ta": "உள் பரிசுத்த ஸ்தலத்திற்காக சாலொமோன் இரண்டு பெரிய கேரூபீன்களைச் செய்தான்."
+  },
+  {
+    "quiz_date": "2027-07-03",
+    "sort_order": 5,
+    "question_en": "What does Psalm 97 say about those who love the Lord?",
+    "question_ta": "கர்த்தரை நேசிக்கிறவர்களைக் குறித்து சங்கீதம் 97 என்ன கூறுகிறது?",
+    "options_en": [
+      "They should seek revenge",
+      "They should hate evil",
+      "They should trust in idols",
+      "They should fear every ruler"
+    ],
+    "options_ta": [
+      "அவர்கள் பழிவாங்கவேண்டும்",
+      "அவர்கள் தீமையை வெறுக்கவேண்டும்",
+      "அவர்கள் விக்கிரகங்களை நம்பவேண்டும்",
+      "ஒவ்வொரு ஆட்சியாளருக்கும் பயப்படவேண்டும்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Psalm 97:10",
+    "explanation_en": "The psalm calls those who love the Lord to hate evil.",
+    "explanation_ta": "கர்த்தரை நேசிக்கிறவர்கள் தீமையை வெறுக்கவேண்டும் என்று இந்தச் சங்கீதம் அழைக்கிறது."
+  },
+  {
+    "quiz_date": "2027-07-04",
+    "sort_order": 1,
+    "question_en": "What filled the temple when the ark was brought into the Most Holy Place?",
+    "question_ta": "உடன்படிக்கைப் பெட்டி மகா பரிசுத்த ஸ்தலத்திற்குள் கொண்டுவரப்பட்டபோது ஆலயத்தை எது நிரப்பியது?",
+    "options_en": [
+      "A great army",
+      "A rainstorm",
+      "The cloud of the Lord's glory",
+      "The sound of chariots"
+    ],
+    "options_ta": [
+      "பெரிய படை",
+      "மழைப்புயல்",
+      "கர்த்தருடைய மகிமையின் மேகம்",
+      "இரதங்களின் சத்தம்"
+    ],
+    "correct_option": "C",
+    "bible_reference": "2 Chronicles 5:13-14",
+    "explanation_en": "The cloud of God's glory filled the house so that the priests could not continue ministering.",
+    "explanation_ta": "தேவனுடைய மகிமையின் மேகம் ஆலயத்தை நிரப்பியதால் ஆசாரியர்களால் தொடர்ந்து ஊழியம் செய்ய முடியவில்லை."
+  },
+  {
+    "quiz_date": "2027-07-04",
+    "sort_order": 2,
+    "question_en": "What did Solomon ask God to hear when His people prayed toward the temple?",
+    "question_ta": "தேவனுடைய ஜனங்கள் ஆலயத்தை நோக்கி ஜெபிக்கும்போது எதைக் கேட்கும்படி சாலொமோன் வேண்டினான்?",
+    "options_en": [
+      "Only the prayers of kings",
+      "Only the songs of musicians",
+      "The reports of foreign armies",
+      "Their prayers and supplications"
+    ],
+    "options_ta": [
+      "ராஜாக்களின் ஜெபங்களை மட்டும்",
+      "இசைக்காரர்களின் பாடல்களை மட்டும்",
+      "அந்நியப் படைகளின் அறிக்கைகளை",
+      "அவர்களுடைய ஜெபங்களையும் விண்ணப்பங்களையும்"
+    ],
+    "correct_option": "D",
+    "bible_reference": "2 Chronicles 6:19-21",
+    "explanation_en": "Solomon asked God to hear the prayers offered toward the temple.",
+    "explanation_ta": "ஆலயத்தை நோக்கி ஏறெடுக்கப்படும் ஜெபங்களைக் கேட்கும்படி சாலொமோன் தேவனிடம் வேண்டினான்."
+  },
+  {
+    "quiz_date": "2027-07-04",
+    "sort_order": 3,
+    "question_en": "According to Romans 14, why should no believer live or die merely for himself?",
+    "question_ta": "ரோமர் 14-ன்படி எந்த விசுவாசியும் தனக்காக மட்டும் வாழவோ சாகவோ கூடாததற்கு காரணம் என்ன?",
+    "options_en": [
+      "We belong to the Lord",
+      "We belong to human rulers",
+      "We are free from responsibility",
+      "We must please every person"
+    ],
+    "options_ta": [
+      "நாம் கர்த்தருக்குச் சொந்தமானவர்கள்",
+      "நாம் மனித ஆட்சியாளர்களுக்குச் சொந்தமானவர்கள்",
+      "நாம் பொறுப்பிலிருந்து விடுதலையானவர்கள்",
+      "ஒவ்வொருவரையும் பிரியப்படுத்தவேண்டும்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Romans 14:7-8",
+    "explanation_en": "Whether living or dying, believers belong to the Lord.",
+    "explanation_ta": "வாழ்ந்தாலும் இறந்தாலும் விசுவாசிகள் கர்த்தருக்கே சொந்தமானவர்கள்."
+  },
+  {
+    "quiz_date": "2027-07-04",
+    "sort_order": 4,
+    "question_en": "What did Solomon make for the temple entrance?",
+    "question_ta": "ஆலயத்தின் வாசலுக்காக சாலொமோன் எதைச் செய்தான்?",
+    "options_en": [
+      "A golden chariot",
+      "Two pillars named Jachin and Boaz",
+      "A bronze throne",
+      "A silver staircase"
+    ],
+    "options_ta": [
+      "பொன்னான இரதம்",
+      "யாகீன், போவாஸ் என்று பெயரிடப்பட்ட இரண்டு தூண்கள்",
+      "வெண்கலச் சிங்காசனம்",
+      "வெள்ளிப் படிக்கட்டு"
+    ],
+    "correct_option": "B",
+    "bible_reference": "2 Chronicles 3:15-17",
+    "explanation_en": "The two pillars at the front of the temple were named Jachin and Boaz.",
+    "explanation_ta": "ஆலயத்தின் முன்புறத்திலிருந்த இரண்டு தூண்களுக்கு யாகீன், போவாஸ் என்று பெயரிடப்பட்டது."
+  },
+  {
+    "quiz_date": "2027-07-04",
+    "sort_order": 5,
+    "question_en": "What does Psalm 98 call the earth to do before the Lord?",
+    "question_ta": "கர்த்தருக்கு முன்பாக பூமி என்ன செய்யவேண்டும் என்று சங்கீதம் 98 அழைக்கிறது?",
+    "options_en": [
+      "Remain silent in fear",
+      "Trust in human strength",
+      "Make a joyful noise and sing",
+      "Hide the Lord's salvation"
+    ],
+    "options_ta": [
+      "பயத்தினால் அமைதியாக இருக்க",
+      "மனித வலிமையை நம்ப",
+      "கெம்பீரமாகப் பாடி மகிழ்ச்சியுடன் ஆர்ப்பரிக்க",
+      "கர்த்தருடைய இரட்சிப்பை மறைக்க"
+    ],
+    "correct_option": "C",
+    "bible_reference": "Psalm 98:4",
+    "explanation_en": "The psalm calls all the earth to make a joyful noise and sing praises.",
+    "explanation_ta": "பூமியனைத்தும் மகிழ்ச்சியுடன் ஆர்ப்பரித்து துதிப்பாடல்கள் பாடும்படி இந்தச் சங்கீதம் அழைக்கிறது."
+  },
+  {
+    "quiz_date": "2027-07-05",
+    "sort_order": 1,
+    "question_en": "What did the people do when the glory of the Lord filled the temple?",
+    "question_ta": "கர்த்தருடைய மகிமை ஆலயத்தை நிரப்பியபோது ஜனங்கள் என்ன செய்தார்கள்?",
+    "options_en": [
+      "They left the city",
+      "They crowned Solomon again",
+      "They brought foreign idols",
+      "They bowed with their faces to the ground and worshipped"
+    ],
+    "options_ta": [
+      "நகரத்தைவிட்டு வெளியேறினார்கள்",
+      "சாலொமோனுக்கு மீண்டும் முடிசூட்டினார்கள்",
+      "அந்நிய விக்கிரகங்களைக் கொண்டுவந்தார்கள்",
+      "முகங்குப்புற விழுந்து பணிந்து தொழுதுகொண்டார்கள்"
+    ],
+    "correct_option": "D",
+    "bible_reference": "2 Chronicles 7:3",
+    "explanation_en": "The people bowed down and worshipped when they saw the glory of the Lord.",
+    "explanation_ta": "கர்த்தருடைய மகிமையைக் கண்டபோது ஜனங்கள் முகங்குப்புற விழுந்து தொழுதுகொண்டார்கள்."
+  },
+  {
+    "quiz_date": "2027-07-05",
+    "sort_order": 2,
+    "question_en": "What promise did God give Solomon if His people humbled themselves, prayed, sought Him, and turned from wicked ways?",
+    "question_ta": "தேவனுடைய ஜனங்கள் தங்களைத் தாழ்த்தி ஜெபித்து அவரைத் தேடி பொல்லாத வழிகளைவிட்டுத் திரும்பினால் என்ன செய்வதாக தேவன் வாக்குத்தத்தம் செய்தார்?",
+    "options_en": [
+      "He would hear, forgive, and heal their land",
+      "He would make them conquer the whole world",
+      "He would remove all human choices",
+      "He would give every person a throne"
+    ],
+    "options_ta": [
+      "அவர் கேட்டு, மன்னித்து, அவர்களுடைய தேசத்தைக் குணமாக்குவார்",
+      "அவர்கள் உலகமுழுவதையும் வெல்லச் செய்வார்",
+      "மனிதரின் எல்லா தெரிவுகளையும் நீக்குவார்",
+      "ஒவ்வொருவருக்கும் சிங்காசனம் கொடுப்பார்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "2 Chronicles 7:14",
+    "explanation_en": "God promised to hear, forgive, and heal when His people turned to Him.",
+    "explanation_ta": "தமது ஜனங்கள் தம்மிடத்தில் திரும்பினால் கேட்டு மன்னித்து தேசத்தைக் குணமாக்குவதாக தேவன் வாக்குத்தத்தம் செய்தார்."
+  },
+  {
+    "quiz_date": "2027-07-05",
+    "sort_order": 3,
+    "question_en": "What does Romans 15 teach about the example of Christ?",
+    "question_ta": "கிறிஸ்துவின் முன்மாதிரியைக் குறித்து ரோமர் 15 என்ன போதிக்கிறது?",
+    "options_en": [
+      "He sought only personal comfort",
+      "He did not please Himself",
+      "He refused to serve others",
+      "He avoided bearing reproach"
+    ],
+    "options_ta": [
+      "தனிப்பட்ட சுகத்தை மட்டுமே தேடினார்",
+      "அவர் தம்மையே பிரியப்படுத்தவில்லை",
+      "மற்றவர்களுக்கு ஊழியம் செய்ய மறுத்தார்",
+      "நிந்தையைச் சுமப்பதைத் தவிர்த்தார்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Romans 15:3",
+    "explanation_en": "Christ did not please Himself; Paul uses His example to teach selfless love.",
+    "explanation_ta": "கிறிஸ்து தம்மையே பிரியப்படுத்தவில்லை; தன்னலமற்ற அன்பை போதிக்க பவுல் அவருடைய முன்மாதிரியை எடுத்துக்காட்டுகிறார்."
+  },
+  {
+    "quiz_date": "2027-07-05",
+    "sort_order": 4,
+    "question_en": "What did Solomon make in the temple court for the priests to wash?",
+    "question_ta": "ஆலயப் பிராகாரத்தில் ஆசாரியர்கள் கழுவுவதற்காக சாலொமோன் எதைச் செய்தான்?",
+    "options_en": [
+      "A golden throne",
+      "A cedar altar",
+      "A large bronze sea",
+      "A silver lampstand"
+    ],
+    "options_ta": [
+      "பொன் சிங்காசனம்",
+      "கேதுரு பலிபீடம்",
+      "பெரிய வெண்கலக் கடல்",
+      "வெள்ளிக் குத்துவிளக்கு"
+    ],
+    "correct_option": "C",
+    "bible_reference": "2 Chronicles 4:2-6",
+    "explanation_en": "The large bronze sea was made for the priests to wash in.",
+    "explanation_ta": "ஆசாரியர்கள் கழுவுவதற்காகப் பெரிய வெண்கலக் கடல் செய்யப்பட்டது."
+  },
+  {
+    "quiz_date": "2027-07-05",
+    "sort_order": 5,
+    "question_en": "What does Psalm 99 emphasize about the Lord?",
+    "question_ta": "கர்த்தரைக் குறித்து சங்கீதம் 99 எதை வலியுறுத்துகிறது?",
+    "options_en": [
+      "He is unjust",
+      "He is unaware of His people",
+      "He is weaker than earthly rulers",
+      "He is holy"
+    ],
+    "options_ta": [
+      "அவர் அநீதியுள்ளவர்",
+      "தமது ஜனங்களை அவர் அறியார்",
+      "உலக ஆட்சியாளர்களைவிட அவர் பலவீனமானவர்",
+      "அவர் பரிசுத்தர்"
+    ],
+    "correct_option": "D",
+    "bible_reference": "Psalm 99:3,5",
+    "explanation_en": "The psalm repeatedly declares the holiness of the Lord and calls people to worship Him.",
+    "explanation_ta": "கர்த்தருடைய பரிசுத்தத்தை இந்தச் சங்கீதம் மீண்டும் மீண்டும் அறிவித்து அவரைத் தொழுதுகொள்ள அழைக்கிறது."
+  },
+  {
+    "quiz_date": "2027-07-06",
+    "sort_order": 1,
+    "question_en": "What does Romans 15 say the Scriptures provide?",
+    "question_ta": "வேதவாக்கியங்கள் எதை அளிக்கின்றன என்று ரோமர் 15 கூறுகிறது?",
+    "options_en": [
+      "Patience, comfort, and hope",
+      "Earthly riches without effort",
+      "Freedom from every trial",
+      "A promise of political power"
+    ],
+    "options_ta": [
+      "பொறுமை, ஆறுதல், நம்பிக்கை",
+      "முயற்சியின்றி உலகச் செல்வம்",
+      "எல்லா சோதனைகளிலிருந்தும் விடுதலை",
+      "அரசியல் அதிகாரத்திற்கான வாக்குறுதி"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Romans 15:4",
+    "explanation_en": "The Scriptures were written for our learning so that we might have hope through patience and comfort.",
+    "explanation_ta": "பொறுமையினாலும் ஆறுதலினாலும் நம்பிக்கை உண்டாகும்படி வேதவாக்கியங்கள் நமக்குப் போதனைக்காக எழுதப்பட்டன."
+  },
+  {
+    "quiz_date": "2027-07-06",
+    "sort_order": 2,
+    "question_en": "What did God promise Solomon concerning His eyes and heart?",
+    "question_ta": "சாலொமோனிடம் தமது கண்களையும் இருதயத்தையும் குறித்து தேவன் என்ன வாக்குத்தத்தம் செய்தார்?",
+    "options_en": [
+      "He would never leave heaven",
+      "His eyes and heart would be there continually",
+      "He would live forever as king",
+      "He would never need prayer"
+    ],
+    "options_ta": [
+      "அவர் ஒருபோதும் பரலோகத்தைவிட்டு வரமாட்டார்",
+      "அவருடைய கண்களும் இருதயமும் அங்கே எப்போதும் இருக்கும்",
+      "அவர் என்றென்றும் ராஜாவாக வாழ்வார்",
+      "அவருக்கு ஒருபோதும் ஜெபம் தேவையில்லை"
+    ],
+    "correct_option": "B",
+    "bible_reference": "2 Chronicles 7:15-16",
+    "explanation_en": "God said His eyes would be open and His heart would be there in the house He had chosen.",
+    "explanation_ta": "தாம் தெரிந்துகொண்ட ஆலயத்தில் தமது கண்கள் திறந்தும் இருதயம் அங்கேயும் இருக்கும் என்று தேவன் கூறினார்."
+  },
+  {
+    "quiz_date": "2027-07-06",
+    "sort_order": 3,
+    "question_en": "What did Solomon's building projects include in 2 Chronicles 8?",
+    "question_ta": "2 நாளாகமம் 8-ன்படி சாலொமோனின் கட்டுமானப் பணிகளில் எவை அடங்கின?",
+    "options_en": [
+      "Only fishing boats",
+      "Only vineyards",
+      "Cities, storehouses, and fortified places",
+      "Only schools for foreign kings"
+    ],
+    "options_ta": [
+      "மீன்பிடிப் படகுகள் மட்டும்",
+      "திராட்சைத்தோட்டங்கள் மட்டும்",
+      "நகரங்கள், களஞ்சியங்கள், அரணான இடங்கள்",
+      "அந்நிய ராஜாக்களுக்கான பள்ளிகள் மட்டும்"
+    ],
+    "correct_option": "C",
+    "bible_reference": "2 Chronicles 8:1-6",
+    "explanation_en": "The chapter records Solomon's rebuilding and fortifying of cities and store cities.",
+    "explanation_ta": "நகரங்களையும் களஞ்சிய நகரங்களையும் சாலொமோன் மீண்டும் கட்டி அரணாக்கியதை இந்த அதிகாரம் பதிவு செய்கிறது."
+  },
+  {
+    "quiz_date": "2027-07-06",
+    "sort_order": 4,
+    "question_en": "What does Paul say believers should do with one another in Romans 15?",
+    "question_ta": "ரோமர் 15-ன்படி விசுவாசிகள் ஒருவருக்கொருவர் என்ன செய்யவேண்டும்?",
+    "options_en": [
+      "Compete for honour",
+      "Avoid those who are weak",
+      "Seek only their own interests",
+      "Receive one another as Christ received them"
+    ],
+    "options_ta": [
+      "மரியாதைக்காகப் போட்டியிட",
+      "பலவீனமானவர்களைத் தவிர்க்க",
+      "தங்கள் சொந்த நலனையே தேட",
+      "கிறிஸ்து ஏற்றுக்கொண்டதுபோல ஒருவரையொருவர் ஏற்றுக்கொள்ள"
+    ],
+    "correct_option": "D",
+    "bible_reference": "Romans 15:7",
+    "explanation_en": "Paul calls believers to receive one another as Christ received them.",
+    "explanation_ta": "கிறிஸ்து நம்மை ஏற்றுக்கொண்டதுபோல ஒருவரையொருவர் ஏற்றுக்கொள்ளும்படி பவுல் அழைக்கிறார்."
+  },
+  {
+    "quiz_date": "2027-07-06",
+    "sort_order": 5,
+    "question_en": "What does Psalm 98 say the Lord will judge with?",
+    "question_ta": "கர்த்தர் எதினால் நியாயந்தீர்ப்பார் என்று சங்கீதம் 98 கூறுகிறது?",
+    "options_en": [
+      "Righteousness and equity",
+      "Partiality and deceit",
+      "Military strength",
+      "Human wealth"
+    ],
+    "options_ta": [
+      "நீதியோடும் செம்மையோடும்",
+      "பட்சபாதத்தோடும் வஞ்சகத்தோடும்",
+      "படை வலிமையினால்",
+      "மனித செல்வத்தினால்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Psalm 98:9",
+    "explanation_en": "The Lord comes to judge the world with righteousness and the people with equity.",
+    "explanation_ta": "கர்த்தர் உலகத்தை நீதியோடும் ஜனங்களைச் செம்மையோடும் நியாயந்தீர்க்க வருகிறார்."
+  },
+  {
+    "quiz_date": "2027-07-07",
+    "sort_order": 1,
+    "question_en": "Who visited Solomon and tested him with hard questions?",
+    "question_ta": "கடினமான கேள்விகளால் சாலொமோனைச் சோதிக்க யார் வந்தாள்?",
+    "options_en": [
+      "The queen of Egypt",
+      "The queen of Sheba",
+      "The queen of Babylon",
+      "The queen of Tyre"
+    ],
+    "options_ta": [
+      "எகிப்தின் ராஜஸ்திரீ",
+      "சேபாவின் ராஜஸ்திரீ",
+      "பாபிலோனின் ராஜஸ்திரீ",
+      "தீருவின் ராஜஸ்திரீ"
+    ],
+    "correct_option": "B",
+    "bible_reference": "2 Chronicles 9:1",
+    "explanation_en": "The queen of Sheba came to Jerusalem to test Solomon with difficult questions.",
+    "explanation_ta": "கடினமான கேள்விகளால் சாலொமோனைச் சோதிக்க சேபாவின் ராஜஸ்திரீ எருசலேமுக்கு வந்தாள்."
+  },
+  {
+    "quiz_date": "2027-07-07",
+    "sort_order": 2,
+    "question_en": "What did the queen of Sheba say about Solomon's wisdom and prosperity?",
+    "question_ta": "சாலொமோனின் ஞானத்தையும் செழிப்பையும் குறித்து சேபாவின் ராஜஸ்திரீ என்ன கூறினாள்?",
+    "options_en": [
+      "The report was entirely false",
+      "He had no wisdom",
+      "The report she had heard was true, and his wisdom exceeded it",
+      "His kingdom was poor"
+    ],
+    "options_ta": [
+      "அந்தச் செய்தி முற்றிலும் பொய்யானது",
+      "அவனுக்கு ஞானம் இல்லை",
+      "தான் கேட்ட செய்தி உண்மையானது; அவனுடைய ஞானம் அதைவிட அதிகமானது",
+      "அவனுடைய ராஜ்யம் ஏழ்மையானது"
+    ],
+    "correct_option": "C",
+    "bible_reference": "2 Chronicles 9:5-6",
+    "explanation_en": "She said the report was true and that she had not been told even half of his greatness.",
+    "explanation_ta": "கேட்ட செய்தி உண்மையானது என்றும் அவனுடைய மகத்துவத்தில் பாதியைக்கூட தனக்குச் சொல்லவில்லை என்றும் அவள் கூறினாள்."
+  },
+  {
+    "quiz_date": "2027-07-07",
+    "sort_order": 3,
+    "question_en": "What warning does Romans 16 give about those who cause divisions?",
+    "question_ta": "பிரிவினைகளை உண்டாக்குகிறவர்களைக் குறித்து ரோமர் 16 என்ன எச்சரிக்கை அளிக்கிறது?",
+    "options_en": [
+      "Give them positions of leadership",
+      "Follow their teaching without question",
+      "Help them divide the church",
+      "Watch out for them and avoid them"
+    ],
+    "options_ta": [
+      "அவர்களுக்கு தலைமைப் பொறுப்புகள் கொடுக்க",
+      "அவர்களுடைய போதனையை கேள்வியின்றிப் பின்பற்ற",
+      "சபையைப் பிரிக்க அவர்களுக்கு உதவ",
+      "அவர்களைக் குறித்து எச்சரிக்கையாயிருந்து விலகியிருக்க"
+    ],
+    "correct_option": "D",
+    "bible_reference": "Romans 16:17",
+    "explanation_en": "Paul warns believers to mark those who cause divisions contrary to sound teaching and avoid them.",
+    "explanation_ta": "ஆரோக்கியமான போதனைக்கு விரோதமாகப் பிரிவினை உண்டாக்குகிறவர்களைக் குறித்து எச்சரிக்கையாயிருந்து விலகும்படி பவுல் கூறுகிறார்."
+  },
+  {
+    "quiz_date": "2027-07-07",
+    "sort_order": 4,
+    "question_en": "What did Rehoboam reject when the people asked him to lighten their burden?",
+    "question_ta": "ஜனங்கள் தங்கள் பாரத்தைக் குறைக்கும்படி கேட்டபோது ரெகொபெயாம் எதை நிராகரித்தான்?",
+    "options_en": [
+      "The counsel of the older advisers",
+      "The advice of his young companions",
+      "The crown of Israel",
+      "The temple offerings"
+    ],
+    "options_ta": [
+      "முதிய ஆலோசகர்களின் ஆலோசனையை",
+      "தன் இளவயது நண்பர்களின் ஆலோசனையை",
+      "இஸ்ரவேலின் கிரீடத்தை",
+      "ஆலயக் காணிக்கைகளை"
+    ],
+    "correct_option": "A",
+    "bible_reference": "2 Chronicles 10:6-15",
+    "explanation_en": "Rehoboam rejected the older advisers' counsel and followed the harsh advice of the young men.",
+    "explanation_ta": "ரெகொபெயாம் முதிய ஆலோசகர்களின் ஆலோசனையை நிராகரித்து இளைஞர்களின் கடுமையான ஆலோசனையைப் பின்பற்றினான்."
+  },
+  {
+    "quiz_date": "2027-07-07",
+    "sort_order": 5,
+    "question_en": "What does Romans 16 say about the God of peace?",
+    "question_ta": "சமாதானத்தின் தேவனைக் குறித்து ரோமர் 16 என்ன கூறுகிறது?",
+    "options_en": [
+      "He approves every division",
+      "He will bruise Satan under the believers' feet",
+      "He abandons His people",
+      "He cannot overcome evil"
+    ],
+    "options_ta": [
+      "ஒவ்வொரு பிரிவினையையும் அங்கீகரிக்கிறார்",
+      "விசுவாசிகளுடைய கால்களின்கீழே சாத்தானை நசுக்குவார்",
+      "தமது ஜனங்களைக் கைவிடுகிறார்",
+      "தீமையை வெல்ல அவரால் முடியாது"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Romans 16:20",
+    "explanation_en": "Paul assures believers that the God of peace will soon crush Satan under their feet.",
+    "explanation_ta": "சமாதானத்தின் தேவன் சீக்கிரத்தில் சாத்தானை விசுவாசிகளுடைய கால்களின்கீழே நசுக்குவார் என்று பவுல் உறுதியளிக்கிறார்."
+  },
+  {
+    "quiz_date": "2027-07-08",
+    "sort_order": 1,
+    "question_en": "What did Abijah remind Jeroboam's army about the Lord and David's descendants?",
+    "question_ta": "கர்த்தரையும் தாவீதின் சந்ததியினரையும் குறித்து அபியா யெரொபெயாமின் படைக்கு எதை நினைவூட்டினான்?",
+    "options_en": [
+      "Jeroboam's family had built the temple",
+      "The northern kingdom had never rebelled",
+      "The Lord had given the kingdom to David's house by a covenant",
+      "The Lord had chosen Egypt to rule Judah"
+    ],
+    "options_ta": [
+      "யெரொபெயாமின் குடும்பம் ஆலயத்தைக் கட்டியிருந்தது",
+      "வடராஜ்யம் ஒருபோதும் கலகம் செய்யவில்லை",
+      "உடன்படிக்கையின்படி கர்த்தர் ராஜ்யத்தை தாவீதின் வீட்டாருக்குக் கொடுத்திருந்தார்",
+      "யூதாவை ஆள எகிப்தை கர்த்தர் தேர்ந்தெடுத்திருந்தார்"
+    ],
+    "correct_option": "C",
+    "bible_reference": "2 Chronicles 13:5",
+    "explanation_en": "Abijah referred to the covenant by which the Lord gave the kingdom to David and his descendants.",
+    "explanation_ta": "தாவீதுக்கும் அவனுடைய சந்ததியினருக்கும் கர்த்தர் ராஜ்யத்தைக் கொடுத்த உடன்படிக்கையை அபியா நினைவூட்டினான்."
+  },
+  {
+    "quiz_date": "2027-07-08",
+    "sort_order": 2,
+    "question_en": "What did Asa do when Judah faced a much larger army?",
+    "question_ta": "யூதா மிகப்பெரிய படையை எதிர்கொண்டபோது ஆசா என்ன செய்தான்?",
+    "options_en": [
+      "He made an alliance with the Philistines",
+      "He abandoned Jerusalem",
+      "He surrendered the temple",
+      "He cried to the Lord for help"
+    ],
+    "options_ta": [
+      "பெலிஸ்தியருடன் கூட்டணி செய்தான்",
+      "எருசலேமை விட்டுவிட்டான்",
+      "ஆலயத்தை ஒப்படைத்தான்",
+      "கர்த்தரிடம் உதவிக்காகக் கூப்பிட்டான்"
+    ],
+    "correct_option": "D",
+    "bible_reference": "2 Chronicles 14:11",
+    "explanation_en": "Asa prayed, acknowledging that the Lord could help the weak against the strong.",
+    "explanation_ta": "பலவானுக்கு எதிராகப் பலவீனனுக்கு உதவ கர்த்தரால் முடியும் என்று ஒப்புக்கொண்டு ஆசா ஜெபித்தான்."
+  },
+  {
+    "quiz_date": "2027-07-08",
+    "sort_order": 3,
+    "question_en": "What does 1 Corinthians 1 say about the message of the cross to those being saved?",
+    "question_ta": "இரட்சிக்கப்படுகிறவர்களுக்கு சிலுவையின் செய்தி எப்படிப்பட்டது என்று 1 கொரிந்தியர் 1 கூறுகிறது?",
+    "options_en": [
+      "The power of God",
+      "A sign of human weakness only",
+      "A message of worldly status",
+      "An empty tradition"
+    ],
+    "options_ta": [
+      "தேவனுடைய வல்லமை",
+      "மனித பலவீனத்தின் அடையாளம் மட்டுமே",
+      "உலக அந்தஸ்தின் செய்தி",
+      "வெறுமையான பாரம்பரியம்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "1 Corinthians 1:18",
+    "explanation_en": "The message of the cross is God's power to those who are being saved.",
+    "explanation_ta": "இரட்சிக்கப்படுகிறவர்களுக்கு சிலுவையின் செய்தி தேவனுடைய வல்லமையாக இருக்கிறது."
+  },
+  {
+    "quiz_date": "2027-07-08",
+    "sort_order": 4,
+    "question_en": "What did Abijah say the people of Judah had not forsaken?",
+    "question_ta": "யூதாவின் ஜனங்கள் எதை விட்டுவிடவில்லை என்று அபியா கூறினான்?",
+    "options_en": [
+      "The worship of the golden calves",
+      "The Lord and the worship appointed in His sanctuary",
+      "The kings of the northern kingdom",
+      "The armies of Egypt"
+    ],
+    "options_ta": [
+      "பொற்கன்றுக்குட்டிகளின் ஆராதனையை",
+      "கர்த்தரையும் அவருடைய பரிசுத்த ஸ்தலத்தில் நியமிக்கப்பட்ட ஆராதனையையும்",
+      "வடராஜ்யத்தின் ராஜாக்களை",
+      "எகிப்தின் படைகளை"
+    ],
+    "correct_option": "B",
+    "bible_reference": "2 Chronicles 13:10-11",
+    "explanation_en": "Abijah said Judah continued the appointed worship and service of the Lord.",
+    "explanation_ta": "கர்த்தருக்காக நியமிக்கப்பட்ட ஆராதனையையும் ஊழியத்தையும் யூதா தொடர்ந்து செய்ததாக அபியா கூறினான்."
+  },
+  {
+    "quiz_date": "2027-07-08",
+    "sort_order": 5,
+    "question_en": "What does Psalm 99 call worshippers to do at the Lord's footstool?",
+    "question_ta": "கர்த்தருடைய பாதபடியில் தொழுதுகொள்கிறவர்களைச் சங்கீதம் 99 எதற்காக அழைக்கிறது?",
+    "options_en": [
+      "Boast, for they are powerful",
+      "Fear, for He is unjust",
+      "Worship, for He is holy",
+      "Remain silent, for He is distant"
+    ],
+    "options_ta": [
+      "தாங்கள் வல்லவர்கள் என்று மேன்மைபாராட்ட",
+      "அவர் அநீதியுள்ளவர் என்று பயப்பட",
+      "அவர் பரிசுத்தர்; ஆகையால் தொழுதுகொள்ள",
+      "அவர் தூரத்தில் இருப்பதால் அமைதியாக இருக்க"
+    ],
+    "correct_option": "C",
+    "bible_reference": "Psalm 99:5",
+    "explanation_en": "The psalm calls people to exalt the Lord and worship at His footstool because He is holy.",
+    "explanation_ta": "கர்த்தர் பரிசுத்தர் என்பதால் அவரை உயர்த்தி அவருடைய பாதபடியில் தொழுதுகொள்ளும்படி இந்தச் சங்கீதம் அழைக்கிறது."
   }
 ]
