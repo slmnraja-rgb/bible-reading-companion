@@ -6928,5 +6928,775 @@
     "correct_option": "B",
     "explanation_en": "The verse calls people to delight in the Lord, who shapes and fulfils their desires.",
     "explanation_ta": "கர்த்தரிடத்தில் மனமகிழ்ச்சியாயிருக்கும்படி வசனம் அழைக்கிறது; அவர் அவர்களுடைய விருப்பங்களை உருவாக்கி நிறைவேற்றுகிறார்."
+  },
+  {
+    "quiz_date": "2027-03-12",
+    "sort_order": 1,
+    "question_en": "According to Jesus in Luke 6, what should we do to those who hate us?",
+    "question_ta": "லூக்கா 6-ல் இயேசுவின் போதனையின்படி நம்மை வெறுப்பவர்களுக்கு நாம் என்ன செய்ய வேண்டும்?",
+    "options_en": [
+      "Love them and do good to them",
+      "Avoid praying for them",
+      "Repay them with hatred",
+      "Speak evil about them"
+    ],
+    "options_ta": [
+      "அவர்களை நேசித்து அவர்களுக்கு நன்மை செய்ய வேண்டும்",
+      "அவர்களுக்காக ஜெபிப்பதைத் தவிர்க்க வேண்டும்",
+      "வெறுப்பால் பதிலளிக்க வேண்டும்",
+      "அவர்களைப் பற்றி தீமையாகப் பேச வேண்டும்"
+    ],
+    "bible_reference": "Luke 6:27–28",
+    "correct_option": "A",
+    "explanation_en": "Jesus calls His followers to love their enemies, do good, and pray for those who mistreat them.",
+    "explanation_ta": "சத்துருக்களை நேசிக்கவும் நன்மை செய்யவும் துன்பப்படுத்துகிறவர்களுக்காக ஜெபிக்கவும் இயேசு தம் சீடர்களை அழைக்கிறார்."
+  },
+  {
+    "quiz_date": "2027-03-12",
+    "sort_order": 2,
+    "question_en": "What happened to Israel at Baal-peor?",
+    "question_ta": "பாகால் பேயோரில் இஸ்ரவேலருக்கு என்ன நடந்தது?",
+    "options_en": [
+      "They crossed the Jordan",
+      "They joined themselves to the worship of Baal",
+      "They built the tabernacle",
+      "They defeated the Philistines"
+    ],
+    "options_ta": [
+      "அவர்கள் யோர்தானைக் கடந்தார்கள்",
+      "அவர்கள் பாகால் வழிபாட்டில் சேர்ந்துகொண்டார்கள்",
+      "அவர்கள் ஆசரிப்புக் கூடாரத்தைக் கட்டினார்கள்",
+      "அவர்கள் பெலிஸ்தியரை வென்றார்கள்"
+    ],
+    "bible_reference": "Numbers 25:1–3",
+    "correct_option": "B",
+    "explanation_en": "Israel became involved in idolatry and immorality at Baal-peor, bringing judgment.",
+    "explanation_ta": "பாகால் பேயோரில் இஸ்ரவேலர் விக்கிரகாராதனையிலும் ஒழுக்கக்கேட்டிலும் ஈடுபட்டதால் நியாயத்தீர்ப்பு வந்தது."
+  },
+  {
+    "quiz_date": "2027-03-12",
+    "sort_order": 3,
+    "question_en": "Who stood up and acted zealously when Israel sinned at Baal-peor?",
+    "question_ta": "பாகால் பேயோரில் இஸ்ரவேலர் பாவம் செய்தபோது வைராக்கியமாகச் செயல்பட்டவர் யார்?",
+    "options_en": [
+      "Balaam",
+      "Korah",
+      "Phinehas",
+      "Eleazar"
+    ],
+    "options_ta": [
+      "பிலேயாம்",
+      "கோரா",
+      "பினெகாஸ்",
+      "எலெயாசார்"
+    ],
+    "bible_reference": "Numbers 25:7–11",
+    "correct_option": "C",
+    "explanation_en": "Phinehas acted decisively against the open rebellion, and God commended his zeal.",
+    "explanation_ta": "வெளிப்படையான கலகத்துக்கு எதிராகப் பினெகாஸ் தீர்மானமாகச் செயல்பட்டான்; தேவன் அவனுடைய வைராக்கியத்தைப் பாராட்டினார்."
+  },
+  {
+    "quiz_date": "2027-03-12",
+    "sort_order": 4,
+    "question_en": "Which family did Zelophehad, whose daughters are named in the census, belong to?",
+    "question_ta": "கணக்கெடுப்பில் மகள்கள் குறிப்பிடப்பட்ட செலொப்பியாத் எந்தக் குடும்பத்தைச் சேர்ந்தவர்?",
+    "options_en": [
+      "Gershon",
+      "Korah",
+      "Kohath",
+      "Hepher"
+    ],
+    "options_ta": [
+      "கெர்சோன்",
+      "கோரா",
+      "கோகாத்",
+      "ஏப்பேர்"
+    ],
+    "bible_reference": "Numbers 26:33",
+    "correct_option": "D",
+    "explanation_en": "Zelophehad was from the family of Hepher, son of Manasseh.",
+    "explanation_ta": "செலொப்பியாத் மனாசேயின் மகனான ஏப்பேரின் குடும்பத்தைச் சேர்ந்தவர்."
+  },
+  {
+    "quiz_date": "2027-03-12",
+    "sort_order": 5,
+    "question_en": "What did the census in Numbers 26 count?",
+    "question_ta": "எண்ணாகமம் 26-ல் நடந்த கணக்கெடுப்பு எதைக் கணக்கிட்டது?",
+    "options_en": [
+      "Every person living in Egypt",
+      "The men twenty years old and upward who could go to war",
+      "Only the priests",
+      "All the firstborn animals"
+    ],
+    "options_ta": [
+      "எகிப்தில் வாழ்ந்த ஒவ்வொருவரும்",
+      "யுத்தத்திற்குச் செல்லக்கூடிய இருபது வயதும் அதற்கு மேற்பட்டவருமான ஆண்கள்",
+      "ஆசாரியர்கள் மட்டுமே",
+      "முதற்பேறான எல்லா மிருகங்களும்"
+    ],
+    "bible_reference": "Numbers 26:2",
+    "correct_option": "B",
+    "explanation_en": "The census counted Israelite men aged twenty and above who were able to serve in the army.",
+    "explanation_ta": "இராணுவத்தில் சேவை செய்யக்கூடிய இருபது வயதும் அதற்கு மேற்பட்டவருமான இஸ்ரவேல் ஆண்கள் கணக்கிடப்பட்டனர்."
+  },
+  {
+    "quiz_date": "2027-03-13",
+    "sort_order": 1,
+    "question_en": "What amazed Jesus about the Roman centurion in Luke 7?",
+    "question_ta": "லூக்கா 7-ல் ரோம நூற்றுக்கதிபதியைக் குறித்து இயேசு எதைக் கண்டு ஆச்சரியப்பட்டார்?",
+    "options_en": [
+      "His military rank",
+      "His wealth",
+      "His great faith",
+      "His knowledge of the law"
+    ],
+    "options_ta": [
+      "அவனுடைய இராணுவப் பதவி",
+      "அவனுடைய செல்வம்",
+      "அவனுடைய மிகுந்த விசுவாசம்",
+      "நியாயப்பிரமாண அறிவு"
+    ],
+    "bible_reference": "Luke 7:6–10",
+    "correct_option": "C",
+    "explanation_en": "Jesus praised the centurion's faith, which was greater than He had found in Israel.",
+    "explanation_ta": "இஸ்ரவேலரிடத்திலும் காணாத அளவுக்கு அந்த நூற்றுக்கதிபதியிடம் விசுவாசம் இருந்ததை இயேசு பாராட்டினார்."
+  },
+  {
+    "quiz_date": "2027-03-13",
+    "sort_order": 2,
+    "question_en": "What did Jesus do for the widow of Nain?",
+    "question_ta": "நாயீன் ஊரின் விதவைக்காக இயேசு என்ன செய்தார்?",
+    "options_en": [
+      "He appointed her a disciple",
+      "He gave her a house",
+      "He sent her to Jerusalem",
+      "He raised her only son from the dead"
+    ],
+    "options_ta": [
+      "அவளை ஒரு சீடராக நியமித்தார்",
+      "அவளுக்கு ஒரு வீட்டைக் கொடுத்தார்",
+      "அவளை எருசலேமுக்கு அனுப்பினார்",
+      "அவளுடைய ஒரே மகனை மரித்தோரிலிருந்து எழுப்பினார்"
+    ],
+    "bible_reference": "Luke 7:11–15",
+    "correct_option": "D",
+    "explanation_en": "Moved with compassion, Jesus told the young man to arise and restored him to his mother.",
+    "explanation_ta": "மனதுருகி இயேசு அந்த வாலிபனை எழுந்திருக்கச் சொல்லி அவனைத் தாயிடம் ஒப்படைத்தார்."
+  },
+  {
+    "quiz_date": "2027-03-13",
+    "sort_order": 3,
+    "question_en": "What request did the daughters of Zelophehad make to Moses?",
+    "question_ta": "செலொப்பியாத்தின் மகள்கள் மோசேயிடம் என்ன வேண்டுகோள் வைத்தார்கள்?",
+    "options_en": [
+      "That they receive an inheritance among their father's relatives",
+      "That they be counted as priests",
+      "That they lead the army",
+      "That they move to Egypt"
+    ],
+    "options_ta": [
+      "தங்கள் தகப்பனுடைய உறவினருக்குள் சுதந்தரம் பெற வேண்டும்",
+      "தாங்கள் ஆசாரியர்களாகக் கணக்கிடப்பட வேண்டும்",
+      "படையை நடத்த வேண்டும்",
+      "எகிப்துக்குக் குடிபெயர வேண்டும்"
+    ],
+    "bible_reference": "Numbers 27:1–4",
+    "correct_option": "A",
+    "explanation_en": "They asked for their father's family inheritance because he had died without a son.",
+    "explanation_ta": "தங்கள் தகப்பன் மகன் இல்லாமல் மரித்ததால் அவருடைய குடும்பச் சுதந்தரத்தைத் தங்களுக்குக் கொடுக்கும்படி கேட்டார்கள்."
+  },
+  {
+    "quiz_date": "2027-03-13",
+    "sort_order": 4,
+    "question_en": "Whom did God appoint to lead Israel after Moses?",
+    "question_ta": "மோசேக்குப் பிறகு இஸ்ரவேலை நடத்த தேவன் யாரை நியமித்தார்?",
+    "options_en": [
+      "Eleazar the priest",
+      "Caleb son of Jephunneh",
+      "Joshua son of Nun",
+      "Phinehas"
+    ],
+    "options_ta": [
+      "ஆசாரியனாகிய எலெயாசார்",
+      "எப்புன்னேயின் குமாரனாகிய காலேப்",
+      "நூனின் குமாரனாகிய யோசுவா",
+      "பினெகாஸ்"
+    ],
+    "bible_reference": "Numbers 27:18–23",
+    "correct_option": "C",
+    "explanation_en": "God instructed Moses to appoint Joshua, a man in whom was the Spirit.",
+    "explanation_ta": "ஆவியுள்ள மனிதனாகிய யோசுவாவை நியமிக்கும்படி தேவன் மோசேக்குக் கட்டளையிட்டார்."
+  },
+  {
+    "quiz_date": "2027-03-13",
+    "sort_order": 5,
+    "question_en": "According to Psalm 38, what did David do when he was overwhelmed by his guilt and suffering?",
+    "question_ta": "சங்கீதம் 38-ல் குற்ற உணர்வாலும் துன்பத்தாலும் தாவீது நெருக்கப்பட்டபோது என்ன செய்தார்?",
+    "options_en": [
+      "He turned to idols",
+      "He trusted in his wealth",
+      "He blamed the righteous",
+      "He confessed his iniquity and waited for the Lord"
+    ],
+    "options_ta": [
+      "விக்கிரகங்களிடம் திரும்பினார்",
+      "தன் செல்வத்தை நம்பினார்",
+      "நீதிமான்களைக் குற்றம் சாட்டினார்",
+      "தன் அக்கிரமத்தை அறிக்கையிட்டு கர்த்தருக்காகக் காத்திருந்தார்"
+    ],
+    "bible_reference": "Psalm 38:15, 18",
+    "correct_option": "D",
+    "explanation_en": "David acknowledged his sin and looked to the Lord as his hope and help.",
+    "explanation_ta": "தாவீது தன் பாவத்தை ஒப்புக்கொண்டு கர்த்தரையே தன் நம்பிக்கையாகவும் உதவியாகவும் நோக்கினார்."
+  },
+  {
+    "quiz_date": "2027-03-14",
+    "sort_order": 1,
+    "question_en": "In the parable of the sower, what does the seed represent?",
+    "question_ta": "விதைக்கிறவனுடைய உவமையில் விதை எதைக் குறிக்கிறது?",
+    "options_en": [
+      "The word of God",
+      "The wealth of the world",
+      "The traditions of elders",
+      "The power of rulers"
+    ],
+    "options_ta": [
+      "தேவனுடைய வார்த்தை",
+      "உலகத்தின் செல்வம்",
+      "மூப்பர்களின் பாரம்பரியம்",
+      "ஆட்சியாளர்களின் வல்லமை"
+    ],
+    "bible_reference": "Luke 8:11",
+    "correct_option": "A",
+    "explanation_en": "Jesus explained that the seed is the word of God.",
+    "explanation_ta": "விதை தேவனுடைய வார்த்தை என்று இயேசு விளக்கினார்."
+  },
+  {
+    "quiz_date": "2027-03-14",
+    "sort_order": 2,
+    "question_en": "What did Jesus say to the wind and the raging water on the lake?",
+    "question_ta": "ஏரியில் காற்றும் கொந்தளிக்கும் தண்ணீரும் இருந்தபோது இயேசு அவற்றிடம் என்ன சொன்னார்?",
+    "options_en": [
+      "He told the disciples to swim ashore",
+      "He rebuked them, and they became calm",
+      "He asked the crowd to leave",
+      "He waited until morning"
+    ],
+    "options_ta": [
+      "சீடர்களை நீந்திக் கரைசேரச் சொன்னார்",
+      "அவற்றைக் கடிந்துகொண்டார்; அவை அமைதியாயின",
+      "கூட்டத்தினரை வெளியேறச் சொன்னார்",
+      "காலைவரை காத்திருந்தார்"
+    ],
+    "bible_reference": "Luke 8:22–25",
+    "correct_option": "B",
+    "explanation_en": "Jesus rebuked the wind and waves, and the storm ceased.",
+    "explanation_ta": "இயேசு காற்றையும் அலைகளையும் கடிந்துகொண்டபோது புயல் அடங்கியது."
+  },
+  {
+    "quiz_date": "2027-03-14",
+    "sort_order": 3,
+    "question_en": "What did God command concerning the Feast of Trumpets and the Day of Atonement in the seventh month?",
+    "question_ta": "ஏழாம் மாதத்தில் எக்காளப்பண்டிகை மற்றும் பாவநிவிர்த்தி நாளைக் குறித்து தேவன் என்ன கட்டளையிட்டார்?",
+    "options_en": [
+      "A military census",
+      "Ordinary work and market trading",
+      "A journey to Egypt",
+      "Sacred assemblies and rest, with the Day of Atonement marked by affliction of soul"
+    ],
+    "options_ta": [
+      "இராணுவக் கணக்கெடுப்பு",
+      "வழக்கமான வேலையும் சந்தை வியாபாரமும்",
+      "எகிப்துக்குப் பயணம்",
+      "பரிசுத்தக் கூடுகைகளும் ஓய்வும்; பாவநிவிர்த்தி நாளில் ஆத்துமாவைத் தாழ்த்துதல்"
+    ],
+    "bible_reference": "Numbers 29:1, 7",
+    "correct_option": "D",
+    "explanation_en": "The seventh month included solemn appointed times for worship and self-examination.",
+    "explanation_ta": "ஏழாம் மாதத்தில் ஆராதனைக்கும் ஆத்துமாவைத் தாழ்த்துவதற்கும் விசேஷ நியமிக்கப்பட்ட நாட்கள் இருந்தன."
+  },
+  {
+    "quiz_date": "2027-03-14",
+    "sort_order": 4,
+    "question_en": "In the parable of the lamp, what did Jesus say people do not do with a lighted lamp?",
+    "question_ta": "விளக்கின் உவமையில் எரியும் விளக்கை வைத்து மக்கள் என்ன செய்யமாட்டார்கள் என்று இயேசு கூறினார்?",
+    "options_en": [
+      "Cover it with a vessel or put it under a bed",
+      "Place it on a lampstand",
+      "Let its light be seen",
+      "Use it to give light"
+    ],
+    "options_ta": [
+      "அதைப் பாத்திரத்தால் மூடவோ கட்டிலின் கீழே வைக்கவோ",
+      "விளக்குத்தண்டின் மேல் வைக்க",
+      "அதன் வெளிச்சம் தெரியும்படி செய்ய",
+      "வெளிச்சம் கொடுக்கப் பயன்படுத்த"
+    ],
+    "bible_reference": "Luke 8:16",
+    "correct_option": "A",
+    "explanation_en": "A lamp is placed on a stand so that those who enter may see the light.",
+    "explanation_ta": "உள்ளே வருகிறவர்கள் வெளிச்சத்தைக் காணும்படி விளக்கு விளக்குத்தண்டின் மேல் வைக்கப்படுகிறது."
+  },
+  {
+    "quiz_date": "2027-03-14",
+    "sort_order": 5,
+    "question_en": "According to Numbers 30, what should a person do after making a vow to the Lord?",
+    "question_ta": "எண்ணாகமம் 30-ன்படி ஒருவர் கர்த்தருக்கு நேர்ச்சை செய்தபின் என்ன செய்ய வேண்டும்?",
+    "options_en": [
+      "Forget it if it becomes difficult",
+      "Fulfil the word that has gone out of the mouth",
+      "Transfer it to another tribe",
+      "Wait until the next Jubilee"
+    ],
+    "options_ta": [
+      "கடினமாக இருந்தால் அதை மறந்துவிட வேண்டும்",
+      "தன் வாயிலிருந்து புறப்பட்ட வார்த்தையை நிறைவேற்ற வேண்டும்",
+      "வேறொரு கோத்திரத்திற்கு மாற்ற வேண்டும்",
+      "அடுத்த யூபிலி ஆண்டுவரை காத்திருக்க வேண்டும்"
+    ],
+    "bible_reference": "Numbers 30:2",
+    "correct_option": "B",
+    "explanation_en": "The chapter teaches that a person must not break a vow made to the Lord.",
+    "explanation_ta": "கர்த்தருக்குச் செய்த நேர்ச்சையை மீறக்கூடாது என்று இந்த அதிகாரம் கற்பிக்கிறது."
+  },
+  {
+    "quiz_date": "2027-03-15",
+    "sort_order": 1,
+    "question_en": "What did Moses tell the tribes of Reuben and Gad when they asked to settle east of the Jordan?",
+    "question_ta": "யோர்தானுக்குக் கிழக்கே குடியிருக்க ரூபன், காத் கோத்திரத்தினர் கேட்டபோது மோசே அவர்களிடம் என்ன கூறினார்?",
+    "options_en": [
+      "They must return to Egypt",
+      "They could leave immediately without helping",
+      "They must help their fellow Israelites fight before settling",
+      "They must give their land to Moab"
+    ],
+    "options_ta": [
+      "எகிப்துக்குத் திரும்ப வேண்டும்",
+      "உதவாமல் உடனே செல்லலாம்",
+      "குடியேறுவதற்கு முன் சக இஸ்ரவேலருடன் போரிட உதவ வேண்டும்",
+      "தங்கள் நிலத்தை மோவாபுக்குக் கொடுக்க வேண்டும்"
+    ],
+    "bible_reference": "Numbers 32:20–22",
+    "correct_option": "C",
+    "explanation_en": "Moses agreed on the condition that they cross over armed and help their brothers.",
+    "explanation_ta": "அவர்கள் ஆயுதங்களுடன் யோர்தானைக் கடந்து சகோதரர்களுக்கு உதவ வேண்டும் என்ற நிபந்தனையில் மோசே ஒப்புக்கொண்டார்."
+  },
+  {
+    "quiz_date": "2027-03-15",
+    "sort_order": 2,
+    "question_en": "What happened to the Midianite kings during Israel's battle described in Numbers 31?",
+    "question_ta": "எண்ணாகமம் 31-ல் விவரிக்கப்பட்ட இஸ்ரவேலின் போரின்போது மீதியானிய ராஜாக்களுக்கு என்ன நேர்ந்தது?",
+    "options_en": [
+      "They were killed in the battle",
+      "They became priests",
+      "They joined the tribe of Levi",
+      "They ruled Israel"
+    ],
+    "options_ta": [
+      "அவர்கள் போரில் கொல்லப்பட்டார்கள்",
+      "அவர்கள் ஆசாரியர்களானார்கள்",
+      "அவர்கள் லேவி கோத்திரத்தில் சேர்ந்தார்கள்",
+      "அவர்கள் இஸ்ரவேலை ஆட்சி செய்தார்கள்"
+    ],
+    "bible_reference": "Numbers 31:7–8",
+    "correct_option": "A",
+    "explanation_en": "Israel defeated Midian, and the five kings named in the passage were killed.",
+    "explanation_ta": "இஸ்ரவேலர் மீதியானைத் தோற்கடித்தார்கள்; அந்தப் பகுதியில் குறிப்பிடப்பட்ட ஐந்து ராஜாக்களும் கொல்லப்பட்டார்கள்."
+  },
+  {
+    "quiz_date": "2027-03-15",
+    "sort_order": 3,
+    "question_en": "What request did the tribes of Reuben and Gad make concerning the land of Jazer and Gilead?",
+    "question_ta": "யாசேர், கிலேயாத் தேசத்தைக் குறித்து ரூபன், காத் கோத்திரத்தினர் என்ன வேண்டுகோள் வைத்தார்கள்?",
+    "options_en": [
+      "They asked to give it to Egypt",
+      "They asked to build the sanctuary there",
+      "They asked to receive it as their possession because it was suitable for livestock",
+      "They asked to leave it uninhabited"
+    ],
+    "options_ta": [
+      "அதை எகிப்துக்குக் கொடுக்கக் கேட்டார்கள்",
+      "அங்கே பரிசுத்த ஸ்தலத்தைக் கட்டக் கேட்டார்கள்",
+      "கால்நடைகளுக்கு ஏற்றதாக இருந்ததால் அதைத் தங்கள் உடைமையாகப் பெறக் கேட்டார்கள்",
+      "அதை மக்கள் குடியிராத இடமாக விடக் கேட்டார்கள்"
+    ],
+    "bible_reference": "Numbers 32:1–5",
+    "correct_option": "C",
+    "explanation_en": "The tribes had many livestock and saw that the region was suitable for them.",
+    "explanation_ta": "அந்தக் கோத்திரத்தினரிடம் அதிக கால்நடைகள் இருந்ததால் அந்தப் பகுதி தங்களுக்கு ஏற்றதாக இருப்பதைக் கண்டார்கள்."
+  },
+  {
+    "quiz_date": "2027-03-15",
+    "sort_order": 4,
+    "question_en": "What did David say he would do when the Lord put a new song in his mouth?",
+    "question_ta": "கர்த்தர் தன் வாயில் புதிய பாடலை வைத்தபோது தாவீது என்ன செய்வதாகக் கூறினார்?",
+    "options_en": [
+      "He would hide the song",
+      "Many would see, fear, and trust in the Lord",
+      "He would praise earthly kings",
+      "He would build a city"
+    ],
+    "options_ta": [
+      "அந்தப் பாடலை மறைப்பார்",
+      "அநேகர் கண்டு பயந்து கர்த்தரை நம்புவார்கள்",
+      "பூமிக்குரிய ராஜாக்களைப் புகழ்வார்",
+      "ஒரு பட்டணத்தைக் கட்டுவார்"
+    ],
+    "bible_reference": "Psalm 40:1–3",
+    "correct_option": "B",
+    "explanation_en": "David's testimony of deliverance would encourage others to trust the Lord.",
+    "explanation_ta": "கர்த்தர் தன்னை விடுவித்ததைக் குறித்த தாவீதின் சாட்சி மற்றவர்களும் அவரை நம்ப ஊக்கமளிக்கும்."
+  },
+  {
+    "quiz_date": "2027-03-15",
+    "sort_order": 5,
+    "question_en": "What did David say about the length of human life in Psalm 39?",
+    "question_ta": "சங்கீதம் 39-ல் மனித வாழ்நாளின் நீளத்தைப் பற்றி தாவீது என்ன கூறினார்?",
+    "options_en": [
+      "A person's days are controlled by kings",
+      "Human life is endless on earth",
+      "We can add years by trusting riches",
+      "His days are like a handbreadth, and his lifetime is as nothing before God"
+    ],
+    "options_ta": [
+      "ஒருவருடைய நாட்களை ராஜாக்கள் கட்டுப்படுத்துகிறார்கள்",
+      "பூமியில் மனித வாழ்வு முடிவற்றது",
+      "செல்வத்தை நம்புவதால் ஆண்டுகளைச் சேர்க்கலாம்",
+      "அவருடைய நாட்கள் ஒரு சாணளவாகவும் தேவனுக்கு முன்பாக அவருடைய ஆயுள் ஒன்றுமில்லாததாகவும் இருக்கிறது"
+    ],
+    "bible_reference": "Psalm 39:4–5",
+    "correct_option": "D",
+    "explanation_en": "David reflects on the brevity of life and asks God to help him understand his days.",
+    "explanation_ta": "வாழ்க்கையின் குறுகிய தன்மையை நினைத்து தன் நாட்களை அறிந்துகொள்ள தேவனிடம் தாவீது வேண்டுகிறார்."
+  },
+  {
+    "quiz_date": "2027-03-16",
+    "sort_order": 1,
+    "question_en": "How many baskets of fragments were collected after Jesus fed the five thousand?",
+    "question_ta": "ஐயாயிரம் பேருக்கு இயேசு உணவளித்தபின் மீதியான துணிக்கைகள் எத்தனை கூடைகளில் சேகரிக்கப்பட்டன?",
+    "options_en": [
+      "Seven",
+      "Twelve",
+      "Five",
+      "Three"
+    ],
+    "options_ta": [
+      "ஏழு",
+      "பன்னிரண்டு",
+      "ஐந்து",
+      "மூன்று"
+    ],
+    "bible_reference": "Luke 9:12–17",
+    "correct_option": "B",
+    "explanation_en": "After everyone ate, twelve baskets of fragments were collected.",
+    "explanation_ta": "எல்லாரும் சாப்பிட்டபின் பன்னிரண்டு கூடைகள் துணிக்கைகள் சேகரிக்கப்பட்டன."
+  },
+  {
+    "quiz_date": "2027-03-16",
+    "sort_order": 2,
+    "question_en": "Who appeared with Jesus in glory on the mountain?",
+    "question_ta": "மலையில் மகிமையுடன் இயேசுவோடு தோன்றியவர்கள் யார்?",
+    "options_en": [
+      "Aaron and Joshua",
+      "Abraham and David",
+      "Peter and John",
+      "Moses and Elijah"
+    ],
+    "options_ta": [
+      "ஆரோனும் யோசுவாவும்",
+      "ஆபிரகாமும் தாவீதும்",
+      "பேதுருவும் யோவானும்",
+      "மோசேயும் எலியாவும்"
+    ],
+    "bible_reference": "Luke 9:28–31",
+    "correct_option": "D",
+    "explanation_en": "Moses and Elijah appeared and spoke with Jesus about His departure.",
+    "explanation_ta": "மோசேயும் எலியாவும் தோன்றி இயேசுவின் மரணப்பயணத்தைக் குறித்து அவருடன் பேசினார்கள்."
+  },
+  {
+    "quiz_date": "2027-03-16",
+    "sort_order": 3,
+    "question_en": "What warning did God give Israel about the inhabitants they failed to drive out of the land?",
+    "question_ta": "தேசத்திலிருந்து துரத்திவிடத் தவறுகிற குடிகளைக் குறித்து தேவன் இஸ்ரவேலருக்கு என்ன எச்சரிக்கை கொடுத்தார்?",
+    "options_en": [
+      "They would build the tabernacle",
+      "They would provide them with food",
+      "They would become thorns in their eyes and thorns in their sides",
+      "They would become their priests"
+    ],
+    "options_ta": [
+      "அவர்கள் ஆசரிப்புக் கூடாரத்தைக் கட்டுவார்கள்",
+      "அவர்கள் உணவு கொடுப்பார்கள்",
+      "அவர்கள் கண்களில் முள்ளாகவும் விலாக்களில் முள்ளாகவும் இருப்பார்கள்",
+      "அவர்கள் ஆசாரியர்களாவார்கள்"
+    ],
+    "bible_reference": "Numbers 33:55",
+    "correct_option": "C",
+    "explanation_en": "God warned that the remaining inhabitants would trouble Israel if they were not driven out.",
+    "explanation_ta": "மீதியாக இருக்கும் குடிகளைத் துரத்தாவிட்டால் அவர்கள் இஸ்ரவேலருக்குத் தொல்லையாக இருப்பார்கள் என்று தேவன் எச்சரித்தார்."
+  },
+  {
+    "quiz_date": "2027-03-16",
+    "sort_order": 4,
+    "question_en": "What did Jesus tell His disciples about following Him?",
+    "question_ta": "தம்மைப் பின்பற்றுவதைக் குறித்து இயேசு சீடர்களிடம் என்ன கூறினார்?",
+    "options_en": [
+      "Deny themselves, take up their cross daily, and follow Him",
+      "Seek the highest position",
+      "Avoid serving others",
+      "Collect wealth first"
+    ],
+    "options_ta": [
+      "தங்களைத் தாங்களே வெறுத்து, தினமும் தங்கள் சிலுவையை எடுத்துக்கொண்டு அவரைப் பின்பற்ற வேண்டும்",
+      "மிக உயர்ந்த பதவியைத் தேட வேண்டும்",
+      "மற்றவர்களுக்கு ஊழியம் செய்வதைத் தவிர்க்க வேண்டும்",
+      "முதலில் செல்வத்தைச் சேர்க்க வேண்டும்"
+    ],
+    "bible_reference": "Luke 9:23",
+    "correct_option": "A",
+    "explanation_en": "Jesus described discipleship as daily self-denial and following Him.",
+    "explanation_ta": "தினந்தோறும் தன்னலத்தை மறுத்து தம்மைப் பின்பற்றுவதே சீஷத்துவம் என்று இயேசு கூறினார்."
+  },
+  {
+    "quiz_date": "2027-03-16",
+    "sort_order": 5,
+    "question_en": "What boundary marked the western side of the land described in Numbers 34?",
+    "question_ta": "எண்ணாகமம் 34-ல் விவரிக்கப்பட்ட தேசத்தின் மேற்குப் பக்க எல்லையாக எது இருந்தது?",
+    "options_en": [
+      "The wilderness of Zin",
+      "The Jordan River",
+      "The Great Sea",
+      "Mount Hermon"
+    ],
+    "options_ta": [
+      "சீன் வனாந்தரம்",
+      "யோர்தான் நதி",
+      "பெரிய சமுத்திரம்",
+      "எர்மோன் மலை"
+    ],
+    "bible_reference": "Numbers 34:6",
+    "correct_option": "C",
+    "explanation_en": "The western boundary of the land was the Great Sea, the Mediterranean.",
+    "explanation_ta": "தேசத்தின் மேற்குப் பக்க எல்லை பெரிய சமுத்திரமாகிய மத்தியதரைக் கடல்."
+  },
+  {
+    "quiz_date": "2027-03-17",
+    "sort_order": 1,
+    "question_en": "In the parable of the Good Samaritan, who proved to be a neighbour to the wounded man?",
+    "question_ta": "நல்ல சமாரியன் உவமையில் காயமடைந்த மனிதனுக்கு அயலானாக இருந்தவர் யார்?",
+    "options_en": [
+      "The Samaritan who showed him mercy",
+      "The priest who passed by",
+      "The Levite who passed by",
+      "The robbers"
+    ],
+    "options_ta": [
+      "அவனுக்கு இரக்கம் காட்டிய சமாரியன்",
+      "கடந்து சென்ற ஆசாரியன்",
+      "கடந்து சென்ற லேவியன்",
+      "கொள்ளைக்காரர்கள்"
+    ],
+    "bible_reference": "Luke 10:30–37",
+    "correct_option": "A",
+    "explanation_en": "The Samaritan acted with compassion and practical care, showing what it means to be a neighbour.",
+    "explanation_ta": "சமாரியன் இரக்கத்துடனும் நடைமுறை உதவியுடனும் செயல்பட்டு அயலானாக இருப்பதன் அர்த்தத்தைக் காட்டினார்."
+  },
+  {
+    "quiz_date": "2027-03-17",
+    "sort_order": 2,
+    "question_en": "What did Jesus say Mary had chosen while Martha was busy serving?",
+    "question_ta": "மார்த்தாள் பணிவிடை செய்வதில் ஈடுபட்டிருந்தபோது மரியாள் எதைத் தெரிந்துகொண்டாள் என்று இயேசு கூறினார்?",
+    "options_en": [
+      "The journey to Jerusalem",
+      "The task of preparing every dish",
+      "The role of leading the disciples",
+      "The good part by sitting and listening to His word"
+    ],
+    "options_ta": [
+      "எருசலேமுக்கான பயணத்தை",
+      "எல்லா உணவையும் ஆயத்தப்படுத்தும் வேலையை",
+      "சீடர்களை நடத்தும் பொறுப்பை",
+      "அவருடைய வார்த்தையைக் கேட்டு அமர்ந்திருந்த நல்ல பங்கை"
+    ],
+    "bible_reference": "Luke 10:38–42",
+    "correct_option": "D",
+    "explanation_en": "Jesus affirmed Mary's choice to listen to His teaching.",
+    "explanation_ta": "இயேசுவின் போதனையைக் கேட்க மரியாள் தேர்ந்தெடுத்ததை அவர் பாராட்டினார்."
+  },
+  {
+    "quiz_date": "2027-03-17",
+    "sort_order": 3,
+    "question_en": "What did the law say about a person who accidentally killed someone?",
+    "question_ta": "ஒருவர் தற்செயலாக மற்றொருவரைக் கொன்றால் என்ன செய்ய வேண்டும் என்று நியாயப்பிரமாணம் கூறியது?",
+    "options_en": [
+      "He must immediately become a priest",
+      "He could flee to a city of refuge and remain there under its protection",
+      "He could never receive a hearing",
+      "He must leave Israel permanently"
+    ],
+    "options_ta": [
+      "உடனே ஆசாரியராக வேண்டும்",
+      "அடைக்கலப் பட்டணத்திற்குத் தப்பிச் சென்று அதன் பாதுகாப்பில் தங்கலாம்",
+      "அவருக்கு ஒருபோதும் விசாரணை கிடையாது",
+      "இஸ்ரவேலை நிரந்தரமாக விட்டுச் செல்ல வேண்டும்"
+    ],
+    "bible_reference": "Numbers 35:11–12",
+    "correct_option": "B",
+    "explanation_en": "The refuge city provided protection until the case was heard by the congregation.",
+    "explanation_ta": "சபையார் வழக்கை விசாரிக்கும் வரை அடைக்கலப் பட்டணம் பாதுகாப்பளித்தது."
+  },
+  {
+    "quiz_date": "2027-03-17",
+    "sort_order": 4,
+    "question_en": "What did Jesus tell the seventy-two disciples to say when entering a house?",
+    "question_ta": "எழுபத்திரண்டு சீடர்கள் ஒரு வீட்டிற்குள் செல்லும்போது என்ன சொல்லும்படி இயேசு கூறினார்?",
+    "options_en": [
+      "The kingdom belongs to Rome",
+      "Judgment has come to this house",
+      "Give us food immediately",
+      "Peace be to this house"
+    ],
+    "options_ta": [
+      "ராஜ்யம் ரோமுக்குச் சொந்தமானது",
+      "இந்த வீட்டிற்கு நியாயத்தீர்ப்பு வந்தது",
+      "உடனே எங்களுக்கு உணவு கொடுங்கள்",
+      "இந்த வீட்டிற்குச் சமாதானம் உண்டாவதாக"
+    ],
+    "bible_reference": "Luke 10:5",
+    "correct_option": "D",
+    "explanation_en": "Jesus instructed them to greet each home with a blessing of peace.",
+    "explanation_ta": "ஒவ்வொரு வீட்டிற்கும் சமாதானத்தின் ஆசீர்வாதத்துடன் வாழ்த்துச் சொல்லும்படி இயேசு அறிவுறுத்தினார்."
+  },
+  {
+    "quiz_date": "2027-03-17",
+    "sort_order": 5,
+    "question_en": "According to Psalm 40, what did David say God desired rather than sacrifice alone?",
+    "question_ta": "சங்கீதம் 40-ன்படி பலியை மட்டும் அல்லாமல் தேவன் எதை விரும்புகிறார் என்று தாவீது கூறினார்?",
+    "options_en": [
+      "A larger army",
+      "A heart ready to do His will",
+      "A royal palace",
+      "More silver and gold"
+    ],
+    "options_ta": [
+      "பெரிய படை",
+      "அவருடைய சித்தத்தைச் செய்ய ஆயத்தமான இருதயம்",
+      "ராஜ அரண்மனை",
+      "அதிக வெள்ளியும் பொன்னும்"
+    ],
+    "bible_reference": "Psalm 40:6–8",
+    "correct_option": "B",
+    "explanation_en": "David speaks of delighting to do God's will, with His law within the heart.",
+    "explanation_ta": "தேவனுடைய நியாயப்பிரமாணம் இருதயத்தில் இருக்க, அவருடைய சித்தத்தைச் செய்வதில் மகிழ்ச்சி கொள்வதாக தாவீது கூறுகிறார்."
+  },
+  {
+    "quiz_date": "2027-03-18",
+    "sort_order": 1,
+    "question_en": "What report did the spies bring back about the land of Canaan in Deuteronomy 1?",
+    "question_ta": "உபாகமம் 1-ல் கானான் தேசத்தைப் பற்றிய ஒற்றர்களின் அறிக்கை என்ன?",
+    "options_en": [
+      "It was a good land that the Lord was giving them",
+      "It had no water or food",
+      "It belonged to Egypt",
+      "It could never be entered"
+    ],
+    "options_ta": [
+      "கர்த்தர் அவர்களுக்குக் கொடுக்கும் நல்ல தேசம் அது",
+      "அங்கே தண்ணீரும் உணவும் இல்லை",
+      "அது எகிப்துக்குச் சொந்தமானது",
+      "அதற்குள் ஒருபோதும் பிரவேசிக்க முடியாது"
+    ],
+    "bible_reference": "Deuteronomy 1:24–25",
+    "correct_option": "A",
+    "explanation_en": "The spies brought back fruit and reported that the land was good.",
+    "explanation_ta": "ஒற்றர்கள் கனிகளைக் கொண்டுவந்து அந்தத் தேசம் நல்லது என்று அறிவித்தார்கள்."
+  },
+  {
+    "quiz_date": "2027-03-18",
+    "sort_order": 2,
+    "question_en": "Why did Moses appoint leaders over thousands, hundreds, fifties, and tens?",
+    "question_ta": "ஆயிரம், நூறு, ஐம்பது, பத்து பேருக்கு தலைவர்களை மோசே ஏன் நியமித்தார்?",
+    "options_en": [
+      "To collect tribute for Egypt",
+      "To replace the tribes",
+      "To help judge the people and share the burden of leadership",
+      "To lead worship in the tabernacle only"
+    ],
+    "options_ta": [
+      "எகிப்துக்காகக் கப்பம் வசூலிக்க",
+      "கோத்திரங்களை மாற்ற",
+      "ஜனங்களுக்கு நியாயம் விசாரித்து தலைமைப் பொறுப்பைப் பகிர்ந்துகொள்ள",
+      "ஆசரிப்புக் கூடாரத்தில் மட்டும் ஆராதனை நடத்த"
+    ],
+    "bible_reference": "Deuteronomy 1:9–17",
+    "correct_option": "C",
+    "explanation_en": "Moses appointed capable leaders to help judge cases so the burden would not rest on him alone.",
+    "explanation_ta": "தீர்ப்பளிக்கும் பணியில் உதவவும் பாரம் ஒருவர்மேல் மட்டும் இருக்காதபடிக்கும் மோசே திறமையான தலைவர்களை நியமித்தார்."
+  },
+  {
+    "quiz_date": "2027-03-18",
+    "sort_order": 3,
+    "question_en": "What did Moses remind Israel about the Lord's care in the wilderness?",
+    "question_ta": "வனாந்தரத்தில் கர்த்தர் தங்களைப் பராமரித்ததைப் பற்றி மோசே இஸ்ரவேலருக்கு என்ன நினைவூட்டினார்?",
+    "options_en": [
+      "The Lord carried them as a man carries his son",
+      "The Lord abandoned them",
+      "They survived only by their own strength",
+      "The nations provided all their food"
+    ],
+    "options_ta": [
+      "ஒருவன் தன் மகனைச் சுமப்பதுபோல் கர்த்தர் அவர்களைச் சுமந்தார்",
+      "கர்த்தர் அவர்களைக் கைவிட்டார்",
+      "அவர்கள் தங்கள் சொந்த வல்லமையால் மட்டுமே உயிர்வாழ்ந்தார்கள்",
+      "ஜாதிகள் அவர்களுடைய உணவு அனைத்தையும் கொடுத்தன"
+    ],
+    "bible_reference": "Deuteronomy 1:29–31",
+    "correct_option": "A",
+    "explanation_en": "Moses reminded them that God carried and cared for them throughout the wilderness journey.",
+    "explanation_ta": "வனாந்தரப் பயணம் முழுவதும் தேவன் அவர்களைச் சுமந்து பராமரித்ததை மோசே நினைவூட்டினார்."
+  },
+  {
+    "quiz_date": "2027-03-18",
+    "sort_order": 4,
+    "question_en": "Which nations' territories did the Israelites pass by without taking their land, according to Deuteronomy 2?",
+    "question_ta": "உபாகமம் 2-ன்படி எந்த ஜாதிகளின் தேசத்தை இஸ்ரவேலர் கைப்பற்றாமல் கடந்து சென்றார்கள்?",
+    "options_en": [
+      "Canaan, Midian, and Amalek",
+      "Egypt, Philistia, and Tyre",
+      "Babylon, Assyria, and Persia",
+      "Edom, Moab, and Ammon"
+    ],
+    "options_ta": [
+      "கானான், மீதியான், அமலேக்",
+      "எகிப்து, பெலிஸ்தியா, தீரு",
+      "பாபிலோன், அசீரியா, பெர்சியா",
+      "ஏதோம், மோவாப், அம்மோன்"
+    ],
+    "bible_reference": "Deuteronomy 2:4–9, 19",
+    "correct_option": "D",
+    "explanation_en": "God told Israel not to seize the territories He had given to the descendants of Esau and Lot.",
+    "explanation_ta": "ஏசாவின் சந்ததியாருக்கும் லோத்தின் சந்ததியாருக்கும் தேவன் கொடுத்த தேசங்களைப் பறிக்க வேண்டாம் என்று இஸ்ரவேலருக்குக் கூறினார்."
+  },
+  {
+    "quiz_date": "2027-03-18",
+    "sort_order": 5,
+    "question_en": "What reason did Moses give for Israel not fearing the nations in the land?",
+    "question_ta": "தேசத்திலுள்ள ஜாதிகளுக்குப் பயப்பட வேண்டாம் என்பதற்கு மோசே என்ன காரணம் கூறினார்?",
+    "options_en": [
+      "Israel had the largest army",
+      "The Lord would go before them and fight for them",
+      "The nations had already surrendered",
+      "Moses would live forever"
+    ],
+    "options_ta": [
+      "இஸ்ரவேலிடம் மிகப்பெரிய படை இருந்தது",
+      "கர்த்தர் அவர்களுக்கு முன்பாகச் சென்று அவர்களுக்காகப் போராடுவார்",
+      "அந்த ஜாதிகள் ஏற்கெனவே சரணடைந்தன",
+      "மோசே என்றென்றும் வாழ்வார்"
+    ],
+    "bible_reference": "Deuteronomy 1:29–30",
+    "correct_option": "B",
+    "explanation_en": "Moses urged Israel to remember that the Lord Himself would fight for them.",
+    "explanation_ta": "கர்த்தரே அவர்களுக்காகப் போராடுவார் என்பதை நினைவுகூர்ந்து பயப்படாதிருக்கும்படி மோசே இஸ்ரவேலை ஊக்குவித்தார்."
   }
 ]
