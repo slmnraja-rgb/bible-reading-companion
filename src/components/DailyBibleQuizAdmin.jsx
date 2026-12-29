@@ -12,6 +12,32 @@ export default function DailyBibleQuizAdmin({supabase,session}) {
   const [editingId,setEditingId]=useState(null);
   const [message,setMessage]=useState('');
   const [busy,setBusy]=useState(false);
+  const [importBusy,setImportBusy]=useState(false);
+
+  async function importPreparedDrafts(){
+    setImportBusy(true);setMessage('Loading prepared draft questions…');
+    try{
+      const response=await fetch(`${import.meta.env.BASE_URL}quiz-data/2027-drafts.json`);
+      if(!response.ok) throw new Error('Prepared question file could not be loaded.');
+      const rows=await response.json();
+      if(!Array.isArray(rows)||rows.length===0) throw new Error('No prepared drafts are available in the import file yet.');
+      if(rows.some(q=>!q.quiz_date||!q.sort_order||!q.question_en||!q.question_ta||!Array.isArray(q.options_en)||q.options_en.length!==4||!Array.isArray(q.options_ta)||q.options_ta.length!==4||!q.correct_option||!q.bible_reference||!q.explanation_en||!q.explanation_ta)) throw new Error('The prepared file contains an incomplete question. No import was started.');
+      const questionRows=rows.map(q=>({quiz_date:q.quiz_date,sort_order:q.sort_order,question_en:q.question_en,question_ta:q.question_ta,options_en:q.options_en,options_ta:q.options_ta,bible_reference:q.bible_reference,published:false,created_by:session.user.id}));
+      const {error:questionError}=await supabase.from('daily_quiz_questions').upsert(questionRows,{onConflict:'quiz_date,sort_order'});
+      if(questionError) throw questionError;
+      const dates=[...new Set(rows.map(q=>q.quiz_date))];
+      const {data:saved,error:readError}=await supabase.from('daily_quiz_questions').select('id,quiz_date,sort_order').in('quiz_date',dates);
+      if(readError) throw readError;
+      const byKey=new Map(saved.map(q=>[q.quiz_date+'|'+q.sort_order,q.id]));
+      const keys=rows.map(q=>({question_id:byKey.get(q.quiz_date+'|'+q.sort_order),correct_option:q.correct_option,explanation_en:q.explanation_en,explanation_ta:q.explanation_ta,updated_at:new Date().toISOString()}));
+      if(keys.some(k=>!k.question_id)) throw new Error('Questions were saved, but some answer keys could not be matched. Please contact support before publishing.');
+      const {error:keyError}=await supabase.from('daily_quiz_answer_keys').upsert(keys,{onConflict:'question_id'});
+      if(keyError) throw keyError;
+      setMessage(rows.length+' prepared questions imported as unpublished drafts. Review them before publishing.');
+      loadQuestions();
+    }catch(error){setMessage(error.message||'Import failed.');}
+    finally{setImportBusy(false);}
+  }
 
   useEffect(()=>{loadQuestions()},[date]);
   async function loadQuestions(){
@@ -49,6 +75,8 @@ export default function DailyBibleQuizAdmin({supabase,session}) {
     <h2>Manage Daily Bible Quiz</h2>
     <p className="muted">Add five questions for a date. Each question has four options, one correct answer, and a Bible reference. Save all five, then publish each one.</p>
     <div className="admin-form">
+      <button type="button" className="primary-btn compact" disabled={importBusy||busy} onClick={importPreparedDrafts}>{importBusy?'Importing prepared drafts…':'Import prepared 2027 drafts'}</button>
+      <p className="muted">Imports prepared questions and answer keys as drafts. Existing matching dates and question numbers are updated; nothing is published.</p>
       <label>Quiz date</label><input type="date" value={date} onChange={e=>{setDate(e.target.value);reset()}}/>
       <label>Question number</label><select value={order} onChange={e=>setOrder(Number(e.target.value))}>{[1,2,3,4,5].map(n=><option key={n} value={n}>{n}</option>)}</select>
       <form onSubmit={save}>
