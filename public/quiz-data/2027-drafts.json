@@ -24858,5 +24858,775 @@
     "bible_reference": "Psalm 122:1",
     "explanation_en": "The psalmist rejoices when others invite him to go to the house of the LORD.",
     "explanation_ta": "கர்த்தருடைய ஆலயத்திற்குப் போவோம் என்று மற்றவர்கள் சொன்னபோது சங்கீதக்காரன் சந்தோஷப்பட்டார்."
+  },
+  {
+    "quiz_date": "2027-08-20",
+    "sort_order": 1,
+    "question_en": "In Galatians 3, how does a person receive the promised blessing of Abraham?",
+    "question_ta": "கலாத்தியர் 3-ல் ஆபிரகாமுக்குக் கொடுக்கப்பட்ட வாக்குத்தத்த ஆசீர்வாதம் எவ்வாறு கிடைக்கிறது?",
+    "options_en": [
+      "Through faith in Christ",
+      "By observing human traditions",
+      "By family status",
+      "By worldly wealth"
+    ],
+    "options_ta": [
+      "கிறிஸ்துவின்மேல் விசுவாசம் வைப்பதினால்",
+      "மனித மரபுகளைக் கடைப்பிடிப்பதினால்",
+      "குடும்ப அந்தஸ்தினால்",
+      "உலகச் செல்வத்தினால்"
+    ],
+    "bible_reference": "Galatians 3:14",
+    "correct_option": "A",
+    "explanation_en": "The blessing comes through faith, so that believers receive the promised Spirit.",
+    "explanation_ta": "விசுவாசத்தினால் விசுவாசிகள் வாக்குத்தத்தம்பண்ணப்பட்ட ஆவியைப் பெறும்படி ஆசீர்வாதம் வருகிறது."
+  },
+  {
+    "quiz_date": "2027-08-20",
+    "sort_order": 2,
+    "question_en": "What did Job say he would do even if God tested him?",
+    "question_ta": "தேவன் தன்னைச் சோதித்தாலும் தான் என்ன செய்வான் என்று யோபு கூறினான்?",
+    "options_en": [
+      "Curse his friends",
+      "Hope in God and come forth like gold",
+      "Abandon his integrity",
+      "Trust only his possessions"
+    ],
+    "options_ta": [
+      "தன் நண்பர்களைச் சபிப்பேன்",
+      "தேவனை நம்பி பொன்னைப்போல வெளிப்படுவேன்",
+      "உத்தமத்தைக் கைவிடுவேன்",
+      "தன் உடைமைகளை மட்டுமே நம்புவேன்"
+    ],
+    "bible_reference": "Job 23:10",
+    "correct_option": "B",
+    "explanation_en": "Job expressed confidence that God knew his way and would refine him.",
+    "explanation_ta": "தேவன் தன் வழியை அறிந்திருக்கிறார் என்றும் தன்னைப் புடமிடுவார் என்றும் யோபு நம்பினான்."
+  },
+  {
+    "quiz_date": "2027-08-20",
+    "sort_order": 3,
+    "question_en": "What did Job long to find so he could present his case?",
+    "question_ta": "தன் வழக்கை எடுத்துரைக்க யோபு எவரைக் கண்டடைய விரும்பினான்?",
+    "options_en": [
+      "Eliphaz",
+      "A king",
+      "God",
+      "A wealthy merchant"
+    ],
+    "options_ta": [
+      "எலிப்பாஸ்",
+      "ஒரு ராஜா",
+      "தேவன்",
+      "ஒரு செல்வந்த வணிகன்"
+    ],
+    "bible_reference": "Job 23:3-4",
+    "correct_option": "C",
+    "explanation_en": "Job longed to approach God and lay his cause before Him.",
+    "explanation_ta": "தேவனிடத்தில் சென்று தன் காரியத்தை அவருக்கு முன்பாக வைக்க யோபு விரும்பினான்."
+  },
+  {
+    "quiz_date": "2027-08-20",
+    "sort_order": 4,
+    "question_en": "According to Job 30, what had become of Job's former honour?",
+    "question_ta": "யோபு 30-ன்படி யோபுவின் முந்தின மதிப்பு என்ன ஆனது?",
+    "options_en": [
+      "He became a ruler",
+      "He was honoured by everyone",
+      "He became wealthy again",
+      "He had become an object of mockery"
+    ],
+    "options_ta": [
+      "அவன் ஆளுநரானான்",
+      "எல்லாராலும் கனம்பண்ணப்பட்டான்",
+      "மீண்டும் செல்வந்தனானான்",
+      "அவன் பரியாசத்திற்குரியவனானான்"
+    ],
+    "bible_reference": "Job 30:1, 9",
+    "correct_option": "D",
+    "explanation_en": "People who once respected Job now mocked him.",
+    "explanation_ta": "முன்பு மதித்தவர்கள் இப்போது யோபுவைப் பரியாசம்பண்ணினார்கள்."
+  },
+  {
+    "quiz_date": "2027-08-20",
+    "sort_order": 5,
+    "question_en": "What does Galatians 3 teach about those who belong to Christ?",
+    "question_ta": "கிறிஸ்துவுக்குச் சொந்தமானவர்களைப்பற்றி கலாத்தியர் 3 என்ன கற்பிக்கிறது?",
+    "options_en": [
+      "They are Abraham's offspring and heirs by promise",
+      "They need no faith",
+      "They are greater by nationality",
+      "They inherit through riches"
+    ],
+    "options_ta": [
+      "அவர்கள் ஆபிரகாமின் சந்ததியும் வாக்குத்தத்தத்தின்படி சுதந்தரவாளிகளுமாயிருக்கிறார்கள்",
+      "அவர்களுக்கு விசுவாசம் தேவையில்லை",
+      "தேசியத்தினால் மேன்மையானவர்கள்",
+      "செல்வத்தினால் சுதந்தரிக்கிறார்கள்"
+    ],
+    "bible_reference": "Galatians 3:29",
+    "correct_option": "A",
+    "explanation_en": "Belonging to Christ makes believers heirs according to God's promise.",
+    "explanation_ta": "கிறிஸ்துவுக்குச் சொந்தமானவர்கள் தேவனுடைய வாக்குத்தத்தத்தின்படி சுதந்தரவாளிகளாகிறார்கள்."
+  },
+  {
+    "quiz_date": "2027-08-21",
+    "sort_order": 1,
+    "question_en": "What did Elihu say God does through suffering?",
+    "question_ta": "உபத்திரவத்தின் மூலம் தேவன் என்ன செய்கிறார் என்று எலிகூ கூறினான்?",
+    "options_en": [
+      "He may use it to instruct and turn a person from wrongdoing",
+      "He delights in cruelty",
+      "He forgets the sufferer",
+      "He rewards only the wealthy"
+    ],
+    "options_ta": [
+      "ஒருவனைப் போதித்து அக்கிரமத்திலிருந்து திருப்ப அதைப் பயன்படுத்தலாம்",
+      "கொடுமையில் மகிழ்கிறார்",
+      "உபத்திரவப்படுகிறவனை மறந்துவிடுகிறார்",
+      "செல்வந்தரையே ஆசீர்வதிக்கிறார்"
+    ],
+    "bible_reference": "Job 33:14-19",
+    "correct_option": "A",
+    "explanation_en": "Elihu described God as speaking and correcting people in different ways.",
+    "explanation_ta": "தேவன் பலவிதமாக மனிதரிடம் பேசி அவர்களைத் திருத்துகிறார் என்று எலிகூ விளக்கினான்."
+  },
+  {
+    "quiz_date": "2027-08-21",
+    "sort_order": 2,
+    "question_en": "What does Job 32 say about true understanding?",
+    "question_ta": "உண்மையான புரிந்துகொள்ளுதலைப்பற்றி யோபு 32 என்ன கூறுகிறது?",
+    "options_en": [
+      "Age alone guarantees wisdom",
+      "The spirit and breath of the Almighty give understanding",
+      "Wealth produces wisdom",
+      "Silence always proves guilt"
+    ],
+    "options_ta": [
+      "வயது மட்டுமே ஞானத்தை உறுதிப்படுத்தும்",
+      "சர்வவல்லவருடைய ஆவியும் சுவாசமும் புத்தியைத் தருகின்றன",
+      "செல்வம் ஞானத்தை உண்டாக்கும்",
+      "மௌனம் எப்போதும் குற்றத்தை நிரூபிக்கும்"
+    ],
+    "bible_reference": "Job 32:8-9",
+    "correct_option": "B",
+    "explanation_en": "Elihu said understanding comes from God's Spirit, not age alone.",
+    "explanation_ta": "புத்தி வயதினால் மட்டும் வருவதில்லை; தேவனுடைய ஆவியினால் வருகிறது என்று எலிகூ கூறினான்."
+  },
+  {
+    "quiz_date": "2027-08-21",
+    "sort_order": 3,
+    "question_en": "In Psalm 123, where do the worshippers lift their eyes?",
+    "question_ta": "சங்கீதம் 123-ல் ஆராதிக்கிறவர்கள் தங்கள் கண்களை எங்கே ஏறெடுக்கிறார்கள்?",
+    "options_en": [
+      "To the mountains",
+      "To earthly rulers",
+      "To the Lord enthroned in heaven",
+      "To their possessions"
+    ],
+    "options_ta": [
+      "மலைகளுக்கு",
+      "பூமியின் ஆளுநர்களுக்கு",
+      "பரலோகத்தில் வீற்றிருக்கிற ஆண்டவரிடத்திற்கு",
+      "தங்கள் உடைமைகளுக்கு"
+    ],
+    "bible_reference": "Psalm 123:1-2",
+    "correct_option": "C",
+    "explanation_en": "The psalm pictures servants looking to their master for mercy.",
+    "explanation_ta": "ஊழியக்காரர்கள் தங்கள் எஜமானை நோக்குவதுபோல் இரக்கத்திற்காக ஆண்டவரை நோக்குகிறார்கள்."
+  },
+  {
+    "quiz_date": "2027-08-21",
+    "sort_order": 4,
+    "question_en": "What did Elihu say about God's justice?",
+    "question_ta": "தேவனுடைய நீதியைப்பற்றி எலிகூ என்ன கூறினான்?",
+    "options_en": [
+      "God judges by wealth",
+      "God changes right and wrong",
+      "God is indifferent to justice",
+      "God does no wickedness and does not pervert justice"
+    ],
+    "options_ta": [
+      "தேவன் செல்வத்தின்படி நியாயந்தீர்க்கிறார்",
+      "தேவன் நன்மை தீமையை மாற்றுகிறார்",
+      "நீதியைப்பற்றி தேவன் அக்கறையற்றவர்",
+      "தேவன் அநியாயம் செய்யார்; நீதியைப் புரட்டார்"
+    ],
+    "bible_reference": "Job 34:10-12",
+    "correct_option": "D",
+    "explanation_en": "Elihu affirmed that the Almighty always acts justly.",
+    "explanation_ta": "சர்வவல்லவர் எப்போதும் நீதியாய் நடக்கிறார் என்று எலிகூ உறுதிப்படுத்தினான்."
+  },
+  {
+    "quiz_date": "2027-08-21",
+    "sort_order": 5,
+    "question_en": "What did Job's friends fail to do according to Job 32?",
+    "question_ta": "யோபு 32-ன்படி யோபுவின் நண்பர்கள் எதைச் செய்யத் தவறினார்கள்?",
+    "options_en": [
+      "They could not answer Job, though they had condemned him",
+      "They brought him food",
+      "They travelled to his home",
+      "They praised his wisdom"
+    ],
+    "options_ta": [
+      "யோபுவைக் குற்றப்படுத்தினாலும் அவனுக்குப் பதில் சொல்ல முடியவில்லை",
+      "அவனுக்கு உணவு கொண்டுவந்தார்கள்",
+      "அவனுடைய வீட்டிற்குப் பயணம் செய்தார்கள்",
+      "அவனுடைய ஞானத்தைப் புகழ்ந்தார்கள்"
+    ],
+    "bible_reference": "Job 32:3-5",
+    "correct_option": "A",
+    "explanation_en": "The friends had no further answer, yet Job had not been convinced.",
+    "explanation_ta": "நண்பர்களிடம் மேலும் பதில் இல்லை; ஆனாலும் யோபு அவர்களால் சமாதானப்படுத்தப்படவில்லை."
+  },
+  {
+    "quiz_date": "2027-08-22",
+    "sort_order": 1,
+    "question_en": "In Galatians 4, what does God send into believers' hearts?",
+    "question_ta": "கலாத்தியர் 4-ல் விசுவாசிகளின் இருதயங்களில் தேவன் எதை அனுப்புகிறார்?",
+    "options_en": [
+      "The Spirit of His Son",
+      "A spirit of fear",
+      "An angel of judgement",
+      "A spirit of pride"
+    ],
+    "options_ta": [
+      "தம்முடைய குமாரனுடைய ஆவியை",
+      "பயத்தின் ஆவி",
+      "நியாயத்தீர்ப்பின் தூதன்",
+      "பெருமையின் ஆவி"
+    ],
+    "bible_reference": "Galatians 4:6",
+    "correct_option": "A",
+    "explanation_en": "God sends the Spirit of His Son, enabling believers to cry, 'Abba, Father.'",
+    "explanation_ta": "குமாரனுடைய ஆவியை தேவன் அனுப்புவதால் விசுவாசிகள் 'அப்பா, பிதாவே' என்று கூப்பிடுகிறார்கள்."
+  },
+  {
+    "quiz_date": "2027-08-22",
+    "sort_order": 2,
+    "question_en": "What did Job say about the wicked person's apparent success?",
+    "question_ta": "துன்மார்க்கனின் வெளிப்படையான செழிப்பைப்பற்றி யோபு என்ன கூறினான்?",
+    "options_en": [
+      "It proves God approves of evil",
+      "It does not mean that the wicked are always punished immediately",
+      "It lasts forever",
+      "It makes them righteous"
+    ],
+    "options_ta": [
+      "தீமையை தேவன் அங்கீகரிக்கிறார் என்பதை நிரூபிக்கிறது",
+      "துன்மார்க்கர் உடனே தண்டிக்கப்படுகிறார்கள் என்று அர்த்தமல்ல",
+      "அது என்றென்றும் நிலைக்கும்",
+      "அது அவர்களை நீதிமான்களாக்குகிறது"
+    ],
+    "bible_reference": "Job 21:7-13",
+    "correct_option": "B",
+    "explanation_en": "Job observed that some wicked people prosper for a time, raising a difficult question about suffering.",
+    "explanation_ta": "சில துன்மார்க்கர் ஒரு காலம் செழிப்பதை யோபு கவனித்தான்; இது துன்பத்தைப்பற்றிய கடினமான கேள்வியை எழுப்புகிறது."
+  },
+  {
+    "quiz_date": "2027-08-22",
+    "sort_order": 3,
+    "question_en": "What did Job ask his friends to consider carefully?",
+    "question_ta": "தன் நண்பர்கள் எதை நன்றாகக் கவனிக்க வேண்டும் என்று யோபு கேட்டான்?",
+    "options_en": [
+      "His former riches",
+      "His family genealogy",
+      "His suffering and the seriousness of his words",
+      "His business plans"
+    ],
+    "options_ta": [
+      "தன் முந்தின செல்வத்தையும்",
+      "தன் குடும்ப வம்சவரலாற்றையும்",
+      "தன் துன்பத்தையும் தன் வார்த்தைகளின் முக்கியத்துவத்தையும்",
+      "தன் வியாபாரத் திட்டங்களையும்"
+    ],
+    "bible_reference": "Job 21:2-5",
+    "correct_option": "C",
+    "explanation_en": "Job asked them to listen before judging his words.",
+    "explanation_ta": "தன் வார்த்தைகளை நியாயந்தீர்ப்பதற்கு முன் கேட்கும்படி யோபு கேட்டான்."
+  },
+  {
+    "quiz_date": "2027-08-22",
+    "sort_order": 4,
+    "question_en": "In Job 34, what does God see?",
+    "question_ta": "யோபு 34-ல் தேவன் எதைக் காண்கிறார்?",
+    "options_en": [
+      "Only public actions",
+      "Only religious ceremonies",
+      "Only a person's wealth",
+      "All a person's ways and steps"
+    ],
+    "options_ta": [
+      "வெளிப்படையான செயல்களை மட்டுமே",
+      "மதச் சடங்குகளை மட்டுமே",
+      "ஒருவனுடைய செல்வத்தை மட்டுமே",
+      "மனிதனுடைய எல்லா வழிகளையும் நடைகளையும்"
+    ],
+    "bible_reference": "Job 34:21",
+    "correct_option": "D",
+    "explanation_en": "Nothing in human conduct is hidden from God's sight.",
+    "explanation_ta": "மனிதனுடைய நடக்கையில் எதுவும் தேவனுடைய பார்வைக்கு மறைவானதல்ல."
+  },
+  {
+    "quiz_date": "2027-08-22",
+    "sort_order": 5,
+    "question_en": "What does Galatians 4 say believers are through Christ?",
+    "question_ta": "கிறிஸ்துவின் மூலம் விசுவாசிகள் எப்படிப்பட்டவர்களாகிறார்கள் என்று கலாத்தியர் 4 கூறுகிறது?",
+    "options_en": [
+      "Children and heirs of God",
+      "Slaves to fear",
+      "Owners of heaven",
+      "Free from every responsibility"
+    ],
+    "options_ta": [
+      "தேவனுடைய பிள்ளைகளும் சுதந்தரவாளிகளுமாகிறார்கள்",
+      "பயத்திற்கு அடிமைகள்",
+      "பரலோகத்தின் உரிமையாளர்கள்",
+      "எல்லாப் பொறுப்புகளிலிருந்தும் விடுதலையானவர்கள்"
+    ],
+    "bible_reference": "Galatians 4:7",
+    "correct_option": "A",
+    "explanation_en": "Through Christ, believers are no longer slaves but God's children and heirs.",
+    "explanation_ta": "கிறிஸ்துவின் மூலம் விசுவாசிகள் அடிமைகளல்ல; தேவனுடைய பிள்ளைகளும் சுதந்தரவாளிகளுமாயிருக்கிறார்கள்."
+  },
+  {
+    "quiz_date": "2027-08-23",
+    "sort_order": 1,
+    "question_en": "What fruit does the Spirit produce according to Galatians 5?",
+    "question_ta": "கலாத்தியர் 5-ன்படி ஆவியானவர் உண்டாக்கும் கனி எது?",
+    "options_en": [
+      "Love, joy, peace, patience, kindness, goodness, faithfulness, gentleness and self-control",
+      "Pride, envy and anger",
+      "Fame, power and wealth",
+      "Fear, hatred and revenge"
+    ],
+    "options_ta": [
+      "அன்பு, சந்தோஷம், சமாதானம், நீடிய பொறுமை, தயவு, நற்குணம், விசுவாசம், சாந்தம், இச்சையடக்கம்",
+      "பெருமை, பொறாமை, கோபம்",
+      "புகழ், அதிகாரம், செல்வம்",
+      "பயம், வெறுப்பு, பழிவாங்குதல்"
+    ],
+    "bible_reference": "Galatians 5:22-23",
+    "correct_option": "A",
+    "explanation_en": "The Spirit forms Christlike character in the believer.",
+    "explanation_ta": "ஆவியானவர் விசுவாசியின் வாழ்க்கையில் கிறிஸ்துவைப் போன்ற குணத்தை உருவாக்குகிறார்."
+  },
+  {
+    "quiz_date": "2027-08-23",
+    "sort_order": 2,
+    "question_en": "What does Job 36 say God does with the humble?",
+    "question_ta": "தாழ்மையுள்ளவர்களுக்கு தேவன் என்ன செய்கிறார் என்று யோபு 36 கூறுகிறது?",
+    "options_en": [
+      "He despises them",
+      "He gives them justice",
+      "He hides wisdom from them",
+      "He removes all responsibility"
+    ],
+    "options_ta": [
+      "அவர்களை வெறுக்கிறார்",
+      "அவர்களுக்கு நியாயம் செய்கிறார்",
+      "அவர்களிடமிருந்து ஞானத்தை மறைக்கிறார்",
+      "எல்லாப் பொறுப்பையும் நீக்குகிறார்"
+    ],
+    "bible_reference": "Job 36:5-7",
+    "correct_option": "B",
+    "explanation_en": "God is mighty, yet He does not despise the humble.",
+    "explanation_ta": "தேவன் வல்லமையுள்ளவர்; ஆனாலும் தாழ்மையுள்ளவர்களை அவர் அசட்டைபண்ணுவதில்லை."
+  },
+  {
+    "quiz_date": "2027-08-23",
+    "sort_order": 3,
+    "question_en": "What does Psalm 124 say would have happened without the Lord's help?",
+    "question_ta": "ஆண்டவருடைய உதவி இல்லாவிட்டால் என்ன நடந்திருக்கும் என்று சங்கீதம் 124 கூறுகிறது?",
+    "options_en": [
+      "They would have become kings",
+      "They would have crossed the sea",
+      "The enemy would have overwhelmed them",
+      "They would have built a temple"
+    ],
+    "options_ta": [
+      "அவர்கள் ராஜாக்களாகியிருப்பார்கள்",
+      "கடலைக் கடந்துபோயிருப்பார்கள்",
+      "சத்துரு அவர்களை விழுங்கியிருப்பான்",
+      "ஆலயத்தைக் கட்டியிருப்பார்கள்"
+    ],
+    "bible_reference": "Psalm 124:1-5",
+    "correct_option": "C",
+    "explanation_en": "The people acknowledge that the Lord's help rescued them from destruction.",
+    "explanation_ta": "அழிவிலிருந்து தங்களை மீட்டது ஆண்டவருடைய உதவியே என்று ஜனங்கள் ஒப்புக்கொள்கிறார்கள்."
+  },
+  {
+    "quiz_date": "2027-08-23",
+    "sort_order": 4,
+    "question_en": "What does Galatians 5 teach about freedom in Christ?",
+    "question_ta": "கிறிஸ்துவுக்குள் கிடைக்கும் சுதந்திரத்தைப்பற்றி கலாத்தியர் 5 என்ன கற்பிக்கிறது?",
+    "options_en": [
+      "Use freedom for selfish desires",
+      "Return to slavery",
+      "Ignore other people",
+      "Use freedom to serve one another in love"
+    ],
+    "options_ta": [
+      "சுய ஆசைகளுக்காக சுதந்திரத்தைப் பயன்படுத்துங்கள்",
+      "மீண்டும் அடிமைத்தனத்திற்குத் திரும்புங்கள்",
+      "மற்றவர்களைப் புறக்கணியுங்கள்",
+      "சுதந்திரத்தை அன்பினால் ஒருவருக்கொருவர் ஊழியஞ்செய்யப் பயன்படுத்துங்கள்"
+    ],
+    "bible_reference": "Galatians 5:13",
+    "correct_option": "D",
+    "explanation_en": "Christian freedom is expressed through loving service, not selfishness.",
+    "explanation_ta": "கிறிஸ்தவ சுதந்திரம் சுயநலத்தால் அல்ல, அன்பான ஊழியத்தால் வெளிப்படுகிறது."
+  },
+  {
+    "quiz_date": "2027-08-23",
+    "sort_order": 5,
+    "question_en": "What does Job 37 invite people to consider?",
+    "question_ta": "யோபு 37 எதைச் சிந்திக்கும்படி மனிதரை அழைக்கிறது?",
+    "options_en": [
+      "God's wondrous works in creation",
+      "The greatness of human armies",
+      "The power of money",
+      "The plans of kings"
+    ],
+    "options_ta": [
+      "சிருஷ்டிப்பில் தேவனுடைய அதிசயமான கிரியைகள்",
+      "மனித சேனைகளின் மகத்துவம்",
+      "பணத்தின் வல்லமை",
+      "ராஜாக்களின் திட்டங்கள்"
+    ],
+    "bible_reference": "Job 37:14-16",
+    "correct_option": "A",
+    "explanation_en": "Elihu urged Job to stop and consider God's wonderful works.",
+    "explanation_ta": "தேவனுடைய அதிசயமான கிரியைகளை நின்று சிந்திக்கும்படி எலிகூ யோபுவை ஊக்குவித்தான்."
+  },
+  {
+    "quiz_date": "2027-08-24",
+    "sort_order": 1,
+    "question_en": "What does Galatians 6 say believers should do when someone is caught in a trespass?",
+    "question_ta": "ஒருவன் குற்றத்தில் அகப்பட்டால் விசுவாசிகள் என்ன செய்ய வேண்டும் என்று கலாத்தியர் 6 கூறுகிறது?",
+    "options_en": [
+      "Restore that person gently",
+      "Publicly shame the person",
+      "Ignore the person",
+      "Boast about their own goodness"
+    ],
+    "options_ta": [
+      "அந்த நபரை சாந்தமாய் சீர்பொருந்தப்பண்ண வேண்டும்",
+      "அந்த நபரை வெளிப்படையாக அவமானப்படுத்த வேண்டும்",
+      "அந்த நபரைப் புறக்கணிக்க வேண்டும்",
+      "தங்கள் நன்மையைப்பற்றி பெருமைபாராட்ட வேண்டும்"
+    ],
+    "bible_reference": "Galatians 6:1",
+    "correct_option": "A",
+    "explanation_en": "Spiritual people should restore the fallen gently while watching themselves.",
+    "explanation_ta": "ஆவிக்குரியவர்கள் தங்களையும் காத்துக்கொண்டு விழுந்தவரைச் சாந்தமாய் சீர்பொருந்தப்பண்ண வேண்டும்."
+  },
+  {
+    "quiz_date": "2027-08-24",
+    "sort_order": 2,
+    "question_en": "What did God ask Job about the foundations of the earth?",
+    "question_ta": "பூமியின் அஸ்திபாரங்களைப்பற்றி தேவன் யோபுவிடம் என்ன கேட்டார்?",
+    "options_en": [
+      "Who named every animal",
+      "Who laid its foundations",
+      "Who measured the oceans with a cup",
+      "Who planted every tree"
+    ],
+    "options_ta": [
+      "ஒவ்வொரு மிருகத்திற்கும் பெயரிட்டவர் யார்",
+      "அதற்கு அஸ்திபாரமிட்டவர் யார்",
+      "கடல்களை ஒரு கோப்பையால் அளந்தவர் யார்",
+      "ஒவ்வொரு மரத்தையும் நட்டவர் யார்"
+    ],
+    "bible_reference": "Job 38:4-6",
+    "correct_option": "B",
+    "explanation_en": "God's questions reveal the limits of human knowledge and His creative power.",
+    "explanation_ta": "தேவனுடைய கேள்விகள் மனித அறிவின் வரம்பையும் அவருடைய சிருஷ்டிக்கும் வல்லமையையும் வெளிப்படுத்துகின்றன."
+  },
+  {
+    "quiz_date": "2027-08-24",
+    "sort_order": 3,
+    "question_en": "What does Job 38 say about the morning?",
+    "question_ta": "காலையைப்பற்றி யோபு 38 என்ன கூறுகிறது?",
+    "options_en": [
+      "The morning controls God",
+      "The morning began by human command",
+      "God commands the morning and knows its place",
+      "The morning has no order"
+    ],
+    "options_ta": [
+      "காலை தேவனைக் கட்டுப்படுத்துகிறது",
+      "மனித கட்டளையால் காலை உண்டானது",
+      "தேவன் விடியற்காலைக்குக் கட்டளையிட்டு அதன் இடத்தை அறிந்திருக்கிறார்",
+      "காலைக்கு ஒழுங்கில்லை"
+    ],
+    "bible_reference": "Job 38:12-13",
+    "correct_option": "C",
+    "explanation_en": "The Lord rules over the order of creation, including the dawn.",
+    "explanation_ta": "விடியற்காலையையும் உட்பட சிருஷ்டிப்பின் ஒழுங்கின்மேல் ஆண்டவர் ஆளுகை செய்கிறார்."
+  },
+  {
+    "quiz_date": "2027-08-24",
+    "sort_order": 4,
+    "question_en": "What is the main instruction in Galatians 6:2?",
+    "question_ta": "கலாத்தியர் 6:2-ல் உள்ள முக்கிய அறிவுரை என்ன?",
+    "options_en": [
+      "Avoid people in trouble",
+      "Compete for honour",
+      "Keep every burden secret",
+      "Bear one another's burdens"
+    ],
+    "options_ta": [
+      "துன்பத்தில் இருப்பவர்களைத் தவிர்க்க வேண்டும்",
+      "கனத்திற்காகப் போட்டியிட வேண்டும்",
+      "எல்லாப் பாரங்களையும் மறைத்துவைக்க வேண்டும்",
+      "ஒருவருடைய பாரங்களை ஒருவர் சுமக்க வேண்டும்"
+    ],
+    "bible_reference": "Galatians 6:2",
+    "correct_option": "D",
+    "explanation_en": "Bearing one another's burdens fulfils the law of Christ.",
+    "explanation_ta": "ஒருவருடைய பாரங்களை ஒருவர் சுமப்பது கிறிஸ்துவின் பிரமாணத்தை நிறைவேற்றுகிறது."
+  },
+  {
+    "quiz_date": "2027-08-24",
+    "sort_order": 5,
+    "question_en": "What principle about sowing and reaping does Galatians 6 teach?",
+    "question_ta": "விதைத்தலையும் அறுத்தலையும் குறித்து கலாத்தியர் 6 என்ன கொள்கையைக் கற்பிக்கிறது?",
+    "options_en": [
+      "A person reaps what he sows",
+      "A person always reaps what others sow",
+      "Choices have no consequences",
+      "Good intentions replace actions"
+    ],
+    "options_ta": [
+      "மனிதன் எதை விதைக்கிறானோ அதையே அறுப்பான்",
+      "மற்றவர்கள் விதைத்ததையே மனிதன் எப்போதும் அறுப்பான்",
+      "தேர்வுகளுக்கு விளைவுகள் இல்லை",
+      "நல்ல எண்ணங்கள் செயல்களுக்குப் பதிலாகும்"
+    ],
+    "bible_reference": "Galatians 6:7-8",
+    "correct_option": "A",
+    "explanation_en": "Our choices matter; sowing to the Spirit leads to eternal life.",
+    "explanation_ta": "நம்முடைய தேர்வுகள் முக்கியமானவை; ஆவிக்கேற்றபடி விதைப்பது நித்தியஜீவனை விளைவிக்கிறது."
+  },
+  {
+    "quiz_date": "2027-08-25",
+    "sort_order": 1,
+    "question_en": "In Psalm 125, what is promised to those who trust in the Lord?",
+    "question_ta": "சங்கீதம் 125-ல் ஆண்டவரை நம்புகிறவர்களுக்கு என்ன வாக்குத்தத்தம் அளிக்கப்படுகிறது?",
+    "options_en": [
+      "They are like Mount Zion, which cannot be moved",
+      "They will never face hardship",
+      "They will become rulers",
+      "They will never need help"
+    ],
+    "options_ta": [
+      "அசைக்கப்படாத சீயோன் மலையைப்போல் இருப்பார்கள்",
+      "ஒருபோதும் கஷ்டத்தைச் சந்திக்கமாட்டார்கள்",
+      "ஆளுநர்களாவார்கள்",
+      "ஒருபோதும் உதவி தேவையில்லை"
+    ],
+    "bible_reference": "Psalm 125:1-2",
+    "correct_option": "A",
+    "explanation_en": "The Lord surrounds His people as the mountains surround Jerusalem.",
+    "explanation_ta": "மலைகள் எருசலேமைச் சூழ்ந்திருப்பதுபோல் ஆண்டவர் தம்முடைய ஜனங்களைச் சூழ்ந்திருக்கிறார்."
+  },
+  {
+    "quiz_date": "2027-08-25",
+    "sort_order": 2,
+    "question_en": "What does Job 40 teach about human strength compared with God's?",
+    "question_ta": "தேவனுடைய வல்லமையுடன் ஒப்பிடும்போது மனித வல்லமையைப்பற்றி யோபு 40 என்ன கற்பிக்கிறது?",
+    "options_en": [
+      "Human beings can control creation",
+      "Human strength cannot equal God's power",
+      "Job was stronger than God",
+      "God depends on human strength"
+    ],
+    "options_ta": [
+      "மனிதர்கள் சிருஷ்டிப்பைக் கட்டுப்படுத்தலாம்",
+      "மனித வல்லமை தேவனுடைய வல்லமைக்கு ஈடாகாது",
+      "யோபு தேவனைவிட வல்லமையுள்ளவன்",
+      "தேவன் மனித வல்லமையைச் சார்ந்திருக்கிறார்"
+    ],
+    "bible_reference": "Job 40:9-14",
+    "correct_option": "B",
+    "explanation_en": "God challenged Job to consider whether he possessed divine power and justice.",
+    "explanation_ta": "தெய்வீக வல்லமையும் நீதியும் தன்னிடம் உள்ளதா என்று சிந்திக்கும்படி தேவன் யோபுவுக்கு சவால் விடுத்தார்."
+  },
+  {
+    "quiz_date": "2027-08-25",
+    "sort_order": 3,
+    "question_en": "What did Job do after hearing God's questions?",
+    "question_ta": "தேவனுடைய கேள்விகளைக் கேட்டபின் யோபு என்ன செய்தான்?",
+    "options_en": [
+      "He accused God again",
+      "He demanded wealth",
+      "He acknowledged his smallness and spoke humbly",
+      "He left his friends"
+    ],
+    "options_ta": [
+      "மீண்டும் தேவன்மேல் குற்றஞ்சாட்டினான்",
+      "செல்வத்தைக் கோரினான்",
+      "தன் சிறுமையை ஒப்புக்கொண்டு தாழ்மையாய் பேசினான்",
+      "தன் நண்பர்களைவிட்டுச் சென்றான்"
+    ],
+    "bible_reference": "Job 40:3-5",
+    "correct_option": "C",
+    "explanation_en": "Job recognized that he had spoken beyond his understanding.",
+    "explanation_ta": "தனக்குப் புரியாதவற்றைக்குறித்து தான் பேசியதை யோபு உணர்ந்தான்."
+  },
+  {
+    "quiz_date": "2027-08-25",
+    "sort_order": 4,
+    "question_en": "What does Job 41 reveal about Leviathan?",
+    "question_ta": "லிவியாதானைப்பற்றி யோபு 41 எதை வெளிப்படுத்துகிறது?",
+    "options_en": [
+      "It was created by Job",
+      "It obeyed every human command",
+      "It was stronger than the Creator",
+      "It is beyond human power to tame, but not beyond God's rule"
+    ],
+    "options_ta": [
+      "அது யோபுவால் சிருஷ்டிக்கப்பட்டது",
+      "ஒவ்வொரு மனித கட்டளைக்கும் கீழ்ப்படிந்தது",
+      "சிருஷ்டிகரைவிட வல்லமையுள்ளது",
+      "அதை அடக்க மனித வல்லமை போதாது; ஆனால் அது தேவனுடைய ஆளுகைக்கு அப்பாற்பட்டதல்ல"
+    ],
+    "bible_reference": "Job 41:1-11",
+    "correct_option": "D",
+    "explanation_en": "The description of Leviathan highlights the vastness of God's power.",
+    "explanation_ta": "லிவியாதானின் வருணனை தேவனுடைய மகத்தான வல்லமையை எடுத்துக்காட்டுகிறது."
+  },
+  {
+    "quiz_date": "2027-08-25",
+    "sort_order": 5,
+    "question_en": "What does Psalm 125 say about the Lord's protection?",
+    "question_ta": "ஆண்டவருடைய பாதுகாப்பைப்பற்றி சங்கீதம் 125 என்ன கூறுகிறது?",
+    "options_en": [
+      "The Lord surrounds His people",
+      "The people protect themselves entirely",
+      "The mountains protect only the wealthy",
+      "Protection comes from armies alone"
+    ],
+    "options_ta": [
+      "ஆண்டவர் தம்முடைய ஜனங்களைச் சூழ்ந்திருக்கிறார்",
+      "ஜனங்கள் தங்களை முழுவதும் பாதுகாத்துக்கொள்கிறார்கள்",
+      "மலைகள் செல்வந்தரை மட்டுமே பாதுகாக்கின்றன",
+      "சேனைகளினால் மட்டுமே பாதுகாப்பு வருகிறது"
+    ],
+    "bible_reference": "Psalm 125:2",
+    "correct_option": "A",
+    "explanation_en": "God's presence gives His people enduring security.",
+    "explanation_ta": "தேவனுடைய பிரசன்னம் அவருடைய ஜனங்களுக்கு நிலையான பாதுகாப்பை அளிக்கிறது."
+  },
+  {
+    "quiz_date": "2027-08-26",
+    "sort_order": 1,
+    "question_en": "According to Ephesians 1, what has God given believers in Christ?",
+    "question_ta": "எபேசியர் 1-ன்படி கிறிஸ்துவுக்குள் தேவன் விசுவாசிகளுக்கு எதைக் கொடுத்திருக்கிறார்?",
+    "options_en": [
+      "Every spiritual blessing in the heavenly places",
+      "Earthly riches only",
+      "Freedom from every responsibility",
+      "A promise of worldly fame"
+    ],
+    "options_ta": [
+      "பரலோகத்திலுள்ள சகல ஆவிக்குரிய ஆசீர்வாதங்களையும்",
+      "பூமிக்குரிய செல்வத்தை மட்டுமே",
+      "எல்லாப் பொறுப்புகளிலிருந்தும் விடுதலை",
+      "உலகப் புகழுக்கான வாக்குத்தத்தம்"
+    ],
+    "bible_reference": "Ephesians 1:3",
+    "correct_option": "A",
+    "explanation_en": "God blesses believers with spiritual blessings in Christ.",
+    "explanation_ta": "கிறிஸ்துவுக்குள் தேவன் விசுவாசிகளை ஆவிக்குரிய ஆசீர்வாதங்களால் ஆசீர்வதிக்கிறார்."
+  },
+  {
+    "quiz_date": "2027-08-26",
+    "sort_order": 2,
+    "question_en": "What did Job say after seeing God's greatness?",
+    "question_ta": "தேவனுடைய மகத்துவத்தைக் கண்டபின் யோபு என்ன கூறினான்?",
+    "options_en": [
+      "He understood everything",
+      "He had spoken of things he did not understand",
+      "God owed him an explanation",
+      "His friends were always right"
+    ],
+    "options_ta": [
+      "எல்லாவற்றையும் புரிந்துகொண்டதாகக் கூறினான்",
+      "தனக்குப் புரியாத காரியங்களைக்குறித்துப் பேசியதாக ஒப்புக்கொண்டான்",
+      "தேவன் தனக்குப் பதில் கடன்பட்டிருக்கிறார் என்றான்",
+      "தன் நண்பர்கள் எப்போதும் சரி என்றான்"
+    ],
+    "bible_reference": "Job 42:1-3",
+    "correct_option": "B",
+    "explanation_en": "Job humbled himself before God's wisdom and greatness.",
+    "explanation_ta": "தேவனுடைய ஞானத்திற்கும் மகத்துவத்திற்கும் முன்பாக யோபு தன்னைத் தாழ்த்தினான்."
+  },
+  {
+    "quiz_date": "2027-08-26",
+    "sort_order": 3,
+    "question_en": "What did Job do for his friends after God corrected them?",
+    "question_ta": "தேவன் யோபுவின் நண்பர்களைத் திருத்தியபின் அவர்களுக்காக யோபு என்ன செய்தான்?",
+    "options_en": [
+      "He refused to speak to them",
+      "He demanded revenge",
+      "He prayed for them",
+      "He sent them away without help"
+    ],
+    "options_ta": [
+      "அவர்களோடு பேச மறுத்தான்",
+      "பழிவாங்கக் கோரினான்",
+      "அவர்களுக்காக ஜெபித்தான்",
+      "உதவியின்றி அவர்களை அனுப்பிவிட்டான்"
+    ],
+    "bible_reference": "Job 42:7-10",
+    "correct_option": "C",
+    "explanation_en": "Job prayed for his friends, and the Lord accepted his prayer.",
+    "explanation_ta": "யோபு தன் நண்பர்களுக்காக ஜெபித்தான்; ஆண்டவர் அவனுடைய ஜெபத்தை ஏற்றுக்கொண்டார்."
+  },
+  {
+    "quiz_date": "2027-08-26",
+    "sort_order": 4,
+    "question_en": "What does Ephesians 1 say is the hope of God's calling?",
+    "question_ta": "தேவனுடைய அழைப்பின் நம்பிக்கை என்ன என்று எபேசியர் 1 கூறுகிறது?",
+    "options_en": [
+      "Earthly political power",
+      "A life without service",
+      "Human praise",
+      "The riches of His glorious inheritance among the saints"
+    ],
+    "options_ta": [
+      "பூமிக்குரிய அரசியல் அதிகாரம்",
+      "ஊழியமில்லாத வாழ்க்கை",
+      "மனிதப் புகழ்ச்சி",
+      "பரிசுத்தவான்களிடத்தில் அவருடைய மகிமையான சுதந்தரத்தின் ஐசுவரியம்"
+    ],
+    "bible_reference": "Ephesians 1:18",
+    "correct_option": "D",
+    "explanation_en": "Paul prayed that believers would understand the hope and riches of God's calling.",
+    "explanation_ta": "தேவனுடைய அழைப்பின் நம்பிக்கையையும் ஐசுவரியத்தையும் விசுவாசிகள் அறியும்படி பவுல் ஜெபித்தார்."
+  },
+  {
+    "quiz_date": "2027-08-26",
+    "sort_order": 5,
+    "question_en": "What picture of love appears at the beginning of Song of Solomon?",
+    "question_ta": "உன்னதப்பாட்டின் தொடக்கத்தில் அன்பைப்பற்றி என்ன படம் காட்டப்படுகிறது?",
+    "options_en": [
+      "The joy and affection of loving relationship",
+      "A battle for a kingdom",
+      "A warning against friendship",
+      "A description of a harvest tax"
+    ],
+    "options_ta": [
+      "அன்பான உறவின் மகிழ்ச்சியும் பாசமும்",
+      "ஒரு ராஜ்யத்திற்கான போர்",
+      "நட்புக்கு எதிரான எச்சரிக்கை",
+      "அறுவடை வரியைப்பற்றிய விளக்கம்"
+    ],
+    "bible_reference": "Song of Solomon 1:2-4",
+    "correct_option": "A",
+    "explanation_en": "The opening verses celebrate affectionate love and the joy of relationship.",
+    "explanation_ta": "தொடக்க வசனங்கள் பாசமுள்ள அன்பையும் உறவின் மகிழ்ச்சியையும் கொண்டாடுகின்றன."
   }
 ]
