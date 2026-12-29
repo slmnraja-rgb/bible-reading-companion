@@ -80,6 +80,7 @@ export default function DailyBibleQuizAdmin({supabase,session}) {
     <p className="muted">Add five questions for a date. Each question has four options, one correct answer, and a Bible reference. Save all five, then publish each one.</p>
     <div className="admin-form">
       <button type="button" className="primary-btn compact" disabled={importBusy||busy} onClick={importPreparedDrafts}>{importBusy?'Importing prepared drafts…':'Import prepared 2027 drafts'}</button>
+      {message&&<p className="muted" role="status" aria-live="polite">{message}</p>}
       <p className="muted">Imports prepared questions and answer keys as drafts. Existing matching dates and question numbers are updated; nothing is published.</p>
       <label>Quiz date</label><input type="date" value={date} onChange={e=>{setDate(e.target.value);reset()}}/>
       <label>Question number</label><select value={order} onChange={e=>setOrder(Number(e.target.value))}>{[1,2,3,4,5].map(n=><option key={n} value={n}>{n}</option>)}</select>
