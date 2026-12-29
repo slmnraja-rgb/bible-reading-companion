@@ -17800,8 +17800,8 @@
   {
     "quiz_date": "2027-06-18",
     "sort_order": 5,
-    "question_en": "Which son of Noah is named in the genealogy after Noah?",
-    "question_ta": "நோவாவுக்குப் பின் வரும் வம்சவரலாற்றில் அவருடைய எந்த மகன்கள் குறிப்பிடப்படுகிறார்கள்?",
+    "question_en": "Which three sons of Noah are named in the genealogy?",
+    "question_ta": "வம்சவரலாற்றில் நோவாவின் எந்த மூன்று மகன்கள் குறிப்பிடப்படுகிறார்கள்?",
     "options_en": [
       "Shem, Ham, and Japheth",
       "Cain, Abel, and Seth",
@@ -18086,19 +18086,19 @@
   {
     "quiz_date": "2027-06-21",
     "sort_order": 3,
-    "question_en": "Which two tribes are named as descendants of Benjamin in 1 Chronicles 7?",
-    "question_ta": "1 நாளாகமம் 7-ல் பென்யமீனின் சந்ததியினராக எந்த இரண்டு கோத்திரங்கள் குறிப்பிடப்படுகின்றன?",
+    "question_en": "Which sons of Benjamin are named in 1 Chronicles 7?",
+    "question_ta": "1 நாளாகமம் 7-ல் பென்யமீனின் எந்த மகன்கள் குறிப்பிடப்படுகிறார்கள்?",
     "options_en": [
-      "Judah and Levi",
-      "Benjamin's own family lines are listed",
-      "Ephraim and Manasseh",
-      "Dan and Naphtali"
+      "Bela, Becher, and Jediael",
+      "Gershon, Kohath, and Merari",
+      "Ephraim, Manasseh, and Asher",
+      "Reuben, Simeon, and Levi"
     ],
     "options_ta": [
-      "யூதாவும் லேவியும்",
-      "பென்யமீனின் சொந்த குடும்ப வரிசைகள் குறிப்பிடப்படுகின்றன",
-      "எப்பிராயீமும் மனாசேயும்",
-      "தாணும் நப்தலியும்"
+      "பெலா, பெக்கேர், யெதியாவேல்",
+      "கெர்சோன், கோகாத், மெராரி",
+      "எப்பிராயீம், மனாசே, ஆசேர்",
+      "ரூபன், சிமியோன், லேவி"
     ],
     "correct_option": "B",
     "bible_reference": "1 Chronicles 7:6-12",
