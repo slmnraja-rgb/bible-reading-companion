@@ -17708,5 +17708,775 @@
     "bible_reference": "2 Kings 25:27-30",
     "explanation_en": "Evil-merodach released Jehoiachin, spoke kindly to him, and gave him a regular place at the king's table.",
     "explanation_ta": "ஏவில் மெரொதாக் யோயாக்கீனை விடுதலை செய்து அவனுடன் தயவாகப் பேசி, ராஜாவின் பந்தியில் அவனுக்கு இடம் கொடுத்தான்."
+  },
+  {
+    "quiz_date": "2027-06-18",
+    "sort_order": 1,
+    "question_en": "According to Romans 3, who has sinned?",
+    "question_ta": "ரோமர் 3-ன்படி யார் பாவஞ்செய்திருக்கிறார்கள்?",
+    "options_en": [
+      "All have sinned",
+      "Only the Gentiles",
+      "Only the rulers",
+      "Only those outside Jerusalem"
+    ],
+    "options_ta": [
+      "எல்லாரும் பாவஞ்செய்திருக்கிறார்கள்",
+      "புறஜாதியார் மட்டுமே",
+      "ஆட்சியாளர்கள் மட்டுமே",
+      "எருசலேமுக்கு வெளியே இருப்பவர்கள் மட்டுமே"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Romans 3:23",
+    "explanation_en": "Paul teaches that all have sinned and fall short of God's glory.",
+    "explanation_ta": "எல்லாரும் பாவஞ்செய்து தேவமகிமையற்றவர்களானார்கள் என்று பவுல் போதிக்கிறார்."
+  },
+  {
+    "quiz_date": "2027-06-18",
+    "sort_order": 2,
+    "question_en": "How are people justified according to Romans 3?",
+    "question_ta": "ரோமர் 3-ன்படி மனிதர்கள் எவ்வாறு நீதிமான்களாக்கப்படுகிறார்கள்?",
+    "options_en": [
+      "By their family ancestry",
+      "Freely by God's grace through the redemption in Christ Jesus",
+      "By keeping human traditions",
+      "By their wealth"
+    ],
+    "options_ta": [
+      "குடும்ப வம்சாவளியால்",
+      "கிறிஸ்து இயேசுவிலுள்ள மீட்பின் மூலம் தேவகிருபையால் இலவசமாக",
+      "மனித மரபுகளைக் கைக்கொள்வதால்",
+      "செல்வத்தினால்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Romans 3:24",
+    "explanation_en": "Justification is given freely by God's grace through the redemption in Christ Jesus.",
+    "explanation_ta": "கிறிஸ்து இயேசுவிலுள்ள மீட்பின் மூலம் தேவகிருபையால் இலவசமாக நீதிமான்களாக்கப்படுகிறார்கள்."
+  },
+  {
+    "quiz_date": "2027-06-18",
+    "sort_order": 3,
+    "question_en": "Who was the father of those listed in the genealogy at the beginning of 1 Chronicles?",
+    "question_ta": "1 நாளாகமத்தின் தொடக்க வம்சவரலாற்றில் குறிப்பிடப்படும் மக்களின் மூதாதை யார்?",
+    "options_en": [
+      "Abraham",
+      "Moses",
+      "Adam",
+      "David"
+    ],
+    "options_ta": [
+      "ஆபிரகாம்",
+      "மோசே",
+      "ஆதாம்",
+      "தாவீது"
+    ],
+    "correct_option": "C",
+    "bible_reference": "1 Chronicles 1:1",
+    "explanation_en": "The genealogy begins with Adam and traces the generations that follow.",
+    "explanation_ta": "வம்சவரலாறு ஆதாமிலிருந்து தொடங்கி அவருக்குப் பின்வந்த தலைமுறைகளைப் பட்டியலிடுகிறது."
+  },
+  {
+    "quiz_date": "2027-06-18",
+    "sort_order": 4,
+    "question_en": "What does Romans 3 say about boasting before God?",
+    "question_ta": "தேவனுக்கு முன்பாக மேன்மைபாராட்டுவதைக் குறித்து ரோமர் 3 என்ன கூறுகிறது?",
+    "options_en": [
+      "It is required",
+      "It is the way to salvation",
+      "It is greater than faith",
+      "It is excluded"
+    ],
+    "options_ta": [
+      "அது அவசியமானது",
+      "அது இரட்சிப்புக்கான வழி",
+      "அது விசுவாசத்தைவிட மேலானது",
+      "அது நீக்கப்பட்டது"
+    ],
+    "correct_option": "D",
+    "bible_reference": "Romans 3:27",
+    "explanation_en": "Since justification is by faith and not by works of the law, boasting is excluded.",
+    "explanation_ta": "நியாயப்பிரமாணத்தின் கிரியைகளினால் அல்ல, விசுவாசத்தினால் நீதிமானாக்கப்படுவதால் மேன்மைபாராட்டுதல் நீக்கப்படுகிறது."
+  },
+  {
+    "quiz_date": "2027-06-18",
+    "sort_order": 5,
+    "question_en": "Which three sons of Noah are named in the genealogy?",
+    "question_ta": "வம்சவரலாற்றில் நோவாவின் எந்த மூன்று மகன்கள் குறிப்பிடப்படுகிறார்கள்?",
+    "options_en": [
+      "Shem, Ham, and Japheth",
+      "Cain, Abel, and Seth",
+      "Isaac, Ishmael, and Jacob",
+      "Esau, Jacob, and Joseph"
+    ],
+    "options_ta": [
+      "சேம், காம், யாப்பேத்",
+      "காயீன், ஆபேல், சேத்",
+      "ஈசாக்கு, இஸ்மவேல், யாக்கோபு",
+      "ஏசா, யாக்கோபு, யோசேப்பு"
+    ],
+    "correct_option": "A",
+    "bible_reference": "1 Chronicles 1:4",
+    "explanation_en": "The record names Noah's three sons: Shem, Ham, and Japheth.",
+    "explanation_ta": "நோவாவின் மூன்று மகன்களாகிய சேம், காம், யாப்பேத் ஆகியோரின் பெயர்கள் இங்கு குறிப்பிடப்படுகின்றன."
+  },
+  {
+    "quiz_date": "2027-06-19",
+    "sort_order": 1,
+    "question_en": "What example does Paul use in Romans 4 to explain righteousness by faith?",
+    "question_ta": "விசுவாசத்தினால் உண்டாகும் நீதியை விளக்க ரோமர் 4-ல் பவுல் யாருடைய உதாரணத்தைப் பயன்படுத்துகிறார்?",
+    "options_en": [
+      "Solomon",
+      "Abraham",
+      "Elijah",
+      "Samson"
+    ],
+    "options_ta": [
+      "சாலொமோன்",
+      "ஆபிரகாம்",
+      "எலியா",
+      "சிம்சோன்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Romans 4:1-3",
+    "explanation_en": "Paul points to Abraham, who believed God and had it counted to him for righteousness.",
+    "explanation_ta": "தேவனை விசுவாசித்த ஆபிரகாமுக்கு அது நீதியாக எண்ணப்பட்டது என்று பவுல் எடுத்துக்காட்டுகிறார்."
+  },
+  {
+    "quiz_date": "2027-06-19",
+    "sort_order": 2,
+    "question_en": "What was counted to Abraham for righteousness?",
+    "question_ta": "ஆபிரகாமுக்கு எது நீதியாக எண்ணப்பட்டது?",
+    "options_en": [
+      "His riches",
+      "His military victories",
+      "His faith",
+      "His family size"
+    ],
+    "options_ta": [
+      "அவனுடைய செல்வம்",
+      "அவனுடைய போர் வெற்றிகள்",
+      "அவனுடைய விசுவாசம்",
+      "அவனுடைய குடும்பத்தின் அளவு"
+    ],
+    "correct_option": "C",
+    "bible_reference": "Romans 4:3",
+    "explanation_en": "Abraham believed God, and his faith was counted to him for righteousness.",
+    "explanation_ta": "ஆபிரகாம் தேவனை விசுவாசித்தான்; அது அவனுக்கு நீதியாக எண்ணப்பட்டது."
+  },
+  {
+    "quiz_date": "2027-06-19",
+    "sort_order": 3,
+    "question_en": "Who was the firstborn son of Israel listed among the sons of Reuben?",
+    "question_ta": "ரூபனின் மகன்களில் முதற்பேறானவனாக யார் குறிப்பிடப்படுகிறார்?",
+    "options_en": [
+      "Judah",
+      "Levi",
+      "Benjamin",
+      "Hanoch"
+    ],
+    "options_ta": [
+      "யூதா",
+      "லேவி",
+      "பென்யமீன்",
+      "ஆனோக்"
+    ],
+    "correct_option": "D",
+    "bible_reference": "1 Chronicles 5:3",
+    "explanation_en": "The record identifies Hanoch, Pallu, Hezron, and Carmi as the sons of Reuben, Israel's firstborn.",
+    "explanation_ta": "இஸ்ரவேலின் முதற்பேறான ரூபனின் மகன்களாக ஆனோக், பல்லூ, எஸ்ரோன், கர்மி ஆகியோர் குறிப்பிடப்படுகிறார்கள்."
+  },
+  {
+    "quiz_date": "2027-06-19",
+    "sort_order": 4,
+    "question_en": "According to Romans 4, what was Abraham fully persuaded God was able to do?",
+    "question_ta": "ரோமர் 4-ன்படி தேவன் எதைச் செய்ய வல்லவர் என்று ஆபிரகாம் முழுமையாக நிச்சயித்திருந்தான்?",
+    "options_en": [
+      "Perform what He had promised",
+      "Make him king of Egypt",
+      "Remove every nation",
+      "Give him the law at Sinai"
+    ],
+    "options_ta": [
+      "தாம் வாக்குத்தத்தம் செய்ததை நிறைவேற்ற",
+      "அவனை எகிப்தின் ராஜாவாக்க",
+      "எல்லா தேசங்களையும் அகற்ற",
+      "சீனாய் மலையில் நியாயப்பிரமாணத்தைக் கொடுக்க"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Romans 4:20-21",
+    "explanation_en": "Abraham was convinced that God was able to do what He had promised.",
+    "explanation_ta": "தேவன் வாக்குத்தத்தம் செய்ததை நிறைவேற்ற வல்லவர் என்று ஆபிரகாம் உறுதியாக நம்பினான்."
+  },
+  {
+    "quiz_date": "2027-06-19",
+    "sort_order": 5,
+    "question_en": "Which tribe's descendants are especially listed in 1 Chronicles 4?",
+    "question_ta": "1 நாளாகமம் 4-ல் எந்தக் கோத்திரத்தின் சந்ததியினர் விரிவாகக் குறிப்பிடப்படுகிறார்கள்?",
+    "options_en": [
+      "Dan",
+      "Judah",
+      "Naphtali",
+      "Benjamin"
+    ],
+    "options_ta": [
+      "தாண்",
+      "யூதா",
+      "நப்தலி",
+      "பென்யமீன்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "1 Chronicles 4:1",
+    "explanation_en": "The chapter begins by listing descendants of Judah.",
+    "explanation_ta": "இந்த அதிகாரம் யூதாவின் சந்ததியினரின் பெயர்களைப் பட்டியலிடுவதால் தொடங்குகிறது."
+  },
+  {
+    "quiz_date": "2027-06-20",
+    "sort_order": 1,
+    "question_en": "What does Psalm 90 say about God's dwelling place?",
+    "question_ta": "சங்கீதம் 90 தேவனுடைய வாசஸ்தலத்தைக் குறித்து என்ன கூறுகிறது?",
+    "options_en": [
+      "He dwells only in Jerusalem",
+      "He has no dwelling place",
+      "He has been our dwelling place in all generations",
+      "He dwells in human palaces"
+    ],
+    "options_ta": [
+      "அவர் எருசலேமில் மட்டுமே வாசம்பண்ணுகிறார்",
+      "அவருக்கு வாசஸ்தலம் இல்லை",
+      "எல்லாத் தலைமுறைகளிலும் அவர் நமக்கு வாசஸ்தலமாக இருந்தார்",
+      "அவர் மனித அரண்மனைகளில் வாசம்பண்ணுகிறார்"
+    ],
+    "correct_option": "C",
+    "bible_reference": "Psalm 90:1",
+    "explanation_en": "Moses declares that the Lord has been the dwelling place of His people throughout generations.",
+    "explanation_ta": "தலைமுறை தலைமுறையாக கர்த்தர் தமது ஜனங்களுக்கு வாசஸ்தலமாக இருந்தார் என்று மோசே கூறுகிறார்."
+  },
+  {
+    "quiz_date": "2027-06-20",
+    "sort_order": 2,
+    "question_en": "According to Romans 5, what does suffering produce when endured in the right way?",
+    "question_ta": "ரோமர் 5-ன்படி உபத்திரவத்தைச் சகித்துக்கொள்ளும்போது அது எதை உண்டாக்குகிறது?",
+    "options_en": [
+      "Pride and selfishness",
+      "Wealth and fame",
+      "Fear without hope",
+      "Patience, experience, and hope"
+    ],
+    "options_ta": [
+      "பெருமையும் சுயநலமும்",
+      "செல்வமும் புகழும்",
+      "நம்பிக்கையற்ற பயம்",
+      "பொறுமை, பரீட்சை, நம்பிக்கை"
+    ],
+    "correct_option": "D",
+    "bible_reference": "Romans 5:3-4",
+    "explanation_en": "Paul explains that tribulation produces patience, patience produces experience, and experience produces hope.",
+    "explanation_ta": "உபத்திரவம் பொறுமையையும், பொறுமை பரீட்சையையும், பரீட்சை நம்பிக்கையையும் உண்டாக்குகிறது என்று பவுல் விளக்குகிறார்."
+  },
+  {
+    "quiz_date": "2027-06-20",
+    "sort_order": 3,
+    "question_en": "Which Levite family is listed among the descendants of Levi?",
+    "question_ta": "லேவியின் சந்ததியினரில் எந்தக் குடும்பம் குறிப்பிடப்படுகிறது?",
+    "options_en": [
+      "Kohath",
+      "Edom",
+      "Moab",
+      "Amalek"
+    ],
+    "options_ta": [
+      "கோகாத்",
+      "ஏதோம்",
+      "மோவாப்",
+      "அமலேக்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "1 Chronicles 6:1-2",
+    "explanation_en": "The sons of Levi listed include Gershon, Kohath, and Merari.",
+    "explanation_ta": "லேவியின் மகன்களாக கெர்சோன், கோகாத், மெராரி ஆகியோர் குறிப்பிடப்படுகிறார்கள்."
+  },
+  {
+    "quiz_date": "2027-06-20",
+    "sort_order": 4,
+    "question_en": "What does Romans 5 say Christ did for us while we were still sinners?",
+    "question_ta": "நாம் இன்னும் பாவிகளாயிருக்கும்போதே கிறிஸ்து நமக்காக என்ன செய்தார் என்று ரோமர் 5 கூறுகிறது?",
+    "options_en": [
+      "He made us rulers",
+      "He died for us",
+      "He gave us earthly riches",
+      "He removed every trial immediately"
+    ],
+    "options_ta": [
+      "நம்மை ஆட்சியாளர்களாக்கினார்",
+      "நமக்காக மரித்தார்",
+      "உலகச் செல்வத்தைக் கொடுத்தார்",
+      "எல்லா சோதனைகளையும் உடனே நீக்கினார்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Romans 5:8",
+    "explanation_en": "God demonstrated His love because Christ died for us while we were still sinners.",
+    "explanation_ta": "நாம் இன்னும் பாவிகளாயிருக்கும்போதே கிறிஸ்து நமக்காக மரித்ததினால் தேவன் தமது அன்பை வெளிப்படுத்தினார்."
+  },
+  {
+    "quiz_date": "2027-06-20",
+    "sort_order": 5,
+    "question_en": "What does Psalm 90 ask God to teach us to number?",
+    "question_ta": "எதை எண்ணக் கற்றுக்கொடுக்கும்படி சங்கீதம் 90 தேவனிடம் வேண்டுகிறது?",
+    "options_en": [
+      "Our possessions",
+      "Our enemies",
+      "Our days",
+      "Our victories"
+    ],
+    "options_ta": [
+      "நம்முடைய சொத்துகளை",
+      "நம்முடைய சத்துருக்களை",
+      "நம்முடைய நாட்களை",
+      "நம்முடைய வெற்றிகளை"
+    ],
+    "correct_option": "C",
+    "bible_reference": "Psalm 90:12",
+    "explanation_en": "The psalm asks God to teach us to number our days so that we may gain a heart of wisdom.",
+    "explanation_ta": "ஞான இருதயத்தைப் பெறும்படி நம்முடைய நாட்களை எண்ணக் கற்றுக்கொடுக்குமாறு சங்கீதம் வேண்டுகிறது."
+  },
+  {
+    "quiz_date": "2027-06-21",
+    "sort_order": 1,
+    "question_en": "What does Romans 5 say came through one man's disobedience?",
+    "question_ta": "ஒரே மனிதனுடைய கீழ்ப்படியாமையினால் என்ன வந்தது என்று ரோமர் 5 கூறுகிறது?",
+    "options_en": [
+      "Peace and eternal life",
+      "The law and the prophets",
+      "The kingdom of Israel",
+      "Sin and death"
+    ],
+    "options_ta": [
+      "சமாதானமும் நித்திய ஜீவனும்",
+      "நியாயப்பிரமாணமும் தீர்க்கதரிசிகளும்",
+      "இஸ்ரவேலின் ராஜ்யம்",
+      "பாவமும் மரணமும்"
+    ],
+    "correct_option": "D",
+    "bible_reference": "Romans 5:12,19",
+    "explanation_en": "Through one man's disobedience sin entered the world, and death through sin.",
+    "explanation_ta": "ஒரே மனிதனுடைய கீழ்ப்படியாமையினால் பாவம் உலகத்தில் பிரவேசித்தது; பாவத்தினால் மரணமும் வந்தது."
+  },
+  {
+    "quiz_date": "2027-06-21",
+    "sort_order": 2,
+    "question_en": "What does Romans 5 say God's grace does where sin increased?",
+    "question_ta": "பாவம் பெருகின இடத்தில் தேவகிருபை என்ன செய்கிறது என்று ரோமர் 5 கூறுகிறது?",
+    "options_en": [
+      "It abounds much more",
+      "It disappears",
+      "It becomes powerless",
+      "It is replaced by human merit"
+    ],
+    "options_ta": [
+      "அது மிகவும் அதிகமாய்ப் பெருகுகிறது",
+      "அது மறைந்துபோகிறது",
+      "அது வல்லமையற்றதாகிறது",
+      "அது மனித நற்பண்பால் மாற்றப்படுகிறது"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Romans 5:20",
+    "explanation_en": "Where sin increased, grace abounded much more.",
+    "explanation_ta": "பாவம் பெருகின இடத்தில் கிருபை மிகவும் அதிகமாய்ப் பெருகிற்று."
+  },
+  {
+    "quiz_date": "2027-06-21",
+    "sort_order": 3,
+    "question_en": "Which sons of Benjamin are named in 1 Chronicles 7?",
+    "question_ta": "1 நாளாகமம் 7-ல் பென்யமீனின் எந்த மகன்கள் குறிப்பிடப்படுகிறார்கள்?",
+    "options_en": [
+      "Bela, Becher, and Jediael",
+      "Gershon, Kohath, and Merari",
+      "Ephraim, Manasseh, and Asher",
+      "Reuben, Simeon, and Levi"
+    ],
+    "options_ta": [
+      "பெலா, பெக்கேர், யெதியாவேல்",
+      "கெர்சோன், கோகாத், மெராரி",
+      "எப்பிராயீம், மனாசே, ஆசேர்",
+      "ரூபன், சிமியோன், லேவி"
+    ],
+    "correct_option": "B",
+    "bible_reference": "1 Chronicles 7:6-12",
+    "explanation_en": "The passage lists the families and descendants of Benjamin.",
+    "explanation_ta": "இந்தப் பகுதி பென்யமீனின் குடும்பங்களையும் சந்ததியினரையும் பட்டியலிடுகிறது."
+  },
+  {
+    "quiz_date": "2027-06-21",
+    "sort_order": 4,
+    "question_en": "What does Romans 6 say believers should consider themselves to be with respect to sin?",
+    "question_ta": "பாவத்தைக் குறித்து விசுவாசிகள் தங்களை எப்படிக் கருதவேண்டும் என்று ரோமர் 6 கூறுகிறது?",
+    "options_en": [
+      "Still slaves to sin without hope",
+      "Greater than the law",
+      "Dead indeed to sin, but alive to God",
+      "Unable to serve God"
+    ],
+    "options_ta": [
+      "நம்பிக்கையின்றிப் பாவத்திற்கு அடிமைகளாகவும்",
+      "நியாயப்பிரமாணத்தைவிட மேலானவர்களாகவும்",
+      "பாவத்திற்கு மரித்தவர்களாகவும் தேவனுக்குப் பிழைத்திருக்கிறவர்களாகவும்",
+      "தேவனைச் சேவிக்க இயலாதவர்களாகவும்"
+    ],
+    "correct_option": "C",
+    "bible_reference": "Romans 6:11",
+    "explanation_en": "Believers are called to reckon themselves dead to sin and alive to God through Christ.",
+    "explanation_ta": "கிறிஸ்துவின் மூலம் பாவத்திற்கு மரித்தவர்களாகவும் தேவனுக்குப் பிழைத்திருக்கிறவர்களாகவும் தங்களை எண்ணும்படி விசுவாசிகள் அழைக்கப்படுகிறார்கள்."
+  },
+  {
+    "quiz_date": "2027-06-21",
+    "sort_order": 5,
+    "question_en": "What does Romans 6 say is the gift of God?",
+    "question_ta": "தேவனுடைய ஈவு எது என்று ரோமர் 6 கூறுகிறது?",
+    "options_en": [
+      "Earthly power",
+      "A long life without difficulty",
+      "A position in Israel",
+      "Eternal life through Jesus Christ our Lord"
+    ],
+    "options_ta": [
+      "உலக அதிகாரம்",
+      "துன்பமில்லாத நீண்ட ஆயுள்",
+      "இஸ்ரவேலில் ஒரு பதவி",
+      "நம்முடைய கர்த்தராகிய இயேசு கிறிஸ்துவினால் உண்டாகும் நித்தியஜீவன்"
+    ],
+    "correct_option": "D",
+    "bible_reference": "Romans 6:23",
+    "explanation_en": "The gift of God is eternal life through Jesus Christ our Lord.",
+    "explanation_ta": "தேவனுடைய ஈவு நம்முடைய கர்த்தராகிய இயேசு கிறிஸ்துவினால் உண்டாகும் நித்தியஜீவன்."
+  },
+  {
+    "quiz_date": "2027-06-22",
+    "sort_order": 1,
+    "question_en": "What does Psalm 91 promise to the one who dwells in the secret place of the Most High?",
+    "question_ta": "உன்னதமானவரின் மறைவிடத்தில் தங்குகிறவனுக்கு சங்கீதம் 91 என்ன வாக்குத்தத்தம் செய்கிறது?",
+    "options_en": [
+      "He will abide under the shadow of the Almighty",
+      "He will never meet another person",
+      "He will become king of Israel",
+      "He will own every mountain"
+    ],
+    "options_ta": [
+      "அவன் சர்வவல்லவருடைய நிழலில் தங்குவான்",
+      "அவன் ஒருபோதும் வேறொருவரைச் சந்திக்கமாட்டான்",
+      "அவன் இஸ்ரவேலின் ராஜாவாவான்",
+      "அவன் எல்லா மலைகளையும் உடையவனாவான்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Psalm 91:1",
+    "explanation_en": "The psalm describes the security of the person who dwells in the Most High's secret place.",
+    "explanation_ta": "உன்னதமானவரின் மறைவிடத்தில் தங்குகிறவனுடைய பாதுகாப்பை இந்தச் சங்கீதம் விவரிக்கிறது."
+  },
+  {
+    "quiz_date": "2027-06-22",
+    "sort_order": 2,
+    "question_en": "According to Romans 6, what should believers present to God as instruments of righteousness?",
+    "question_ta": "நீதியின் ஆயுதங்களாக விசுவாசிகள் தங்களை யாருக்கு ஒப்புக்கொடுக்க வேண்டும் என்று ரோமர் 6 கூறுகிறது?",
+    "options_en": [
+      "Sin",
+      "God",
+      "The world",
+      "Human rulers"
+    ],
+    "options_ta": [
+      "பாவத்திற்கு",
+      "தேவனுக்கு",
+      "உலகத்திற்கு",
+      "மனித ஆட்சியாளர்களுக்கு"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Romans 6:13",
+    "explanation_en": "Believers are urged to present themselves to God as those alive from the dead.",
+    "explanation_ta": "மரித்தோரிலிருந்து பிழைத்தவர்களாகத் தங்களை தேவனுக்கு ஒப்புக்கொடுக்கும்படி விசுவாசிகள் அறிவுறுத்தப்படுகிறார்கள்."
+  },
+  {
+    "quiz_date": "2027-06-22",
+    "sort_order": 3,
+    "question_en": "Who was the first king of Israel named in the genealogical records of Benjamin?",
+    "question_ta": "பென்யமீனின் வம்சவரலாற்றில் இஸ்ரவேலின் முதல் ராஜாவாகிய யாருடைய பெயர் குறிப்பிடப்படுகிறது?",
+    "options_en": [
+      "David",
+      "Solomon",
+      "Saul",
+      "Hezekiah"
+    ],
+    "options_ta": [
+      "தாவீது",
+      "சாலொமோன்",
+      "சவுல்",
+      "எசேக்கியா"
+    ],
+    "correct_option": "C",
+    "bible_reference": "1 Chronicles 8:33",
+    "explanation_en": "The genealogy of Benjamin includes Ner, Kish, and Saul.",
+    "explanation_ta": "பென்யமீனின் வம்சவரலாற்றில் நேரும், கீசும், சவுலும் குறிப்பிடப்படுகிறார்கள்."
+  },
+  {
+    "quiz_date": "2027-06-22",
+    "sort_order": 4,
+    "question_en": "What does Psalm 91 say God will do for those who call upon Him?",
+    "question_ta": "தம்மை நோக்கிக் கூப்பிடுகிறவர்களுக்கு தேவன் என்ன செய்வார் என்று சங்கீதம் 91 கூறுகிறது?",
+    "options_en": [
+      "He will promise them no responsibilities",
+      "He will make them rulers of every nation",
+      "He will remove their need to pray",
+      "He will answer and be with them in trouble"
+    ],
+    "options_ta": [
+      "அவர்களுக்கு எந்தப் பொறுப்பும் இல்லை என்று வாக்களிப்பார்",
+      "அவர்களை எல்லா தேசங்களுக்கும் ஆட்சியாளர்களாக்குவார்",
+      "ஜெபிக்க வேண்டிய அவசியத்தை நீக்குவார்",
+      "அவர் பதிலளித்து ஆபத்தில் அவர்களோடு இருப்பார்"
+    ],
+    "correct_option": "D",
+    "bible_reference": "Psalm 91:15",
+    "explanation_en": "God promises to answer, be with the person in trouble, and deliver and honour them.",
+    "explanation_ta": "தேவன் பதிலளித்து, ஆபத்தில் அவரோடு இருந்து, அவரை விடுவித்து மகிமைப்படுத்துவதாக வாக்குத்தத்தம் செய்கிறார்."
+  },
+  {
+    "quiz_date": "2027-06-22",
+    "sort_order": 5,
+    "question_en": "What does Romans 6 teach about the believer's relationship to sin?",
+    "question_ta": "பாவத்துடனான விசுவாசியின் உறவைக் குறித்து ரோமர் 6 என்ன போதிக்கிறது?",
+    "options_en": [
+      "Sin should not reign in the mortal body",
+      "Sin should be welcomed as a master",
+      "Grace gives permission to continue in sin",
+      "Obedience is unnecessary"
+    ],
+    "options_ta": [
+      "மரணத்திற்கேதுவான சரீரத்தில் பாவம் ஆளக்கூடாது",
+      "பாவத்தை எஜமானனாக வரவேற்க வேண்டும்",
+      "கிருபை தொடர்ந்து பாவஞ்செய்ய அனுமதிக்கிறது",
+      "கீழ்ப்படிதல் தேவையில்லை"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Romans 6:12",
+    "explanation_en": "Believers are told not to let sin reign in their mortal bodies or obey its desires.",
+    "explanation_ta": "தங்கள் மரணத்திற்கேதுவான சரீரத்தில் பாவம் ஆளவிடாமலும் அதன் இச்சைகளுக்குக் கீழ்ப்படியாமலும் இருக்கும்படி விசுவாசிகள் அறிவுறுத்தப்படுகிறார்கள்."
+  },
+  {
+    "quiz_date": "2027-06-23",
+    "sort_order": 1,
+    "question_en": "What does Romans 7 say the law reveals?",
+    "question_ta": "நியாயப்பிரமாணம் எதை வெளிப்படுத்துகிறது என்று ரோமர் 7 கூறுகிறது?",
+    "options_en": [
+      "The number of angels",
+      "Sin",
+      "The boundaries of every kingdom",
+      "The names of future kings"
+    ],
+    "options_ta": [
+      "தூதர்களின் எண்ணிக்கையை",
+      "பாவத்தை",
+      "ஒவ்வொரு ராஜ்யத்தின் எல்லைகளை",
+      "எதிர்கால ராஜாக்களின் பெயர்களை"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Romans 7:7",
+    "explanation_en": "Paul explains that he would not have known sin except through the law.",
+    "explanation_ta": "நியாயப்பிரமாணத்தின் மூலமாக இல்லாவிட்டால் பாவத்தை அறிந்திருக்கமாட்டேன் என்று பவுல் விளக்குகிறார்."
+  },
+  {
+    "quiz_date": "2027-06-23",
+    "sort_order": 2,
+    "question_en": "Who did David say should be gathered to him at Hebron?",
+    "question_ta": "எபிரோனில் தன்னிடம் யாரைக் கூட்டிவரும்படி தாவீது கூறினான்?",
+    "options_en": [
+      "Only the Philistine army",
+      "The priests of Egypt",
+      "All Israel to make him king",
+      "The people of Moab"
+    ],
+    "options_ta": [
+      "பெலிஸ்தியப் படையை மட்டும்",
+      "எகிப்தின் ஆசாரியர்களை",
+      "தன்னை ராஜாவாக்க இஸ்ரவேலர் அனைவரையும்",
+      "மோவாபின் ஜனங்களை"
+    ],
+    "correct_option": "C",
+    "bible_reference": "1 Chronicles 11:1-3",
+    "explanation_en": "All the tribes of Israel came to David at Hebron and anointed him king over Israel.",
+    "explanation_ta": "இஸ்ரவேலின் எல்லாக் கோத்திரங்களும் எபிரோனில் தாவீதிடம் வந்து அவனை இஸ்ரவேலின்மேல் ராஜாவாக அபிஷேகம் செய்தார்கள்."
+  },
+  {
+    "quiz_date": "2027-06-23",
+    "sort_order": 3,
+    "question_en": "What does 1 Chronicles 11 say about David's mighty men?",
+    "question_ta": "தாவீதின் பராக்கிரமசாலிகளைக் குறித்து 1 நாளாகமம் 11 என்ன கூறுகிறது?",
+    "options_en": [
+      "They opposed him and left Israel",
+      "They built the temple alone",
+      "They ruled Egypt",
+      "They helped establish his kingdom according to the Lord's word"
+    ],
+    "options_ta": [
+      "அவனை எதிர்த்து இஸ்ரவேலை விட்டுச் சென்றார்கள்",
+      "அவர்கள் மட்டுமே ஆலயத்தைக் கட்டினார்கள்",
+      "எகிப்தை ஆண்டார்கள்",
+      "கர்த்தருடைய வார்த்தையின்படி அவன் ராஜ்யத்தை நிலைநிறுத்த உதவினார்கள்"
+    ],
+    "correct_option": "D",
+    "bible_reference": "1 Chronicles 11:10",
+    "explanation_en": "The mighty men strengthened David's kingdom with all Israel, according to the Lord's word.",
+    "explanation_ta": "கர்த்தருடைய வார்த்தையின்படி பராக்கிரமசாலிகள் எல்லா இஸ்ரவேலரோடும் தாவீதின் ராஜ்யத்தைப் பலப்படுத்தினார்கள்."
+  },
+  {
+    "quiz_date": "2027-06-23",
+    "sort_order": 4,
+    "question_en": "What does Psalm 92 say is good?",
+    "question_ta": "எது நல்லது என்று சங்கீதம் 92 கூறுகிறது?",
+    "options_en": [
+      "To give thanks to the Lord and sing praises to His name",
+      "To trust in riches",
+      "To praise human rulers",
+      "To forget God's works"
+    ],
+    "options_ta": [
+      "கர்த்தருக்கு ஸ்தோத்திரஞ்செய்து அவருடைய நாமத்தைப் பாடுவது",
+      "செல்வத்தை நம்புவது",
+      "மனித ஆட்சியாளர்களைப் புகழ்வது",
+      "தேவனுடைய கிரியைகளை மறப்பது"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Psalm 92:1",
+    "explanation_en": "The psalm says it is good to give thanks to the Lord and sing praises to His name.",
+    "explanation_ta": "கர்த்தருக்கு ஸ்தோத்திரஞ்செய்து அவருடைய நாமத்தைப் பாடுவது நல்லது என்று சங்கீதம் கூறுகிறது."
+  },
+  {
+    "quiz_date": "2027-06-23",
+    "sort_order": 5,
+    "question_en": "What does Romans 7 say about the law and sin?",
+    "question_ta": "நியாயப்பிரமாணத்தையும் பாவத்தையும் குறித்து ரோமர் 7 என்ன கூறுகிறது?",
+    "options_en": [
+      "The law itself is sin",
+      "The law is holy, and the commandment is holy, just, and good",
+      "The law encourages evil",
+      "The law has no good purpose"
+    ],
+    "options_ta": [
+      "நியாயப்பிரமாணமே பாவம்",
+      "நியாயப்பிரமாணம் பரிசுத்தமானது; கட்டளை பரிசுத்தமும் நீதியும் நன்மையுமானது",
+      "நியாயப்பிரமாணம் தீமையை ஊக்குவிக்கிறது",
+      "நியாயப்பிரமாணத்திற்கு நல்ல நோக்கம் இல்லை"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Romans 7:12",
+    "explanation_en": "Paul affirms that the law and commandment are holy, just, and good.",
+    "explanation_ta": "நியாயப்பிரமாணமும் கட்டளையும் பரிசுத்தமும் நீதியும் நன்மையுமானவை என்று பவுல் உறுதிப்படுத்துகிறார்."
+  },
+  {
+    "quiz_date": "2027-06-24",
+    "sort_order": 1,
+    "question_en": "According to Romans 7, who can deliver a person from the body of death?",
+    "question_ta": "மரணத்திற்கேதுவான சரீரத்திலிருந்து ஒருவரை விடுவிக்க யார் வல்லவர் என்று ரோமர் 7 கூறுகிறது?",
+    "options_en": [
+      "A human king",
+      "An earthly army",
+      "Jesus Christ our Lord",
+      "Human wisdom alone"
+    ],
+    "options_ta": [
+      "மனித ராஜா",
+      "உலகப் படை",
+      "நம்முடைய கர்த்தராகிய இயேசு கிறிஸ்து",
+      "மனித ஞானம் மட்டும்"
+    ],
+    "correct_option": "C",
+    "bible_reference": "Romans 7:24-25",
+    "explanation_en": "Paul thanks God for deliverance through Jesus Christ our Lord.",
+    "explanation_ta": "நம்முடைய கர்த்தராகிய இயேசு கிறிஸ்துவின் மூலம் கிடைக்கும் விடுதலைக்காக பவுல் தேவனுக்கு ஸ்தோத்திரம் செலுத்துகிறார்."
+  },
+  {
+    "quiz_date": "2027-06-24",
+    "sort_order": 2,
+    "question_en": "What did David bring up to Jerusalem in 1 Chronicles 13?",
+    "question_ta": "1 நாளாகமம் 13-ல் தாவீது எதை எருசலேமுக்குக் கொண்டுவர முயன்றான்?",
+    "options_en": [
+      "The bronze serpent",
+      "The golden calf",
+      "The tablets from Egypt",
+      "The ark of God"
+    ],
+    "options_ta": [
+      "வெண்கல சர்ப்பத்தை",
+      "பொற்கன்றுக்குட்டியை",
+      "எகிப்திலிருந்து வந்த கற்பலகைகளை",
+      "தேவனுடைய பெட்டியை"
+    ],
+    "correct_option": "D",
+    "bible_reference": "1 Chronicles 13:5-6",
+    "explanation_en": "David gathered Israel to bring the ark of God from Kirjath-jearim.",
+    "explanation_ta": "கீரியாத்யாரீமிலிருந்து தேவனுடைய பெட்டியைக் கொண்டுவர தாவீது இஸ்ரவேலரைக் கூட்டினான்."
+  },
+  {
+    "quiz_date": "2027-06-24",
+    "sort_order": 3,
+    "question_en": "What happened when Uzza touched the ark?",
+    "question_ta": "உசா பெட்டியைத் தொட்டபோது என்ன நடந்தது?",
+    "options_en": [
+      "The Lord struck him and he died",
+      "He became a priest",
+      "The ark disappeared",
+      "The oxen stopped forever"
+    ],
+    "options_ta": [
+      "கர்த்தர் அவனை அடித்ததால் அவன் மரித்தான்",
+      "அவன் ஆசாரியனானான்",
+      "பெட்டி மறைந்துபோனது",
+      "மாடுகள் என்றென்றும் நின்றுவிட்டன"
+    ],
+    "correct_option": "A",
+    "bible_reference": "1 Chronicles 13:9-10",
+    "explanation_en": "Uzza reached out to steady the ark, and the Lord struck him for his irreverent act.",
+    "explanation_ta": "பெட்டி சாய்ந்தபோது அதைத் தாங்க உசா கையை நீட்டினான்; அவனுடைய மரியாதையற்ற செயலினிமித்தம் கர்த்தர் அவனை அடித்தார்."
+  },
+  {
+    "quiz_date": "2027-06-24",
+    "sort_order": 4,
+    "question_en": "What does 1 Chronicles 14 say the Philistines did when they heard David was anointed king?",
+    "question_ta": "தாவீது ராஜாவாக அபிஷேகம் செய்யப்பட்டதைப் பெலிஸ்தியர் கேட்டபோது அவர்கள் என்ன செய்தார்கள் என்று 1 நாளாகமம் 14 கூறுகிறது?",
+    "options_en": [
+      "They sent him gifts of peace",
+      "They went up to seek David",
+      "They joined his army",
+      "They left the land permanently"
+    ],
+    "options_ta": [
+      "சமாதானப் பரிசுகளை அனுப்பினார்கள்",
+      "தாவீதைத் தேடி வந்தார்கள்",
+      "அவனுடைய படையில் சேர்ந்தார்கள்",
+      "நாட்டை நிரந்தரமாக விட்டுச் சென்றார்கள்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "1 Chronicles 14:8",
+    "explanation_en": "The Philistines heard that David had been anointed king and came up against him.",
+    "explanation_ta": "தாவீது ராஜாவாக அபிஷேகம் செய்யப்பட்டதைப் பெலிஸ்தியர் கேள்விப்பட்டு அவனுக்கு விரோதமாக வந்தார்கள்."
+  },
+  {
+    "quiz_date": "2027-06-24",
+    "sort_order": 5,
+    "question_en": "What did David do before going out against the Philistines?",
+    "question_ta": "பெலிஸ்தியருக்கு விரோதமாகப் புறப்படுவதற்கு முன் தாவீது என்ன செய்தான்?",
+    "options_en": [
+      "He trusted only his own strength",
+      "He fled to Egypt",
+      "He inquired of God",
+      "He made an agreement with the Philistines"
+    ],
+    "options_ta": [
+      "தன் சொந்த வலிமையை மட்டுமே நம்பினான்",
+      "எகிப்துக்கு ஓடினான்",
+      "தேவனிடத்தில் விசாரித்தான்",
+      "பெலிஸ்தியருடன் ஒப்பந்தம் செய்தான்"
+    ],
+    "correct_option": "C",
+    "bible_reference": "1 Chronicles 14:10",
+    "explanation_en": "David asked God whether he should go up against the Philistines, and the Lord gave him direction.",
+    "explanation_ta": "பெலிஸ்தியருக்கு விரோதமாகச் செல்லலாமா என்று தாவீது தேவனிடம் கேட்டான்; கர்த்தர் அவனுக்கு வழிகாட்டினார்."
   }
 ]
