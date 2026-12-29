@@ -10606,24 +10606,24 @@
   {
     "quiz_date": "2027-04-14",
     "sort_order": 3,
-    "question_en": "Which tribe received its inheritance around the city of Shiloh?",
-    "question_ta": "சீலோ பட்டணத்தைச் சுற்றியுள்ள சுதந்தரத்தைப் பெற்ற கோத்திரம் எது?",
+    "question_en": "How many cities did the Levites receive among the other tribes, including their pasturelands?",
+    "question_ta": "மற்ற கோத்திரங்களுக்குள் மேய்ச்சல் நிலங்களுடன் லேவியர் எத்தனை பட்டணங்களைப் பெற்றார்கள்?",
     "options_en": [
-      "The tribe of Ephraim",
-      "The tribe of Judah",
-      "The tribe of Dan",
-      "The tribe of Reuben"
+      "Forty-eight cities",
+      "Twelve cities",
+      "Twenty cities",
+      "Six cities"
     ],
     "options_ta": [
-      "எப்பிராயீம் கோத்திரம்",
-      "யூதா கோத்திரம்",
-      "தாண் கோத்திரம்",
-      "ரூபன் கோத்திரம்"
+      "நாற்பத்தெட்டு பட்டணங்கள்",
+      "பன்னிரண்டு பட்டணங்கள்",
+      "இருபது பட்டணங்கள்",
+      "ஆறு பட்டணங்கள்"
     ],
-    "bible_reference": "Joshua 16:5–6",
+    "bible_reference": "Joshua 21:41",
     "correct_option": "A",
-    "explanation_en": "The territory described in Joshua 16 was the inheritance of the children of Joseph, including Ephraim.",
-    "explanation_ta": "யோசுவா 16-ல் விவரிக்கப்பட்ட பிரதேசம் எப்பிராயீம் உட்பட யோசேப்பின் பிள்ளைகளுக்குச் சுதந்தரமாகக் கொடுக்கப்பட்டது."
+    "explanation_en": "The Levites received forty-eight cities with their surrounding pasturelands among Israel's territories.",
+    "explanation_ta": "இஸ்ரவேலின் பிரதேசங்களுக்குள் சுற்றியுள்ள மேய்ச்சல் நிலங்களுடன் லேவியர் நாற்பத்தெட்டு பட்டணங்களைப் பெற்றார்கள்."
   },
   {
     "quiz_date": "2027-04-14",
