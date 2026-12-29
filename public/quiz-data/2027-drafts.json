@@ -5388,5 +5388,775 @@
     "correct_option": "B",
     "explanation_en": "The chapter restricts holy food to eligible members of the priest’s household, with stated exceptions.",
     "explanation_ta": "ஆசாரியனுடைய வீட்டாரில் தகுதியுள்ளவர்களுக்கே பரிசுத்த உணவு அனுமதிக்கப்பட்டது; சில குறிப்பிட்ட விதிவிலக்குகளும் கூறப்பட்டன."
+  },
+  {
+    "quiz_date": "2027-02-26",
+    "sort_order": 1,
+    "question_en": "What were the Israelites commanded to do on the Sabbath?",
+    "question_ta": "ஓய்வுநாளில் இஸ்ரவேலர் என்ன செய்யும்படி கட்டளையிடப்பட்டனர்?",
+    "options_en": [
+      "Rest from ordinary work and hold a holy assembly",
+      "Travel to another country",
+      "Offer every animal in the camp",
+      "Gather manna throughout the day"
+    ],
+    "options_ta": [
+      "சாதாரண வேலையை நிறுத்தி பரிசுத்தக் கூடுகையை நடத்த வேண்டும்",
+      "வேறொரு நாட்டிற்குப் பயணம் செய்ய வேண்டும்",
+      "பாளயத்திலுள்ள எல்லா மிருகங்களையும் பலியிட வேண்டும்",
+      "நாள் முழுவதும் மன்னாவைச் சேகரிக்க வேண்டும்"
+    ],
+    "bible_reference": "Leviticus 23:3",
+    "correct_option": "A",
+    "explanation_en": "The seventh day is described as a Sabbath of rest and a holy convocation.",
+    "explanation_ta": "ஏழாம் நாள் ஓய்வுநாளாகவும் பரிசுத்தக் கூடுகையாகவும் விவரிக்கப்படுகிறது."
+  },
+  {
+    "quiz_date": "2027-02-26",
+    "sort_order": 2,
+    "question_en": "Which feast began on the first day of the seventh month?",
+    "question_ta": "ஏழாம் மாதத்தின் முதல் நாளில் தொடங்கிய பண்டிகை எது?",
+    "options_en": [
+      "The Feast of Tabernacles",
+      "The memorial of blowing of trumpets",
+      "The Feast of Unleavened Bread",
+      "The Passover meal"
+    ],
+    "options_ta": [
+      "கூடாரப்பண்டிகை",
+      "எக்காளம் ஊதும் நினைவுநாள்",
+      "புளிப்பில்லாத அப்பப்பண்டிகை",
+      "பஸ்கா விருந்து"
+    ],
+    "bible_reference": "Leviticus 23:23–25",
+    "correct_option": "B",
+    "explanation_en": "The first day of the seventh month was a solemn rest and memorial proclaimed with trumpet blasts.",
+    "explanation_ta": "ஏழாம் மாதத்தின் முதல் நாள் எக்காளச் சத்தத்துடன் அறிவிக்கப்பட்ட விசேஷ ஓய்வுநாளாக இருந்தது."
+  },
+  {
+    "quiz_date": "2027-02-26",
+    "sort_order": 3,
+    "question_en": "What was to burn continually before the Lord in the sanctuary?",
+    "question_ta": "பரிசுத்த ஸ்தலத்தில் கர்த்தருக்கு முன்பாகத் தொடர்ந்து எது எரிய வேண்டும்?",
+    "options_en": [
+      "The curtains of the tabernacle",
+      "The bread on the table",
+      "The lamps on the pure lampstand",
+      "The altar of incense itself"
+    ],
+    "options_ta": [
+      "ஆசரிப்புக் கூடாரத்தின் திரைகள்",
+      "மேஜையிலுள்ள அப்பம்",
+      "சுத்தமான விளக்குத்தண்டின் விளக்குகள்",
+      "தூபபீடமே"
+    ],
+    "bible_reference": "Leviticus 24:1–4",
+    "correct_option": "C",
+    "explanation_en": "The Israelites were to keep the lamps burning continually before the Lord.",
+    "explanation_ta": "கர்த்தருக்கு முன்பாக விளக்குகள் எப்போதும் எரியும்படி இஸ்ரவேலர் பார்த்துக்கொள்ள வேண்டும்."
+  },
+  {
+    "quiz_date": "2027-02-26",
+    "sort_order": 4,
+    "question_en": "How many loaves were placed in two rows on the pure table?",
+    "question_ta": "சுத்தமான மேஜையின் மேல் இரண்டு வரிசைகளாக எத்தனை அப்பங்கள் வைக்கப்பட்டன?",
+    "options_en": [
+      "Fourteen",
+      "Seven",
+      "Ten",
+      "Twelve"
+    ],
+    "options_ta": [
+      "பதினான்கு",
+      "ஏழு",
+      "பத்து",
+      "பன்னிரண்டு"
+    ],
+    "bible_reference": "Leviticus 24:5–6",
+    "correct_option": "D",
+    "explanation_en": "Twelve cakes were arranged in two rows, representing the twelve tribes.",
+    "explanation_ta": "பன்னிரண்டு கோத்திரங்களைக் குறிக்கும் பன்னிரண்டு அப்பங்கள் இரண்டு வரிசைகளாக வைக்கப்பட்டன."
+  },
+  {
+    "quiz_date": "2027-02-26",
+    "sort_order": 5,
+    "question_en": "According to Psalm 30, what did God turn David’s mourning into?",
+    "question_ta": "சங்கீதம் 30-ன்படி தேவன் தாவீதின் துக்கத்தை எதுவாக மாற்றினார்?",
+    "options_en": [
+      "Fear",
+      "Dancing",
+      "Anger",
+      "Silence"
+    ],
+    "options_ta": [
+      "பயமாக",
+      "நடனமாக",
+      "கோபமாக",
+      "மௌனமாக"
+    ],
+    "bible_reference": "Psalm 30:11",
+    "correct_option": "B",
+    "explanation_en": "David praises God for turning his mourning into dancing and clothing him with gladness.",
+    "explanation_ta": "தமது துக்கத்தை நடனமாகவும் சஞ்சலத்தை மகிழ்ச்சியாகவும் மாற்றிய தேவனை தாவீது துதிக்கிறார்."
+  },
+  {
+    "quiz_date": "2027-02-27",
+    "sort_order": 1,
+    "question_en": "What happened to the land during the Jubilee year?",
+    "question_ta": "யூபிலி ஆண்டில் நிலத்திற்கு என்ன செய்யப்பட்டது?",
+    "options_en": [
+      "It was to be planted without rest",
+      "It was to be permanently sold",
+      "It was to enjoy a rest",
+      "It was to be given to foreign kings"
+    ],
+    "options_ta": [
+      "ஓய்வின்றி பயிரிடப்பட வேண்டும்",
+      "அது நிரந்தரமாக விற்கப்பட வேண்டும்",
+      "அது ஓய்வை அனுபவிக்க வேண்டும்",
+      "அந்நிய ராஜாக்களுக்குக் கொடுக்கப்பட வேண்டும்"
+    ],
+    "bible_reference": "Leviticus 25:11–12",
+    "correct_option": "C",
+    "explanation_en": "The Jubilee was a special year in which the land was not to be sown or harvested in the ordinary way.",
+    "explanation_ta": "யூபிலி ஆண்டு விசேஷமானது; அப்போது வழக்கம்போல் விதைக்கவும் அறுக்கவும் கூடாது."
+  },
+  {
+    "quiz_date": "2027-02-27",
+    "sort_order": 2,
+    "question_en": "What did the Jubilee proclamation provide for Israelites who had become poor and sold family property?",
+    "question_ta": "குடும்பச் சொத்தை விற்று ஏழைகளான இஸ்ரவேலருக்கு யூபிலி அறிவிப்பு எதை வழங்கியது?",
+    "options_en": [
+      "A new tax on their land",
+      "A permanent loss of their inheritance",
+      "A command to leave Israel",
+      "A return of family property"
+    ],
+    "options_ta": [
+      "நிலத்தின் மீது புதிய வரி",
+      "சுதந்தரத்தை நிரந்தரமாக இழத்தல்",
+      "இஸ்ரவேலை விட்டு வெளியேறக் கட்டளை",
+      "குடும்பச் சொத்து மீண்டும் திரும்பக் கிடைத்தல்"
+    ],
+    "bible_reference": "Leviticus 25:25–28",
+    "correct_option": "D",
+    "explanation_en": "The Jubilee provisions allowed family land to return to its original family.",
+    "explanation_ta": "யூபிலி ஏற்பாட்டின்படி குடும்ப நிலம் அதன் முதன்மையான குடும்பத்திற்குத் திரும்பக் கிடைக்க முடிந்தது."
+  },
+  {
+    "quiz_date": "2027-02-27",
+    "sort_order": 3,
+    "question_en": "What did God promise if Israel walked in His statutes and kept His commandments?",
+    "question_ta": "இஸ்ரவேல் தேவனுடைய கட்டளைகளில் நடந்து அவற்றைக் கைக்கொண்டால் என்ன செய்வதாக தேவன் வாக்குத்தத்தம் செய்தார்?",
+    "options_en": [
+      "He would give rain in its season and fruitful harvests",
+      "He would remove the need for worship",
+      "He would make them rule every nation immediately",
+      "He would send them into exile"
+    ],
+    "options_ta": [
+      "ஏற்ற காலத்தில் மழையையும் பலனுள்ள விளைச்சலையும் தருவார்",
+      "ஆராதனை தேவையற்றதாக மாற்றுவார்",
+      "உடனடியாக எல்லா ஜாதிகளையும் ஆளச் செய்வார்",
+      "அவர்களைச் சிறைபிடித்து அனுப்புவார்"
+    ],
+    "bible_reference": "Leviticus 26:3–4",
+    "correct_option": "A",
+    "explanation_en": "God promised provision and fruitfulness as blessings for covenant faithfulness.",
+    "explanation_ta": "உடன்படிக்கைக்கு உண்மையாயிருப்பதற்கான ஆசீர்வாதமாக தேவன் உணவையும் விளைச்சலையும் வாக்குத்தத்தம் செய்தார்."
+  },
+  {
+    "quiz_date": "2027-02-27",
+    "sort_order": 4,
+    "question_en": "What sign did Jesus say would appear after the tribulation described in Mark 13?",
+    "question_ta": "மாற்கு 13-ல் விவரிக்கப்பட்ட உபத்திரவத்திற்குப் பின் என்ன அடையாளம் தோன்றும் என்று இயேசு கூறினார்?",
+    "options_en": [
+      "All mountains will become level",
+      "The sea will disappear",
+      "The sun will be darkened and the moon will not give its light",
+      "The stars will become brighter than the sun"
+    ],
+    "options_ta": [
+      "எல்லா மலைகளும் சமமாகும்",
+      "கடல் மறைந்துபோகும்",
+      "சூரியன் இருண்டு சந்திரன் ஒளி கொடாதிருக்கும்",
+      "நட்சத்திரங்கள் சூரியனைவிடப் பிரகாசிக்கும்"
+    ],
+    "bible_reference": "Mark 13:24–26",
+    "correct_option": "C",
+    "explanation_en": "Jesus described cosmic signs and the coming of the Son of Man in glory.",
+    "explanation_ta": "வானத்தில் அடையாளங்களும் மனுஷகுமாரன் மகிமையுடன் வருதலும் நிகழும் என்று இயேசு விவரித்தார்."
+  },
+  {
+    "quiz_date": "2027-02-27",
+    "sort_order": 5,
+    "question_en": "What lesson did Jesus teach through the fig tree in Mark 13?",
+    "question_ta": "மாற்கு 13-ல் அத்திமரத்தின் மூலம் இயேசு என்ன பாடம் கற்பித்தார்?",
+    "options_en": [
+      "Predict every date exactly",
+      "Never plant trees",
+      "Ignore the signs around you",
+      "Learn to recognize when the season is near"
+    ],
+    "options_ta": [
+      "ஒவ்வொரு தேதியையும் துல்லியமாகக் கணிக்குங்கள்",
+      "மரங்களை ஒருபோதும் நடாதீர்கள்",
+      "சுற்றியுள்ள அடையாளங்களைப் புறக்கணியுங்கள்",
+      "காலம் சமீபமாயிருக்கும்போது அதை அறிந்துகொள்ளுங்கள்"
+    ],
+    "bible_reference": "Mark 13:28–29",
+    "correct_option": "D",
+    "explanation_en": "The fig tree illustration teaches attentiveness to the signs Jesus described.",
+    "explanation_ta": "அத்திமரத்தின் உவமை இயேசு கூறிய அடையாளங்களைக் கவனிக்கும்படி கற்பிக்கிறது."
+  },
+  {
+    "quiz_date": "2027-02-28",
+    "sort_order": 1,
+    "question_en": "What did a person do if he wanted to redeem a house in a walled city under the rule in Leviticus 27?",
+    "question_ta": "லேவியராகமம் 27-ல் கூறப்பட்டபடி மதில்சூழ்ந்த பட்டணத்திலுள்ள வீட்டை மீட்க ஒருவர் என்ன செய்ய வேண்டும்?",
+    "options_en": [
+      "Redeem it within the specified one-year period",
+      "Wait until the Jubilee in every case",
+      "Ask the high priest to move it",
+      "Exchange it for an animal"
+    ],
+    "options_ta": [
+      "குறிப்பிட்ட ஓராண்டுக் காலத்திற்குள் அதை மீட்க வேண்டும்",
+      "எல்லாச் சூழ்நிலையிலும் யூபிலி வரை காத்திருக்க வேண்டும்",
+      "பிரதான ஆசாரியனிடம் அதை மாற்றச் சொல்ல வேண்டும்",
+      "ஒரு மிருகத்துடன் அதை மாற்ற வேண்டும்"
+    ],
+    "bible_reference": "Leviticus 27:14–15",
+    "correct_option": "A",
+    "explanation_en": "The chapter gives a one-year period for redeeming a dedicated house in a walled city.",
+    "explanation_ta": "மதில்சூழ்ந்த பட்டணத்திலுள்ள பிரதிஷ்டை செய்யப்பட்ட வீட்டை மீட்க ஓராண்டுக் காலத்தை இந்த அதிகாரம் குறிப்பிடுகிறது."
+  },
+  {
+    "quiz_date": "2027-02-28",
+    "sort_order": 2,
+    "question_en": "How were the men of Israel counted in the census in Numbers 1?",
+    "question_ta": "எண்ணாகமம் 1-ல் இஸ்ரவேல் ஆண்கள் எவ்வாறு கணக்கிடப்பட்டனர்?",
+    "options_en": [
+      "Only the firstborn sons",
+      "By their tribes and families, those twenty years old and upward able to go to war",
+      "Every child under five",
+      "Only the priests"
+    ],
+    "options_ta": [
+      "முதற்பேறான மகன்கள் மட்டுமே",
+      "கோத்திரங்களின்படியும் குடும்பங்களின்படியும், இருபது வயதும் அதற்கு மேற்பட்டவர்களுமான யுத்தத்திற்குச் செல்லக்கூடியவர்கள்",
+      "ஐந்து வயதுக்குட்பட்ட எல்லாப் பிள்ளைகளும்",
+      "ஆசாரியர்கள் மட்டுமே"
+    ],
+    "bible_reference": "Numbers 1:2–3",
+    "correct_option": "B",
+    "explanation_en": "The census counted men twenty years old and older who were able to go to war.",
+    "explanation_ta": "யுத்தத்திற்குச் செல்லக்கூடிய இருபது வயதும் அதற்கு மேற்பட்டவர்களுமான ஆண்கள் கணக்கிடப்பட்டனர்."
+  },
+  {
+    "quiz_date": "2027-02-28",
+    "sort_order": 3,
+    "question_en": "Which tribe was not counted with the other tribes for military service?",
+    "question_ta": "இராணுவச் சேவைக்காக மற்ற கோத்திரங்களுடன் கணக்கிடப்படாத கோத்திரம் எது?",
+    "options_en": [
+      "Ephraim",
+      "Judah",
+      "Benjamin",
+      "Levi"
+    ],
+    "options_ta": [
+      "எப்பிராயீம்",
+      "யூதா",
+      "பென்யமீன்",
+      "லேவி"
+    ],
+    "bible_reference": "Numbers 1:47–50",
+    "correct_option": "D",
+    "explanation_en": "The Levites were assigned responsibility for the tabernacle rather than the military census.",
+    "explanation_ta": "இராணுவக் கணக்கெடுப்புக்குப் பதிலாக ஆசரிப்புக் கூடாரப் பொறுப்பு லேவியருக்கு அளிக்கப்பட்டது."
+  },
+  {
+    "quiz_date": "2027-02-28",
+    "sort_order": 4,
+    "question_en": "What does Psalm 31 say about the Lord’s care for those who trust Him?",
+    "question_ta": "கர்த்தரை நம்புகிறவர்கள்மீது அவருடைய பராமரிப்பைப் பற்றி சங்கீதம் 31 என்ன கூறுகிறது?",
+    "options_en": [
+      "He preserves them and shows them goodness",
+      "He abandons them in trouble",
+      "He promises they will never face hardship",
+      "He asks them to trust in riches"
+    ],
+    "options_ta": [
+      "அவர்களைப் பாதுகாத்து நன்மை செய்கிறார்",
+      "துன்பத்தில் அவர்களைக் கைவிடுகிறார்",
+      "அவர்களுக்கு ஒருபோதும் துன்பம் வராது என்று வாக்குத்தத்தம் செய்கிறார்",
+      "செல்வத்தை நம்பும்படி கேட்கிறார்"
+    ],
+    "bible_reference": "Psalm 31:19–23",
+    "correct_option": "A",
+    "explanation_en": "David celebrates the goodness God stores up for those who fear and trust Him.",
+    "explanation_ta": "கர்த்தருக்குப் பயந்து அவரை நம்புகிறவர்களுக்காக அவர் வைத்திருக்கும் நன்மையை தாவீது போற்றுகிறார்."
+  },
+  {
+    "quiz_date": "2027-02-28",
+    "sort_order": 5,
+    "question_en": "Why were the Levites assigned around the tabernacle?",
+    "question_ta": "ஆசரிப்புக் கூடாரத்தைச் சுற்றி லேவியர் ஏன் நியமிக்கப்பட்டார்கள்?",
+    "options_en": [
+      "To collect taxes from every tribe",
+      "To guard and care for the tabernacle",
+      "To lead the army into battle",
+      "To judge every family dispute"
+    ],
+    "options_ta": [
+      "ஒவ்வொரு கோத்திரத்திடமிருந்தும் வரி வசூலிக்கவும்",
+      "ஆசரிப்புக் கூடாரத்தைக் காக்கவும் பராமரிக்கவும்",
+      "படையைப் போருக்கு நடத்தவும்",
+      "ஒவ்வொரு குடும்பத் தகராறையும் தீர்க்கவும்"
+    ],
+    "bible_reference": "Numbers 1:50–53",
+    "correct_option": "B",
+    "explanation_en": "The Levites were given responsibility for the tabernacle and its service.",
+    "explanation_ta": "ஆசரிப்புக் கூடாரத்திற்கும் அதன் பணிகளுக்கும் லேவியர் பொறுப்பளிக்கப்பட்டனர்."
+  },
+  {
+    "quiz_date": "2027-03-01",
+    "sort_order": 1,
+    "question_en": "How was the camp of Israel arranged around the tabernacle?",
+    "question_ta": "ஆசரிப்புக் கூடாரத்தைச் சுற்றி இஸ்ரவேலின் பாளயம் எவ்வாறு அமைக்கப்பட்டது?",
+    "options_en": [
+      "The tribes camped randomly each night",
+      "All tribes camped inside the tabernacle court",
+      "The tribes camped in assigned groups on the four sides",
+      "Only the priests camped near the tabernacle"
+    ],
+    "options_ta": [
+      "ஒவ்வொரு இரவும் கோத்திரங்கள் சீரற்ற முறையில் தங்கினர்",
+      "எல்லாக் கோத்திரங்களும் கூடார முற்றத்திற்குள் தங்கினர்",
+      "நான்கு பக்கங்களிலும் கோத்திரங்கள் நியமிக்கப்பட்ட குழுக்களாகப் பாளயமிட்டனர்",
+      "ஆசாரியர்கள் மட்டுமே கூடாரத்திற்கு அருகில் தங்கினர்"
+    ],
+    "bible_reference": "Numbers 2:1–2",
+    "correct_option": "C",
+    "explanation_en": "Each tribe had an assigned position around the tabernacle under its standard.",
+    "explanation_ta": "ஒவ்வொரு கோத்திரத்திற்கும் தங்கள் கொடியின்கீழ் கூடாரத்தைச் சுற்றி குறிப்பிட்ட இடம் ஒதுக்கப்பட்டது."
+  },
+  {
+    "quiz_date": "2027-03-01",
+    "sort_order": 2,
+    "question_en": "Which family of the Levites was assigned the care of the ark, table, lampstand, altars, and sanctuary vessels when the camp moved?",
+    "question_ta": "பாளயம் புறப்படும்போது பேழை, மேஜை, விளக்குத்தண்டு, பலிபீடங்கள், பரிசுத்த ஸ்தலப் பாத்திரங்கள் ஆகியவற்றைக் கவனிக்கும் பொறுப்பு எந்த லேவியர் குடும்பத்துக்கு அளிக்கப்பட்டது?",
+    "options_en": [
+      "Kohathites",
+      "Gershonites",
+      "Merarites",
+      "Judahites"
+    ],
+    "options_ta": [
+      "கோகாத் குடும்பத்தினர்",
+      "கெர்சோன் குடும்பத்தினர்",
+      "மெராரி குடும்பத்தினர்",
+      "யூதா கோத்திரத்தினர்"
+    ],
+    "bible_reference": "Numbers 3:27–32; 4:4–15",
+    "correct_option": "A",
+    "explanation_en": "The Kohathites carried the most holy objects after they had been covered by the priests.",
+    "explanation_ta": "ஆசாரியர்கள் மூடியபின் மகா பரிசுத்தமான பொருட்களை கோகாத் குடும்பத்தினர் சுமந்துசென்றனர்."
+  },
+  {
+    "quiz_date": "2027-03-01",
+    "sort_order": 3,
+    "question_en": "What did Jesus do during the Passover meal with His disciples in Mark 14?",
+    "question_ta": "மாற்கு 14-ல் சீடர்களுடன் பஸ்கா விருந்தின்போது இயேசு என்ன செய்தார்?",
+    "options_en": [
+      "He crowned Peter as king",
+      "He asked them to leave Jerusalem",
+      "He took bread, blessed it, broke it, and gave it to them",
+      "He sent all the disciples away"
+    ],
+    "options_ta": [
+      "பேதுருவுக்கு ராஜமுடி சூட்டினார்",
+      "எருசலேமை விட்டுச் செல்லும்படி கேட்டார்",
+      "அப்பத்தை எடுத்து ஸ்தோத்திரித்து, அதைப் பிட்டு அவர்களுக்குக் கொடுத்தார்",
+      "எல்லாச் சீடர்களையும் அனுப்பிவிட்டார்"
+    ],
+    "bible_reference": "Mark 14:22–24",
+    "correct_option": "C",
+    "explanation_en": "Jesus used the bread and cup to point to His body and covenant blood.",
+    "explanation_ta": "தமது சரீரத்தையும் உடன்படிக்கையின் இரத்தத்தையும் சுட்டிக்காட்ட இயேசு அப்பத்தையும் பாத்திரத்தையும் பயன்படுத்தினார்."
+  },
+  {
+    "quiz_date": "2027-03-01",
+    "sort_order": 4,
+    "question_en": "What did Jesus say would happen to the disciples after the shepherd was struck?",
+    "question_ta": "மேய்ப்பன் அடிக்கப்பட்டபின் சீடர்களுக்கு என்ன நேரிடும் என்று இயேசு கூறினார்?",
+    "options_en": [
+      "They would become priests",
+      "They would be scattered",
+      "They would remain together in Jerusalem",
+      "They would immediately rule Israel"
+    ],
+    "options_ta": [
+      "அவர்கள் ஆசாரியர்களாவார்கள்",
+      "அவர்கள் சிதறடிக்கப்படுவார்கள்",
+      "அவர்கள் எருசலேமில் ஒன்றாகவே இருப்பார்கள்",
+      "அவர்கள் உடனே இஸ்ரவேலை ஆள்வார்கள்"
+    ],
+    "bible_reference": "Mark 14:27",
+    "correct_option": "B",
+    "explanation_en": "Jesus quoted the prophecy that the sheep would be scattered when the shepherd was struck.",
+    "explanation_ta": "மேய்ப்பன் அடிக்கப்படும்போது ஆடுகள் சிதறடிக்கப்படும் என்ற தீர்க்கதரிசனத்தை இயேசு மேற்கோள் காட்டினார்."
+  },
+  {
+    "quiz_date": "2027-03-01",
+    "sort_order": 5,
+    "question_en": "What responsibility was given to the Gershonites in the service of the tabernacle?",
+    "question_ta": "ஆசரிப்புக் கூடார ஊழியத்தில் கெர்சோன் குடும்பத்தினருக்கு என்ன பொறுப்பு அளிக்கப்பட்டது?",
+    "options_en": [
+      "The census of all fighting men",
+      "The ark and altar of incense",
+      "The bronze altar alone",
+      "The curtains, coverings, and hangings"
+    ],
+    "options_ta": [
+      "யுத்த வீரர்கள் அனைவரின் கணக்கெடுப்பு",
+      "பேழையும் தூபபீடமும்",
+      "வெண்கல பலிபீடம் மட்டுமே",
+      "திரைகள், மூடுதுணிகள், தொங்குதிரைகள்"
+    ],
+    "bible_reference": "Numbers 3:21–26; 4:24–28",
+    "correct_option": "D",
+    "explanation_en": "The Gershonites were responsible for transporting the tabernacle curtains and coverings.",
+    "explanation_ta": "ஆசரிப்புக் கூடாரத்தின் திரைகளையும் மூடுதுணிகளையும் எடுத்துச் செல்லும் பொறுப்பு கெர்சோன் குடும்பத்தினருக்கு இருந்தது."
+  },
+  {
+    "quiz_date": "2027-03-02",
+    "sort_order": 1,
+    "question_en": "What did Jesus cry out before He died on the cross?",
+    "question_ta": "சிலுவையில் மரிப்பதற்கு முன் இயேசு என்னவென்று சத்தமிட்டார்?",
+    "options_en": [
+      "It is time to build the temple",
+      "My God, my God, why have You forsaken Me?",
+      "I will never return to Galilee",
+      "Bring the soldiers to Me"
+    ],
+    "options_ta": [
+      "ஆலயத்தைக் கட்ட வேண்டிய நேரம் வந்தது",
+      "என் தேவனே, என் தேவனே, ஏன் என்னைக் கைவிட்டீர்?",
+      "நான் இனி கலிலேயாவுக்குத் திரும்பமாட்டேன்",
+      "படைவீரர்களை என்னிடத்தில் கொண்டுவாருங்கள்"
+    ],
+    "bible_reference": "Mark 15:33–34",
+    "correct_option": "B",
+    "explanation_en": "Mark records Jesus crying out the opening words of Psalm 22.",
+    "explanation_ta": "சங்கீதம் 22-ன் தொடக்க வார்த்தைகளை இயேசு சத்தமிட்டதாக மாற்கு பதிவு செய்கிறார்."
+  },
+  {
+    "quiz_date": "2027-03-02",
+    "sort_order": 2,
+    "question_en": "Who asked Pilate for the body of Jesus?",
+    "question_ta": "இயேசுவின் சரீரத்தைப் பிலாத்துவிடம் கேட்டவர் யார்?",
+    "options_en": [
+      "The high priest",
+      "Simon of Cyrene",
+      "Barabbas",
+      "Joseph of Arimathea"
+    ],
+    "options_ta": [
+      "பிரதான ஆசாரியன்",
+      "சீமோன் குரேனே",
+      "பரபாஸ்",
+      "அரிமத்தியா ஊரானாகிய யோசேப்பு"
+    ],
+    "bible_reference": "Mark 15:42–46",
+    "correct_option": "D",
+    "explanation_en": "Joseph of Arimathea courageously asked for Jesus’ body and placed it in a tomb.",
+    "explanation_ta": "அரிமத்தியா யோசேப்பு துணிவுடன் இயேசுவின் சரீரத்தைக் கேட்டு கல்லறையில் வைத்தார்."
+  },
+  {
+    "quiz_date": "2027-03-02",
+    "sort_order": 3,
+    "question_en": "What were the Levites from thirty to fifty years old counted for in Numbers 4?",
+    "question_ta": "எண்ணாகமம் 4-ல் முப்பது முதல் ஐம்பது வயதுவரையுள்ள லேவியர் எதற்காகக் கணக்கிடப்பட்டனர்?",
+    "options_en": [
+      "Collecting offerings from foreign nations",
+      "Military service in the front line",
+      "The work of service and carrying in the tent of meeting",
+      "Serving as judges in every city"
+    ],
+    "options_ta": [
+      "அந்நிய ஜாதிகளிடமிருந்து காணிக்கை வசூலிக்கவும்",
+      "முன்னணியில் இராணுவச் சேவை செய்யவும்",
+      "ஆசரிப்புக் கூடாரத்தில் ஊழியம் செய்யவும் சுமக்கவும்",
+      "ஒவ்வொரு பட்டணத்திலும் நியாயாதிபதிகளாக இருக்கவும்"
+    ],
+    "bible_reference": "Numbers 4:2–3, 23, 30",
+    "correct_option": "C",
+    "explanation_en": "The census identified Levites eligible for the appointed work of the tabernacle.",
+    "explanation_ta": "ஆசரிப்புக் கூடாரத்தின் நியமிக்கப்பட்ட பணிக்குத் தகுதியான லேவியர் கணக்கிடப்பட்டனர்."
+  },
+  {
+    "quiz_date": "2027-03-02",
+    "sort_order": 4,
+    "question_en": "What was required when someone had wronged another person and was guilty?",
+    "question_ta": "ஒருவர் மற்றொருவருக்கு அநியாயம் செய்து குற்றவாளியானால் என்ன செய்ய வேண்டும்?",
+    "options_en": [
+      "Confess the sin, make restitution, and add a fifth",
+      "Hide the matter and leave the camp",
+      "Pay only what he wished",
+      "Blame another family"
+    ],
+    "options_ta": [
+      "பாவத்தை அறிக்கையிட்டு, இழப்பீடு செய்து, அதனுடன் ஐந்தில் ஒரு பங்கைச் சேர்க்க வேண்டும்",
+      "விஷயத்தை மறைத்து பாளயத்தை விட்டுச் செல்ல வேண்டும்",
+      "விரும்பிய அளவு மட்டும் செலுத்த வேண்டும்",
+      "வேறொரு குடும்பத்தைக் குற்றம் சாட்ட வேண்டும்"
+    ],
+    "bible_reference": "Numbers 5:5–8",
+    "correct_option": "A",
+    "explanation_en": "The law required confession and full restitution with an additional fifth.",
+    "explanation_ta": "சட்டம் பாவ அறிக்கையையும் முழு இழப்பீட்டுடன் கூடுதலாக ஐந்தில் ஒரு பங்கையும் கோரியது."
+  },
+  {
+    "quiz_date": "2027-03-02",
+    "sort_order": 5,
+    "question_en": "According to Psalm 32, what happens when a person confesses and does not hide his sin?",
+    "question_ta": "சங்கீதம் 32-ன்படி ஒருவர் தன் பாவத்தை மறைக்காமல் அறிக்கையிட்டால் என்ன நடக்கும்?",
+    "options_en": [
+      "The person becomes sinless by his own power",
+      "The Lord forgets His covenant",
+      "The Lord forgives the iniquity of the sin",
+      "The person no longer needs guidance"
+    ],
+    "options_ta": [
+      "அந்த மனிதன் தன் வல்லமையால் பாவமற்றவனாகிறான்",
+      "கர்த்தர் தமது உடன்படிக்கையை மறந்துவிடுகிறார்",
+      "கர்த்தர் பாவத்தின் அக்கிரமத்தை மன்னிக்கிறார்",
+      "அந்த மனிதனுக்கு இனி வழிகாட்டுதல் தேவையில்லை"
+    ],
+    "bible_reference": "Psalm 32:1–5",
+    "correct_option": "C",
+    "explanation_en": "David describes the blessing of forgiveness when sin is honestly confessed to God.",
+    "explanation_ta": "தேவனிடம் பாவத்தை உண்மையுடன் அறிக்கையிடும்போது கிடைக்கும் மன்னிப்பின் ஆசீர்வாதத்தை தாவீது விவரிக்கிறார்."
+  },
+  {
+    "quiz_date": "2027-03-03",
+    "sort_order": 1,
+    "question_en": "Who first announced to the women that Jesus had risen?",
+    "question_ta": "இயேசு உயிர்த்தெழுந்தார் என்று பெண்களுக்கு முதலில் அறிவித்தவர் யார்?",
+    "options_en": [
+      "A young man in a white robe at the tomb",
+      "Pilate",
+      "The chief priest",
+      "A Roman governor"
+    ],
+    "options_ta": [
+      "கல்லறையில் வெள்ளை அங்கி அணிந்திருந்த ஒரு வாலிபன்",
+      "பிலாத்து",
+      "பிரதான ஆசாரியன்",
+      "ரோம ஆளுநர்"
+    ],
+    "bible_reference": "Mark 16:1–6",
+    "correct_option": "A",
+    "explanation_en": "The women saw a young man in a white robe who told them Jesus had risen.",
+    "explanation_ta": "இயேசு உயிர்த்தெழுந்தார் என்று வெள்ளை அங்கி அணிந்திருந்த ஒரு வாலிபன் பெண்களிடம் கூறினான்."
+  },
+  {
+    "quiz_date": "2027-03-03",
+    "sort_order": 2,
+    "question_en": "What instruction did the messenger give the women at the tomb?",
+    "question_ta": "கல்லறையிலிருந்த தூதன் பெண்களுக்கு என்ன அறிவுரை கொடுத்தான்?",
+    "options_en": [
+      "Take the grave clothes to the temple",
+      "Return to Pilate and report the burial",
+      "Stay inside the tomb for seven days",
+      "Tell His disciples and Peter that Jesus is going before them to Galilee"
+    ],
+    "options_ta": [
+      "சவத்துணிகளை ஆலயத்திற்குக் கொண்டுசெல்லுங்கள்",
+      "பிலாத்துவிடம் திரும்பிச் சென்று அடக்கத்தை அறிவியுங்கள்",
+      "ஏழு நாட்கள் கல்லறைக்குள் இருங்கள்",
+      "அவருடைய சீடர்களுக்கும் பேதுருவுக்கும் இயேசு அவர்களுக்கு முன்னே கலிலேயாவுக்குப் போகிறார் என்று சொல்லுங்கள்"
+    ],
+    "bible_reference": "Mark 16:7",
+    "correct_option": "D",
+    "explanation_en": "The women were told to share the resurrection message and the promise of meeting Jesus in Galilee.",
+    "explanation_ta": "உயிர்த்தெழுதலின் செய்தியையும் கலிலேயாவில் இயேசுவைச் சந்திப்பதற்கான வாக்கையும் அறிவிக்கும்படி பெண்களிடம் கூறப்பட்டது."
+  },
+  {
+    "quiz_date": "2027-03-03",
+    "sort_order": 3,
+    "question_en": "What did the leaders of the tribes bring for the dedication of the altar in Numbers 7?",
+    "question_ta": "எண்ணாகமம் 7-ல் பலிபீடப் பிரதிஷ்டைக்காக கோத்திரத் தலைவர்கள் எதைக் கொண்டுவந்தனர்?",
+    "options_en": [
+      "Only weapons for the army",
+      "Offerings presented by each tribal leader",
+      "A new crown for Moses",
+      "The tablets of the covenant"
+    ],
+    "options_ta": [
+      "படைக்கான ஆயுதங்கள் மட்டுமே",
+      "ஒவ்வொரு கோத்திரத் தலைவரும் செலுத்திய காணிக்கைகள்",
+      "மோசேக்கான புதிய கிரீடம்",
+      "உடன்படிக்கையின் கற்பலகைகள்"
+    ],
+    "bible_reference": "Numbers 7:10–17",
+    "correct_option": "B",
+    "explanation_en": "Each tribal leader brought a dedication offering for the altar on the appointed day.",
+    "explanation_ta": "நியமிக்கப்பட்ட நாளில் ஒவ்வொரு கோத்திரத் தலைவரும் பலிபீடப் பிரதிஷ்டைக்கான காணிக்கையைக் கொண்டுவந்தார்."
+  },
+  {
+    "quiz_date": "2027-03-03",
+    "sort_order": 4,
+    "question_en": "What were the Levites to do before serving in the tent of meeting?",
+    "question_ta": "ஆசரிப்புக் கூடாரத்தில் ஊழியம் செய்வதற்கு முன் லேவியர் என்ன செய்ய வேண்டும்?",
+    "options_en": [
+      "Give away their family inheritance",
+      "Become soldiers for one year",
+      "Move to the land of Judah",
+      "Be cleansed and have the prescribed purification performed"
+    ],
+    "options_ta": [
+      "குடும்பச் சுதந்தரத்தை விட்டுக்கொடுக்க வேண்டும்",
+      "ஒரு வருடம் படைவீரர்களாக வேண்டும்",
+      "யூதா தேசத்திற்குக் குடிபெயர வேண்டும்",
+      "சுத்திகரிக்கப்பட்டு, கூறப்பட்ட சுத்திகரிப்பு முறை நிறைவேற்றப்பட வேண்டும்"
+    ],
+    "bible_reference": "Numbers 8:5–15",
+    "correct_option": "D",
+    "explanation_en": "The Levites were set apart and purified for their sacred service.",
+    "explanation_ta": "பரிசுத்த ஊழியத்திற்காக லேவியர் பிரித்தெடுக்கப்பட்டு சுத்திகரிக்கப்பட்டனர்."
+  },
+  {
+    "quiz_date": "2027-03-03",
+    "sort_order": 5,
+    "question_en": "What was the purpose of the seven lamps on the lampstand in Numbers 8?",
+    "question_ta": "எண்ணாகமம் 8-ல் விளக்குத்தண்டின் ஏழு விளக்குகளின் நோக்கம் என்ன?",
+    "options_en": [
+      "To signal the tribes to go to war",
+      "To give light in front of the lampstand",
+      "To mark the boundary of the camp",
+      "To count the days of the month"
+    ],
+    "options_ta": [
+      "கோத்திரங்களைப் போருக்குச் செல்லச் சைகை செய்ய",
+      "விளக்குத்தண்டுக்கு எதிராக வெளிச்சம் கொடுக்க",
+      "பாளயத்தின் எல்லையைக் குறிக்க",
+      "மாதத்தின் நாட்களைக் கணக்கிட"
+    ],
+    "bible_reference": "Numbers 8:1–4",
+    "correct_option": "B",
+    "explanation_en": "The lamps were arranged to give light in front of the lampstand.",
+    "explanation_ta": "விளக்குத்தண்டுக்கு முன்பாக வெளிச்சம் தரும்படி விளக்குகள் அமைக்கப்பட்டன."
+  },
+  {
+    "quiz_date": "2027-03-04",
+    "sort_order": 1,
+    "question_en": "What guided Israel when the cloud lifted from the tabernacle?",
+    "question_ta": "ஆசரிப்புக் கூடாரத்திலிருந்து மேகம் எழும்பும்போது இஸ்ரவேலை எது வழிநடத்தியது?",
+    "options_en": [
+      "They set out on their journey",
+      "They remained in the same place for a year",
+      "They returned to Egypt",
+      "They chose a leader by lot"
+    ],
+    "options_ta": [
+      "அவர்கள் தங்கள் பயணத்தைத் தொடங்கினர்",
+      "ஒரு வருடம் அதே இடத்தில் தங்கினர்",
+      "எகிப்துக்குத் திரும்பினர்",
+      "சீட்டுப்போட்டு ஒரு தலைவரைத் தேர்ந்தெடுத்தனர்"
+    ],
+    "bible_reference": "Numbers 9:17–18",
+    "correct_option": "A",
+    "explanation_en": "Israel travelled when the cloud lifted and stayed where the cloud settled.",
+    "explanation_ta": "மேகம் எழும்பும்போது இஸ்ரவேலர் புறப்பட்டார்கள்; மேகம் தங்கிய இடத்தில் தங்கினார்கள்."
+  },
+  {
+    "quiz_date": "2027-03-04",
+    "sort_order": 2,
+    "question_en": "What were the silver trumpets used for in Numbers 10?",
+    "question_ta": "எண்ணாகமம் 10-ல் வெள்ளி எக்காளங்கள் எதற்குப் பயன்படுத்தப்பட்டன?",
+    "options_en": [
+      "Measuring the tribes’ land",
+      "Lighting the sanctuary lamps",
+      "Calling the congregation and directing the camps to set out",
+      "Announcing the harvest of grapes"
+    ],
+    "options_ta": [
+      "கோத்திரங்களின் நிலத்தை அளக்கவும்",
+      "பரிசுத்த ஸ்தல விளக்குகளை ஏற்றவும்",
+      "சபையைக் கூட்டவும் பாளயங்கள் புறப்படுவதற்கு வழிகாட்டவும்",
+      "திராட்சை அறுவடையை அறிவிக்கவும்"
+    ],
+    "bible_reference": "Numbers 10:1–7",
+    "correct_option": "C",
+    "explanation_en": "The trumpets provided signals for assembling the people and moving the camps.",
+    "explanation_ta": "ஜனங்களைக் கூட்டுவதற்கும் பாளயங்கள் புறப்படுவதற்கும் எக்காளங்கள் சைகை கொடுத்தன."
+  },
+  {
+    "quiz_date": "2027-03-04",
+    "sort_order": 3,
+    "question_en": "What did Moses say when the ark set out?",
+    "question_ta": "பேழை புறப்படும்போது மோசே என்ன கூறினார்?",
+    "options_en": [
+      "Rise up, O Lord, and let Your enemies be scattered",
+      "Let the people return to Egypt",
+      "Let the tabernacle be destroyed",
+      "Let the tribes remain silent forever"
+    ],
+    "options_ta": [
+      "கர்த்தாவே, எழுந்தருளும்; உமது சத்துருக்கள் சிதறடிக்கப்படட்டும்",
+      "ஜனங்கள் எகிப்துக்குத் திரும்பட்டும்",
+      "ஆசரிப்புக் கூடாரம் அழிக்கப்படட்டும்",
+      "கோத்திரங்கள் என்றென்றும் மௌனமாக இருக்கட்டும்"
+    ],
+    "bible_reference": "Numbers 10:35",
+    "correct_option": "A",
+    "explanation_en": "Moses called on the Lord to arise and scatter His enemies as the ark moved forward.",
+    "explanation_ta": "பேழை புறப்படும்போது கர்த்தர் எழுந்தருளி தமது சத்துருக்களைச் சிதறடிக்கும்படி மோசே வேண்டினார்."
+  },
+  {
+    "quiz_date": "2027-03-04",
+    "sort_order": 4,
+    "question_en": "According to Psalm 33, by what were the heavens made?",
+    "question_ta": "சங்கீதம் 33-ன்படி வானங்கள் எதனால் உண்டாக்கப்பட்டன?",
+    "options_en": [
+      "By the power of the stars",
+      "By the strength of human rulers",
+      "By the wisdom of angels",
+      "By the word of the Lord"
+    ],
+    "options_ta": [
+      "நட்சத்திரங்களின் வல்லமையினால்",
+      "மனித ஆட்சியாளர்களின் வல்லமையினால்",
+      "தூதர்களின் ஞானத்தினால்",
+      "கர்த்தருடைய வார்த்தையினால்"
+    ],
+    "bible_reference": "Psalm 33:6",
+    "correct_option": "D",
+    "explanation_en": "The psalm declares that the heavens were made by the word of the Lord.",
+    "explanation_ta": "கர்த்தருடைய வார்த்தையினால் வானங்கள் உண்டாக்கப்பட்டன என்று சங்கீதம் அறிவிக்கிறது."
+  },
+  {
+    "quiz_date": "2027-03-04",
+    "sort_order": 5,
+    "question_en": "What does Psalm 33 teach about the plans of the Lord?",
+    "question_ta": "கர்த்தருடைய ஆலோசனையைப் பற்றி சங்கீதம் 33 என்ன கற்பிக்கிறது?",
+    "options_en": [
+      "His plans change every morning",
+      "His counsel stands forever",
+      "His purposes depend on human armies",
+      "His plans can be overturned by earthly kings"
+    ],
+    "options_ta": [
+      "அவருடைய திட்டங்கள் ஒவ்வொரு காலையிலும் மாறும்",
+      "அவருடைய ஆலோசனை என்றென்றும் நிலைத்திருக்கும்",
+      "அவருடைய நோக்கங்கள் மனிதப் படைகளைச் சார்ந்தவை",
+      "அவருடைய திட்டங்களைப் பூமியின் ராஜாக்கள் முறியடிக்கலாம்"
+    ],
+    "bible_reference": "Psalm 33:10–11",
+    "correct_option": "B",
+    "explanation_en": "Human plans may fail, but the counsel of the Lord stands through all generations.",
+    "explanation_ta": "மனிதரின் திட்டங்கள் தோல்வியடையலாம்; ஆனால் கர்த்தருடைய ஆலோசனை எல்லாத் தலைமுறைகளிலும் நிலைத்திருக்கும்."
   }
 ]
