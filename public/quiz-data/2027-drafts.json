@@ -38158,5 +38158,810 @@
     "explanation_en": "A threefold cord pictures strength through joined support.",
     "explanation_ta": "மூன்று இழைகள் இணைந்திருப்பதால் கிடைக்கும் வலிமையை முப்புரிநூல் சித்தரிக்கிறது.",
     "published": false
+  },
+  {
+    "quiz_date": "2027-12-17",
+    "sort_order": 1,
+    "question_en": "In Revelation 12, what did the woman wear?",
+    "question_ta": "வெளிப்படுத்தின விசேஷம் 12-ல் அந்த ஸ்திரீ எதை அணிந்திருந்தாள்?",
+    "options_en": [
+      "The sun",
+      "A robe of sackcloth",
+      "A crown of thorns",
+      "A garment of purple"
+    ],
+    "options_ta": [
+      "சூரியனை",
+      "இரட்டுடையை",
+      "முள்முடியை",
+      "இரத்தாம்பர வஸ்திரத்தை"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Revelation 12:1",
+    "explanation_en": "The woman was clothed with the sun, with the moon under her feet.",
+    "explanation_ta": "அந்த ஸ்திரீ சூரியனை அணிந்திருந்தாள்; சந்திரன் அவள் கால்களின் கீழிருந்தது.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-17",
+    "sort_order": 2,
+    "question_en": "Who is identified as the ancient serpent in Revelation 12?",
+    "question_ta": "வெளிப்படுத்தின விசேஷம் 12-ல் பூர்வசர்ப்பம் என்று யார் அடையாளப்படுத்தப்படுகிறார்?",
+    "options_en": [
+      "Michael",
+      "The beast from the sea",
+      "The devil and Satan",
+      "The false prophet"
+    ],
+    "options_ta": [
+      "மிகாவேல்",
+      "சமுத்திரத்திலிருந்து எழும்பின மிருகம்",
+      "பிசாசு என்றும் சாத்தான் என்றும் சொல்லப்படுகிறவன்",
+      "கள்ளத்தீர்க்கதரிசி"
+    ],
+    "correct_option": "C",
+    "bible_reference": "Revelation 12:9",
+    "explanation_en": "The chapter identifies the ancient serpent as the devil and Satan.",
+    "explanation_ta": "அந்த அதிகாரம் பூர்வசர்ப்பத்தைப் பிசாசு என்றும் சாத்தான் என்றும் அடையாளப்படுத்துகிறது.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-17",
+    "sort_order": 3,
+    "question_en": "What did the dragon do when he could not overcome the woman?",
+    "question_ta": "ஸ்திரீயை மேற்கொள்ள முடியாதபோது வலுசர்ப்பம் என்ன செய்தது?",
+    "options_en": [
+      "He returned to Egypt",
+      "He made war with the rest of her offspring",
+      "He became a lamb",
+      "He left the earth"
+    ],
+    "options_ta": [
+      "எகிப்துக்குத் திரும்பிப்போனது",
+      "அவளுடைய சந்ததியில் மீதியானவர்களோடு யுத்தம்பண்ணப் புறப்பட்டது",
+      "ஆட்டுக்குட்டியானது",
+      "பூமியை விட்டுப்போனது"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Revelation 12:17",
+    "explanation_en": "The dragon made war against those who keep God's commandments and hold Jesus' testimony.",
+    "explanation_ta": "தேவனுடைய கற்பனைகளைக் கைக்கொண்டு இயேசுவின் சாட்சியை உடையவர்களோடு வலுசர்ப்பம் யுத்தம்பண்ணியது.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-17",
+    "sort_order": 4,
+    "question_en": "What did Micah say God requires of a person?",
+    "question_ta": "ஒரு மனிதனிடத்தில் தேவன் எதைக் கேட்கிறார் என்று மீகா கூறினார்?",
+    "options_en": [
+      "To build a great house",
+      "To bring thousands of rams",
+      "To do justly, love mercy, and walk humbly with God",
+      "To travel to Jerusalem yearly"
+    ],
+    "options_ta": [
+      "பெரிய வீட்டைக் கட்டுவது",
+      "ஆயிரக்கணக்கான ஆட்டுக்கடாக்களைக் கொண்டுவருவது",
+      "நியாயஞ்செய்து, இரக்கத்தைச் சிநேகித்து, தேவனோடு மனத்தாழ்மையாய் நடப்பது",
+      "ஒவ்வொரு ஆண்டும் எருசலேமுக்குப் பயணிப்பது"
+    ],
+    "correct_option": "C",
+    "bible_reference": "Micah 6:8",
+    "explanation_en": "Micah summarizes what God requires as justice, mercy, and humble fellowship with Him.",
+    "explanation_ta": "நியாயம், இரக்கம், தேவனோடு மனத்தாழ்மையாய் நடத்தல் ஆகியவற்றையே தேவன் விரும்புகிறார் என்று மீகா சுருக்கமாகக் கூறுகிறார்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-17",
+    "sort_order": 5,
+    "question_en": "What confidence does Micah express even in darkness?",
+    "question_ta": "இருளிலும் மீகா எத்தகைய நம்பிக்கையை வெளிப்படுத்துகிறார்?",
+    "options_en": [
+      "The Lord will be his light",
+      "The stars will guide him",
+      "The king will rescue him",
+      "The mountains will disappear"
+    ],
+    "options_ta": [
+      "கர்த்தர் அவருக்கு வெளிச்சமாயிருப்பார்",
+      "நட்சத்திரங்கள் அவரை வழிநடத்தும்",
+      "ராஜா அவரை இரட்சிப்பார்",
+      "மலைகள் மறைந்துபோகும்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Micah 7:8",
+    "explanation_en": "Micah trusts that the Lord will be his light when he sits in darkness.",
+    "explanation_ta": "இருளில் இருக்கும்போதும் கர்த்தர் தமக்கு வெளிச்சமாயிருப்பார் என்று மீகா நம்புகிறார்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-18",
+    "sort_order": 1,
+    "question_en": "What does Nahum say the Lord is to those who trust in Him?",
+    "question_ta": "தம்மை நம்புகிறவர்களுக்கு கர்த்தர் எப்படிப்பட்டவராயிருக்கிறார் என்று நாகூம் கூறுகிறார்?",
+    "options_en": [
+      "A distant ruler",
+      "A stronghold in the day of trouble",
+      "A hidden enemy",
+      "A silent witness"
+    ],
+    "options_ta": [
+      "தூரத்திலிருக்கிற ஆளுநர்",
+      "ஆபத்துநாளில் அரணானவர்",
+      "மறைந்திருக்கிற சத்துரு",
+      "மௌனமான சாட்சி"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Nahum 1:7",
+    "explanation_en": "The Lord is good, a stronghold in the day of trouble, and knows those who trust Him.",
+    "explanation_ta": "கர்த்தர் நல்லவர்; ஆபத்துநாளில் அரணானவர்; தம்மை நம்புகிறவர்களை அறிந்திருக்கிறார்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-18",
+    "sort_order": 2,
+    "question_en": "How does Nahum describe the Lord's anger?",
+    "question_ta": "கர்த்தருடைய கோபத்தை நாகூம் எவ்வாறு விவரிக்கிறார்?",
+    "options_en": [
+      "He is never patient",
+      "He is slow to anger and great in power",
+      "He forgets justice",
+      "He is powerless"
+    ],
+    "options_ta": [
+      "அவர் ஒருபோதும் பொறுமையுள்ளவரல்ல",
+      "அவர் கோபிக்கிறதற்குத் தாமதியும் வல்லமையில் பெரியவருமாயிருக்கிறார்",
+      "அவர் நீதியை மறந்துவிடுகிறார்",
+      "அவருக்கு வல்லமையில்லை"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Nahum 1:3",
+    "explanation_en": "Nahum says the Lord is slow to anger and great in power.",
+    "explanation_ta": "கர்த்தர் கோபிக்கிறதற்குத் தாமதியும் வல்லமையில் பெரியவருமாயிருக்கிறார் என்று நாகூம் கூறுகிறார்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-18",
+    "sort_order": 3,
+    "question_en": "What image describes Nineveh's coming downfall?",
+    "question_ta": "நினிவேயின் வரப்போகிற வீழ்ச்சியை விவரிக்க எந்த உருவகம் பயன்படுத்தப்படுகிறது?",
+    "options_en": [
+      "A harvest festival",
+      "A flood overwhelming the place",
+      "A peaceful wedding",
+      "A new vineyard"
+    ],
+    "options_ta": [
+      "அறுவடைப் பண்டிகை",
+      "அந்த இடத்தை மூழ்கடிக்கும் பெருவெள்ளம்",
+      "சமாதானமான திருமணம்",
+      "புதிய திராட்சத்தோட்டம்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Nahum 1:8",
+    "explanation_en": "Nahum describes an overflowing flood associated with the city's destruction.",
+    "explanation_ta": "நகரத்தின் அழிவை விவரிக்க நாகூம் புரண்டுவரும் வெள்ளத்தின் உருவகத்தைப் பயன்படுத்துகிறார்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-18",
+    "sort_order": 4,
+    "question_en": "What does Ecclesiastes say about wealth gained by loving silver?",
+    "question_ta": "வெள்ளியை நேசிப்பதால் கிடைக்கும் செல்வத்தைக் குறித்து பிரசங்கி என்ன கூறுகிறது?",
+    "options_en": [
+      "It always satisfies",
+      "It brings lasting peace",
+      "The lover of silver will not be satisfied with silver",
+      "It removes every sorrow"
+    ],
+    "options_ta": [
+      "அது எப்போதும் திருப்தியளிக்கும்",
+      "அது நிலையான சமாதானத்தைக் கொண்டுவரும்",
+      "வெள்ளியை நேசிக்கிறவன் வெள்ளியினால் திருப்தியடையமாட்டான்",
+      "அது எல்லாத் துக்கத்தையும் நீக்கும்"
+    ],
+    "correct_option": "C",
+    "bible_reference": "Ecclesiastes 5:10",
+    "explanation_en": "The desire for wealth is never satisfied merely by acquiring more of it.",
+    "explanation_ta": "செல்வத்தை மேலும் சேர்ப்பதால் மட்டுமே செல்வாசை தீர்ந்துவிடாது.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-18",
+    "sort_order": 5,
+    "question_en": "What does Ecclesiastes teach about making vows to God?",
+    "question_ta": "தேவனுக்குப் பொருத்தனைகளைச் செய்வதைக் குறித்து பிரசங்கி என்ன கற்பிக்கிறது?",
+    "options_en": [
+      "Make them quickly and forget them",
+      "Do not delay to fulfill them",
+      "Make many vows to impress others",
+      "Vows are always unnecessary"
+    ],
+    "options_ta": [
+      "அவற்றை அவசரமாகச் செய்து மறந்துவிடு",
+      "அவற்றை நிறைவேற்றத் தாமதிக்காதே",
+      "மற்றவர்களைக் கவர பல பொருத்தனைகள் செய்",
+      "பொருத்தனைகள் எப்போதும் தேவையற்றவை"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Ecclesiastes 5:4-5",
+    "explanation_en": "Ecclesiastes warns that it is better not to vow than to vow and fail to fulfill it.",
+    "explanation_ta": "பொருத்தனை செய்து அதை நிறைவேற்றாதிருப்பதைவிட பொருத்தனை செய்யாதிருப்பதே நலம் என்று பிரசங்கி எச்சரிக்கிறது.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-19",
+    "sort_order": 1,
+    "question_en": "What authority was given to the beast from the sea?",
+    "question_ta": "சமுத்திரத்திலிருந்து எழும்பின மிருகத்திற்கு என்ன அதிகாரம் கொடுக்கப்பட்டது?",
+    "options_en": [
+      "Authority over every tribe, people, language, and nation",
+      "Authority over heaven's angels",
+      "Authority to create life",
+      "Authority over the new Jerusalem"
+    ],
+    "options_ta": [
+      "சகல கோத்திரம், ஜனங்கள், பாஷைக்காரர், ஜாதிகள் ஆகியவற்றின்மேல் அதிகாரம்",
+      "பரலோகத் தூதர்கள்மேல் அதிகாரம்",
+      "உயிரைச் சிருஷ்டிக்கும் அதிகாரம்",
+      "புதிய எருசலேம்மேல் அதிகாரம்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Revelation 13:7",
+    "explanation_en": "Revelation describes the beast receiving authority over peoples and nations.",
+    "explanation_ta": "ஜனங்களும் ஜாதிகளும் அடங்கிய உலகளாவிய அதிகாரம் அந்த மிருகத்திற்குக் கொடுக்கப்பட்டதாக வெளிப்படுத்தின விசேஷம் கூறுகிறது.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-19",
+    "sort_order": 2,
+    "question_en": "What number is associated with the beast?",
+    "question_ta": "மிருகத்துடன் தொடர்புடைய எண் எது?",
+    "options_en": [
+      "Seven",
+      "Twelve",
+      "Forty",
+      "Six hundred sixty-six"
+    ],
+    "options_ta": [
+      "ஏழு",
+      "பன்னிரண்டு",
+      "நாற்பது",
+      "அறுநூற்று அறுபத்தாறு"
+    ],
+    "correct_option": "D",
+    "bible_reference": "Revelation 13:18",
+    "explanation_en": "The chapter gives the number of the beast as 666.",
+    "explanation_ta": "அந்த அதிகாரம் மிருகத்தின் எண்ணை 666 என்று குறிப்பிடுகிறது.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-19",
+    "sort_order": 3,
+    "question_en": "What did Habakkuk decide to do when the fig tree did not blossom?",
+    "question_ta": "அத்திமரம் துளிர்விடாதபோதும் என்ன செய்வதாக ஆபகூக் தீர்மானித்தார்?",
+    "options_en": [
+      "He would abandon God",
+      "He would rejoice in the Lord",
+      "He would return to Egypt",
+      "He would build a tower"
+    ],
+    "options_ta": [
+      "தேவனை விட்டுவிடுவார்",
+      "கர்த்தருக்குள் மகிழ்ச்சியாயிருப்பார்",
+      "எகிப்துக்குத் திரும்புவார்",
+      "ஒரு கோபுரத்தைக் கட்டுவார்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Habakkuk 3:17-18",
+    "explanation_en": "Habakkuk chooses joy in God even when crops and herds fail.",
+    "explanation_ta": "பயிர்களும் மந்தைகளும் இல்லாத நிலையிலும் தேவனுக்குள் மகிழ்ச்சியாயிருக்க ஆபகூக் தீர்மானிக்கிறார்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-19",
+    "sort_order": 4,
+    "question_en": "What did Nahum say would happen to Nineveh's defenders?",
+    "question_ta": "நினிவேயின் பாதுகாவலர்களுக்கு என்ன நேரிடும் என்று நாகூம் கூறினார்?",
+    "options_en": [
+      "They would become stronger than before",
+      "They would flee and stumble",
+      "They would rule Judah",
+      "They would rebuild Jerusalem"
+    ],
+    "options_ta": [
+      "அவர்கள் முன்பைவிட வலிமையாவார்கள்",
+      "அவர்கள் ஓடிப்போய் இடறுவார்கள்",
+      "அவர்கள் யூதாவை ஆள்வார்கள்",
+      "அவர்கள் எருசலேமைக் கட்டுவார்கள்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Nahum 3:13",
+    "explanation_en": "Nahum portrays the city's defenders as stumbling and unable to hold their positions.",
+    "explanation_ta": "நகரத்தின் பாதுகாவலர்கள் இடறி நிலைநிற்க முடியாதவர்களாக இருப்பார்கள் என்று நாகூம் சித்தரிக்கிறார்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-19",
+    "sort_order": 5,
+    "question_en": "What did Habakkuk say the righteous would live by?",
+    "question_ta": "நீதிமான் எதினால் பிழைப்பான் என்று ஆபகூக் கூறினார்?",
+    "options_en": [
+      "His wealth",
+      "His strength",
+      "His faith",
+      "His reputation"
+    ],
+    "options_ta": [
+      "தன் செல்வத்தினால்",
+      "தன் பெலத்தினால்",
+      "தன் விசுவாசத்தினால்",
+      "தன் புகழினால்"
+    ],
+    "correct_option": "C",
+    "bible_reference": "Habakkuk 2:4",
+    "explanation_en": "The righteous person lives by faithfulness to God.",
+    "explanation_ta": "நீதிமான் தேவன்மேல் கொண்ட விசுவாசத்தினால் பிழைப்பான்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-20",
+    "sort_order": 1,
+    "question_en": "What name is given to the Lamb's followers in Revelation 14?",
+    "question_ta": "வெளிப்படுத்தின விசேஷம் 14-ல் ஆட்டுக்குட்டியானவரைப் பின்பற்றுகிறவர்களுக்கு என்ன பெயர் கொடுக்கப்படுகிறது?",
+    "options_en": [
+      "Those who follow the Lamb wherever He goes",
+      "Those who follow the dragon",
+      "Those who live in Babylon",
+      "Those who worship the beast"
+    ],
+    "options_ta": [
+      "ஆட்டுக்குட்டியானவர் எங்கே சென்றாலும் அவரைப் பின்பற்றுகிறவர்கள்",
+      "வலுசர்ப்பத்தைப் பின்பற்றுகிறவர்கள்",
+      "பாபிலோனில் வாழ்கிறவர்கள்",
+      "மிருகத்தை வணங்குகிறவர்கள்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Revelation 14:4",
+    "explanation_en": "The 144,000 are described as following the Lamb wherever He goes.",
+    "explanation_ta": "1,44,000 பேர் ஆட்டுக்குட்டியானவர் எங்கே சென்றாலும் அவரைப் பின்பற்றுகிறவர்களாக விவரிக்கப்படுகிறார்கள்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-20",
+    "sort_order": 2,
+    "question_en": "What message does the first angel proclaim?",
+    "question_ta": "முதலாம் தூதன் என்ன செய்தியை அறிவிக்கிறார்?",
+    "options_en": [
+      "A message to build Babylon",
+      "The everlasting gospel, calling people to fear God and worship Him",
+      "A command to worship the beast",
+      "A promise of earthly riches"
+    ],
+    "options_ta": [
+      "பாபிலோனைக் கட்டும் செய்தி",
+      "தேவனுக்குப் பயந்து அவரைத் தொழுதுகொள்ள அழைக்கும் நித்திய சுவிசேஷம்",
+      "மிருகத்தை வணங்கும் கட்டளை",
+      "பூமிக்குரிய செல்வத்தின் வாக்குத்தத்தம்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Revelation 14:6-7",
+    "explanation_en": "The first angel proclaims the everlasting gospel and calls all to worship the Creator.",
+    "explanation_ta": "முதலாம் தூதன் நித்திய சுவிசேஷத்தை அறிவித்து சிருஷ்டிகரைத் தொழுதுகொள்ள அனைவரையும் அழைக்கிறார்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-20",
+    "sort_order": 3,
+    "question_en": "What does the second angel announce?",
+    "question_ta": "இரண்டாம் தூதன் என்ன அறிவிக்கிறார்?",
+    "options_en": [
+      "Babylon is fallen",
+      "Jerusalem is rebuilt",
+      "The sea has dried up",
+      "The temple is closed"
+    ],
+    "options_ta": [
+      "பாபிலோன் விழுந்தது",
+      "எருசலேம் திரும்பக் கட்டப்பட்டது",
+      "சமுத்திரம் வறண்டுபோனது",
+      "ஆலயம் மூடப்பட்டது"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Revelation 14:8",
+    "explanation_en": "The second angel announces the fall of Babylon.",
+    "explanation_ta": "பாபிலோன் விழுந்தது என்று இரண்டாம் தூதன் அறிவிக்கிறார்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-20",
+    "sort_order": 4,
+    "question_en": "According to Habakkuk 2, what should the just person live by?",
+    "question_ta": "ஆபகூக் 2-ன்படி நீதிமான் எதினால் பிழைக்க வேண்டும்?",
+    "options_en": [
+      "By riches",
+      "By pride",
+      "By faith",
+      "By military power"
+    ],
+    "options_ta": [
+      "செல்வத்தினால்",
+      "பெருமையினால்",
+      "விசுவாசத்தினால்",
+      "இராணுவ வல்லமையினால்"
+    ],
+    "correct_option": "C",
+    "bible_reference": "Habakkuk 2:4",
+    "explanation_en": "The contrast is between the proud and the righteous who live by faith.",
+    "explanation_ta": "பெருமையுள்ளவனுக்கும் விசுவாசத்தினால் பிழைக்கும் நீதிமானுக்கும் இடையிலான வேறுபாட்டை இந்த வசனம் காட்டுகிறது.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-20",
+    "sort_order": 5,
+    "question_en": "What does Ecclesiastes say there is a time for?",
+    "question_ta": "ஒவ்வொன்றுக்கும் ஒரு காலம் உண்டு என்று பிரசங்கி எதைக் குறித்து கூறுகிறது?",
+    "options_en": [
+      "Only working",
+      "Only speaking",
+      "Only sleeping",
+      "Every purpose under heaven"
+    ],
+    "options_ta": [
+      "வேலை செய்வதற்கு மட்டுமே",
+      "பேசுவதற்கு மட்டுமே",
+      "தூங்குவதற்கு மட்டுமே",
+      "வானத்தின்கீழுள்ள ஒவ்வொரு காரியத்திற்கும்"
+    ],
+    "correct_option": "D",
+    "bible_reference": "Ecclesiastes 3:1",
+    "explanation_en": "Ecclesiastes teaches that there is a season and time for every purpose.",
+    "explanation_ta": "ஒவ்வொரு காரியத்திற்கும் ஒரு காலமும் வேளையும் உண்டு என்று பிரசங்கி கற்பிக்கிறது.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-21",
+    "sort_order": 1,
+    "question_en": "What did Zephaniah warn the people to seek?",
+    "question_ta": "எதைத் தேடும்படி செப்பனியா ஜனங்களை எச்சரித்தார்?",
+    "options_en": [
+      "Gold and silver",
+      "The Lord, righteousness, and humility",
+      "A powerful army",
+      "A new king"
+    ],
+    "options_ta": [
+      "பொன்னையும் வெள்ளியையும்",
+      "கர்த்தரையும் நீதியையும் மனத்தாழ்மையையும்",
+      "வலிமையான படையையும்",
+      "புதிய ராஜாவையும்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Zephaniah 2:3",
+    "explanation_en": "Zephaniah calls the humble to seek the Lord, righteousness, and humility.",
+    "explanation_ta": "கர்த்தரையும் நீதியையும் மனத்தாழ்மையையும் தேடும்படி செப்பனியா மனத்தாழ்மையுள்ளவர்களை அழைக்கிறார்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-21",
+    "sort_order": 2,
+    "question_en": "What does Zephaniah say the Lord will do to the proud nations?",
+    "question_ta": "பெருமையுள்ள ஜாதிகளுக்கு கர்த்தர் என்ன செய்வார் என்று செப்பனியா கூறுகிறார்?",
+    "options_en": [
+      "He will exalt them",
+      "He will leave them untouched",
+      "He will humble them",
+      "He will make them rulers of heaven"
+    ],
+    "options_ta": [
+      "அவர்களை உயர்த்துவார்",
+      "அவர்களைத் தொடாமல் விட்டுவிடுவார்",
+      "அவர்களைத் தாழ்த்துவார்",
+      "பரலோகத்தின் ஆளுநர்களாக்குவார்"
+    ],
+    "correct_option": "C",
+    "bible_reference": "Zephaniah 2:10-11",
+    "explanation_en": "The prophecy announces judgment that humbles arrogant nations.",
+    "explanation_ta": "அகந்தையுள்ள ஜாதிகளைத் தாழ்த்தும் நியாயத்தீர்ப்பை இந்தத் தீர்க்கதரிசனம் அறிவிக்கிறது.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-21",
+    "sort_order": 3,
+    "question_en": "What did Zephaniah say would happen to the remnant of Israel?",
+    "question_ta": "இஸ்ரவேலில் மீதியானவர்களுக்கு என்ன நேரிடும் என்று செப்பனியா கூறினார்?",
+    "options_en": [
+      "They would be humble and trust in the Lord",
+      "They would trust in chariots",
+      "They would worship idols",
+      "They would return to Egypt"
+    ],
+    "options_ta": [
+      "அவர்கள் மனத்தாழ்மையுள்ளவர்களாகி கர்த்தரை நம்புவார்கள்",
+      "இரதங்களை நம்புவார்கள்",
+      "விக்கிரகங்களை வணங்குவார்கள்",
+      "எகிப்துக்குத் திரும்புவார்கள்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Zephaniah 3:12-13",
+    "explanation_en": "The remnant is pictured as humble, truthful, and trusting in the Lord.",
+    "explanation_ta": "மீதியானவர்கள் மனத்தாழ்மையும் சத்தியமும் உடையவர்களாகக் கர்த்தரை நம்புகிறவர்களாகச் சித்தரிக்கப்படுகிறார்கள்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-21",
+    "sort_order": 4,
+    "question_en": "What did Ecclesiastes say about two being better than one?",
+    "question_ta": "ஒருவரைப்பார்க்கிலும் இருவர் நல்லவர்கள் என்று பிரசங்கி ஏன் கூறுகிறது?",
+    "options_en": [
+      "They can become kings",
+      "They never face trouble",
+      "They can help one another and have a good reward for their labour",
+      "They need no rest"
+    ],
+    "options_ta": [
+      "அவர்கள் ராஜாக்களாகலாம்",
+      "அவர்களுக்கு ஒருபோதும் துன்பம் வராது",
+      "அவர்கள் ஒருவருக்கொருவர் உதவி செய்து தங்கள் பிரயாசத்தின் நல்ல பலனைப் பெறலாம்",
+      "அவர்களுக்கு ஓய்வு தேவையில்லை"
+    ],
+    "correct_option": "C",
+    "bible_reference": "Ecclesiastes 4:9-10",
+    "explanation_en": "Two can support one another and help each other rise when one falls.",
+    "explanation_ta": "ஒருவன் விழுந்தால் மற்றவன் அவனைத் தூக்கிவிடுவதால் இருவர் ஒருவருக்கொருவர் துணையாக இருக்கிறார்கள்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-21",
+    "sort_order": 5,
+    "question_en": "What does Ecclesiastes teach about the end of a matter?",
+    "question_ta": "ஒரு காரியத்தின் முடிவைக் குறித்து பிரசங்கி என்ன கற்பிக்கிறது?",
+    "options_en": [
+      "The end is better than its beginning",
+      "The beginning is always better",
+      "The end does not matter",
+      "Only wealth matters"
+    ],
+    "options_ta": [
+      "அதின் ஆரம்பத்தைப்பார்க்கிலும் அதன் முடிவு நல்லது",
+      "ஆரம்பமே எப்போதும் சிறந்தது",
+      "முடிவு முக்கியமல்ல",
+      "செல்வம் மட்டுமே முக்கியம்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Ecclesiastes 7:8",
+    "explanation_en": "Ecclesiastes says the end of a thing is better than its beginning.",
+    "explanation_ta": "ஒரு காரியத்தின் ஆரம்பத்தைப்பார்க்கிலும் அதன் முடிவு நல்லது என்று பிரசங்கி கூறுகிறது.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-22",
+    "sort_order": 1,
+    "question_en": "What song do the victorious ones sing in Revelation 15?",
+    "question_ta": "வெளிப்படுத்தின விசேஷம் 15-ல் ஜெயங்கொண்டவர்கள் என்ன பாடலைப் பாடுகிறார்கள்?",
+    "options_en": [
+      "The song of Moses and the song of the Lamb",
+      "The song of Babylon",
+      "The song of the kings",
+      "The song of the sea"
+    ],
+    "options_ta": [
+      "மோசேயின் பாடலையும் ஆட்டுக்குட்டியானவரின் பாடலையும்",
+      "பாபிலோனின் பாடலை",
+      "ராஜாக்களின் பாடலை",
+      "சமுத்திரத்தின் பாடலை"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Revelation 15:3",
+    "explanation_en": "They sing the song of Moses and the song of the Lamb, praising God's works and ways.",
+    "explanation_ta": "தேவனுடைய கிரியைகளையும் வழிகளையும் துதித்து மோசேயின் பாடலையும் ஆட்டுக்குட்டியானவரின் பாடலையும் அவர்கள் பாடுகிறார்கள்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-22",
+    "sort_order": 2,
+    "question_en": "What filled the temple when the seven angels received the seven plagues?",
+    "question_ta": "ஏழு வாதைகளையுடைய ஏழு தூதர்கள் வந்தபோது ஆலயம் எதினால் நிறைந்தது?",
+    "options_en": [
+      "Smoke from God's glory and power",
+      "Rainwater",
+      "A cloud of incense from Babylon",
+      "A bright rainbow"
+    ],
+    "options_ta": [
+      "தேவனுடைய மகிமையினாலும் வல்லமையினாலும் உண்டான புகை",
+      "மழைநீர்",
+      "பாபிலோனிலிருந்து வந்த தூபமேகம்",
+      "பிரகாசமான வானவில்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Revelation 15:8",
+    "explanation_en": "The temple was filled with smoke from God's glory and power.",
+    "explanation_ta": "தேவனுடைய மகிமையினாலும் வல்லமையினாலும் உண்டான புகையினால் ஆலயம் நிறைந்தது.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-22",
+    "sort_order": 3,
+    "question_en": "What did Haggai urge the people to consider?",
+    "question_ta": "எதைச் சிந்தித்துப் பார்க்கும்படி ஆகாய் ஜனங்களை வற்புறுத்தினார்?",
+    "options_en": [
+      "Their own ways",
+      "The wealth of Babylon",
+      "The strength of Egypt",
+      "The number of their horses"
+    ],
+    "options_ta": [
+      "தங்கள் வழிகளை",
+      "பாபிலோனின் செல்வத்தை",
+      "எகிப்தின் பெலத்தை",
+      "தங்கள் குதிரைகளின் எண்ணிக்கையை"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Haggai 1:5,7",
+    "explanation_en": "Haggai repeatedly calls the people to consider their ways.",
+    "explanation_ta": "உங்கள் வழிகளைச் சிந்தித்துப் பாருங்கள் என்று ஆகாய் ஜனங்களை மீண்டும் மீண்டும் அழைக்கிறார்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-22",
+    "sort_order": 4,
+    "question_en": "Why did Haggai say the people's labour brought little?",
+    "question_ta": "ஜனங்களின் பிரயாசம் குறைவான பலனைக் கொடுத்ததற்குக் காரணம் என்ன என்று ஆகாய் கூறினார்?",
+    "options_en": [
+      "They had neglected God's house while focusing on their own houses",
+      "They had planted too many trees",
+      "They had travelled too far",
+      "They had stopped trading"
+    ],
+    "options_ta": [
+      "தங்கள் வீடுகளைக் கவனித்துக்கொண்டு தேவனுடைய ஆலயத்தைப் புறக்கணித்தார்கள்",
+      "அவர்கள் அதிக மரங்களை நட்டார்கள்",
+      "அவர்கள் வெகுதூரம் பயணித்தார்கள்",
+      "அவர்கள் வியாபாரத்தை நிறுத்தினார்கள்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Haggai 1:4-6",
+    "explanation_en": "The people focused on their own houses while God's house remained neglected.",
+    "explanation_ta": "தேவனுடைய ஆலயம் பாழாயிருக்கும்போது ஜனங்கள் தங்கள் வீடுகளைக் கவனித்துக்கொண்டிருந்தார்கள்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-22",
+    "sort_order": 5,
+    "question_en": "What does Ecclesiastes say about a good name?",
+    "question_ta": "நல்ல நாமத்தைக் குறித்து பிரசங்கி என்ன கூறுகிறது?",
+    "options_en": [
+      "It is better than precious ointment",
+      "It is less valuable than silver",
+      "It is quickly forgotten",
+      "It is bought with gold"
+    ],
+    "options_ta": [
+      "அது விலையேறப்பெற்ற பரிமளதைலத்தைப்பார்க்கிலும் நல்லது",
+      "அது வெள்ளியைவிடக் குறைந்த மதிப்புடையது",
+      "அது சீக்கிரம் மறக்கப்படும்",
+      "அது பொன்னால் வாங்கப்படுகிறது"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Ecclesiastes 7:1",
+    "explanation_en": "A good name is better than precious ointment.",
+    "explanation_ta": "நல்ல நாமம் விலையேறப்பெற்ற பரிமளதைலத்தைப்பார்க்கிலும் நல்லது.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-23",
+    "sort_order": 1,
+    "question_en": "What happened when the first bowl was poured out?",
+    "question_ta": "முதலாம் கலசம் ஊற்றப்பட்டபோது என்ன சம்பவித்தது?",
+    "options_en": [
+      "A grievous sore came upon those who had the beast's mark",
+      "The sea became blood",
+      "The sun became dark",
+      "The Euphrates dried up"
+    ],
+    "options_ta": [
+      "மிருகத்தின் முத்திரையுள்ளவர்களுக்கு கொடிய புண் உண்டாயிற்று",
+      "சமுத்திரம் இரத்தமானது",
+      "சூரியன் இருண்டது",
+      "ஐபிராத்து நதி வறண்டது"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Revelation 16:2",
+    "explanation_en": "The first bowl brought painful sores on those bearing the beast's mark.",
+    "explanation_ta": "முதலாம் கலசம் மிருகத்தின் முத்திரையைத் தரித்தவர்கள்மேல் கொடிய புண்களைக் கொண்டுவந்தது.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-23",
+    "sort_order": 2,
+    "question_en": "What happened to the Euphrates when the sixth bowl was poured out?",
+    "question_ta": "ஆறாம் கலசம் ஊற்றப்பட்டபோது ஐபிராத்து நதிக்கு என்ன நேரிட்டது?",
+    "options_en": [
+      "It overflowed",
+      "Its water dried up",
+      "It turned into fire",
+      "It became a mountain"
+    ],
+    "options_ta": [
+      "அது பெருக்கெடுத்தது",
+      "அதின் தண்ணீர் வற்றிப்போயிற்று",
+      "அது அக்கினியாக மாறியது",
+      "அது மலையாக மாறியது"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Revelation 16:12",
+    "explanation_en": "The Euphrates dried up to prepare the way for the kings from the east.",
+    "explanation_ta": "கிழக்கிலிருந்து வரும் ராஜாக்களுக்கு வழி ஆயத்தமாகும்படி ஐபிராத்து நதியின் தண்ணீர் வற்றிப்போயிற்று.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-23",
+    "sort_order": 3,
+    "question_en": "What did Haggai say about the future glory of the latter temple?",
+    "question_ta": "பிற்காலத்து ஆலயத்தின் மகிமையைக் குறித்து ஆகாய் என்ன கூறினார்?",
+    "options_en": [
+      "It would be less than the former",
+      "It would have no glory",
+      "Its latter glory would be greater than the former",
+      "It would never be completed"
+    ],
+    "options_ta": [
+      "அது முந்தின ஆலயத்தைவிடக் குறைவாயிருக்கும்",
+      "அதற்கு மகிமையே இராது",
+      "பிற்காலத்து ஆலயத்தின் மகிமை முந்தினதின் மகிமையைப்பார்க்கிலும் பெரிதாயிருக்கும்",
+      "அது ஒருபோதும் கட்டி முடிக்கப்படாது"
+    ],
+    "correct_option": "C",
+    "bible_reference": "Haggai 2:9",
+    "explanation_en": "God promised that the latter glory of the house would be greater than the former.",
+    "explanation_ta": "இந்த ஆலயத்தின் பிற்காலத்து மகிமை முந்தினதின் மகிமையைப்பார்க்கிலும் பெரிதாயிருக்கும் என்று தேவன் வாக்குக்கொடுத்தார்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-23",
+    "sort_order": 4,
+    "question_en": "What did Zechariah see in his first vision?",
+    "question_ta": "சகரியா தன் முதலாம் தரிசனத்தில் எதைக் கண்டார்?",
+    "options_en": [
+      "A man riding a red horse among myrtle trees",
+      "A golden calf",
+      "A ladder reaching heaven",
+      "A ship on the sea"
+    ],
+    "options_ta": [
+      "அரபு மரங்களுக்கிடையில் சிவப்புக் குதிரையின்மேல் ஏறியிருந்த ஒரு மனிதனை",
+      "பொற்கன்றுக்குட்டியை",
+      "பரலோகத்தை எட்டும் ஏணியை",
+      "சமுத்திரத்திலுள்ள கப்பலை"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Zechariah 1:8",
+    "explanation_en": "Zechariah saw a man riding a red horse among the myrtle trees.",
+    "explanation_ta": "அரபு மரங்களுக்கிடையில் சிவப்புக் குதிரையின்மேல் ஏறியிருந்த ஒருவரை சகரியா கண்டார்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-23",
+    "sort_order": 5,
+    "question_en": "What did the Lord promise concerning Jerusalem in Zechariah 1?",
+    "question_ta": "சகரியா 1-ல் எருசலேமைக் குறித்து கர்த்தர் என்ன வாக்குக்கொடுத்தார்?",
+    "options_en": [
+      "He would return to Jerusalem with mercies",
+      "He would abandon it forever",
+      "He would move it to Egypt",
+      "He would remove every mountain"
+    ],
+    "options_ta": [
+      "இரக்கத்தோடு எருசலேமுக்குத் திரும்புவார்",
+      "அதை என்றென்றைக்கும் கைவிடுவார்",
+      "அதை எகிப்துக்கு மாற்றுவார்",
+      "எல்லா மலைகளையும் அகற்றுவார்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Zechariah 1:16",
+    "explanation_en": "The Lord promised to return to Jerusalem with mercies and that His house would be built there.",
+    "explanation_ta": "கர்த்தர் இரக்கத்தோடு எருசலேமுக்குத் திரும்பி அங்கே தமது ஆலயம் கட்டப்படும் என்று வாக்குக்கொடுத்தார்.",
+    "published": false
   }
 ]
