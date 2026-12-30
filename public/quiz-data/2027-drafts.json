@@ -32245,24 +32245,24 @@
   {
     "quiz_date": "2027-10-26",
     "sort_order": 5,
-    "question_en": "What does Jeremiah say the Lord will do to Babylon's walls?",
-    "question_ta": "பாபிலோனின் மதில்களுக்கு கர்த்தர் என்ன செய்வார் என்று எரேமியா கூறுகிறார்?",
+    "question_en": "What did the Lord say He would do to the wall of Damascus?",
+    "question_ta": "தமஸ்குவின் மதிலுக்கு என்ன செய்வதாக கர்த்தர் கூறினார்?",
     "options_en": [
-      "Strengthen them forever",
-      "Make them higher",
-      "Turn them into a temple",
-      "Set them on fire"
+      "Strengthen it forever",
+      "Make it higher",
+      "Turn it into a temple",
+      "Kindle a fire in it"
     ],
     "options_ta": [
-      "அவற்றை என்றென்றும் பலப்படுத்துவார்",
-      "அவற்றை உயரமாக்குவார்",
-      "அவற்றை ஆலயமாக மாற்றுவார்",
-      "அவற்றிற்கு நெருப்பு வைப்பார்"
+      "அதை என்றென்றும் பலப்படுத்துவார்",
+      "அதை உயரமாக்குவார்",
+      "அதை ஆலயமாக மாற்றுவார்",
+      "அதில் நெருப்பு மூட்டுவார்"
     ],
     "correct_option": "D",
     "bible_reference": "Jeremiah 49:27",
-    "explanation_en": "The Lord declared that He would kindle a fire in the wall of Damascus; the prophecy concerns Damascus, not Babylon.",
-    "explanation_ta": "தமஸ்குவின் மதிலில் நெருப்பு மூட்டுவதாக கர்த்தர் கூறுகிறார்; இந்த வசனம் பாபிலோனை அல்ல, தமஸ்குவைக் குறிக்கிறது."
+    "explanation_en": "The Lord declared that He would kindle a fire in the wall of Damascus, consuming the palaces of Ben-hadad.",
+    "explanation_ta": "தமஸ்குவின் மதிலில் நெருப்பு மூட்டி பெனாதாத்தின் அரமனைகளை அழிப்பதாக கர்த்தர் அறிவித்தார்."
   },
   {
     "quiz_date": "2027-10-26",
