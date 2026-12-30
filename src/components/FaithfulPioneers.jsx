@@ -73,7 +73,7 @@ export default function FaithfulPioneers({ supabase, session, language = 'en', i
       <button className="text-btn" onClick={() => setSelected(null)}>← {tamil ? 'அனைத்து கதைகளுக்கும் திரும்பு' : 'Back to all stories'}</button>
       <small>{tamil ? 'நாள்' : 'DAY'} {selected.day_number} · {categories.find(item => item.value === selected.category)?.[tamil ? 'ta' : 'en'] || selected.category}</small>
       <h2>{text(selected.title_en, selected.title_ta)}</h2>
-      {selected.image_url && <img className="faithful-story-image" src={selected.image_url} alt={text(selected.title_en, selected.title_ta)} loading="lazy" />}
+      {selected.image_url?.startsWith('https://') && <img className="faithful-story-image" src={selected.image_url} alt={text(selected.title_en, selected.title_ta)} loading="lazy" />}
       {(selected.life_en || selected.life_ta) && <p>{text(selected.life_en, selected.life_ta)}</p>}
       {(selected.suffering_en || selected.suffering_ta) && <div className="faithful-suffering"><b>{tamil ? 'அவர்கள் சந்தித்த துன்பங்கள்' : 'Suffering and opposition'}</b><p>{text(selected.suffering_en, selected.suffering_ta)}</p></div>}
       {(selected.body_en || selected.body_ta) && <p>{text(selected.body_en, selected.body_ta)}</p>}
