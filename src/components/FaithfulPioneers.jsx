@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
 import { BookOpen, CheckCircle2, Clock3, Search } from 'lucide-react';
+import FaithfulPioneersAdmin from './FaithfulPioneersAdmin';
 
 // Story content is fetched on demand from Supabase. Images are not preloaded.
 const categories = [
@@ -11,7 +12,7 @@ const categories = [
   { value: 'book_fact', en: 'Bible book fact', ta: 'வேதாகம புத்தகச் சிறப்பு' },
 ];
 
-export default function FaithfulPioneers({ supabase, session, language = 'en' }) {
+export default function FaithfulPioneers({ supabase, session, language = 'en', isAdmin = false }) {
   const tamil = language === 'ta';
   const [stories, setStories] = useState([]);
   const [completed, setCompleted] = useState([]);
@@ -20,6 +21,7 @@ export default function FaithfulPioneers({ supabase, session, language = 'en' })
   const [search, setSearch] = useState('');
   const [loading, setLoading] = useState(true);
   const [message, setMessage] = useState('');
+  const [refreshKey, setRefreshKey] = useState(0);
 
   useEffect(() => {
     let active = true;
@@ -38,7 +40,7 @@ export default function FaithfulPioneers({ supabase, session, language = 'en' })
     }
     load();
     return () => { active = false; };
-  }, [supabase, session]);
+  }, [supabase, session, refreshKey]);
 
   const visibleStories = useMemo(() => stories.filter(story => {
     const text = [story.title_en, story.title_ta, story.body_en, story.body_ta].join(' ').toLowerCase();
@@ -58,6 +60,7 @@ export default function FaithfulPioneers({ supabase, session, language = 'en' })
   const selectedDone = selected && completed.includes(selected.day_number);
 
   return <div className="data-panel faithful-pioneers">
+    {isAdmin && <FaithfulPioneersAdmin supabase={supabase} language={language} onSaved={() => setRefreshKey(value => value + 1)} />}
     <div className="faithful-heading">
       <div><p className="eyebrow">{tamil ? 'விசுவாசத்தின் சாட்சிகள்' : 'WITNESSES OF FAITH'}</p>
         <h2>{tamil ? 'விசுவாச முன்னோடிகள் – 365 கதைகள்' : 'Faithful Pioneers – 365 Stories of Faith'}</h2>
