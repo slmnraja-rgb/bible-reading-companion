@@ -17,7 +17,7 @@ export default function FaithfulPioneersAdmin({ supabase, language = 'en', onSav
 
   async function loadStories() {
     const { data, error } = await supabase.from('faithful_pioneers_stories')
-      .select('id,day_number,category,title_en,title_ta,published')
+      .select('*')
       .order('day_number');
     if (error) setMessage(error.message);
     else setStories(data || []);
