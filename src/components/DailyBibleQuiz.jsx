@@ -3,7 +3,7 @@ import { useEffect, useState } from 'react';
 const LETTERS = ['A','B','C','D'];
 const todayIndia = () => new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Kolkata',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
 
-export default function DailyBibleQuiz({ supabase, session, language='en', isAdmin=false }) {
+export default function DailyBibleQuiz({ supabase, session, language='en', isAdmin=false, previewDate, onPreviewDateChange }) {
   const ta = language === 'ta';
   const [questions,setQuestions] = useState([]);
   const [answers,setAnswers] = useState({});
@@ -11,7 +11,8 @@ export default function DailyBibleQuiz({ supabase, session, language='en', isAdm
   const [result,setResult] = useState(null);
   const [busy,setBusy] = useState(false);
   const [message,setMessage] = useState('');
-  const [selectedDate,setSelectedDate] = useState(todayIndia());
+  const [selectedDate,setSelectedDate] = useState(previewDate || todayIndia());
+  useEffect(() => { if (isAdmin && previewDate) setSelectedDate(previewDate); }, [isAdmin, previewDate]);
   const quizDate = isAdmin ? selectedDate : todayIndia();
   const isPreview = quizDate !== todayIndia();
 
@@ -41,7 +42,7 @@ export default function DailyBibleQuiz({ supabase, session, language='en', isAdm
   const completed = Boolean(attempt) && !isPreview;
   return <section className="data-panel">
     <h2>{ta?'தினசரி வேதாகம வினாடி வினா':'Daily Bible Quiz'}</h2>
-    {isAdmin && <div className="admin-form"><label htmlFor="quiz-preview-date">Preview quiz date</label><input id="quiz-preview-date" type="date" value={selectedDate} onChange={e=>{setSelectedDate(e.target.value);setAnswers({});setResult(null);setAttempt(null);setMessage('')}} /></div>}
+    {isAdmin && <div className="admin-form"><label htmlFor="quiz-preview-date">Preview quiz date</label><input id="quiz-preview-date" type="date" value={selectedDate} onChange={e=>{setSelectedDate(e.target.value);onPreviewDateChange?.(e.target.value);setAnswers({});setResult(null);setAttempt(null);setMessage('')}} /></div>}
     <p className="muted">{ta?'வேதாகம வாசிப்பிலிருந்து ஐந்து பல்தேர்வு கேள்விகள்.':'Five multiple-choice questions from the Bible reading.'} · {quizDate}</p>
     {isPreview && isAdmin && <p className="notice">{ta?'நிர்வாகி முன்னோட்டம்: இந்த தேதிக்கான வினாடி வினாவைப் பார்க்கலாம். பதில்களைச் சமர்ப்பிக்க முடியாது.':'Administrator preview: you can inspect this date’s quiz, but submissions are disabled.'}</p>}
     {questions.length!==5 && !completed && <p className="muted">{ta?'இன்றைய கேள்விகள் இன்னும் வெளியிடப்படவில்லை.':'Today’s five questions have not been published yet.'}</p>}
