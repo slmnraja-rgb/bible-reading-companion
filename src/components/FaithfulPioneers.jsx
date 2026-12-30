@@ -28,16 +28,22 @@ export default function FaithfulPioneers({ supabase, session, language = 'en', i
     let active = true;
     async function load() {
       setLoading(true);
-      const [{ data, error }, { data: progress, error: progressError }] = await Promise.all([
-        supabase.from('faithful_pioneers_stories').select('id,day_number,category,title_en,title_ta,body_en,body_ta,life_en,life_ta,suffering_en,suffering_ta,lesson_en,lesson_ta,verse_reference,sources,image_url').eq('published', true).order('day_number'),
-        supabase.from('faithful_pioneers_progress').select('day_number').eq('user_id', session.user.id),
-      ]);
-      if (!active) return;
-      if (error) setMessage(error.message);
-      else setStories(data || []);
-      if (progressError) setMessage(progressError.message);
-      else setCompleted((progress || []).map(row => row.day_number));
-      setLoading(false);
+      setMessage('');
+      try {
+        const [{ data, error }, { data: progress, error: progressError }] = await Promise.all([
+          supabase.from('faithful_pioneers_stories').select('id,day_number,category,title_en,title_ta,body_en,body_ta,life_en,life_ta,suffering_en,suffering_ta,lesson_en,lesson_ta,verse_reference,sources,image_url').eq('published', true).order('day_number'),
+          supabase.from('faithful_pioneers_progress').select('day_number').eq('user_id', session.user.id),
+        ]);
+        if (!active) return;
+        if (error) setMessage(error.message);
+        else setStories(data || []);
+        if (progressError) setMessage(progressError.message);
+        else setCompleted((progress || []).map(row => row.day_number));
+      } catch (error) {
+        if (active) setMessage(error?.message || 'Could not load stories. Check your connection and try again.');
+      } finally {
+        if (active) setLoading(false);
+      }
     }
     load();
     return () => { active = false; };
