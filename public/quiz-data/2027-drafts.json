@@ -32223,24 +32223,24 @@
   {
     "quiz_date": "2027-10-25",
     "sort_order": 5,
-    "question_en": "What does Hebrews say about the Lord's covenant with His people?",
-    "question_ta": "தம்முடைய மக்களுடனான கர்த்தருடைய உடன்படிக்கையைக்குறித்து எபிரெயர் என்ன கூறுகிறது?",
+    "question_en": "What does God promise concerning the sins of His people?",
+    "question_ta": "தம்முடைய மக்களின் பாவங்களைக்குறித்து தேவன் என்ன வாக்குக்கொடுக்கிறார்?",
     "options_en": [
-      "It depends on human kings",
-      "God will be their God and they will be His people",
-      "It lasts only one year",
-      "It is limited to one nation"
+      "He will remember them forever",
+      "He will remember their sins and lawless deeds no more",
+      "He will leave them without hope",
+      "He will count them against their children"
     ],
     "options_ta": [
-      "அது மனித ராஜாக்களைச் சார்ந்தது",
-      "தேவன் அவர்களுடைய தேவனாயிருப்பார்; அவர்கள் அவருடைய ஜனங்களாயிருப்பார்கள்",
-      "அது ஒரே ஆண்டுதான் நீடிக்கும்",
-      "அது ஒரே ஜாதிக்கு மட்டுமே உரியது"
+      "அவற்றை என்றென்றும் நினைவுகூருவார்",
+      "அவர்களுடைய பாவங்களையும் அக்கிரமங்களையும் இனி நினைவுகூரமாட்டார்",
+      "அவர்களை நம்பிக்கையின்றி விட்டுவிடுவார்",
+      "அவற்றை அவர்களுடைய பிள்ளைகளின்மேல் சுமத்துவார்"
     ],
     "correct_option": "B",
-    "bible_reference": "Hebrews 8:10",
-    "explanation_en": "The new covenant brings a personal relationship between God and His people.",
-    "explanation_ta": "புதிய உடன்படிக்கை தேவனுக்கும் அவருடைய மக்களுக்கும் இடையே நெருங்கிய உறவை ஏற்படுத்துகிறது."
+    "bible_reference": "Hebrews 8:12",
+    "explanation_en": "Under the new covenant, God promises mercy and says He will remember His people's sins no more.",
+    "explanation_ta": "புதிய உடன்படிக்கையின்கீழ் தேவன் இரக்கமாயிருந்து தம்முடைய மக்களின் பாவங்களை இனி நினைவுகூரமாட்டேன் என்று வாக்குக்கொடுக்கிறார்."
   },
   {
     "quiz_date": "2027-10-26",
@@ -32571,28 +32571,6 @@
     "bible_reference": "Lamentations 2:18–19",
     "explanation_en": "The people are urged to cry out to the Lord and pour out their hearts before Him through the night.",
     "explanation_ta": "இரவு முழுவதும் கர்த்தரை நோக்கிக் கூப்பிட்டு அவருடைய சந்நிதியில் இருதயத்தை ஊற்றும்படி மக்கள் அறிவுறுத்தப்படுகிறார்கள்."
-  },
-  {
-    "quiz_date": "2027-10-28",
-    "sort_order": 6,
-    "question_en": "What does Hebrews say about the promise of God?",
-    "question_ta": "தேவனுடைய வாக்குத்தத்தத்தைக்குறித்து எபிரெயர் என்ன கூறுகிறது?",
-    "options_en": [
-      "It can be ignored",
-      "It changes with human opinion",
-      "It is uncertain",
-      "He who promised is faithful"
-    ],
-    "options_ta": [
-      "அதைப் புறக்கணிக்கலாம்",
-      "மனித கருத்தின்படி மாறும்",
-      "அது நிச்சயமற்றது",
-      "வாக்குத்தத்தம்பண்ணினவர் உண்மையுள்ளவர்"
-    ],
-    "correct_option": "D",
-    "bible_reference": "Hebrews 10:23",
-    "explanation_en": "Believers should hold fast their hope because the One who promised is faithful.",
-    "explanation_ta": "வாக்குத்தத்தம்பண்ணினவர் உண்மையுள்ளவராயிருப்பதால் விசுவாசிகள் தங்கள் நம்பிக்கையை உறுதியாகப் பற்றிக்கொள்ள வேண்டும்."
   },
   {
     "quiz_date": "2027-10-23",
