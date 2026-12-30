@@ -31053,5 +31053,775 @@
     "bible_reference": "Jeremiah 26:18–19",
     "explanation_en": "The elders remembered that Micah's warning had led Hezekiah to fear the Lord and seek His favour.",
     "explanation_ta": "மீகாவின் எச்சரிக்கை எசேக்கியாவைக் கர்த்தருக்குப் பயந்து அவருடைய தயவைத் தேடச் செய்ததை மூப்பர்கள் நினைவுகூர்ந்தார்கள்."
+  },
+  {
+    "quiz_date": "2027-10-15",
+    "sort_order": 1,
+    "question_en": "Who is the radiance of God's glory?",
+    "question_ta": "தேவனுடைய மகிமையின் பிரகாசமாக யார் இருக்கிறார்?",
+    "options_en": [
+      "An angel",
+      "Moses",
+      "The Son",
+      "Jeremiah"
+    ],
+    "options_ta": [
+      "ஒரு தூதன்",
+      "மோசே",
+      "குமாரன்",
+      "எரேமியா"
+    ],
+    "correct_option": "C",
+    "bible_reference": "Hebrews 1:3",
+    "explanation_en": "The Son perfectly reveals God's glory and nature.",
+    "explanation_ta": "குமாரன் தேவனுடைய மகிமையையும் தன்மையையும் வெளிப்படுத்துகிறார்."
+  },
+  {
+    "quiz_date": "2027-10-15",
+    "sort_order": 2,
+    "question_en": "What did Jeremiah wear as a sign to the nations?",
+    "question_ta": "ஜாதிகளுக்கு அடையாளமாக எரேமியா எதை அணிந்தார்?",
+    "options_en": [
+      "A sword",
+      "A crown",
+      "A priestly robe",
+      "A yoke"
+    ],
+    "options_ta": [
+      "பட்டயம்",
+      "கிரீடம்",
+      "ஆசாரிய வஸ்திரம்",
+      "நுகம்"
+    ],
+    "correct_option": "D",
+    "bible_reference": "Jeremiah 27:2",
+    "explanation_en": "The yoke illustrated the submission God had declared to the nations.",
+    "explanation_ta": "ஜாதிகள் கீழ்ப்படிய வேண்டும் என்று தேவன் அறிவித்ததை நுகம் அடையாளப்படுத்தியது."
+  },
+  {
+    "quiz_date": "2027-10-15",
+    "sort_order": 3,
+    "question_en": "What did Hananiah do to Jeremiah's wooden yoke?",
+    "question_ta": "எரேமியாவின் மர நுகத்தை அனனியா என்ன செய்தான்?",
+    "options_en": [
+      "He broke it",
+      "He painted it",
+      "He carried it away",
+      "He hid it"
+    ],
+    "options_ta": [
+      "அதை முறித்தான்",
+      "அதற்கு வண்ணம் பூசினான்",
+      "அதை எடுத்துச் சென்றான்",
+      "அதை மறைத்தான்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Jeremiah 28:10",
+    "explanation_en": "Hananiah broke the yoke, but Jeremiah announced that an iron yoke would replace it.",
+    "explanation_ta": "அனனியா நுகத்தை முறித்தான்; அதற்குப் பதிலாக இரும்பு நுகம் வரும் என்று எரேமியா அறிவித்தார்."
+  },
+  {
+    "quiz_date": "2027-10-15",
+    "sort_order": 4,
+    "question_en": "What does wisdom help a person understand?",
+    "question_ta": "ஞானம் ஒருவருக்கு எதைப் புரிந்துகொள்ள உதவுகிறது?",
+    "options_en": [
+      "How to dominate others",
+      "Righteousness, justice, and fairness",
+      "How to avoid work",
+      "How to become famous"
+    ],
+    "options_ta": [
+      "மற்றவர்களை ஆதிக்கம் செய்வது",
+      "நீதி, நியாயம், செம்மையான வழி",
+      "வேலையைத் தவிர்ப்பது",
+      "புகழ்பெறுவது"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Proverbs 2:9",
+    "explanation_en": "Wisdom teaches the good path and helps us discern what is right.",
+    "explanation_ta": "ஞானம் நல்ல வழியைக் கற்பித்து சரியானதைப் பகுத்தறிய உதவுகிறது."
+  },
+  {
+    "quiz_date": "2027-10-15",
+    "sort_order": 5,
+    "question_en": "How does the Son sustain all things?",
+    "question_ta": "குமாரன் எல்லாவற்றையும் எவ்வாறு தாங்குகிறார்?",
+    "options_en": [
+      "By kings' wisdom",
+      "By human armies",
+      "By His powerful word",
+      "By sacrifices"
+    ],
+    "options_ta": [
+      "ராஜாக்களின் ஞானத்தினால்",
+      "மனித சேனைகளினால்",
+      "தமது வல்லமையுள்ள வார்த்தையினால்",
+      "பலிகளினால்"
+    ],
+    "correct_option": "C",
+    "bible_reference": "Hebrews 1:3",
+    "explanation_en": "The Son upholds all things by the word of His power.",
+    "explanation_ta": "குமாரன் தமது வல்லமையுள்ள வார்த்தையினால் சகலத்தையும் தாங்குகிறார்."
+  },
+  {
+    "quiz_date": "2027-10-16",
+    "sort_order": 1,
+    "question_en": "What were the exiles told to seek for the city where they lived?",
+    "question_ta": "தாங்கள் வாழ்ந்த பட்டணத்திற்காக எதைத் தேடும்படி சிறைப்பட்டவர்கள் அறிவுறுத்தப்பட்டார்கள்?",
+    "options_en": [
+      "Its wealth for themselves",
+      "Its destruction",
+      "Its army's strength",
+      "Its peace"
+    ],
+    "options_ta": [
+      "தங்களுக்கான செல்வத்தை",
+      "அதின் அழிவை",
+      "அதின் சேனையின் வல்லமையை",
+      "அதின் சமாதானத்தை"
+    ],
+    "correct_option": "D",
+    "bible_reference": "Jeremiah 29:7",
+    "explanation_en": "They were to pray for the city's peace because its welfare would affect their own.",
+    "explanation_ta": "பட்டணத்தின் நன்மை தங்களையும் பாதிக்கும் என்பதால் அதன் சமாதானத்திற்காக ஜெபிக்க வேண்டும்."
+  },
+  {
+    "quiz_date": "2027-10-16",
+    "sort_order": 2,
+    "question_en": "What promise did God give to those who seek Him wholeheartedly?",
+    "question_ta": "முழு இருதயத்தோடும் தம்மைத் தேடுகிறவர்களுக்கு தேவன் என்ன வாக்குத்தத்தம் செய்தார்?",
+    "options_en": [
+      "They would find Him",
+      "They would become kings",
+      "They would never suffer",
+      "They would return immediately"
+    ],
+    "options_ta": [
+      "அவர்கள் அவரைக் கண்டடைவார்கள்",
+      "அவர்கள் ராஜாக்களாவார்கள்",
+      "அவர்கள் ஒருபோதும் துன்பப்படமாட்டார்கள்",
+      "உடனே திரும்புவார்கள்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Jeremiah 29:13",
+    "explanation_en": "God promised that those who seek Him wholeheartedly would find Him.",
+    "explanation_ta": "முழு இருதயத்தோடும் தம்மைத் தேடுகிறவர்கள் தம்மைக் கண்டடைவார்கள் என்று தேவன் வாக்குத்தத்தம் செய்தார்."
+  },
+  {
+    "quiz_date": "2027-10-16",
+    "sort_order": 3,
+    "question_en": "What did God promise to do for His people after captivity?",
+    "question_ta": "சிறையிருப்புக்குப் பின்பு தமது மக்களுக்காக என்ன செய்வதாக தேவன் வாக்குத்தத்தம் செய்தார்?",
+    "options_en": [
+      "Forget them forever",
+      "Bring them back and restore them",
+      "Make them serve another nation",
+      "Remove their identity"
+    ],
+    "options_ta": [
+      "என்றென்றும் மறந்துவிட",
+      "அவர்களைத் திரும்பக் கொண்டுவந்து சீராக்க",
+      "வேறொரு ஜாதிக்கு அடிமையாக்க",
+      "அடையாளத்தை நீக்க"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Jeremiah 30:3",
+    "explanation_en": "God promised to bring His people back and restore their fortunes.",
+    "explanation_ta": "தமது மக்களைத் திரும்பக் கொண்டுவந்து அவர்களுடைய சிறையிருப்பைத் திருப்புவதாக தேவன் வாக்குத்தத்தம் செய்தார்."
+  },
+  {
+    "quiz_date": "2027-10-16",
+    "sort_order": 4,
+    "question_en": "What did Jeremiah announce about the false prophets Ahab and Zedekiah?",
+    "question_ta": "பொய்த்தீர்க்கதரிசிகளான ஆகாபுக்கும் சிதேக்கியாவுக்கும் என்ன நடக்கும் என்று எரேமியா அறிவித்தார்?",
+    "options_en": [
+      "They would rule Judah",
+      "They would become priests",
+      "They would be judged by Babylon's king",
+      "They would escape to Egypt"
+    ],
+    "options_ta": [
+      "யூதாவை ஆள்வார்கள்",
+      "ஆசாரியர்களாவார்கள்",
+      "பாபிலோன் ராஜாவால் நியாயந்தீர்க்கப்படுவார்கள்",
+      "எகிப்துக்குத் தப்பிச் செல்வார்கள்"
+    ],
+    "correct_option": "C",
+    "bible_reference": "Jeremiah 29:21–22",
+    "explanation_en": "Jeremiah announced judgment on the false prophets who spoke lies in God's name.",
+    "explanation_ta": "தேவனுடைய நாமத்தில் பொய் பேசிய பொய்த்தீர்க்கதரிசிகளுக்கு நியாயத்தீர்ப்பு வரும் என்று எரேமியா அறிவித்தார்."
+  },
+  {
+    "quiz_date": "2027-10-16",
+    "sort_order": 5,
+    "question_en": "What relationship did God promise to restore?",
+    "question_ta": "எந்த உறவை மீண்டும் நிலைநாட்டுவதாக தேவன் வாக்குத்தத்தம் செய்தார்?",
+    "options_en": [
+      "He would be their earthly king",
+      "He would be their enemy",
+      "He would be a distant observer",
+      "He would be their God and they His people"
+    ],
+    "options_ta": [
+      "பூமிக்குரிய ராஜாவாக இருப்பார்",
+      "அவர் அவர்களுடைய எதிரியாக இருப்பார்",
+      "தொலைவிலிருந்து கவனிப்பவராக இருப்பார்",
+      "அவர் அவர்களுடைய தேவனாகவும் அவர்கள் அவருடைய ஜனமாகவும் இருப்பார்கள்"
+    ],
+    "correct_option": "D",
+    "bible_reference": "Jeremiah 30:22",
+    "explanation_en": "God promised to renew His covenant relationship with His people.",
+    "explanation_ta": "தமது மக்களுடன் உடன்படிக்கை உறவைப் புதுப்பிப்பதாக தேவன் வாக்குத்தத்தம் செய்தார்."
+  },
+  {
+    "quiz_date": "2027-10-17",
+    "sort_order": 1,
+    "question_en": "Why did Jesus share in flesh and blood?",
+    "question_ta": "இயேசு ஏன் மாம்சத்திலும் இரத்தத்திலும் பங்குகொண்டார்?",
+    "options_en": [
+      "To destroy death's power and help humanity",
+      "To become an earthly ruler",
+      "To avoid suffering",
+      "To serve angels"
+    ],
+    "options_ta": [
+      "மரணத்தின் வல்லமையை அழித்து மனிதருக்கு உதவ",
+      "பூமிக்குரிய ஆட்சியாளராக",
+      "பாடுகளைத் தவிர்க்க",
+      "தூதர்களுக்கு ஊழியம் செய்ய"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Hebrews 2:14–17",
+    "explanation_en": "Jesus became human to defeat the devil's power of death and help His brothers and sisters.",
+    "explanation_ta": "மரணத்தின் அதிகாரமுள்ள பிசாசை அழித்து தமது சகோதரருக்கு உதவ இயேசு மனிதரானார்."
+  },
+  {
+    "quiz_date": "2027-10-17",
+    "sort_order": 2,
+    "question_en": "What did Rachel symbolically do in Jeremiah's prophecy?",
+    "question_ta": "எரேமியாவின் தீர்க்கதரிசனத்தில் ராகேல் அடையாளமாக என்ன செய்தாள்?",
+    "options_en": [
+      "Celebrated a victory",
+      "Wept for her children",
+      "Built an altar",
+      "Led people home"
+    ],
+    "options_ta": [
+      "வெற்றியைக் கொண்டாடினாள்",
+      "தன் பிள்ளைகளுக்காக அழுதாள்",
+      "பலிபீடத்தைக் கட்டினாள்",
+      "மக்களை வீட்டிற்கு வழிநடத்தினாள்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Jeremiah 31:15",
+    "explanation_en": "Rachel's weeping pictured the sorrow of mothers whose children were taken away.",
+    "explanation_ta": "பிள்ளைகள் சிறைபிடிக்கப்பட்ட தாய்மார்களின் துயரத்தை ராகேலின் அழுகை சித்தரித்தது."
+  },
+  {
+    "quiz_date": "2027-10-17",
+    "sort_order": 3,
+    "question_en": "What did God promise to make with Israel and Judah?",
+    "question_ta": "இஸ்ரவேலுடனும் யூதாவுடனும் என்ன செய்வதாக தேவன் வாக்குத்தத்தம் செய்தார்?",
+    "options_en": [
+      "A trade agreement",
+      "A military alliance",
+      "A new covenant",
+      "A royal palace"
+    ],
+    "options_ta": [
+      "வணிக ஒப்பந்தம்",
+      "இராணுவக் கூட்டணி",
+      "புதிய உடன்படிக்கை",
+      "ராஜ அரண்மனை"
+    ],
+    "correct_option": "C",
+    "bible_reference": "Jeremiah 31:31",
+    "explanation_en": "God promised a new covenant with the houses of Israel and Judah.",
+    "explanation_ta": "இஸ்ரவேல் மற்றும் யூதா வம்சத்தாருடன் புதிய உடன்படிக்கை செய்வதாக தேவன் வாக்குத்தத்தம் செய்தார்."
+  },
+  {
+    "quiz_date": "2027-10-17",
+    "sort_order": 4,
+    "question_en": "How should we honour the Lord with our possessions?",
+    "question_ta": "நமது உடைமைகளினால் கர்த்தரை எவ்வாறு கனம்பண்ண வேண்டும்?",
+    "options_en": [
+      "By hiding them",
+      "By keeping everything",
+      "By giving to idols",
+      "With our firstfruits"
+    ],
+    "options_ta": [
+      "அவற்றை மறைப்பதால்",
+      "எல்லாவற்றையும் வைத்துக்கொள்வதால்",
+      "விக்கிரகங்களுக்குக் கொடுப்பதால்",
+      "முதற்பலன்களினால்"
+    ],
+    "correct_option": "D",
+    "bible_reference": "Proverbs 3:9",
+    "explanation_en": "We honour the Lord by giving Him the first and best of what He provides.",
+    "explanation_ta": "அவர் அளிப்பவற்றில் முதன்மையானதையும் சிறந்ததையும் அவருக்குக் கொடுத்து கர்த்தரைக் கனம்பண்ணுகிறோம்."
+  },
+  {
+    "quiz_date": "2027-10-17",
+    "sort_order": 5,
+    "question_en": "How does Jesus help those who are tempted?",
+    "question_ta": "சோதிக்கப்படுகிறவர்களுக்கு இயேசு எவ்வாறு உதவுகிறார்?",
+    "options_en": [
+      "He suffered and was tempted, so He can help",
+      "He ignores their struggles",
+      "He removes their freedom",
+      "He sends them away"
+    ],
+    "options_ta": [
+      "தாமே பாடுபட்டு சோதிக்கப்பட்டதால் உதவுகிறார்",
+      "அவர்களுடைய போராட்டங்களைப் புறக்கணிக்கிறார்",
+      "அவர்களுடைய சுதந்திரத்தை நீக்குகிறார்",
+      "அவர்களை அனுப்பிவிடுகிறார்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Hebrews 2:18",
+    "explanation_en": "Jesus understands temptation and is able to help those who are tested.",
+    "explanation_ta": "சோதனையை இயேசு அறிந்திருக்கிறார்; சோதிக்கப்படுகிறவர்களுக்கு உதவ வல்லவராயிருக்கிறார்."
+  },
+  {
+    "quiz_date": "2027-10-18",
+    "sort_order": 1,
+    "question_en": "Who is worthy of greater glory than Moses?",
+    "question_ta": "மோசேயைவிட அதிக மகிமைக்குப் பாத்திரர் யார்?",
+    "options_en": [
+      "Joshua",
+      "Jesus",
+      "Aaron",
+      "David"
+    ],
+    "options_ta": [
+      "யோசுவா",
+      "இயேசு",
+      "ஆரோன்",
+      "தாவீது"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Hebrews 3:3",
+    "explanation_en": "Jesus is worthy of greater glory than Moses, as the builder is greater than the house.",
+    "explanation_ta": "வீட்டைக் கட்டினவர் வீட்டைவிட மேன்மையுள்ளவராக இருப்பதுபோல இயேசு மோசேயைவிட அதிக மகிமைக்குப் பாத்திரர்."
+  },
+  {
+    "quiz_date": "2027-10-18",
+    "sort_order": 2,
+    "question_en": "What did God invite Jeremiah to do?",
+    "question_ta": "எரேமியாவை தேவன் என்ன செய்ய அழைத்தார்?",
+    "options_en": [
+      "Travel to Babylon",
+      "Build a tower",
+      "Call to Him",
+      "Consult the king"
+    ],
+    "options_ta": [
+      "பாபிலோனுக்குச் செல்ல",
+      "கோபுரத்தைக் கட்ட",
+      "தம்மை நோக்கிக் கூப்பிட",
+      "ராஜாவிடம் ஆலோசனை கேட்க"
+    ],
+    "correct_option": "C",
+    "bible_reference": "Jeremiah 33:3",
+    "explanation_en": "God invited Jeremiah to call upon Him and promised to reveal great and hidden things.",
+    "explanation_ta": "தம்மை நோக்கிக் கூப்பிடும்படி அழைத்து பெரியதும் மறைவானதுமான காரியங்களை அறிவிப்பதாக தேவன் வாக்குத்தத்தம் செய்தார்."
+  },
+  {
+    "quiz_date": "2027-10-18",
+    "sort_order": 3,
+    "question_en": "What did Judah's people do after proclaiming liberty to Hebrew servants?",
+    "question_ta": "எபிரெய அடிமைகளுக்கு விடுதலையை அறிவித்த பின்பு யூதா மக்கள் என்ன செய்தார்கள்?",
+    "options_en": [
+      "They gave them royal offices",
+      "They sent them to Babylon",
+      "They made them priests",
+      "They took them back into bondage"
+    ],
+    "options_ta": [
+      "ராஜ பதவிகளைக் கொடுத்தார்கள்",
+      "பாபிலோனுக்கு அனுப்பினார்கள்",
+      "ஆசாரியர்களாக்கினார்கள்",
+      "அவர்களை மீண்டும் அடிமைத்தனத்திற்குக் கொண்டுவந்தார்கள்"
+    ],
+    "correct_option": "D",
+    "bible_reference": "Jeremiah 34:8–11",
+    "explanation_en": "The people broke their promise and forced the servants back into slavery.",
+    "explanation_ta": "மக்கள் தங்கள் வாக்குறுதியை மீறி அடிமைகளை மீண்டும் அடிமைத்தனத்திற்குள் கொண்டுவந்தார்கள்."
+  },
+  {
+    "quiz_date": "2027-10-18",
+    "sort_order": 4,
+    "question_en": "What should we put away from ourselves?",
+    "question_ta": "நம்மைவிட்டு எதை அகற்றவேண்டும்?",
+    "options_en": [
+      "A deceitful mouth and perverse lips",
+      "Truthful speech",
+      "Kindness",
+      "Wisdom"
+    ],
+    "options_ta": [
+      "வஞ்சகமான வாயையும் மாறுபாடான உதடுகளையும்",
+      "உண்மையான பேச்சை",
+      "தயவை",
+      "ஞானத்தை"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Proverbs 4:24",
+    "explanation_en": "Wisdom calls us to speak honestly and turn away from crooked speech.",
+    "explanation_ta": "உண்மையாகப் பேசி கோணலான வார்த்தைகளை விட்டு விலகும்படி ஞானம் அழைக்கிறது."
+  },
+  {
+    "quiz_date": "2027-10-18",
+    "sort_order": 5,
+    "question_en": "Who failed to enter God's rest because of unbelief?",
+    "question_ta": "அவிசுவாசத்தினால் தேவனுடைய இளைப்பாறுதலில் பிரவேசிக்கத் தவறியவர்கள் யார்?",
+    "options_en": [
+      "The people of Nineveh",
+      "The Israelites who rebelled in the wilderness",
+      "The temple builders",
+      "The disciples in Galilee"
+    ],
+    "options_ta": [
+      "நினிவே மக்கள்",
+      "வனாந்தரத்தில் கலகம்பண்ணிய இஸ்ரவேலர்",
+      "ஆலயத்தைக் கட்டினவர்கள்",
+      "கலிலேயாவிலிருந்த சீடர்கள்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Hebrews 3:16–19",
+    "explanation_en": "Their unbelief and disobedience kept them from entering the promised rest.",
+    "explanation_ta": "அவர்களுடைய அவிசுவாசமும் கீழ்ப்படியாமையும் வாக்குத்தத்தம்பண்ணப்பட்ட இளைப்பாறுதலில் பிரவேசிக்கத் தடையாகின."
+  },
+  {
+    "quiz_date": "2027-10-19",
+    "sort_order": 1,
+    "question_en": "What remains for God's people?",
+    "question_ta": "தேவனுடைய மக்களுக்கு எது மீந்திருக்கிறது?",
+    "options_en": [
+      "A return to slavery",
+      "An earthly empire",
+      "A Sabbath rest",
+      "A life without faith"
+    ],
+    "options_ta": [
+      "மீண்டும் அடிமைத்தனம்",
+      "பூமிக்குரிய பேரரசு",
+      "ஓய்வுநாள் இளைப்பாறுதல்",
+      "விசுவாசமில்லாத வாழ்க்கை"
+    ],
+    "correct_option": "C",
+    "bible_reference": "Hebrews 4:9",
+    "explanation_en": "A Sabbath rest remains for the people of God.",
+    "explanation_ta": "தேவனுடைய மக்களுக்கு ஓய்வுநாள் இளைப்பாறுதல் இன்னும் உண்டு."
+  },
+  {
+    "quiz_date": "2027-10-19",
+    "sort_order": 2,
+    "question_en": "Who wrote Jeremiah's dictated words on the scroll?",
+    "question_ta": "எரேமியா சொல்லச்சொன்ன வார்த்தைகளைச் சுருளில் எழுதியவர் யார்?",
+    "options_en": [
+      "Hananiah",
+      "Ebed-Melech",
+      "Gedaliah",
+      "Baruch"
+    ],
+    "options_ta": [
+      "அனனியா",
+      "எபெத்மெலேக்",
+      "கெதலியா",
+      "பாரூக்"
+    ],
+    "correct_option": "D",
+    "bible_reference": "Jeremiah 36:4",
+    "explanation_en": "Baruch wrote the words of the Lord as Jeremiah dictated them.",
+    "explanation_ta": "எரேமியா சொல்லச்சொன்னபடி கர்த்தருடைய வார்த்தைகளைப் பாரூக் எழுதினார்."
+  },
+  {
+    "quiz_date": "2027-10-19",
+    "sort_order": 3,
+    "question_en": "What did King Jehoiakim do as the scroll was read?",
+    "question_ta": "சுருள் வாசிக்கப்பட்டபோது யோயாக்கீம் ராஜா என்ன செய்தார்?",
+    "options_en": [
+      "He cut and burned it piece by piece",
+      "He copied it",
+      "He placed it in the ark",
+      "He sent it to Jeremiah"
+    ],
+    "options_ta": [
+      "அதைத் துண்டு துண்டாக அறுத்து எரித்தார்",
+      "அதை நகலெடுத்தார்",
+      "அதைப் பெட்டிக்குள் வைத்தார்",
+      "எரேமியாவிடம் அனுப்பினார்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Jeremiah 36:23",
+    "explanation_en": "Jehoiakim rejected the message and burned the scroll as it was read.",
+    "explanation_ta": "யோயாக்கீம் செய்தியை நிராகரித்து வாசிக்கப்பட்டபோதே சுருளை எரித்தார்."
+  },
+  {
+    "quiz_date": "2027-10-19",
+    "sort_order": 4,
+    "question_en": "What is the path of the righteous like?",
+    "question_ta": "நீதிமான்களின் பாதை எதைப்போல இருக்கிறது?",
+    "options_en": [
+      "A dark forest",
+      "The shining light that grows brighter",
+      "A road that turns back",
+      "A stormy sea"
+    ],
+    "options_ta": [
+      "இருண்ட காடு",
+      "அதிகமதிகமாகப் பிரகாசிக்கும் வெளிச்சம்",
+      "பின்னோக்கித் திரும்பும் பாதை",
+      "புயல்காற்றுள்ள கடல்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Proverbs 4:18",
+    "explanation_en": "The path of the righteous is like the morning light that shines more and more.",
+    "explanation_ta": "நீதிமான்களின் பாதை அதிகமதிகமாகப் பிரகாசிக்கும் காலை வெளிச்சத்தைப்போல இருக்கிறது."
+  },
+  {
+    "quiz_date": "2027-10-19",
+    "sort_order": 5,
+    "question_en": "Why can Jesus sympathize with our weaknesses?",
+    "question_ta": "நமது பலவீனங்களைக் குறித்து இயேசு ஏன் பரிவுகாட்ட முடியும்?",
+    "options_en": [
+      "He did not know suffering",
+      "He never lived as a human",
+      "He was tempted as we are, yet without sin",
+      "He depended on rulers"
+    ],
+    "options_ta": [
+      "பாடுகளை அறியாதிருந்தார்",
+      "மனிதராக வாழவேயில்லை",
+      "நம்மைப்போல சோதிக்கப்பட்டும் பாவமில்லாதிருந்தார்",
+      "ஆட்சியாளர்களைச் சார்ந்திருந்தார்"
+    ],
+    "correct_option": "C",
+    "bible_reference": "Hebrews 4:15",
+    "explanation_en": "Jesus understands our weakness because He experienced temptation without sinning.",
+    "explanation_ta": "பாவஞ்செய்யாமல் சோதனையை அனுபவித்ததால் நமது பலவீனங்களை இயேசு அறிந்திருக்கிறார்."
+  },
+  {
+    "quiz_date": "2027-10-20",
+    "sort_order": 1,
+    "question_en": "Why was Jeremiah imprisoned during the siege?",
+    "question_ta": "முற்றுகையின்போது எரேமியா ஏன் சிறையில் அடைக்கப்பட்டார்?",
+    "options_en": [
+      "He burned the city",
+      "He stole from the temple",
+      "He attacked the king",
+      "He was accused of defecting to Babylon"
+    ],
+    "options_ta": [
+      "பட்டணத்தை எரித்தார்",
+      "ஆலயத்திலிருந்து திருடினார்",
+      "ராஜாவைத் தாக்கினார்",
+      "பாபிலோனியரிடம் சேரச் சென்றதாகக் குற்றஞ்சாட்டப்பட்டார்"
+    ],
+    "correct_option": "D",
+    "bible_reference": "Jeremiah 37:11–15",
+    "explanation_en": "Officials falsely accused Jeremiah when he tried to leave Jerusalem.",
+    "explanation_ta": "எருசலேமை விட்டுச் செல்ல முயன்றபோது அதிகாரிகள் எரேமியாவின்மேல் பொய்க் குற்றஞ்சாட்டினார்கள்."
+  },
+  {
+    "quiz_date": "2027-10-20",
+    "sort_order": 2,
+    "question_en": "Who secretly asked Jeremiah for the Lord's word?",
+    "question_ta": "கர்த்தருடைய வார்த்தையைக் கேட்க எரேமியாவை இரகசியமாக அழைத்தவர் யார்?",
+    "options_en": [
+      "King Zedekiah",
+      "King Jehoiakim",
+      "Nebuchadnezzar",
+      "Gedaliah"
+    ],
+    "options_ta": [
+      "சிதேக்கியா ராஜா",
+      "யோயாக்கீம் ராஜா",
+      "நேபுகாத்நேச்சார்",
+      "கெதலியா"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Jeremiah 38:14",
+    "explanation_en": "Zedekiah secretly asked Jeremiah to tell him the Lord's word.",
+    "explanation_ta": "கர்த்தருடைய வார்த்தையைத் தனக்குச் சொல்லும்படி சிதேக்கியா இரகசியமாக எரேமியாவைக் கேட்டார்."
+  },
+  {
+    "quiz_date": "2027-10-20",
+    "sort_order": 3,
+    "question_en": "How did Ebed-Melech help Jeremiah?",
+    "question_ta": "எபெத்மெலேக் எரேமியாவுக்கு எவ்வாறு உதவினார்?",
+    "options_en": [
+      "He opened a prison gate",
+      "He used ropes and worn clothes to lift him out",
+      "He hid him in the palace",
+      "He carried him to Egypt"
+    ],
+    "options_ta": [
+      "சிறைக் கதவைத் திறந்தார்",
+      "கயிறுகளையும் பழைய துணிகளையும் பயன்படுத்தி தூக்கினார்",
+      "அரண்மனையில் மறைத்தார்",
+      "எகிப்துக்குச் சுமந்து சென்றார்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Jeremiah 38:11–13",
+    "explanation_en": "Ebed-Melech arranged for Jeremiah to be lifted safely from the cistern.",
+    "explanation_ta": "எபெத்மெலேக் எரேமியாவைக் கிணற்றிலிருந்து பாதுகாப்பாகத் தூக்க ஏற்பாடு செய்தார்."
+  },
+  {
+    "quiz_date": "2027-10-20",
+    "sort_order": 4,
+    "question_en": "What does Proverbs advise regarding one's wife?",
+    "question_ta": "மனைவியைக் குறித்து நீதிமொழிகள் என்ன அறிவுறுத்துகிறது?",
+    "options_en": [
+      "Seek another secretly",
+      "Neglect her",
+      "Rejoice in her and remain faithful",
+      "Treat marriage lightly"
+    ],
+    "options_ta": [
+      "இரகசியமாக வேறொருத்தியைத் தேட",
+      "அவளைப் புறக்கணிக்க",
+      "அவளில் மகிழ்ந்து உண்மையுடன் நிலைத்திருக்க",
+      "திருமணத்தை அற்பமாகக் கருத"
+    ],
+    "correct_option": "C",
+    "bible_reference": "Proverbs 5:18–19",
+    "explanation_en": "The passage celebrates faithful love within marriage.",
+    "explanation_ta": "திருமணத்தில் உண்மையுள்ள அன்பை இந்தப் பகுதி மகிழ்ச்சியுடன் எடுத்துரைக்கிறது."
+  },
+  {
+    "quiz_date": "2027-10-20",
+    "sort_order": 5,
+    "question_en": "What can God's word discern?",
+    "question_ta": "தேவனுடைய வார்த்தை எதைப் பகுத்தறிய வல்லது?",
+    "options_en": [
+      "The strength of armies",
+      "Only outward appearance",
+      "The weather",
+      "The thoughts and intents of the heart"
+    ],
+    "options_ta": [
+      "சேனைகளின் வல்லமையை",
+      "வெளித்தோற்றத்தை மட்டும்",
+      "வானிலையை",
+      "இருதயத்தின் சிந்தனைகளையும் நோக்கங்களையும்"
+    ],
+    "correct_option": "D",
+    "bible_reference": "Hebrews 4:12",
+    "explanation_en": "God's word reaches the inner life and discerns the heart's intentions.",
+    "explanation_ta": "தேவனுடைய வார்த்தை உள்ளான வாழ்க்கையை எட்டி இருதயத்தின் நோக்கங்களைப் பகுத்தறிகிறது."
+  },
+  {
+    "quiz_date": "2027-10-21",
+    "sort_order": 1,
+    "question_en": "Who appointed Christ to be High Priest?",
+    "question_ta": "கிறிஸ்துவைப் பிரதான ஆசாரியராக நியமித்தவர் யார்?",
+    "options_en": [
+      "God",
+      "The Roman emperor",
+      "Jerusalem's people",
+      "The Pharisees"
+    ],
+    "options_ta": [
+      "தேவன்",
+      "ரோமப் பேரரசர்",
+      "எருசலேம் மக்கள்",
+      "பரிசேயர்கள்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Hebrews 5:4–6",
+    "explanation_en": "Christ did not take the honour for Himself; God appointed Him.",
+    "explanation_ta": "கிறிஸ்து தாமாகவே அந்தக் கனத்தை எடுத்துக்கொள்ளவில்லை; தேவனே அவரை நியமித்தார்."
+  },
+  {
+    "quiz_date": "2027-10-21",
+    "sort_order": 2,
+    "question_en": "What happened to King Zedekiah after Jerusalem fell?",
+    "question_ta": "எருசலேம் வீழ்ந்தபின் சிதேக்கியா ராஜாவுக்கு என்ன நடந்தது?",
+    "options_en": [
+      "He escaped to Egypt",
+      "He was captured and taken to Babylon",
+      "He became a priest",
+      "He rebuilt the city"
+    ],
+    "options_ta": [
+      "எகிப்துக்குத் தப்பிச் சென்றார்",
+      "பிடிக்கப்பட்டு பாபிலோனுக்குக் கொண்டுசெல்லப்பட்டார்",
+      "ஆசாரியரானார்",
+      "பட்டணத்தை மீண்டும் கட்டினார்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Jeremiah 39:5–7",
+    "explanation_en": "The Babylonian army captured Zedekiah and took him to Babylon.",
+    "explanation_ta": "பாபிலோன் சேனை சிதேக்கியாவைப் பிடித்து பாபிலோனுக்குக் கொண்டுசென்றது."
+  },
+  {
+    "quiz_date": "2027-10-21",
+    "sort_order": 3,
+    "question_en": "Who was appointed governor over the people left in Judah?",
+    "question_ta": "யூதாவில் மீந்திருந்த மக்கள்மேல் ஆளுநராக நியமிக்கப்பட்டவர் யார்?",
+    "options_en": [
+      "Ebed-Melech",
+      "Baruch",
+      "Gedaliah",
+      "Hanamel"
+    ],
+    "options_ta": [
+      "எபெத்மெலேக்",
+      "பாரூக்",
+      "கெதலியா",
+      "அனாமெயேல்"
+    ],
+    "correct_option": "C",
+    "bible_reference": "Jeremiah 40:5",
+    "explanation_en": "Nebuzaradan appointed Gedaliah over the people who remained in the land.",
+    "explanation_ta": "தேசத்தில் மீந்திருந்த மக்கள்மேல் நெபுசராதான் கெதலியாவை நியமித்தான்."
+  },
+  {
+    "quiz_date": "2027-10-21",
+    "sort_order": 4,
+    "question_en": "Where did Jeremiah go after being released?",
+    "question_ta": "விடுவிக்கப்பட்ட பின்பு எரேமியா எங்கே சென்றார்?",
+    "options_en": [
+      "To the wilderness",
+      "To Babylon's palace",
+      "To Egypt's court",
+      "To Gedaliah at Mizpah"
+    ],
+    "options_ta": [
+      "வனாந்தரத்திற்கு",
+      "பாபிலோன் அரண்மனைக்கு",
+      "எகிப்தின் அரசவைக்கு",
+      "மிஸ்பாவில் இருந்த கெதலியாவிடம்"
+    ],
+    "correct_option": "D",
+    "bible_reference": "Jeremiah 40:6",
+    "explanation_en": "Jeremiah went to Mizpah and stayed with Gedaliah among the people who remained.",
+    "explanation_ta": "மீந்திருந்த மக்களிடையே கெதலியாவுடன் தங்க எரேமியா மிஸ்பாவுக்குச் சென்றார்."
+  },
+  {
+    "quiz_date": "2027-10-21",
+    "sort_order": 5,
+    "question_en": "What warning is given about the path of the adulterous woman?",
+    "question_ta": "விபசார ஸ்திரீயின் பாதையைக் குறித்து என்ன எச்சரிக்கை கொடுக்கப்படுகிறது?",
+    "options_en": [
+      "It leads to death and destruction",
+      "It leads to lasting wisdom",
+      "It guarantees honour",
+      "It brings true peace"
+    ],
+    "options_ta": [
+      "அது மரணத்திற்கும் அழிவிற்கும் வழிநடத்தும்",
+      "நிலையான ஞானத்திற்குக் கொண்டுசெல்லும்",
+      "கனத்தை உறுதிசெய்யும்",
+      "உண்மையான சமாதானத்தைக் கொண்டுவரும்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Proverbs 5:5–6",
+    "explanation_en": "Her path leads downward and does not lead to life.",
+    "explanation_ta": "அவளுடைய பாதை கீழ்நோக்கிச் செல்கிறது; அது ஜீவனுக்கு வழிநடத்தாது."
   }
 ]
