@@ -30283,5 +30283,775 @@
     "correct_option": "C",
     "explanation_en": "All creation is pictured joining in praise to the Lord.",
     "explanation_ta": "சிருஷ்டிக்கப்பட்ட அனைத்தும் கர்த்தரைத் துதிப்பதில் இணைவதாகச் சித்தரிக்கப்படுகிறது."
+  },
+  {
+    "quiz_date": "2027-10-08",
+    "sort_order": 1,
+    "question_en": "Who was instructed to preach the word in season and out of season?",
+    "question_ta": "எந்தக் காலத்திலும் ஏற்ற காலத்திலும் வசனத்தைப் பிரசங்கிக்கும்படி யார் அறிவுறுத்தப்பட்டார்?",
+    "options_en": [
+      "Jeremiah",
+      "Titus",
+      "Philemon",
+      "Timothy"
+    ],
+    "options_ta": [
+      "எரேமியா",
+      "தீத்து",
+      "பிலேமோன்",
+      "தீமோத்தேயு"
+    ],
+    "correct_option": "D",
+    "bible_reference": "2 Timothy 4:2",
+    "explanation_en": "Paul charged Timothy to preach the word patiently and faithfully.",
+    "explanation_ta": "வசனத்தைப் பொறுமையுடனும் உண்மையுடனும் பிரசங்கிக்கும்படி பவுல் தீமோத்தேயுவுக்குக் கட்டளையிட்டார்."
+  },
+  {
+    "quiz_date": "2027-10-08",
+    "sort_order": 2,
+    "question_en": "What did the Lord appoint Jeremiah to be against the nations?",
+    "question_ta": "ஜாதிகளுக்கு விரோதமாக எரேமியாவை கர்த்தர் எவ்வாறு நியமித்தார்?",
+    "options_en": [
+      "A fortified city, an iron pillar, and bronze walls",
+      "A shepherd and a farmer",
+      "A king and a judge",
+      "A temple and an altar"
+    ],
+    "options_ta": [
+      "அரணான பட்டணம், இரும்புத் தூண், வெண்கல மதில்கள்",
+      "ஒரு மேய்ப்பனும் விவசாயியும்",
+      "ஒரு ராஜாவும் நியாயாதிபதியும்",
+      "ஒரு ஆலயமும் பலிபீடமும்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Jeremiah 1:18",
+    "explanation_en": "God strengthened Jeremiah to stand firm while delivering His message.",
+    "explanation_ta": "தேவனுடைய செய்தியை அறிவிக்கையில் உறுதியாக நிற்கும்படி எரேமியாவை தேவன் பலப்படுத்தினார்."
+  },
+  {
+    "quiz_date": "2027-10-08",
+    "sort_order": 3,
+    "question_en": "What did God tell Jeremiah to do with the words He gave him?",
+    "question_ta": "தேவன் கொடுத்த வார்த்தைகளைக் கொண்டு எரேமியா என்ன செய்ய வேண்டும் என்று கூறினார்?",
+    "options_en": [
+      "Burn them",
+      "Eat them",
+      "Hide them in a field",
+      "Give them to the king only"
+    ],
+    "options_ta": [
+      "அவற்றை எரிக்க",
+      "அவற்றைச் சாப்பிட",
+      "வயலில் மறைக்க",
+      "ராஜாவுக்கு மட்டும் கொடுக்க"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Jeremiah 15:16",
+    "explanation_en": "Jeremiah received God's words with joy as they became his delight.",
+    "explanation_ta": "தேவனுடைய வார்த்தைகளை எரேமியா சந்தோஷத்துடன் ஏற்றுக்கொண்டார்; அவை அவருக்கு மகிழ்ச்சியாயின."
+  },
+  {
+    "quiz_date": "2027-10-08",
+    "sort_order": 4,
+    "question_en": "What did Jeremiah say the Lord's words became to him?",
+    "question_ta": "கர்த்தருடைய வார்த்தைகள் தனக்கு எவ்வாறாயின என்று எரேமியா கூறினார்?",
+    "options_en": [
+      "A reason to seek wealth",
+      "A burden without hope",
+      "The joy and rejoicing of his heart",
+      "A secret from the people"
+    ],
+    "options_ta": [
+      "செல்வத்தைத் தேடுவதற்கான காரணம்",
+      "நம்பிக்கையற்ற பாரம்",
+      "தன் இருதயத்தின் மகிழ்ச்சியும் சந்தோஷமும்",
+      "மக்களிடமிருந்து மறைக்கப்பட்ட இரகசியம்"
+    ],
+    "correct_option": "C",
+    "bible_reference": "Jeremiah 15:16",
+    "explanation_en": "God's words brought joy to Jeremiah when he received them.",
+    "explanation_ta": "தேவனுடைய வார்த்தைகளை ஏற்றுக்கொண்டபோது அவை எரேமியாவுக்கு மகிழ்ச்சியைக் கொடுத்தன."
+  },
+  {
+    "quiz_date": "2027-10-08",
+    "sort_order": 5,
+    "question_en": "What did God promise Jeremiah when people opposed him?",
+    "question_ta": "மக்கள் தனக்கு விரோதமாக இருந்தபோது எரேமியாவுக்கு தேவன் என்ன வாக்குத்தத்தம் செய்தார்?",
+    "options_en": [
+      "To make him king",
+      "To make him wealthy",
+      "To remove every difficult message",
+      "To make him a fortified bronze wall"
+    ],
+    "options_ta": [
+      "அவரை ராஜாவாக்குவதாக",
+      "அவரைச் செல்வந்தராக்குவதாக",
+      "கடினமான செய்திகளையெல்லாம் நீக்குவதாக",
+      "அவரை அரணான வெண்கல மதிலாக்குவதாக"
+    ],
+    "correct_option": "D",
+    "bible_reference": "Jeremiah 15:20",
+    "explanation_en": "God promised to make Jeremiah strong so his opponents could not overcome him.",
+    "explanation_ta": "எதிரிகள் அவரை மேற்கொள்ளாதபடி எரேமியாவைப் பலப்படுத்துவதாக தேவன் வாக்குத்தத்தம் செய்தார்."
+  },
+  {
+    "quiz_date": "2027-10-09",
+    "sort_order": 1,
+    "question_en": "What did Jeremiah say he would not do despite the people's rejection?",
+    "question_ta": "மக்கள் தன்னை நிராகரித்தபோதிலும் எரேமியா எதைச் செய்யமாட்டேன் என்றார்?",
+    "options_en": [
+      "He would not sit with those who mocked",
+      "He would join their celebrations",
+      "He would abandon God's word",
+      "He would become their ruler"
+    ],
+    "options_ta": [
+      "பரியாசக்காரர்களுடன் உட்காரமாட்டேன்",
+      "அவர்களுடைய கொண்டாட்டங்களில் சேருவேன்",
+      "தேவனுடைய வார்த்தையைக் கைவிடுவேன்",
+      "அவர்களுடைய ஆட்சியாளராவேன்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Jeremiah 15:17",
+    "explanation_en": "Jeremiah kept apart from those who delighted in mocking and remained focused on God's message.",
+    "explanation_ta": "பரியாசத்தில் மகிழ்ந்தவர்களிடமிருந்து விலகி, தேவனுடைய செய்தியில் எரேமியா நிலைத்திருந்தார்."
+  },
+  {
+    "quiz_date": "2027-10-09",
+    "sort_order": 2,
+    "question_en": "What did God tell Jeremiah not to do in Jeremiah 16?",
+    "question_ta": "எரேமியா 16-ல் எதைச் செய்யவேண்டாம் என்று தேவன் கூறினார்?",
+    "options_en": [
+      "Pray for the people",
+      "Marry and have sons and daughters in that place",
+      "Speak God's message",
+      "Visit the temple"
+    ],
+    "options_ta": [
+      "மக்களுக்காக ஜெபிக்க",
+      "அந்த இடத்தில் திருமணம் செய்து மகன்களையும் மகள்களையும் பெற",
+      "தேவனுடைய செய்தியைப் பேச",
+      "ஆலயத்திற்குச் செல்ல"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Jeremiah 16:1–2",
+    "explanation_en": "Jeremiah's personal life was to serve as a sign of the coming judgment.",
+    "explanation_ta": "வரப்போகும் நியாயத்தீர்ப்புக்கான அடையாளமாக எரேமியாவின் தனிப்பட்ட வாழ்க்கை அமைய வேண்டியிருந்தது."
+  },
+  {
+    "quiz_date": "2027-10-09",
+    "sort_order": 3,
+    "question_en": "What will the Lord give those who trust in Him, according to Jeremiah?",
+    "question_ta": "எரேமியாவின்படி கர்த்தரை நம்புகிறவர்களுக்கு அவர் எதைக் கொடுப்பார்?",
+    "options_en": [
+      "Earthly rule over every nation",
+      "A life without any responsibility",
+      "A blessed life like a tree planted by water",
+      "Freedom from all choices"
+    ],
+    "options_ta": [
+      "எல்லா ஜாதிகளின்மேலும் பூமிக்குரிய ஆட்சி",
+      "எந்தப் பொறுப்பும் இல்லாத வாழ்க்கை",
+      "தண்ணீரருகே நடப்பட்ட மரத்தைப்போன்ற ஆசீர்வதிக்கப்பட்ட வாழ்க்கை",
+      "எந்தத் தீர்மானமும் எடுக்காத சுதந்திரம்"
+    ],
+    "correct_option": "C",
+    "bible_reference": "Jeremiah 17:7–8",
+    "explanation_en": "Those who trust the Lord remain rooted and fruitful even when heat and drought come.",
+    "explanation_ta": "வெப்பமும் வறட்சியும் வந்தாலும் கர்த்தரை நம்புகிறவர்கள் வேரூன்றி கனிகொடுக்கிறவர்களாயிருப்பார்கள்."
+  },
+  {
+    "quiz_date": "2027-10-09",
+    "sort_order": 4,
+    "question_en": "What does Psalm 149 call God's people to do?",
+    "question_ta": "சங்கீதம் 149 தேவனுடைய மக்களை என்ன செய்ய அழைக்கிறது?",
+    "options_en": [
+      "Remain silent forever",
+      "Build a great palace",
+      "Seek revenge for personal gain",
+      "Sing a new song and praise Him"
+    ],
+    "options_ta": [
+      "என்றென்றும் மௌனமாயிருக்க",
+      "பெரிய அரண்மனையைக் கட்ட",
+      "தனிப்பட்ட ஆதாயத்திற்காகப் பழிவாங்க",
+      "புதிய பாட்டைப் பாடி அவரைத் துதிக்க"
+    ],
+    "correct_option": "D",
+    "bible_reference": "Psalm 149:1",
+    "explanation_en": "The psalm invites the congregation to praise the Lord with a new song.",
+    "explanation_ta": "புதிய பாட்டினால் கர்த்தரைத் துதிக்கும்படி இந்தச் சங்கீதம் சபையாரை அழைக்கிறது."
+  },
+  {
+    "quiz_date": "2027-10-09",
+    "sort_order": 5,
+    "question_en": "According to Psalm 149, in whom should Israel rejoice?",
+    "question_ta": "சங்கீதம் 149-ன்படி இஸ்ரவேல் யாரில் மகிழவேண்டும்?",
+    "options_en": [
+      "In their Maker",
+      "In military strength",
+      "In earthly riches",
+      "In other nations' approval"
+    ],
+    "options_ta": [
+      "தங்களை உண்டாக்கினவரில்",
+      "இராணுவ வல்லமையில்",
+      "உலகச் செல்வத்தில்",
+      "மற்ற ஜாதிகளின் பாராட்டில்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Psalm 149:2",
+    "explanation_en": "Israel is called to rejoice in the One who made them and is their King.",
+    "explanation_ta": "தங்களை உண்டாக்கினவரும் தங்கள் ராஜாவுமானவரில் மகிழும்படி இஸ்ரவேல் அழைக்கப்படுகிறது."
+  },
+  {
+    "quiz_date": "2027-10-10",
+    "sort_order": 1,
+    "question_en": "What qualification did Paul say an overseer must have in Titus 1?",
+    "question_ta": "தீத்து 1-ன்படி கண்காணிப்பாளருக்கு இருக்கவேண்டிய தகுதி எது?",
+    "options_en": [
+      "Great wealth and political power",
+      "A good reputation as God's steward, not self-willed or greedy",
+      "A desire to dominate others",
+      "Freedom from teaching responsibilities"
+    ],
+    "options_ta": [
+      "மிகுந்த செல்வமும் அரசியல் அதிகாரமும்",
+      "தேவனுடைய காரியக்காரனாக நல்ல சாட்சி உடையவராகவும் சுயஇச்சையில்லாமலும் பேராசையில்லாமலும் இருத்தல்",
+      "மற்றவர்களை ஆதிக்கம் செய்யும் விருப்பம்",
+      "போதிக்கும் பொறுப்பிலிருந்து விடுதலை"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Titus 1:7–8",
+    "explanation_en": "A church leader should show self-control, holiness, hospitality, and love for what is good.",
+    "explanation_ta": "சபைத் தலைவர் இச்சையடக்கம், பரிசுத்தம், உபசரிப்பு, நன்மையின்மேல் அன்பு ஆகியவற்றைக் காட்டவேண்டும்."
+  },
+  {
+    "quiz_date": "2027-10-10",
+    "sort_order": 2,
+    "question_en": "What did God tell Jeremiah to do at the potter's house?",
+    "question_ta": "குயவனுடைய வீட்டில் எரேமியா என்ன செய்யும்படி தேவன் கூறினார்?",
+    "options_en": [
+      "Offer a sacrifice",
+      "Buy a field",
+      "Observe the potter working with clay",
+      "Write a letter to Egypt"
+    ],
+    "options_ta": [
+      "ஒரு பலியைச் செலுத்த",
+      "ஒரு வயலை வாங்க",
+      "குயவன் களிமண்ணுடன் வேலை செய்வதைக் கவனிக்க",
+      "எகிப்துக்கு ஒரு கடிதம் எழுத"
+    ],
+    "correct_option": "C",
+    "bible_reference": "Jeremiah 18:1–6",
+    "explanation_en": "The potter's work showed God's authority to shape His people, like clay in his hand.",
+    "explanation_ta": "குயவனுடைய கையில் களிமண் இருப்பதுபோல தமது மக்களை உருவாக்க தேவனுக்கு அதிகாரம் உண்டு என்பதை அந்த வேலை காட்டியது."
+  },
+  {
+    "quiz_date": "2027-10-10",
+    "sort_order": 3,
+    "question_en": "What did the Lord say He would do if a nation turned from its evil?",
+    "question_ta": "ஒரு ஜாதி தன் தீமையை விட்டுத் திரும்பினால் கர்த்தர் என்ன செய்வார் என்று கூறினார்?",
+    "options_en": [
+      "Give it another nation's land",
+      "Increase its punishment automatically",
+      "Forget the nation completely",
+      "Relent from the disaster He had planned"
+    ],
+    "options_ta": [
+      "வேறொரு ஜாதியின் தேசத்தைக் கொடுப்பார்",
+      "அதன் தண்டனையைத் தானாகவே அதிகரிப்பார்",
+      "அந்த ஜாதியை முற்றிலும் மறந்துவிடுவார்",
+      "தாம் திட்டமிட்ட ஆபத்தைக் குறித்துத் தாம் மனஸ்தாபப்படுவார்"
+    ],
+    "correct_option": "D",
+    "bible_reference": "Jeremiah 18:7–8",
+    "explanation_en": "God declared that genuine repentance could lead Him to withhold announced disaster.",
+    "explanation_ta": "உண்மையான மனந்திரும்புதல் வெளிப்பட்டால் அறிவிக்கப்பட்ட ஆபத்தைத் தாம் வரவிடாமல் இருப்பார் என்று தேவன் கூறினார்."
+  },
+  {
+    "quiz_date": "2027-10-10",
+    "sort_order": 4,
+    "question_en": "What did Jeremiah do with the clay jar as God instructed?",
+    "question_ta": "தேவன் கட்டளையிட்டபடி களிமண் பானத்தை எரேமியா என்ன செய்தார்?",
+    "options_en": [
+      "He broke it before the elders",
+      "He filled it with oil",
+      "He buried it in the temple",
+      "He gave it to the king"
+    ],
+    "options_ta": [
+      "மூப்பர்களுக்கு முன்பாக அதை உடைத்தார்",
+      "அதை எண்ணெயால் நிரப்பினார்",
+      "ஆலயத்தில் புதைத்தார்",
+      "ராஜாவிடம் கொடுத்தார்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Jeremiah 19:1, 10–11",
+    "explanation_en": "The broken jar illustrated the coming breaking of Jerusalem and its people because of their sin.",
+    "explanation_ta": "உடைந்த பானம், பாவத்தினிமித்தம் எருசலேமும் அதன் மக்களும் அழிக்கப்படுவதைச் சுட்டிக்காட்டியது."
+  },
+  {
+    "quiz_date": "2027-10-10",
+    "sort_order": 5,
+    "question_en": "What did Jeremiah say the Lord's word was like within him?",
+    "question_ta": "கர்த்தருடைய வார்த்தை தமக்குள் எதைப்போல இருந்தது என்று எரேமியா கூறினார்?",
+    "options_en": [
+      "A quiet stream",
+      "A burning fire shut up in his bones",
+      "A hidden treasure chest",
+      "A cold stone"
+    ],
+    "options_ta": [
+      "அமைதியான ஓடை",
+      "தன் எலும்புகளில் அடைக்கப்பட்ட எரியும் அக்கினி",
+      "மறைக்கப்பட்ட பொக்கிஷப் பெட்டி",
+      "குளிர்ந்த கல்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Jeremiah 20:9",
+    "explanation_en": "Jeremiah could not keep God's message inside; it burned within him until he spoke.",
+    "explanation_ta": "தேவனுடைய செய்தியைத் தனக்குள் அடக்கிவைக்க எரேமியாவால் முடியவில்லை; அது அவருக்குள் எரிந்ததால் பேசினார்."
+  },
+  {
+    "quiz_date": "2027-10-11",
+    "sort_order": 1,
+    "question_en": "How should older men be taught to live, according to Titus 2?",
+    "question_ta": "தீத்து 2-ன்படி முதிர்வயதான ஆண்கள் எவ்வாறு வாழப் போதிக்கப்பட வேண்டும்?",
+    "options_en": [
+      "Only seeking comfort",
+      "Carelessly and proudly",
+      "Soberly, reverently, self-controlled, and sound in faith and love",
+      "Avoiding all relationships"
+    ],
+    "options_ta": [
+      "சுகத்தை மட்டும் தேடி",
+      "அலட்சியமாகவும் பெருமையுடனும்",
+      "தெளிந்த புத்தியுடனும் பயபக்தியுடனும் இச்சையடக்கத்துடனும் விசுவாசத்திலும் அன்பிலும் ஆரோக்கியமாயும்",
+      "எல்லா உறவுகளையும் தவிர்த்து"
+    ],
+    "correct_option": "C",
+    "bible_reference": "Titus 2:2",
+    "explanation_en": "Paul describes mature Christian character through self-control, faith, love, and patience.",
+    "explanation_ta": "இச்சையடக்கம், விசுவாசம், அன்பு, பொறுமை ஆகியவற்றின் மூலம் முதிர்ந்த கிறிஸ்தவ குணத்தை பவுல் விவரிக்கிறார்."
+  },
+  {
+    "quiz_date": "2027-10-11",
+    "sort_order": 2,
+    "question_en": "What did the Lord tell Jeremiah to proclaim at the valley of Hinnom?",
+    "question_ta": "இன்னோம் பள்ளத்தாக்கில் எதை அறிவிக்கும்படி கர்த்தர் எரேமியாவிடம் கூறினார்?",
+    "options_en": [
+      "A celebration of their victories",
+      "A promise of immediate prosperity",
+      "A command to build another palace",
+      "Judgment because the people had forsaken Him and worshipped other gods"
+    ],
+    "options_ta": [
+      "அவர்களுடைய வெற்றிகளைக் கொண்டாடுதல்",
+      "உடனடியான செழிப்பின் வாக்குத்தத்தம்",
+      "மற்றொரு அரண்மனையைக் கட்டும் கட்டளை",
+      "மக்கள் தம்மைக் கைவிட்டு வேறு தேவர்களை வழிபட்டதால் நியாயத்தீர்ப்பு வரும் என்று"
+    ],
+    "correct_option": "D",
+    "bible_reference": "Jeremiah 19:3–5",
+    "explanation_en": "The people had practised idolatry and even sacrificed their children, provoking God's judgment.",
+    "explanation_ta": "மக்கள் விக்கிரகாராதனை செய்து தங்கள் பிள்ளைகளைக்கூட பலியிட்டதால் தேவனுடைய நியாயத்தீர்ப்பை வருவித்தார்கள்."
+  },
+  {
+    "quiz_date": "2027-10-11",
+    "sort_order": 3,
+    "question_en": "What did Jeremiah do after Pashhur released him from the stocks?",
+    "question_ta": "பஸ்கூர் எரேமியாவைத் தொழுமரத்திலிருந்து விடுவித்தபின் எரேமியா என்ன செய்தார்?",
+    "options_en": [
+      "He announced the judgment God had spoken",
+      "He praised Pashhur",
+      "He left Jerusalem immediately",
+      "He stopped being a prophet"
+    ],
+    "options_ta": [
+      "தேவன் கூறிய நியாயத்தீர்ப்பை அறிவித்தார்",
+      "பஸ்கூரைப் புகழ்ந்தார்",
+      "உடனே எருசலேமை விட்டுச் சென்றார்",
+      "தீர்க்கதரிசியாக இருப்பதை நிறுத்தினார்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Jeremiah 20:3–6",
+    "explanation_en": "Jeremiah faithfully declared the message of judgment even after being mistreated.",
+    "explanation_ta": "துன்புறுத்தப்பட்டபோதிலும் நியாயத்தீர்ப்பின் செய்தியை எரேமியா உண்மையுடன் அறிவித்தார்."
+  },
+  {
+    "quiz_date": "2027-10-11",
+    "sort_order": 4,
+    "question_en": "What did God say He would put in the hearts of His people in the new covenant?",
+    "question_ta": "புதிய உடன்படிக்கையில் தமது மக்களின் இருதயங்களில் எதை வைப்பதாக தேவன் கூறினார்?",
+    "options_en": [
+      "Fear of every nation",
+      "His law",
+      "Desire for riches",
+      "The names of earthly rulers"
+    ],
+    "options_ta": [
+      "எல்லா ஜாதிகளைக் குறித்த பயத்தை",
+      "தம்முடைய நியாயப்பிரமாணத்தை",
+      "செல்வத்திற்கான ஆசையை",
+      "பூமிக்குரிய ஆட்சியாளர்களின் பெயர்களை"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Jeremiah 31:33",
+    "explanation_en": "God promised to write His law on their hearts and be their God.",
+    "explanation_ta": "தமது நியாயப்பிரமாணத்தை அவர்களுடைய இருதயங்களில் எழுதி, அவர்களுடைய தேவனாயிருப்பதாக தேவன் வாக்குத்தத்தம் செய்தார்."
+  },
+  {
+    "quiz_date": "2027-10-11",
+    "sort_order": 5,
+    "question_en": "What does Psalm 150 call everything that has breath to do?",
+    "question_ta": "சங்கீதம் 150 சுவாசமுள்ள யாவற்றையும் என்ன செய்ய அழைக்கிறது?",
+    "options_en": [
+      "Travel to Jerusalem",
+      "Build an altar",
+      "Praise the Lord",
+      "Keep silent"
+    ],
+    "options_ta": [
+      "எருசலேமுக்குப் பயணம் செய்ய",
+      "ஒரு பலிபீடத்தைக் கட்ட",
+      "கர்த்தரைத் துதிக்க",
+      "மௌனமாயிருக்க"
+    ],
+    "correct_option": "C",
+    "bible_reference": "Psalm 150:6",
+    "explanation_en": "The psalm concludes by calling everything that has breath to praise the Lord.",
+    "explanation_ta": "சுவாசமுள்ள யாவும் கர்த்தரைத் துதிக்க வேண்டும் என்று இந்தச் சங்கீதம் முடிவடைகிறது."
+  },
+  {
+    "quiz_date": "2027-10-12",
+    "sort_order": 1,
+    "question_en": "What should believers be zealous for, according to Titus 2?",
+    "question_ta": "தீத்து 2-ன்படி விசுவாசிகள் எதற்காக வைராக்கியமுள்ளவர்களாக இருக்க வேண்டும்?",
+    "options_en": [
+      "Personal wealth",
+      "Earthly fame",
+      "Arguments",
+      "Good works"
+    ],
+    "options_ta": [
+      "தனிப்பட்ட செல்வம்",
+      "உலகப் புகழ்",
+      "வாதங்கள்",
+      "நற்கிரியைகள்"
+    ],
+    "correct_option": "D",
+    "bible_reference": "Titus 2:14",
+    "explanation_en": "Christ gave Himself to redeem and purify a people eager to do good works.",
+    "explanation_ta": "நற்கிரியைகளைச் செய்ய வைராக்கியமுள்ள ஜனமாகத் தம்மைச் சுத்திகரிக்க கிறிஸ்து தம்மையே ஒப்புக்கொடுத்தார்."
+  },
+  {
+    "quiz_date": "2027-10-12",
+    "sort_order": 2,
+    "question_en": "What did Jeremiah tell King Zedekiah would happen if he surrendered to Babylon?",
+    "question_ta": "பாபிலோனியரிடம் சரணடைந்தால் என்ன நடக்கும் என்று சிதேக்கியா ராஜாவிடம் எரேமியா கூறினார்?",
+    "options_en": [
+      "He and his household would live, and the city would not be burned",
+      "He would conquer Babylon",
+      "He would become king of Egypt",
+      "Jerusalem would never face trouble"
+    ],
+    "options_ta": [
+      "அவரும் அவருடைய குடும்பத்தாரும் உயிரோடிருப்பார்கள்; நகரம் எரிக்கப்படாது",
+      "அவர் பாபிலோனை வெல்வார்",
+      "அவர் எகிப்தின் ராஜாவாவார்",
+      "எருசலேம் ஒருபோதும் துன்பத்தைச் சந்திக்காது"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Jeremiah 21:8–10",
+    "explanation_en": "Jeremiah urged the people to choose the way of life by surrendering as God directed.",
+    "explanation_ta": "தேவன் வழிநடத்தியபடி சரணடைந்து ஜீவனைத் தேர்ந்தெடுக்கும்படி எரேமியா மக்களை அறிவுறுத்தினார்."
+  },
+  {
+    "quiz_date": "2027-10-12",
+    "sort_order": 3,
+    "question_en": "What responsibility did God require of the king who sits on David's throne?",
+    "question_ta": "தாவீதின் சிங்காசனத்தில் வீற்றிருக்கும் ராஜாவிடம் தேவன் என்ன பொறுப்பைக் கோரினார்?",
+    "options_en": [
+      "Increase taxes for the palace",
+      "Execute justice and righteousness and rescue the oppressed",
+      "Build idols for other nations",
+      "Ignore the poor"
+    ],
+    "options_ta": [
+      "அரண்மனைக்காக வரிகளை அதிகரிக்க",
+      "நியாயத்தையும் நீதியையும் செய்து ஒடுக்கப்பட்டவர்களை விடுவிக்க",
+      "வேறு ஜாதிகளுக்காக விக்கிரகங்களைக் கட்ட",
+      "ஏழைகளைப் புறக்கணிக்க"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Jeremiah 22:3–4",
+    "explanation_en": "God called the king to protect the vulnerable and practise justice.",
+    "explanation_ta": "பலவீனமானவர்களைப் பாதுகாத்து நீதியைச் செய்யும்படி தேவன் ராஜாவை அழைத்தார்."
+  },
+  {
+    "quiz_date": "2027-10-12",
+    "sort_order": 4,
+    "question_en": "What did God promise to raise up for David?",
+    "question_ta": "தாவீதுக்காக எதை எழுப்புவதாக தேவன் வாக்குத்தத்தம் செய்தார்?",
+    "options_en": [
+      "A new temple tax",
+      "A mighty foreign army",
+      "A righteous Branch",
+      "A line of idol priests"
+    ],
+    "options_ta": [
+      "புதிய ஆலய வரி",
+      "வல்லமையுள்ள அந்நிய சேனை",
+      "நீதியுள்ள கிளை",
+      "விக்கிரக ஆசாரியர்களின் வரிசை"
+    ],
+    "correct_option": "C",
+    "bible_reference": "Jeremiah 23:5–6",
+    "explanation_en": "God promised a righteous King from David's line who would reign wisely and bring salvation.",
+    "explanation_ta": "ஞானமாய் ஆட்சி செய்து இரட்சிப்பைக் கொண்டுவரும் நீதியுள்ள ராஜாவை தாவீதின் சந்ததியில் எழுப்புவதாக தேவன் வாக்குத்தத்தம் செய்தார்."
+  },
+  {
+    "quiz_date": "2027-10-12",
+    "sort_order": 5,
+    "question_en": "What did Jeremiah see in the vision of the two baskets of figs?",
+    "question_ta": "அத்திப்பழங்களுள்ள இரண்டு கூடைகளின் தரிசனத்தில் எரேமியா என்ன கண்டார்?",
+    "options_en": [
+      "One basket held bread and the other fish",
+      "Both baskets were empty",
+      "Both baskets contained gold",
+      "One basket had very good figs and the other very bad figs"
+    ],
+    "options_ta": [
+      "ஒரு கூடையில் அப்பமும் மற்றொன்றில் மீனும் இருந்தன",
+      "இரண்டு கூடைகளும் காலியாக இருந்தன",
+      "இரண்டு கூடைகளிலும் பொன் இருந்தது",
+      "ஒரு கூடையில் மிகவும் நல்ல அத்திப்பழங்களும் மற்றொன்றில் மிகவும் கெட்ட அத்திப்பழங்களும் இருந்தன"
+    ],
+    "correct_option": "D",
+    "bible_reference": "Jeremiah 24:1–3",
+    "explanation_en": "The two baskets represented different outcomes for the exiles and those remaining in the land.",
+    "explanation_ta": "இரண்டு கூடைகளும் சிறைப்பட்டுச் சென்றவர்களுக்கும் தேசத்தில் மீந்திருந்தவர்களுக்கும் ஏற்படும் வேறுபட்ட முடிவுகளைக் குறித்தன."
+  },
+  {
+    "quiz_date": "2027-10-13",
+    "sort_order": 1,
+    "question_en": "What does Proverbs say is the beginning of knowledge?",
+    "question_ta": "அறிவின் ஆரம்பம் எது என்று நீதிமொழிகள் கூறுகிறது?",
+    "options_en": [
+      "The fear of the Lord",
+      "Great riches",
+      "Many years of travel",
+      "Human praise"
+    ],
+    "options_ta": [
+      "கர்த்தருக்குப் பயப்படுதல்",
+      "மிகுந்த செல்வம்",
+      "பல ஆண்டுகள் பயணம் செய்தல்",
+      "மனிதருடைய புகழ்ச்சி"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Proverbs 1:7",
+    "explanation_en": "Reverence for the Lord is the foundation of true knowledge and wisdom.",
+    "explanation_ta": "கர்த்தருக்குப் பயபக்தியாயிருப்பதே உண்மையான அறிவுக்கும் ஞானத்திற்கும் அடித்தளமாகும்."
+  },
+  {
+    "quiz_date": "2027-10-13",
+    "sort_order": 2,
+    "question_en": "What did God promise to do for the people represented by the good figs?",
+    "question_ta": "நல்ல அத்திப்பழங்களால் குறிக்கப்பட்ட மக்களுக்கு என்ன செய்வதாக தேவன் வாக்குத்தத்தம் செய்தார்?",
+    "options_en": [
+      "Make them forget His covenant",
+      "Give them a heart to know Him and bring them back",
+      "Scatter them permanently",
+      "Turn them into a great army"
+    ],
+    "options_ta": [
+      "தமது உடன்படிக்கையை மறக்கச் செய்ய",
+      "தம்மை அறியும் இருதயத்தைக் கொடுத்து அவர்களைத் திரும்பக் கொண்டுவர",
+      "அவர்களை நிரந்தரமாகச் சிதறடிக்க",
+      "அவர்களைப் பெரிய சேனையாக்க"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Jeremiah 24:5–7",
+    "explanation_en": "God promised to watch over the exiles, restore them, and give them a heart to know Him.",
+    "explanation_ta": "சிறைப்பட்டவர்களை விசாரித்து, அவர்களைத் திரும்பக் கொண்டுவந்து தம்மை அறியும் இருதயத்தைக் கொடுப்பதாக தேவன் வாக்குத்தத்தம் செய்தார்."
+  },
+  {
+    "quiz_date": "2027-10-13",
+    "sort_order": 3,
+    "question_en": "What did God say about the false prophets who spoke from their own minds?",
+    "question_ta": "தங்கள் சொந்த மனதிலிருந்து பேசின பொய்த்தீர்க்கதரிசிகளைக் குறித்து தேவன் என்ன கூறினார்?",
+    "options_en": [
+      "They had authority to change God's word",
+      "They were wiser than Jeremiah",
+      "He had not sent them, yet they prophesied falsely",
+      "They would all become kings"
+    ],
+    "options_ta": [
+      "தேவனுடைய வார்த்தையை மாற்ற அவர்களுக்கு அதிகாரம் இருந்தது",
+      "அவர்கள் எரேமியாவைவிட ஞானமுள்ளவர்கள்",
+      "அவர்களை அனுப்பாதிருந்தும் அவர்கள் பொய்யாகத் தீர்க்கதரிசனம் உரைத்தார்கள்",
+      "அவர்கள் எல்லாரும் ராஜாக்களாவார்கள்"
+    ],
+    "correct_option": "C",
+    "bible_reference": "Jeremiah 23:16, 21",
+    "explanation_en": "God warned the people not to listen to prophets who spoke visions from their own hearts.",
+    "explanation_ta": "தங்கள் இருதயத்திலிருந்து தரிசனங்களைப் பேசின தீர்க்கதரிசிகளுக்குச் செவிகொடுக்க வேண்டாம் என்று தேவன் எச்சரித்தார்."
+  },
+  {
+    "quiz_date": "2027-10-13",
+    "sort_order": 4,
+    "question_en": "What did God compare His word to in Jeremiah 23?",
+    "question_ta": "எரேமியா 23-ல் தேவன் தமது வார்த்தையை எதற்கு ஒப்பிட்டார்?",
+    "options_en": [
+      "A crown and a sceptre",
+      "A feather and a leaf",
+      "A river and a boat",
+      "Fire and a hammer that breaks rock"
+    ],
+    "options_ta": [
+      "கிரீடத்திற்கும் செங்கோலுக்கும்",
+      "இறகுக்கும் இலைக்கும்",
+      "ஆற்றுக்கும் படகுக்கும்",
+      "அக்கினிக்கும் கற்பாறையை உடைக்கும் சுத்தியலுக்கும்"
+    ],
+    "correct_option": "D",
+    "bible_reference": "Jeremiah 23:29",
+    "explanation_en": "God's word is powerful like fire and like a hammer that shatters rock.",
+    "explanation_ta": "தேவனுடைய வார்த்தை அக்கினியைப்போலவும் கற்பாறையை உடைக்கும் சுத்தியலைப்போலவும் வல்லமையுள்ளது."
+  },
+  {
+    "quiz_date": "2027-10-13",
+    "sort_order": 5,
+    "question_en": "According to Proverbs 1, what should a child do when sinners entice him?",
+    "question_ta": "நீதிமொழிகள் 1-ன்படி பாவிகள் ஒருவனைத் தூண்டும்போது அவன் என்ன செய்ய வேண்டும்?",
+    "options_en": [
+      "Refuse to go along with them",
+      "Follow them to gain approval",
+      "Keep their plans secret",
+      "Join them for a reward"
+    ],
+    "options_ta": [
+      "அவர்களுடன் சேர மறுக்க வேண்டும்",
+      "பாராட்டைப் பெற அவர்களைப் பின்பற்ற வேண்டும்",
+      "அவர்களுடைய திட்டங்களை இரகசியமாக வைத்திருக்க வேண்டும்",
+      "பரிசுக்காக அவர்களுடன் சேர வேண்டும்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Proverbs 1:10",
+    "explanation_en": "Wisdom warns the young not to consent when sinners entice them.",
+    "explanation_ta": "பாவிகள் ஒருவனைத் தூண்டும்போது அதற்கு இணங்கவேண்டாம் என்று ஞானம் இளைஞர்களை எச்சரிக்கிறது."
+  },
+  {
+    "quiz_date": "2027-10-14",
+    "sort_order": 1,
+    "question_en": "What did Paul ask Philemon to receive back as a brother?",
+    "question_ta": "ஒரு சகோதரனாகத் திரும்ப ஏற்றுக்கொள்ளும்படி பவுல் பிலேமோனிடம் யாரைக் கேட்டார்?",
+    "options_en": [
+      "Tychicus",
+      "Onesimus",
+      "Timothy",
+      "Titus"
+    ],
+    "options_ta": [
+      "தீகிக்கு",
+      "ஒநேசிமு",
+      "தீமோத்தேயு",
+      "தீத்து"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Philemon 10–16",
+    "explanation_en": "Paul appealed to Philemon to welcome Onesimus no longer merely as a servant but as a beloved brother.",
+    "explanation_ta": "ஒநேசிமுவை ஊழியக்காரனாக மட்டுமல்ல, அன்பான சகோதரனாகவும் ஏற்றுக்கொள்ளும்படி பவுல் பிலேமோனை வேண்டினார்."
+  },
+  {
+    "quiz_date": "2027-10-14",
+    "sort_order": 2,
+    "question_en": "For how long did Jeremiah say the nations would serve the king of Babylon?",
+    "question_ta": "ஜாதிகள் பாபிலோன் ராஜாவுக்கு எவ்வளவு காலம் ஊழியஞ்செய்வார்கள் என்று எரேமியா கூறினார்?",
+    "options_en": [
+      "Forty years",
+      "Seven years",
+      "Seventy years",
+      "One hundred years"
+    ],
+    "options_ta": [
+      "நாற்பது ஆண்டுகள்",
+      "ஏழு ஆண்டுகள்",
+      "எழுபது ஆண்டுகள்",
+      "நூறு ஆண்டுகள்"
+    ],
+    "correct_option": "C",
+    "bible_reference": "Jeremiah 25:11–12",
+    "explanation_en": "Jeremiah announced that the desolation of the land and Babylon's rule would last seventy years.",
+    "explanation_ta": "தேசத்தின் பாழாக்குதலும் பாபிலோனின் ஆட்சியும் எழுபது ஆண்டுகள் நீடிக்கும் என்று எரேமியா அறிவித்தார்."
+  },
+  {
+    "quiz_date": "2027-10-14",
+    "sort_order": 3,
+    "question_en": "What did Jeremiah tell the people to do when they heard the prophets predicting peace?",
+    "question_ta": "சமாதானம் உண்டாகும் என்று தீர்க்கதரிசிகள் கூறியபோது மக்கள் என்ன செய்யவேண்டும் என்று எரேமியா சொன்னார்?",
+    "options_en": [
+      "Stop reading God's law",
+      "Believe every message immediately",
+      "Reward every prophet with gold",
+      "Wait to see whether the Lord's word truly comes to pass"
+    ],
+    "options_ta": [
+      "தேவனுடைய நியாயப்பிரமாணத்தை வாசிப்பதை நிறுத்த",
+      "ஒவ்வொரு செய்தியையும் உடனே நம்ப",
+      "ஒவ்வொரு தீர்க்கதரிசிக்கும் பொன் கொடுக்க",
+      "கர்த்தருடைய வார்த்தை உண்மையாக நிறைவேறுகிறதா என்று காத்திருந்து பார்க்க"
+    ],
+    "correct_option": "D",
+    "bible_reference": "Jeremiah 28:8–9",
+    "explanation_en": "A prophet's message of peace would be confirmed when it came to pass.",
+    "explanation_ta": "சமாதானத்தின் செய்தி நிறைவேறும்போதுதான் அந்தத் தீர்க்கதரிசி உண்மையாக கர்த்தரால் அனுப்பப்பட்டவர் என்பது உறுதியாகும்."
+  },
+  {
+    "quiz_date": "2027-10-14",
+    "sort_order": 4,
+    "question_en": "What did Jeremiah's opponents accuse him of doing?",
+    "question_ta": "எரேமியாவுக்கு விரோதமானவர்கள் அவர் என்ன செய்வதாகக் குற்றஞ்சாட்டினார்கள்?",
+    "options_en": [
+      "Weakening the hands of the soldiers and people by speaking of surrender",
+      "Building a foreign altar",
+      "Stealing from the temple treasury",
+      "Leading an army against Babylon"
+    ],
+    "options_ta": [
+      "சரணடைவதைப் பற்றிப் பேசி இராணுவத்தினரையும் மக்களையும் தளரச்செய்வதாக",
+      "அந்நிய பலிபீடத்தைக் கட்டுவதாக",
+      "ஆலயப் பொக்கிஷத்தைத் திருடுவதாக",
+      "பாபிலோனுக்கு விரோதமாகச் சேனையை நடத்துவதாக"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Jeremiah 26:8–11",
+    "explanation_en": "Jeremiah was threatened because he faithfully warned that Jerusalem would face judgment.",
+    "explanation_ta": "எருசலேம் நியாயத்தீர்ப்பைச் சந்திக்கும் என்று உண்மையுடன் எச்சரித்ததால் எரேமியா அச்சுறுத்தப்பட்டார்."
+  },
+  {
+    "quiz_date": "2027-10-14",
+    "sort_order": 5,
+    "question_en": "What did the elders recall about the prophet Micah?",
+    "question_ta": "மீகா தீர்க்கதரிசியைக் குறித்து மூப்பர்கள் எதை நினைவுகூர்ந்தார்கள்?",
+    "options_en": [
+      "He promised Jerusalem would never fall",
+      "He warned that Zion would be ploughed like a field",
+      "He told Judah to worship idols",
+      "He served as king in Jerusalem"
+    ],
+    "options_ta": [
+      "எருசலேம் ஒருபோதும் விழாது என்று வாக்குத்தத்தம் செய்தார்",
+      "சீயோன் வயலைப்போல உழப்படும் என்று எச்சரித்தார்",
+      "யூதா விக்கிரகங்களை வழிபடும்படி கூறினார்",
+      "எருசலேமில் ராஜாவாக ஆட்சி செய்தார்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Jeremiah 26:18–19",
+    "explanation_en": "The elders remembered that Micah's warning had led Hezekiah to fear the Lord and seek His favour.",
+    "explanation_ta": "மீகாவின் எச்சரிக்கை எசேக்கியாவைக் கர்த்தருக்குப் பயந்து அவருடைய தயவைத் தேடச் செய்ததை மூப்பர்கள் நினைவுகூர்ந்தார்கள்."
   }
 ]
