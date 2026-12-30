@@ -69,3 +69,28 @@ These are first drafts, not final approved translations. Their source links and 
 
 ### Spiritual-content quality rule
 Every entry must move from historical fact to thoughtful reflection without forcing a moral onto the evidence. Distinguish courage from recklessness, forgiveness from excusing abuse, and faithfulness from romanticizing suffering. Where an entry is translation or book history rather than a persecution story, say so plainly and draw its spiritual lesson from Scripture, learning, service, perseverance or access to God's Word.
+
+### Research update — additional verified candidates (30 December 2026)
+
+#### Tamil Bible translation: Peter Malaiyappan
+- Daniel Jeyaraj's scholarly study identifies Peter Malaiyappan as Ziegenbalg's assistant in the Tamil New Testament translation process, alongside other Tamil teachers, translators and dialogue partners. This is strong evidence for a distinct **translation-history** entry or a carefully scoped biography.
+- Do not inflate the evidence into a claim that Malaiyappan alone translated the New Testament, or assign him a personal persecution story without a source.
+- Source: Daniel Jeyaraj, *Embodying Memories: Early Bible Translations in Tamil* (https://hira.hope.ac.uk/id/eprint/1022/1/Essay%20Embodying%20Memories%20-%20Daniel%20Jeyaraj.pdf).
+
+#### Tamil Christian literature: Vedanayagam Sastriar
+- Sources identify Vedanayagam Sastriar (1774–1864) as a major Tamil Christian poet, teacher and writer associated with Christian Friedrich Schwartz and the Thanjavur court. His works used Tamil literary forms and musical idioms to express Christian themes; examples include *Bethlehem Kuravanji* and devotional poetry.
+- For the AD 500–1850 calendar, include only work and events before 1850, while noting that his life continued beyond the period if necessary. His influence after 1850 may be mentioned briefly as legacy, not treated as an in-scope event.
+- Cambridge's *World Christianities* chapter also records that Sastriar defended his community's customs in debates with European missionaries and that Tanjore Christians were publicly flogged in a dispute over caste practices. Do not imply that Sastriar himself was flogged; the source attributes the flogging to the community.
+- This entry should be spiritually reflective without concealing the difficult history of caste and Christian community life.
+- Sources: Cambridge Histories, *World Christianities C.1815–C.1914* (https://www.bethanyipcmm.org/wp-content/uploads/2020/10/Volume-5-World-Christianities-C.1815-C.1914-Sheridan-Gilley-Brian-Stanley.pdf#page=500); D. Rajarigam, “Theological Content in the Tamil Christian Poetical Works” (https://biblicalstudies.org.uk/pdf/ijt/11-4_130.pdf); Vedanayagam Sastriar digital works archive (https://www.sastriar.org/vedanayagamsastriar).
+
+#### Waldensian communities in Calabria — separate from the Piedmont episodes
+- Waldensian communities also existed in Calabria. After contact with Reformation movements and the 1532 Chanforan synod, some communities became more publicly identified with Reformed Protestantism. In 1560, inquisitorial and secular authorities violently suppressed these communities.
+- Jacques Bonello and Giovanni Luigi Pascale are named pastors associated with the episode; verify individual biographies independently before assigning them separate days. The Calabria community history can be a separate entry from the 1655 Piedmont massacre and the 1686–1689 expulsion/return.
+- Attribute responsibility to the specific inquisitorial, ecclesiastical and political authorities documented by the sources; avoid blaming all Catholics collectively.
+- Sources: Musée protestant, *A History of the Waldensians* (https://museeprotestant.org/en/notice/a-history-of-the-waldensians/); University of Teramo Digital History and Cultural Heritage, *The Waldensian community in Calabria* (https://digitalhistory.unite.it/en/territories/regional-routes/calabria/montalto-uffugo/the-waldensian-community-in-calabria/); Cambridge, “A Waldensian Pastor Between the Confessional Myth and National Genealogy” (https://www.cambridge.org/core/journals/church-history/article/waldensian-pastor-between-the-confessional-myth-and-national-genealogy-history-and-religious-reform-in-emilio-comba-18391904/CE2A8986AEBBBF6F815960603D7C2048).
+
+#### Calendar and evidence decision
+- These are research candidates, not yet numbered or publishable daily entries. Do not assign permanent day numbers until all candidate entries have been deduplicated and the 365-day calendar has been audited.
+- A candidate may be a biography, community history or translation-history entry; preserve that label in the final app.
+- The sources establish a historical foundation but do not automatically establish every detail needed for a complete bilingual devotional story. Keep uncertain personal details out, and require Tamil proofreading before publication.
