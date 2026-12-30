@@ -1,5 +1,225 @@
 [
   {
+    "quiz_date": "2026-12-30",
+    "sort_order": 1,
+    "question_en": "What will God make new, according to Revelation?",
+    "question_ta": "வெளிப்படுத்தின விசேஷத்தின்படி தேவன் எவற்றைப் புதிதாக்குவார்?",
+    "options_en": [
+      "Heaven and earth",
+      "The kingdoms of men",
+      "The temple in Jerusalem",
+      "The sea and its islands"
+    ],
+    "options_ta": [
+      "வானத்தையும் பூமியையும்",
+      "மனிதருடைய ராஜ்யங்களையும்",
+      "எருசலேமின் ஆலயத்தையும்",
+      "கடலையும் அதன் தீவுகளையும்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Revelation 21:1-5",
+    "explanation_en": "John saw a new heaven and a new earth, and God promised to make all things new.",
+    "explanation_ta": "புதிய வானத்தையும் புதிய பூமியையும் யோவான் கண்டார்; எல்லாவற்றையும் புதிதாக்குவதாக தேவன் வாக்குத்தத்தம் செய்தார்."
+  },
+  {
+    "quiz_date": "2026-12-30",
+    "sort_order": 2,
+    "question_en": "What will God wipe away from His people?",
+    "question_ta": "தம்முடைய ஜனங்களின் கண்களிலிருந்து தேவன் எதைத் துடைத்துவிடுவார்?",
+    "options_en": [
+      "Every memory",
+      "Every tear",
+      "Every responsibility",
+      "Every friendship"
+    ],
+    "options_ta": [
+      "ஒவ்வொரு நினைவையும்",
+      "ஒவ்வொரு கண்ணீரையும்",
+      "ஒவ்வொரு பொறுப்பையும்",
+      "ஒவ்வொரு நட்பையும்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Revelation 21:4",
+    "explanation_en": "God will wipe away every tear; death, sorrow, crying, and pain will be no more.",
+    "explanation_ta": "தேவன் அவர்களுடைய கண்ணீர் யாவையும் துடைப்பார்; மரணமும் துக்கமும் அழுகையும் வேதனையும் இனி இருக்காது."
+  },
+  {
+    "quiz_date": "2026-12-30",
+    "sort_order": 3,
+    "question_en": "What is the name of the holy city coming down from God out of heaven?",
+    "question_ta": "தேவனிடத்திலிருந்து பரலோகத்தைவிட்டு இறங்கிவரும் பரிசுத்த நகரத்தின் பெயர் என்ன?",
+    "options_en": [
+      "Jericho",
+      "New Jerusalem",
+      "Babylon",
+      "Nazareth"
+    ],
+    "options_ta": [
+      "எரிகோ",
+      "புதிய எருசலேம்",
+      "பாபிலோன்",
+      "நாசரேத்"
+    ],
+    "correct_option": "C",
+    "bible_reference": "Revelation 21:2",
+    "explanation_en": "John saw the holy city, New Jerusalem, prepared as a bride adorned for her husband.",
+    "explanation_ta": "மணவாளனுக்காக அலங்கரிக்கப்பட்ட மணவாட்டியைப்போல ஆயத்தமான புதிய எருசலேம் பரிசுத்த நகரத்தை யோவான் கண்டார்."
+  },
+  {
+    "quiz_date": "2026-12-30",
+    "sort_order": 4,
+    "question_en": "In Zechariah 14, what will be king over all the earth?",
+    "question_ta": "சகரியா 14-ன்படி பூமியனைத்தின்மேலும் யார் ராஜாவாயிருப்பார்?",
+    "options_en": [
+      "The priests",
+      "The house of David",
+      "The LORD",
+      "The nations"
+    ],
+    "options_ta": [
+      "ஆசாரியர்கள்",
+      "தாவீதின் வீடு",
+      "கர்த்தர்",
+      "ஜாதிகள்"
+    ],
+    "correct_option": "D",
+    "bible_reference": "Zechariah 14:9",
+    "explanation_en": "The LORD will be king over all the earth; His name will be one.",
+    "explanation_ta": "கர்த்தர் பூமியனைத்தின்மேலும் ராஜாவாயிருப்பார்; அவருடைய நாமம் ஒன்றாயிருக்கும்."
+  },
+  {
+    "quiz_date": "2026-12-30",
+    "sort_order": 5,
+    "question_en": "What does Ecclesiastes say we should do while we are young?",
+    "question_ta": "பிரசங்கி நூலின்படி இளவயதில் நாம் என்ன செய்ய வேண்டும்?",
+    "options_en": [
+      "Remember our Creator",
+      "Trust in riches",
+      "Seek worldly fame",
+      "Avoid all work"
+    ],
+    "options_ta": [
+      "நம்மை உண்டாக்கினவரை நினைக்க வேண்டும்",
+      "செல்வத்தை நம்ப வேண்டும்",
+      "உலகப் புகழைத் தேட வேண்டும்",
+      "எல்லா வேலையையும் தவிர்க்க வேண்டும்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Ecclesiastes 12:1",
+    "explanation_en": "Ecclesiastes urges the young to remember their Creator before difficult days come.",
+    "explanation_ta": "துன்பமான நாட்கள் வருமுன்னே இளவயதில் நம்மை உண்டாக்கினவரை நினைக்கும்படி பிரசங்கி அறிவுறுத்துகிறார்."
+  },
+  {
+    "quiz_date": "2026-12-31",
+    "sort_order": 1,
+    "question_en": "What is written on the foreheads of God's servants in the holy city?",
+    "question_ta": "பரிசுத்த நகரத்தில் தேவனுடைய ஊழியக்காரர்களின் நெற்றிகளில் என்ன எழுதப்பட்டிருக்கும்?",
+    "options_en": [
+      "His name",
+      "The name of Babylon",
+      "The name of an earthly king",
+      "A number of years"
+    ],
+    "options_ta": [
+      "அவருடைய நாமம்",
+      "பாபிலோனின் பெயர்",
+      "பூமிக்குரிய ராஜாவின் பெயர்",
+      "ஆண்டுகளின் எண்ணிக்கை"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Revelation 22:3-4",
+    "explanation_en": "God's servants will see His face, and His name will be on their foreheads.",
+    "explanation_ta": "தேவனுடைய ஊழியக்காரர்கள் அவருடைய முகத்தைக் காண்பார்கள்; அவருடைய நாமம் அவர்களுடைய நெற்றிகளில் இருக்கும்."
+  },
+  {
+    "quiz_date": "2026-12-31",
+    "sort_order": 2,
+    "question_en": "What invitation is given to the one who is thirsty in Revelation 22?",
+    "question_ta": "வெளிப்படுத்தின விசேஷம் 22-ல் தாகமுள்ளவனுக்கு என்ன அழைப்பு கொடுக்கப்படுகிறது?",
+    "options_en": [
+      "Wait until tomorrow",
+      "Come and take the water of life freely",
+      "Go and buy without money",
+      "Return to the old city"
+    ],
+    "options_ta": [
+      "நாளைவரை காத்திரு",
+      "வந்து ஜீவத்தண்ணீரை இலவசமாய் எடுத்துக்கொள்",
+      "பணமில்லாமல் போய் வாங்கு",
+      "பழைய நகரத்திற்குத் திரும்பு"
+    ],
+    "correct_option": "C",
+    "bible_reference": "Revelation 22:17",
+    "explanation_en": "The Spirit and the bride invite the thirsty to come and receive the water of life freely.",
+    "explanation_ta": "ஆவியானவரும் மணவாட்டியும் தாகமுள்ளவர்களை வந்து ஜீவத்தண்ணீரை இலவசமாய் பெற்றுக்கொள்ள அழைக்கிறார்கள்."
+  },
+  {
+    "quiz_date": "2026-12-31",
+    "sort_order": 3,
+    "question_en": "What does the LORD say He will do to the proud and those who do wickedly, in Malachi 4?",
+    "question_ta": "மல்கியா 4-ல் அகந்தையுள்ளவர்களுக்கும் அக்கிரமஞ்செய்கிறவர்களுக்கும் கர்த்தர் என்ன செய்வார் என்று கூறுகிறார்?",
+    "options_en": [
+      "He will make them rulers",
+      "He will hide them forever",
+      "They will be like stubble on the day that comes",
+      "He will give them great honor"
+    ],
+    "options_ta": [
+      "அவர்களை ஆளுநர்களாக்குவார்",
+      "அவர்களை என்றென்றும் மறைப்பார்",
+      "வரப்போகிற நாளில் அவர்கள் தாளடிபோலாவார்கள்",
+      "அவர்களுக்கு மிகுந்த கனத்தைக் கொடுப்பார்"
+    ],
+    "correct_option": "D",
+    "bible_reference": "Malachi 4:1",
+    "explanation_en": "Malachi says the coming day will burn like an oven, and the wicked will be like stubble.",
+    "explanation_ta": "வரப்போகிற நாள் சூளையைப்போல எரியும்; அக்கிரமஞ்செய்கிறவர்கள் தாளடிபோலாவார்கள் என்று மல்கியா கூறுகிறார்."
+  },
+  {
+    "quiz_date": "2026-12-31",
+    "sort_order": 4,
+    "question_en": "What promise is given to those who fear the LORD's name?",
+    "question_ta": "கர்த்தருடைய நாமத்திற்குப் பயப்படுகிறவர்களுக்கு என்ன வாக்குத்தத்தம் கொடுக்கப்படுகிறது?",
+    "options_en": [
+      "The Sun of righteousness will arise with healing in His wings",
+      "They will never face any difficulty",
+      "They will become kings of every nation",
+      "They will receive all earthly wealth"
+    ],
+    "options_ta": [
+      "நீதியின் சூரியன் தமது செட்டைகளில் ஆரோக்கியத்துடன் உதிப்பார்",
+      "அவர்கள் ஒருபோதும் துன்பத்தைச் சந்திக்கமாட்டார்கள்",
+      "அவர்கள் எல்லா ஜாதிகளுக்கும் ராஜாக்களாவார்கள்",
+      "அவர்கள் உலகச் செல்வம் அனைத்தையும் பெறுவார்கள்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Malachi 4:2",
+    "explanation_en": "Those who fear the LORD's name are promised the rising Sun of righteousness with healing.",
+    "explanation_ta": "கர்த்தருடைய நாமத்திற்குப் பயப்படுகிறவர்களுக்கு ஆரோக்கியத்துடன் நீதியின் சூரியன் உதிப்பார் என்று வாக்குத்தத்தம் கொடுக்கப்படுகிறது."
+  },
+  {
+    "quiz_date": "2026-12-31",
+    "sort_order": 5,
+    "question_en": "What lesson does Ecclesiastes give about the work of God?",
+    "question_ta": "தேவனுடைய கிரியையைக் குறித்து பிரசங்கி என்ன பாடத்தைக் கற்பிக்கிறார்?",
+    "options_en": [
+      "We cannot find out all the work God does from beginning to end",
+      "People can fully understand everything God does",
+      "God does not act in human life",
+      "Only the wise can change God's plans"
+    ],
+    "options_ta": [
+      "தேவன் ஆதிமுதல் அந்தமட்டும் செய்கிற கிரியையை மனிதனால் ஆராய்ந்து அறிய முடியாது",
+      "தேவன் செய்கிற எல்லாவற்றையும் மனிதர்கள் முழுமையாகப் புரிந்துகொள்ள முடியும்",
+      "மனித வாழ்க்கையில் தேவன் செயல்படுவதில்லை",
+      "ஞானிகள் மட்டுமே தேவனுடைய திட்டங்களை மாற்ற முடியும்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Ecclesiastes 11:5",
+    "explanation_en": "Ecclesiastes teaches that we do not know the way of the Spirit or the full work of God.",
+    "explanation_ta": "ஆவியின் வழியையும் தேவன் செய்கிற முழுக் கிரியையையும் நாம் அறியோம் என்று பிரசங்கி கற்பிக்கிறார்."
+  },
+  {
     "quiz_date": "2027-01-08",
     "sort_order": 1,
     "question_en": "Who are blessed because the kingdom of heaven is theirs?",
@@ -23100,226 +23320,6 @@
     "explanation_ta": "ஆழ்ந்த துக்கத்திலும் யோபு கர்த்தரைத் தொழுதுகொண்டு ஸ்தோத்திரித்தார்; தேவன்மேல் புத்தியீனமாகக் குற்றஞ்சாட்டவில்லை."
   },
   {
-    "quiz_date": "2026-12-30",
-    "sort_order": 1,
-    "question_en": "What will God make new, according to Revelation?",
-    "question_ta": "வெளிப்படுத்தின விசேஷத்தின்படி தேவன் எவற்றைப் புதிதாக்குவார்?",
-    "options_en": [
-      "Heaven and earth",
-      "The kingdoms of men",
-      "The temple in Jerusalem",
-      "The sea and its islands"
-    ],
-    "options_ta": [
-      "வானத்தையும் பூமியையும்",
-      "மனிதருடைய ராஜ்யங்களையும்",
-      "எருசலேமின் ஆலயத்தையும்",
-      "கடலையும் அதன் தீவுகளையும்"
-    ],
-    "correct_option": "A",
-    "bible_reference": "Revelation 21:1-5",
-    "explanation_en": "John saw a new heaven and a new earth, and God promised to make all things new.",
-    "explanation_ta": "புதிய வானத்தையும் புதிய பூமியையும் யோவான் கண்டார்; எல்லாவற்றையும் புதிதாக்குவதாக தேவன் வாக்குத்தத்தம் செய்தார்."
-  },
-  {
-    "quiz_date": "2026-12-30",
-    "sort_order": 2,
-    "question_en": "What will God wipe away from His people?",
-    "question_ta": "தம்முடைய ஜனங்களின் கண்களிலிருந்து தேவன் எதைத் துடைத்துவிடுவார்?",
-    "options_en": [
-      "Every memory",
-      "Every tear",
-      "Every responsibility",
-      "Every friendship"
-    ],
-    "options_ta": [
-      "ஒவ்வொரு நினைவையும்",
-      "ஒவ்வொரு கண்ணீரையும்",
-      "ஒவ்வொரு பொறுப்பையும்",
-      "ஒவ்வொரு நட்பையும்"
-    ],
-    "correct_option": "B",
-    "bible_reference": "Revelation 21:4",
-    "explanation_en": "God will wipe away every tear; death, sorrow, crying, and pain will be no more.",
-    "explanation_ta": "தேவன் அவர்களுடைய கண்ணீர் யாவையும் துடைப்பார்; மரணமும் துக்கமும் அழுகையும் வேதனையும் இனி இருக்காது."
-  },
-  {
-    "quiz_date": "2026-12-30",
-    "sort_order": 3,
-    "question_en": "What is the name of the holy city coming down from God out of heaven?",
-    "question_ta": "தேவனிடத்திலிருந்து பரலோகத்தைவிட்டு இறங்கிவரும் பரிசுத்த நகரத்தின் பெயர் என்ன?",
-    "options_en": [
-      "Jericho",
-      "New Jerusalem",
-      "Babylon",
-      "Nazareth"
-    ],
-    "options_ta": [
-      "எரிகோ",
-      "புதிய எருசலேம்",
-      "பாபிலோன்",
-      "நாசரேத்"
-    ],
-    "correct_option": "C",
-    "bible_reference": "Revelation 21:2",
-    "explanation_en": "John saw the holy city, New Jerusalem, prepared as a bride adorned for her husband.",
-    "explanation_ta": "மணவாளனுக்காக அலங்கரிக்கப்பட்ட மணவாட்டியைப்போல ஆயத்தமான புதிய எருசலேம் பரிசுத்த நகரத்தை யோவான் கண்டார்."
-  },
-  {
-    "quiz_date": "2026-12-30",
-    "sort_order": 4,
-    "question_en": "In Zechariah 14, what will be king over all the earth?",
-    "question_ta": "சகரியா 14-ன்படி பூமியனைத்தின்மேலும் யார் ராஜாவாயிருப்பார்?",
-    "options_en": [
-      "The priests",
-      "The house of David",
-      "The LORD",
-      "The nations"
-    ],
-    "options_ta": [
-      "ஆசாரியர்கள்",
-      "தாவீதின் வீடு",
-      "கர்த்தர்",
-      "ஜாதிகள்"
-    ],
-    "correct_option": "D",
-    "bible_reference": "Zechariah 14:9",
-    "explanation_en": "The LORD will be king over all the earth; His name will be one.",
-    "explanation_ta": "கர்த்தர் பூமியனைத்தின்மேலும் ராஜாவாயிருப்பார்; அவருடைய நாமம் ஒன்றாயிருக்கும்."
-  },
-  {
-    "quiz_date": "2026-12-30",
-    "sort_order": 5,
-    "question_en": "What does Ecclesiastes say we should do while we are young?",
-    "question_ta": "பிரசங்கி நூலின்படி இளவயதில் நாம் என்ன செய்ய வேண்டும்?",
-    "options_en": [
-      "Remember our Creator",
-      "Trust in riches",
-      "Seek worldly fame",
-      "Avoid all work"
-    ],
-    "options_ta": [
-      "நம்மை உண்டாக்கினவரை நினைக்க வேண்டும்",
-      "செல்வத்தை நம்ப வேண்டும்",
-      "உலகப் புகழைத் தேட வேண்டும்",
-      "எல்லா வேலையையும் தவிர்க்க வேண்டும்"
-    ],
-    "correct_option": "A",
-    "bible_reference": "Ecclesiastes 12:1",
-    "explanation_en": "Ecclesiastes urges the young to remember their Creator before difficult days come.",
-    "explanation_ta": "துன்பமான நாட்கள் வருமுன்னே இளவயதில் நம்மை உண்டாக்கினவரை நினைக்கும்படி பிரசங்கி அறிவுறுத்துகிறார்."
-  },
-  {
-    "quiz_date": "2026-12-31",
-    "sort_order": 1,
-    "question_en": "What is written on the foreheads of God's servants in the holy city?",
-    "question_ta": "பரிசுத்த நகரத்தில் தேவனுடைய ஊழியக்காரர்களின் நெற்றிகளில் என்ன எழுதப்பட்டிருக்கும்?",
-    "options_en": [
-      "His name",
-      "The name of Babylon",
-      "The name of an earthly king",
-      "A number of years"
-    ],
-    "options_ta": [
-      "அவருடைய நாமம்",
-      "பாபிலோனின் பெயர்",
-      "பூமிக்குரிய ராஜாவின் பெயர்",
-      "ஆண்டுகளின் எண்ணிக்கை"
-    ],
-    "correct_option": "B",
-    "bible_reference": "Revelation 22:3-4",
-    "explanation_en": "God's servants will see His face, and His name will be on their foreheads.",
-    "explanation_ta": "தேவனுடைய ஊழியக்காரர்கள் அவருடைய முகத்தைக் காண்பார்கள்; அவருடைய நாமம் அவர்களுடைய நெற்றிகளில் இருக்கும்."
-  },
-  {
-    "quiz_date": "2026-12-31",
-    "sort_order": 2,
-    "question_en": "What invitation is given to the one who is thirsty in Revelation 22?",
-    "question_ta": "வெளிப்படுத்தின விசேஷம் 22-ல் தாகமுள்ளவனுக்கு என்ன அழைப்பு கொடுக்கப்படுகிறது?",
-    "options_en": [
-      "Wait until tomorrow",
-      "Come and take the water of life freely",
-      "Go and buy without money",
-      "Return to the old city"
-    ],
-    "options_ta": [
-      "நாளைவரை காத்திரு",
-      "வந்து ஜீவத்தண்ணீரை இலவசமாய் எடுத்துக்கொள்",
-      "பணமில்லாமல் போய் வாங்கு",
-      "பழைய நகரத்திற்குத் திரும்பு"
-    ],
-    "correct_option": "C",
-    "bible_reference": "Revelation 22:17",
-    "explanation_en": "The Spirit and the bride invite the thirsty to come and receive the water of life freely.",
-    "explanation_ta": "ஆவியானவரும் மணவாட்டியும் தாகமுள்ளவர்களை வந்து ஜீவத்தண்ணீரை இலவசமாய் பெற்றுக்கொள்ள அழைக்கிறார்கள்."
-  },
-  {
-    "quiz_date": "2026-12-31",
-    "sort_order": 3,
-    "question_en": "What does the LORD say He will do to the proud and those who do wickedly, in Malachi 4?",
-    "question_ta": "மல்கியா 4-ல் அகந்தையுள்ளவர்களுக்கும் அக்கிரமஞ்செய்கிறவர்களுக்கும் கர்த்தர் என்ன செய்வார் என்று கூறுகிறார்?",
-    "options_en": [
-      "He will make them rulers",
-      "He will hide them forever",
-      "They will be like stubble on the day that comes",
-      "He will give them great honor"
-    ],
-    "options_ta": [
-      "அவர்களை ஆளுநர்களாக்குவார்",
-      "அவர்களை என்றென்றும் மறைப்பார்",
-      "வரப்போகிற நாளில் அவர்கள் தாளடிபோலாவார்கள்",
-      "அவர்களுக்கு மிகுந்த கனத்தைக் கொடுப்பார்"
-    ],
-    "correct_option": "D",
-    "bible_reference": "Malachi 4:1",
-    "explanation_en": "Malachi says the coming day will burn like an oven, and the wicked will be like stubble.",
-    "explanation_ta": "வரப்போகிற நாள் சூளையைப்போல எரியும்; அக்கிரமஞ்செய்கிறவர்கள் தாளடிபோலாவார்கள் என்று மல்கியா கூறுகிறார்."
-  },
-  {
-    "quiz_date": "2026-12-31",
-    "sort_order": 4,
-    "question_en": "What promise is given to those who fear the LORD's name?",
-    "question_ta": "கர்த்தருடைய நாமத்திற்குப் பயப்படுகிறவர்களுக்கு என்ன வாக்குத்தத்தம் கொடுக்கப்படுகிறது?",
-    "options_en": [
-      "The Sun of righteousness will arise with healing in His wings",
-      "They will never face any difficulty",
-      "They will become kings of every nation",
-      "They will receive all earthly wealth"
-    ],
-    "options_ta": [
-      "நீதியின் சூரியன் தமது செட்டைகளில் ஆரோக்கியத்துடன் உதிப்பார்",
-      "அவர்கள் ஒருபோதும் துன்பத்தைச் சந்திக்கமாட்டார்கள்",
-      "அவர்கள் எல்லா ஜாதிகளுக்கும் ராஜாக்களாவார்கள்",
-      "அவர்கள் உலகச் செல்வம் அனைத்தையும் பெறுவார்கள்"
-    ],
-    "correct_option": "A",
-    "bible_reference": "Malachi 4:2",
-    "explanation_en": "Those who fear the LORD's name are promised the rising Sun of righteousness with healing.",
-    "explanation_ta": "கர்த்தருடைய நாமத்திற்குப் பயப்படுகிறவர்களுக்கு ஆரோக்கியத்துடன் நீதியின் சூரியன் உதிப்பார் என்று வாக்குத்தத்தம் கொடுக்கப்படுகிறது."
-  },
-  {
-    "quiz_date": "2026-12-31",
-    "sort_order": 5,
-    "question_en": "What lesson does Ecclesiastes give about the work of God?",
-    "question_ta": "தேவனுடைய கிரியையைக் குறித்து பிரசங்கி என்ன பாடத்தைக் கற்பிக்கிறார்?",
-    "options_en": [
-      "We cannot find out all the work God does from beginning to end",
-      "People can fully understand everything God does",
-      "God does not act in human life",
-      "Only the wise can change God's plans"
-    ],
-    "options_ta": [
-      "தேவன் ஆதிமுதல் அந்தமட்டும் செய்கிற கிரியையை மனிதனால் ஆராய்ந்து அறிய முடியாது",
-      "தேவன் செய்கிற எல்லாவற்றையும் மனிதர்கள் முழுமையாகப் புரிந்துகொள்ள முடியும்",
-      "மனித வாழ்க்கையில் தேவன் செயல்படுவதில்லை",
-      "ஞானிகள் மட்டுமே தேவனுடைய திட்டங்களை மாற்ற முடியும்"
-    ],
-    "correct_option": "B",
-    "bible_reference": "Ecclesiastes 11:5",
-    "explanation_en": "Ecclesiastes teaches that we do not know the way of the Spirit or the full work of God.",
-    "explanation_ta": "ஆவியின் வழியையும் தேவன் செய்கிற முழுக் கிரியையையும் நாம் அறியோம் என்று பிரசங்கி கற்பிக்கிறார்."
-  },
-  {
     "quiz_date": "2027-08-06",
     "sort_order": 1,
     "question_en": "What does Paul urge believers not to be unequally joined with?",
@@ -28743,5 +28743,775 @@
     "explanation_en": "God's salvation through His servant is to reach the ends of the earth.",
     "published": false,
     "explanation_ta": "தம்முடைய ஊழியக்காரன் மூலமாக தேவன் அளிக்கும் இரட்சிப்பு பூமியின் கடைசிபரியந்தமும் சென்றடையும்."
+  },
+  {
+    "quiz_date": "2027-09-24",
+    "sort_order": 1,
+    "question_en": "What does Paul urge believers to do in the Lord?",
+    "question_ta": "கர்த்தருக்குள் விசுவாசிகள் என்ன செய்யும்படி பவுல் ஊக்குவிக்கிறார்?",
+    "options_en": [
+      "Stand firm",
+      "Abandon faith",
+      "Trust idols",
+      "Follow false teaching"
+    ],
+    "options_ta": [
+      "உறுதியாக நிலைத்திருங்கள்",
+      "விசுவாசத்தை விட்டுவிடுங்கள்",
+      "விக்கிரகங்களை நம்புங்கள்",
+      "தவறான உபதேசத்தைப் பின்பற்றுங்கள்"
+    ],
+    "bible_reference": "2 Thessalonians 3:3-5",
+    "correct_option": "A",
+    "explanation_en": "The Lord is faithful and strengthens His people.",
+    "explanation_ta": "கர்த்தர் உண்மையுள்ளவர்; அவர் தம் மக்களை உறுதிப்படுத்துகிறார்."
+  },
+  {
+    "quiz_date": "2027-09-24",
+    "sort_order": 2,
+    "question_en": "What did Paul teach about unwillingness to work?",
+    "question_ta": "வேலை செய்ய விரும்பாதவர்களைக் குறித்து பவுல் என்ன கற்பித்தார்?",
+    "options_en": [
+      "They should lead the church",
+      "They should not expect others to support their idleness",
+      "They should be praised",
+      "They should avoid all work"
+    ],
+    "options_ta": [
+      "சபையை நடத்த வேண்டும்",
+      "தங்கள் சோம்பேறித்தனத்திற்காக மற்றவர்களைச் சார்ந்திருக்கக்கூடாது",
+      "பாராட்டப்பட வேண்டும்",
+      "எல்லா வேலையையும் தவிர்க்க வேண்டும்"
+    ],
+    "bible_reference": "2 Thessalonians 3:10-12",
+    "correct_option": "B",
+    "explanation_en": "Paul encouraged responsible and orderly living.",
+    "explanation_ta": "பொறுப்புடனும் ஒழுங்குடனும் வாழும்படி பவுல் ஊக்குவித்தார்."
+  },
+  {
+    "quiz_date": "2027-09-24",
+    "sort_order": 3,
+    "question_en": "What did Paul ask the Lord to direct into believers’ hearts?",
+    "question_ta": "விசுவாசிகளின் இருதயங்களை எதற்குள் கர்த்தர் நடத்தும்படி பவுல் வேண்டினார்?",
+    "options_en": [
+      "Fear of people",
+      "Earthly riches",
+      "God’s love and Christ’s patience",
+      "Political power"
+    ],
+    "options_ta": [
+      "மனித பயம்",
+      "உலகச் செல்வம்",
+      "தேவனுடைய அன்பும் கிறிஸ்துவின் பொறுமையும்",
+      "அரசியல் வல்லமை"
+    ],
+    "bible_reference": "2 Thessalonians 3:5",
+    "correct_option": "C",
+    "explanation_en": "Paul prayed for growth in God’s love and Christ’s endurance.",
+    "explanation_ta": "தேவனுடைய அன்பிலும் கிறிஸ்துவின் பொறுமையிலும் வளரும்படி பவுல் ஜெபித்தார்."
+  },
+  {
+    "quiz_date": "2027-09-24",
+    "sort_order": 4,
+    "question_en": "How does God describe His redeemed people?",
+    "question_ta": "மீட்கப்பட்ட தம் மக்களை தேவன் எவ்வாறு விவரிக்கிறார்?",
+    "options_en": [
+      "Self-sufficient",
+      "Forgotten",
+      "Unimportant",
+      "Precious and loved"
+    ],
+    "options_ta": [
+      "தன்னிறைவு கொண்டவர்கள்",
+      "மறக்கப்பட்டவர்கள்",
+      "முக்கியமற்றவர்கள்",
+      "விலையேறப்பெற்றவர்களும் நேசிக்கப்படுகிறவர்களும்"
+    ],
+    "bible_reference": "Isaiah 43:1-4",
+    "correct_option": "D",
+    "explanation_en": "God has redeemed His people and called them by name.",
+    "explanation_ta": "தேவன் தம் மக்களை மீட்டு அவர்களுடைய பெயரால் அழைத்திருக்கிறார்."
+  },
+  {
+    "quiz_date": "2027-09-24",
+    "sort_order": 5,
+    "question_en": "What does God promise to do with transgressions?",
+    "question_ta": "மீறுதல்களைக் குறித்து தேவன் என்ன செய்வதாக வாக்குத்தத்தம் செய்கிறார்?",
+    "options_en": [
+      "Blot them out",
+      "Reward them",
+      "Ignore justice",
+      "Remember them forever"
+    ],
+    "options_ta": [
+      "அவற்றை அழித்துப்போடுவார்",
+      "அவற்றுக்குப் பலனளிப்பார்",
+      "நியாயத்தைப் புறக்கணிப்பார்",
+      "என்றும் நினைத்திருப்பார்"
+    ],
+    "bible_reference": "Isaiah 43:25",
+    "correct_option": "A",
+    "explanation_en": "God promises to blot out sins for His own sake.",
+    "explanation_ta": "தமது நிமித்தம் பாவங்களை அழித்துப்போடுவதாக தேவன் வாக்குத்தத்தம் செய்கிறார்."
+  },
+  {
+    "quiz_date": "2027-09-25",
+    "sort_order": 1,
+    "question_en": "What would the Lord’s Servant bring to the nations?",
+    "question_ta": "கர்த்தருடைய ஊழியக்காரர் ஜாதிகளுக்குக் கொண்டுவருவது என்ன?",
+    "options_en": [
+      "War",
+      "Justice",
+      "Wealth",
+      "Fame"
+    ],
+    "options_ta": [
+      "யுத்தம்",
+      "நியாயம்",
+      "செல்வம்",
+      "புகழ்"
+    ],
+    "bible_reference": "Isaiah 42:1-4",
+    "correct_option": "B",
+    "explanation_en": "The Servant faithfully brings justice to the nations.",
+    "explanation_ta": "ஊழியக்காரர் ஜாதிகளுக்கு உண்மையுடன் நியாயத்தை நிலைநாட்டுகிறார்."
+  },
+  {
+    "quiz_date": "2027-09-25",
+    "sort_order": 2,
+    "question_en": "What does God promise during waters and fire?",
+    "question_ta": "தண்ணீர்களிலும் அக்கினியிலும் தேவன் என்ன வாக்குத்தத்தம் செய்கிறார்?",
+    "options_en": [
+      "They will become rulers",
+      "They will never face trials",
+      "He will be with His people",
+      "They must rely on idols"
+    ],
+    "options_ta": [
+      "அவர்கள் ஆளுநர்களாவார்கள்",
+      "அவர்கள் சோதனைகளைச் சந்திக்கமாட்டார்கள்",
+      "தம் மக்களோடு இருப்பார்",
+      "விக்கிரகங்களைச் சார்ந்திருக்க வேண்டும்"
+    ],
+    "bible_reference": "Isaiah 43:2",
+    "correct_option": "C",
+    "explanation_en": "God promises His presence through trials.",
+    "explanation_ta": "சோதனைகளின் வழியாகச் செல்லும்போதும் தமது பிரசன்னத்தை தேவன் வாக்குத்தத்தம் செய்கிறார்."
+  },
+  {
+    "quiz_date": "2027-09-25",
+    "sort_order": 3,
+    "question_en": "Who is the First and the Last?",
+    "question_ta": "முதலானவரும் கடைசியானவரும் யார்?",
+    "options_en": [
+      "Babylon’s king",
+      "Cyrus",
+      "Isaiah",
+      "The LORD"
+    ],
+    "options_ta": [
+      "பாபிலோன் ராஜா",
+      "கோரேஸ்",
+      "ஏசாயா",
+      "கர்த்தர்"
+    ],
+    "bible_reference": "Isaiah 44:6",
+    "correct_option": "D",
+    "explanation_en": "The LORD alone is King and Redeemer.",
+    "explanation_ta": "கர்த்தர் ஒருவரே ராஜாவும் மீட்பருமாயிருக்கிறார்."
+  },
+  {
+    "quiz_date": "2027-09-25",
+    "sort_order": 4,
+    "question_en": "What will God’s word accomplish?",
+    "question_ta": "தேவனுடைய வார்த்தை எதை நிறைவேற்றும்?",
+    "options_en": [
+      "The purpose for which He sends it",
+      "Nothing",
+      "Human ambitions",
+      "Whatever kings command"
+    ],
+    "options_ta": [
+      "அவர் அனுப்புகிற நோக்கத்தை",
+      "ஒன்றுமில்லை",
+      "மனித ஆசைகளை",
+      "ராஜாக்கள் கட்டளையிடுவதை"
+    ],
+    "bible_reference": "Isaiah 55:10-11",
+    "correct_option": "A",
+    "explanation_en": "God’s word accomplishes His purpose.",
+    "explanation_ta": "தேவனுடைய வார்த்தை அவருடைய நோக்கத்தை நிறைவேற்றும்."
+  },
+  {
+    "quiz_date": "2027-09-25",
+    "sort_order": 5,
+    "question_en": "What will God make in the wilderness?",
+    "question_ta": "வனாந்தரத்தில் தேவன் எதை உண்டாக்குவார்?",
+    "options_en": [
+      "A palace",
+      "A way and rivers",
+      "An army",
+      "A vineyard"
+    ],
+    "options_ta": [
+      "அரண்மனையையும்",
+      "வழியையும் ஆறுகளையும்",
+      "சேனையையும்",
+      "திராட்சத்தோட்டத்தையும்"
+    ],
+    "bible_reference": "Isaiah 43:19-20",
+    "correct_option": "B",
+    "explanation_en": "God promises a new way and water in the wilderness.",
+    "explanation_ta": "வனாந்தரத்தில் புதிய வழியையும் தண்ணீரையும் தேவன் வாக்குத்தத்தம் செய்கிறார்."
+  },
+  {
+    "quiz_date": "2027-09-26",
+    "sort_order": 1,
+    "question_en": "What is the law useful for when properly used?",
+    "question_ta": "நியாயப்பிரமாணம் முறையாகப் பயன்படுத்தப்படும்போது எதற்குப் பயனுள்ளது?",
+    "options_en": [
+      "Replacing faith",
+      "Making people boast",
+      "Exposing sin",
+      "Excusing evil"
+    ],
+    "options_ta": [
+      "விசுவாசத்தை மாற்ற",
+      "மனிதர்கள் பெருமைபாராட்ட",
+      "பாவத்தை வெளிப்படுத்த",
+      "தீமையை நியாயப்படுத்த"
+    ],
+    "bible_reference": "1 Timothy 1:8-11",
+    "correct_option": "C",
+    "explanation_en": "The law helps identify what is contrary to sound teaching.",
+    "explanation_ta": "ஆரோக்கியமான உபதேசத்திற்கு விரோதமானவற்றை நியாயப்பிரமாணம் வெளிப்படுத்துகிறது."
+  },
+  {
+    "quiz_date": "2027-09-26",
+    "sort_order": 2,
+    "question_en": "Whom did Christ come into the world to save?",
+    "question_ta": "கிறிஸ்து உலகத்தில் யாரை இரட்சிக்க வந்தார்?",
+    "options_en": [
+      "Those needing no mercy",
+      "Only rulers",
+      "Only the wealthy",
+      "Sinners"
+    ],
+    "options_ta": [
+      "இரக்கம் தேவைப்படாதவர்கள்",
+      "ஆளுநர்கள் மட்டுமே",
+      "செல்வந்தர்கள் மட்டுமே",
+      "பாவிகள்"
+    ],
+    "bible_reference": "1 Timothy 1:15",
+    "correct_option": "D",
+    "explanation_en": "Christ Jesus came to save sinners.",
+    "explanation_ta": "பாவிகளை இரட்சிக்க கிறிஸ்து இயேசு உலகத்தில் வந்தார்."
+  },
+  {
+    "quiz_date": "2027-09-26",
+    "sort_order": 3,
+    "question_en": "What did Paul receive as an example of Christ’s patience?",
+    "question_ta": "கிறிஸ்துவின் பொறுமைக்கு எடுத்துக்காட்டாக பவுல் எதைப் பெற்றார்?",
+    "options_en": [
+      "Mercy",
+      "Fame",
+      "A throne",
+      "Earthly riches"
+    ],
+    "options_ta": [
+      "இரக்கம்",
+      "புகழ்",
+      "சிங்காசனம்",
+      "உலகச் செல்வம்"
+    ],
+    "bible_reference": "1 Timothy 1:16",
+    "correct_option": "A",
+    "explanation_en": "Paul received mercy so others could see Christ’s patience.",
+    "explanation_ta": "கிறிஸ்துவின் பொறுமையை மற்றவர்கள் காணும்படி பவுல் இரக்கம் பெற்றார்."
+  },
+  {
+    "quiz_date": "2027-09-26",
+    "sort_order": 4,
+    "question_en": "What should people do while the Lord may be found?",
+    "question_ta": "கர்த்தரைக் கண்டடையக்கூடிய காலத்தில் மக்கள் என்ன செய்ய வேண்டும்?",
+    "options_en": [
+      "Seek riches",
+      "Seek Him and call upon Him",
+      "Trust idols",
+      "Continue in wickedness"
+    ],
+    "options_ta": [
+      "செல்வத்தைத் தேட வேண்டும்",
+      "அவரைத் தேடி அவரை நோக்கிக் கூப்பிட வேண்டும்",
+      "விக்கிரகங்களை நம்ப வேண்டும்",
+      "துன்மார்க்கத்தில் தொடர வேண்டும்"
+    ],
+    "bible_reference": "Isaiah 55:6-7",
+    "correct_option": "B",
+    "explanation_en": "Isaiah calls people to seek the Lord and forsake wicked ways.",
+    "explanation_ta": "கர்த்தரைத் தேடி துன்மார்க்க வழிகளை விட்டுவிடும்படி ஏசாயா அழைக்கிறார்."
+  },
+  {
+    "quiz_date": "2027-09-26",
+    "sort_order": 5,
+    "question_en": "What does God promise to pour out on the thirsty?",
+    "question_ta": "தாகமுள்ளவர்கள்மேல் தேவன் எதை ஊற்றுவதாக வாக்குத்தத்தம் செய்கிறார்?",
+    "options_en": [
+      "Judgment only",
+      "Earthly fame",
+      "Water and His Spirit",
+      "Riches"
+    ],
+    "options_ta": [
+      "நியாயத்தீர்ப்பை மட்டும்",
+      "உலகப் புகழையும்",
+      "தண்ணீரையும் தமது ஆவியையும்",
+      "செல்வத்தையும்"
+    ],
+    "bible_reference": "Isaiah 44:3",
+    "correct_option": "C",
+    "explanation_en": "God promises refreshment and His Spirit.",
+    "explanation_ta": "புதுப்பித்தலையும் தமது ஆவியையும் தேவன் வாக்குத்தத்தம் செய்கிறார்."
+  },
+  {
+    "quiz_date": "2027-09-27",
+    "sort_order": 1,
+    "question_en": "What happens to the strength of those who wait on the Lord?",
+    "question_ta": "கர்த்தருக்குக் காத்திருக்கிறவர்களின் பெலனுக்கு என்ன ஆகும்?",
+    "options_en": [
+      "It depends on wealth",
+      "It disappears",
+      "It becomes pride",
+      "It is renewed"
+    ],
+    "options_ta": [
+      "அது செல்வத்தைச் சார்ந்திருக்கும்",
+      "அது மறைந்துபோகும்",
+      "அது பெருமையாக மாறும்",
+      "அது புதுப்பிக்கப்படும்"
+    ],
+    "bible_reference": "Isaiah 40:28-31",
+    "correct_option": "D",
+    "explanation_en": "Those who wait on the Lord receive renewed strength.",
+    "explanation_ta": "கர்த்தருக்குக் காத்திருக்கிறவர்கள் புதுப்பிக்கப்பட்ட பெலனைப் பெறுகிறார்கள்."
+  },
+  {
+    "quiz_date": "2027-09-27",
+    "sort_order": 2,
+    "question_en": "How does Isaiah describe God’s word?",
+    "question_ta": "தேவனுடைய வார்த்தையை ஏசாயா எவ்வாறு விவரிக்கிறார்?",
+    "options_en": [
+      "It stands forever",
+      "It fades like grass",
+      "It is temporary",
+      "It changes with rulers"
+    ],
+    "options_ta": [
+      "அது என்றென்றைக்கும் நிலைத்திருக்கும்",
+      "புல்லைப்போல் வாடும்",
+      "அது தற்காலிகமானது",
+      "ஆளுநர்களுக்கு ஏற்ப மாறும்"
+    ],
+    "bible_reference": "Isaiah 40:8",
+    "correct_option": "A",
+    "explanation_en": "The word of our God stands forever.",
+    "explanation_ta": "நம்முடைய தேவனுடைய வார்த்தை என்றென்றைக்கும் நிலைத்திருக்கும்."
+  },
+  {
+    "quiz_date": "2027-09-27",
+    "sort_order": 3,
+    "question_en": "What does God give to the faint?",
+    "question_ta": "சோர்ந்துபோகிறவர்களுக்கு தேவன் என்ன கொடுக்கிறார்?",
+    "options_en": [
+      "Fame",
+      "Power and strength",
+      "A palace",
+      "Human applause"
+    ],
+    "options_ta": [
+      "புகழையும்",
+      "பெலனையும் வல்லமையையும்",
+      "அரண்மனையையும்",
+      "மனித பாராட்டையும்"
+    ],
+    "bible_reference": "Isaiah 40:29",
+    "correct_option": "B",
+    "explanation_en": "God gives strength to the weary and weak.",
+    "explanation_ta": "சோர்ந்துபோகிறவர்களுக்கும் பலவீனமானவர்களுக்கும் தேவன் பெலன் கொடுக்கிறார்."
+  },
+  {
+    "quiz_date": "2027-09-27",
+    "sort_order": 4,
+    "question_en": "What did the Servant bear according to Isaiah 53?",
+    "question_ta": "ஏசாயா 53-ன்படி ஊழியக்காரர் எவற்றைச் சுமந்தார்?",
+    "options_en": [
+      "Babylon’s glory",
+      "Kings’ riches",
+      "Our griefs and sorrows",
+      "Angels’ sins"
+    ],
+    "options_ta": [
+      "பாபிலோனின் மகிமையையும்",
+      "ராஜாக்களின் செல்வங்களையும்",
+      "நம்முடைய துக்கங்களையும் சோகங்களையும்",
+      "தூதர்களின் பாவங்களையும்"
+    ],
+    "bible_reference": "Isaiah 53:4-5",
+    "correct_option": "C",
+    "explanation_en": "The Servant bore our griefs and was wounded for our transgressions.",
+    "explanation_ta": "ஊழியக்காரர் நம்முடைய துக்கங்களைச் சுமந்து நம்முடைய மீறுதல்களுக்காகக் காயப்பட்டார்."
+  },
+  {
+    "quiz_date": "2027-09-27",
+    "sort_order": 5,
+    "question_en": "What will not be removed from God’s people?",
+    "question_ta": "தேவனுடைய மக்களைவிட்டு நீக்கப்படாதிருப்பது எது?",
+    "options_en": [
+      "Their achievements",
+      "Their earthly wealth",
+      "Their political power",
+      "His covenant of peace"
+    ],
+    "options_ta": [
+      "சாதனைகள்",
+      "உலகச் செல்வம்",
+      "அரசியல் வல்லமை",
+      "அவருடைய சமாதானத்தின் உடன்படிக்கை"
+    ],
+    "bible_reference": "Isaiah 54:10",
+    "correct_option": "D",
+    "explanation_en": "God promises that His covenant of peace will not be removed.",
+    "explanation_ta": "தமது சமாதானத்தின் உடன்படிக்கை நீக்கப்படாது என்று தேவன் வாக்குத்தத்தம் செய்கிறார்."
+  },
+  {
+    "quiz_date": "2027-09-28",
+    "sort_order": 1,
+    "question_en": "What does the Spirit of the Lord bring to the humble?",
+    "question_ta": "தாழ்மையுள்ளவர்களுக்கு கர்த்தருடைய ஆவி எதைக் கொண்டுவருகிறார்?",
+    "options_en": [
+      "Good news and healing",
+      "Fame",
+      "Military victory",
+      "Wealth"
+    ],
+    "options_ta": [
+      "நற்செய்தியையும் குணமாக்குதலையும்",
+      "புகழையும்",
+      "இராணுவ வெற்றியையும்",
+      "செல்வத்தையும்"
+    ],
+    "bible_reference": "Isaiah 61:1-3",
+    "correct_option": "A",
+    "explanation_en": "The anointed one proclaims good news and comforts the brokenhearted.",
+    "explanation_ta": "அபிஷேகம் பண்ணப்பட்டவர் நற்செய்தியை அறிவித்து நொறுங்குண்டவர்களுக்கு ஆறுதல் அளிக்கிறார்."
+  },
+  {
+    "quiz_date": "2027-09-28",
+    "sort_order": 2,
+    "question_en": "What kind of fast pleases God?",
+    "question_ta": "எப்படிப்பட்ட உபவாசம் தேவனுக்குப் பிரியமானது?",
+    "options_en": [
+      "Seeking public praise",
+      "Loosing wicked bonds and helping the oppressed",
+      "Mistreating others while fasting",
+      "Displaying status"
+    ],
+    "options_ta": [
+      "பொது பாராட்டைத் தேடுவது",
+      "அக்கிரமக் கட்டுகளை அவிழ்த்து ஒடுக்கப்பட்டவர்களுக்கு உதவுவது",
+      "உபவாசமிருந்து மற்றவர்களைத் துன்புறுத்துவது",
+      "அந்தஸ்தைக் காட்டுவது"
+    ],
+    "bible_reference": "Isaiah 58:6-7",
+    "correct_option": "B",
+    "explanation_en": "God calls for justice, compassion, and practical care.",
+    "explanation_ta": "நியாயத்தையும் இரக்கத்தையும் தேவையுள்ளவர்களுக்கான உதவியையும் தேவன் விரும்புகிறார்."
+  },
+  {
+    "quiz_date": "2027-09-28",
+    "sort_order": 3,
+    "question_en": "What will the Lord be to His people?",
+    "question_ta": "தம் மக்களுக்கு கர்த்தர் எப்படியிருப்பார்?",
+    "options_en": [
+      "A distant ruler",
+      "A powerless observer",
+      "Everlasting light",
+      "A temporary idol"
+    ],
+    "options_ta": [
+      "தூரத்திலிருக்கும் ஆளுநர்",
+      "வல்லமையற்ற பார்வையாளர்",
+      "நித்திய ஒளி",
+      "தற்காலிக விக்கிரகம்"
+    ],
+    "bible_reference": "Isaiah 60:19-20",
+    "correct_option": "C",
+    "explanation_en": "The Lord will be His people’s everlasting light.",
+    "explanation_ta": "கர்த்தர் தம் மக்களுக்கு நித்திய ஒளியாயிருப்பார்."
+  },
+  {
+    "quiz_date": "2027-09-28",
+    "sort_order": 4,
+    "question_en": "How are God’s thoughts and ways compared with ours?",
+    "question_ta": "நம்முடையவற்றுடன் ஒப்பிடும்போது தேவனுடைய எண்ணங்களும் வழிகளும் எப்படியுள்ளன?",
+    "options_en": [
+      "Dependent on our wisdom",
+      "Exactly the same",
+      "Lower than ours",
+      "Higher than ours"
+    ],
+    "options_ta": [
+      "நம் ஞானத்தைச் சார்ந்தவை",
+      "அப்படியே ஒரே மாதிரியானவை",
+      "நம்மைவிடத் தாழ்ந்தவை",
+      "நம்முடையவற்றைவிட உயர்ந்தவை"
+    ],
+    "bible_reference": "Isaiah 55:8-9",
+    "correct_option": "D",
+    "explanation_en": "God’s thoughts and ways are higher than human thoughts and ways.",
+    "explanation_ta": "தேவனுடைய எண்ணங்களும் வழிகளும் மனிதருடையவற்றைவிட உயர்ந்தவை."
+  },
+  {
+    "quiz_date": "2027-09-28",
+    "sort_order": 5,
+    "question_en": "Whom does God revive?",
+    "question_ta": "தேவன் எவர்களை உயிர்ப்பிக்கிறார்?",
+    "options_en": [
+      "The humble and contrite",
+      "The proud",
+      "Those trusting idols",
+      "Those rejecting correction"
+    ],
+    "options_ta": [
+      "தாழ்மையுள்ளவர்களையும் நொறுங்குண்டவர்களையும்",
+      "பெருமையுள்ளவர்களையும்",
+      "விக்கிரகங்களை நம்புகிறவர்களையும்",
+      "திருத்துதலை மறுப்பவர்களையும்"
+    ],
+    "bible_reference": "Isaiah 57:15",
+    "correct_option": "A",
+    "explanation_en": "God revives the spirit of the humble and contrite.",
+    "explanation_ta": "தாழ்மையுள்ளவர்களையும் நொறுங்குண்டவர்களையும் தேவன் உயிர்ப்பிக்கிறார்."
+  },
+  {
+    "quiz_date": "2027-09-29",
+    "sort_order": 1,
+    "question_en": "What is called the mystery of godliness?",
+    "question_ta": "பக்திக்குரிய இரகசியம் என்று எது அழைக்கப்படுகிறது?",
+    "options_en": [
+      "Human wisdom",
+      "Christ manifested in the flesh",
+      "Earthly power",
+      "Angels replacing Christ"
+    ],
+    "options_ta": [
+      "மனித ஞானம்",
+      "மாம்சத்தில் வெளிப்பட்ட கிறிஸ்து",
+      "உலக வல்லமை",
+      "கிறிஸ்துவுக்குப் பதிலாக வரும் தூதர்கள்"
+    ],
+    "bible_reference": "1 Timothy 3:16",
+    "correct_option": "B",
+    "explanation_en": "Paul summarizes godliness in the person and work of Christ.",
+    "explanation_ta": "கிறிஸ்துவின் நபரிலும் கிரியையிலும் பக்திக்குரிய இரகசியத்தைப் பவுல் சுருக்குகிறார்."
+  },
+  {
+    "quiz_date": "2027-09-29",
+    "sort_order": 2,
+    "question_en": "Which qualities should an overseer display?",
+    "question_ta": "கண்காணிப்பாளர் எந்தக் குணநலன்களைக் காட்ட வேண்டும்?",
+    "options_en": [
+      "Arrogance and quarrels",
+      "Greed and violence",
+      "Self-control and hospitality",
+      "Love of fame"
+    ],
+    "options_ta": [
+      "அகந்தையும் சண்டையும்",
+      "பேராசையும் வன்முறையும்",
+      "தெளிந்த புத்தியும் உபசரிக்கும் குணமும்",
+      "புகழாசை"
+    ],
+    "bible_reference": "1 Timothy 3:2-3",
+    "correct_option": "C",
+    "explanation_en": "Church leaders should display Christlike character.",
+    "explanation_ta": "சபைத் தலைவர்கள் கிறிஸ்துவைப் போன்ற குணநலன்களைக் காட்ட வேண்டும்."
+  },
+  {
+    "quiz_date": "2027-09-29",
+    "sort_order": 3,
+    "question_en": "What does Isaiah say the Lord regards?",
+    "question_ta": "கர்த்தர் எவர்களைக் கடாட்சிக்கிறார் என்று ஏசாயா கூறுகிறார்?",
+    "options_en": [
+      "Those boasting in power",
+      "The proud who trust riches",
+      "Those who despise His word",
+      "The humble who tremble at His word"
+    ],
+    "options_ta": [
+      "வல்லமையில் பெருமைபாராட்டுபவர்கள்",
+      "செல்வத்தை நம்பும் பெருமையுள்ளவர்கள்",
+      "அவருடைய வார்த்தையை அசட்டை செய்பவர்கள்",
+      "அவருடைய வார்த்தைக்குப் பயப்படும் தாழ்மையுள்ளவர்கள்"
+    ],
+    "bible_reference": "Isaiah 66:2",
+    "correct_option": "D",
+    "explanation_en": "God regards the humble and reverent.",
+    "explanation_ta": "தாழ்மையுடனும் பயபக்தியுடனும் இருப்பவர்களை தேவன் கடாட்சிக்கிறார்."
+  },
+  {
+    "quiz_date": "2027-09-29",
+    "sort_order": 4,
+    "question_en": "What will God create according to Isaiah?",
+    "question_ta": "ஏசாயாவின் தீர்க்கதரிசனத்தின்படி தேவன் எதைச் சிருஷ்டிப்பார்?",
+    "options_en": [
+      "New heavens and a new earth",
+      "A new empire of oppression",
+      "An endless war",
+      "A kingdom of idols"
+    ],
+    "options_ta": [
+      "புதிய வானங்களையும் புதிய பூமியையும்",
+      "ஒடுக்குமுறையின் புதிய பேரரசையும்",
+      "முடிவில்லாத யுத்தத்தையும்",
+      "விக்கிரகங்களின் ராஜ்யத்தையும்"
+    ],
+    "bible_reference": "Isaiah 65:17",
+    "correct_option": "A",
+    "explanation_en": "God promises a renewed creation.",
+    "explanation_ta": "புதிய சிருஷ்டிப்பை தேவன் வாக்குத்தத்தம் செய்கிறார்."
+  },
+  {
+    "quiz_date": "2027-09-29",
+    "sort_order": 5,
+    "question_en": "What will God’s word do when it goes out from His mouth?",
+    "question_ta": "தேவனுடைய வாயிலிருந்து புறப்படும் வார்த்தை என்ன செய்யும்?",
+    "options_en": [
+      "Always fail",
+      "Accomplish His purpose",
+      "Change with opinion",
+      "Accomplish nothing"
+    ],
+    "options_ta": [
+      "எப்போதும் தோல்வியடையும்",
+      "அவருடைய நோக்கத்தை நிறைவேற்றும்",
+      "கருத்துக்கு ஏற்ப மாறும்",
+      "எதையும் நிறைவேற்றாது"
+    ],
+    "bible_reference": "Isaiah 55:11",
+    "correct_option": "B",
+    "explanation_en": "God’s word will accomplish the purpose for which He sends it.",
+    "explanation_ta": "தேவன் அனுப்புகிற நோக்கத்தை அவருடைய வார்த்தை நிறைவேற்றும்."
+  },
+  {
+    "quiz_date": "2027-09-30",
+    "sort_order": 1,
+    "question_en": "What does Paul say about everything God created?",
+    "question_ta": "தேவன் உண்டாக்கின யாவையும் குறித்து பவுல் என்ன கூறுகிறார்?",
+    "options_en": [
+      "It is unimportant",
+      "It must all be rejected",
+      "It is good and received with thanksgiving",
+      "Only some is good"
+    ],
+    "options_ta": [
+      "அவை முக்கியமற்றவை",
+      "அனைத்தும் மறுக்கப்பட வேண்டும்",
+      "அவை நல்லவை; ஸ்தோத்திரத்தோடு ஏற்றுக்கொள்ளப்படுகின்றன",
+      "சில மட்டுமே நல்லவை"
+    ],
+    "bible_reference": "1 Timothy 4:4-5",
+    "correct_option": "C",
+    "explanation_en": "Everything God created is good and received with thanksgiving.",
+    "explanation_ta": "தேவன் உண்டாக்கின யாவும் நல்லவை; ஸ்தோத்திரத்தோடு ஏற்றுக்கொள்ளப்படுகின்றன."
+  },
+  {
+    "quiz_date": "2027-09-30",
+    "sort_order": 2,
+    "question_en": "In what should Timothy be an example to believers?",
+    "question_ta": "விசுவாசிகளுக்கு தீமோத்தேயு எவற்றில் மாதிரியாக இருக்க வேண்டும்?",
+    "options_en": [
+      "Argument and criticism",
+      "Wealth and popularity",
+      "Military strength",
+      "Speech, conduct, love, faith, and purity"
+    ],
+    "options_ta": [
+      "வாதமும் குறைகூறுதலும்",
+      "செல்வமும் புகழும்",
+      "இராணுவ வல்லமை",
+      "பேச்சு, நடக்கை, அன்பு, விசுவாசம், கற்பு"
+    ],
+    "bible_reference": "1 Timothy 4:12",
+    "correct_option": "D",
+    "explanation_en": "Timothy was to be an example in character and faith.",
+    "explanation_ta": "குணநலனிலும் விசுவாசத்திலும் தீமோத்தேயு மாதிரியாக இருக்க வேண்டும்."
+  },
+  {
+    "quiz_date": "2027-09-30",
+    "sort_order": 3,
+    "question_en": "What will the redeemed possess according to Isaiah?",
+    "question_ta": "மீட்கப்பட்டவர்கள் எதைப் பெற்றிருப்பார்கள் என்று ஏசாயா கூறுகிறார்?",
+    "options_en": [
+      "Everlasting joy",
+      "Temporary fame",
+      "Earthly kingdoms",
+      "Freedom from responsibility"
+    ],
+    "options_ta": [
+      "நித்திய மகிழ்ச்சி",
+      "தற்காலிகப் புகழ்",
+      "பூமிக்குரிய ராஜ்யங்கள்",
+      "பொறுப்புகளிலிருந்து விடுதலை"
+    ],
+    "bible_reference": "Isaiah 51:11",
+    "correct_option": "A",
+    "explanation_en": "The redeemed return with singing and everlasting joy.",
+    "explanation_ta": "மீட்கப்பட்டவர்கள் பாடலோடும் நித்திய மகிழ்ச்சியோடும் திரும்புவார்கள்."
+  },
+  {
+    "quiz_date": "2027-09-30",
+    "sort_order": 4,
+    "question_en": "What will the Lord do with death?",
+    "question_ta": "மரணத்தைக் குறித்து கர்த்தர் என்ன செய்வார்?",
+    "options_en": [
+      "Make it stronger",
+      "Swallow it up forever",
+      "Give it authority",
+      "Leave it unchanged"
+    ],
+    "options_ta": [
+      "அதை வலிமையாக்குவார்",
+      "அதை என்றென்றைக்கும் ஒழித்துக்கட்டுவார்",
+      "அதற்கு அதிகாரம் கொடுப்பார்",
+      "மாற்றமின்றி விடுவார்"
+    ],
+    "bible_reference": "Isaiah 25:8",
+    "correct_option": "B",
+    "explanation_en": "The Lord will swallow up death and wipe away tears.",
+    "explanation_ta": "கர்த்தர் மரணத்தை ஒழித்து கண்ணீரைத் துடைப்பார்."
+  },
+  {
+    "quiz_date": "2027-09-30",
+    "sort_order": 5,
+    "question_en": "What does Psalm 144 ask God to do?",
+    "question_ta": "சங்கீதம் 144-ல் தேவனிடம் என்ன வேண்டப்படுகிறது?",
+    "options_en": [
+      "Give fame",
+      "Build a palace",
+      "Rescue from powerful enemies",
+      "Remove the need to pray"
+    ],
+    "options_ta": [
+      "புகழ் கொடுக்க",
+      "அரண்மனை கட்ட",
+      "வலிமையான எதிரிகளிடமிருந்து விடுவிக்க",
+      "ஜெபத்தின் தேவையை நீக்க"
+    ],
+    "bible_reference": "Psalm 144:7-11",
+    "correct_option": "C",
+    "explanation_en": "The psalmist asks God for rescue from overwhelming enemies.",
+    "explanation_ta": "வலிமையான எதிரிகளிடமிருந்து விடுவிக்கும்படி சங்கீதக்காரன் தேவனிடம் வேண்டுகிறார்."
   }
 ]
