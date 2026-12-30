@@ -38024,24 +38024,24 @@
   {
     "quiz_date": "2027-12-15",
     "sort_order": 5,
-    "question_en": "What were the two witnesses compared to?",
-    "question_ta": "இரண்டு சாட்சிகள் எவற்றுக்கு ஒப்பிடப்பட்டார்கள்?",
+    "question_en": "What did the LORD promise to do for the remnant of Israel in Micah 2?",
+    "question_ta": "மீகா 2-ல் இஸ்ரவேலில் மீதியானவர்களுக்காக கர்த்தர் என்ன செய்வதாக வாக்குத்தத்தம் செய்தார்?",
     "options_en": [
-      "Two rivers and mountains",
-      "Two olive trees and two lampstands",
-      "Two kings and armies",
-      "Two scrolls and trumpets"
+      "Scatter them among the nations",
+      "Gather them together like sheep in a fold",
+      "Send them back to Egypt",
+      "Make them serve the king of Assyria"
     ],
     "options_ta": [
-      "இரண்டு நதிகளும் மலைகளும்",
-      "இரண்டு ஒலிவமரங்களுக்கும் இரண்டு குத்துவிளக்குகளுக்கும்",
-      "இரண்டு ராஜாக்களும் படைகளும்",
-      "இரண்டு சுருள்களும் எக்காளங்களும்"
+      "அவர்களை ஜாதிகளுக்குள்ளே சிதறடிப்பார்",
+      "ஆட்டுமந்தையைப் பட்டியில் சேர்ப்பதுபோல் அவர்களை ஒன்றாகக் கூட்டுவார்",
+      "அவர்களை மீண்டும் எகிப்துக்கு அனுப்புவார்",
+      "அசீரியாவின் ராஜாவுக்கு அவர்களைச் சேவை செய்யச் செய்வார்"
     ],
     "correct_option": "B",
-    "bible_reference": "Revelation 11:3-4",
-    "explanation_en": "The witnesses are symbolically described as olive trees and lampstands.",
-    "explanation_ta": "இரண்டு சாட்சிகள் ஒலிவமரங்களாகவும் குத்துவிளக்குகளாகவும் அடையாளப்படுத்தப்படுகிறார்கள்.",
+    "bible_reference": "Micah 2:12",
+    "explanation_en": "The LORD promised to gather Jacob's remnant together like a flock in its fold.",
+    "explanation_ta": "யாக்கோபில் மீதியானவர்களைத் தங்கள் பட்டியில் சேர்க்கப்பட்ட மந்தையைப்போல் ஒன்றாகக் கூட்டுவதாக கர்த்தர் வாக்குத்தத்தம் செய்தார்.",
     "published": false
   },
   {
