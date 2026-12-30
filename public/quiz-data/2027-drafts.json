@@ -31823,5 +31823,775 @@
     "bible_reference": "Proverbs 5:5–6",
     "explanation_en": "Her path leads downward and does not lead to life.",
     "explanation_ta": "அவளுடைய பாதை கீழ்நோக்கிச் செல்கிறது; அது ஜீவனுக்கு வழிநடத்தாது."
+  },
+  {
+    "quiz_date": "2027-10-22",
+    "sort_order": 1,
+    "question_en": "What does Hebrews say God promised to Abraham?",
+    "question_ta": "ஆபிரகாமுக்கு தேவன் என்ன வாக்குத்தத்தம் செய்தார் என்று எபிரெயர் கூறுகிறது?",
+    "options_en": [
+      "To make him a king",
+      "To make him a priest",
+      "To give him Egypt",
+      "To bless him and multiply him"
+    ],
+    "options_ta": [
+      "அவனை ராஜாவாக்குவதாக",
+      "அவனை ஆசாரியனாக்குவதாக",
+      "எகிப்தைக் கொடுப்பதாக",
+      "அவனை ஆசீர்வதித்து பெருகப்பண்ணுவதாக"
+    ],
+    "correct_option": "D",
+    "bible_reference": "Hebrews 6:13–14",
+    "explanation_en": "God swore by Himself and promised to bless and multiply Abraham.",
+    "explanation_ta": "தேவன் தம்மையே சாட்சியாக வைத்து ஆபிரகாமை ஆசீர்வதித்து பெருகப்பண்ணுவதாக வாக்குத்தத்தம் செய்தார்."
+  },
+  {
+    "quiz_date": "2027-10-22",
+    "sort_order": 2,
+    "question_en": "What hope is described as an anchor for the soul?",
+    "question_ta": "ஆத்துமாவுக்கு நங்கூரமாக எது வர்ணிக்கப்படுகிறது?",
+    "options_en": [
+      "Earthly riches",
+      "Human wisdom",
+      "Hope that enters behind the veil",
+      "Political power"
+    ],
+    "options_ta": [
+      "உலகச் செல்வம்",
+      "மனித ஞானம்",
+      "திரைக்குள்ளாகப் பிரவேசிக்கும் நம்பிக்கை",
+      "அரசியல் வல்லமை"
+    ],
+    "correct_option": "C",
+    "bible_reference": "Hebrews 6:19",
+    "explanation_en": "Our hope in God's promise is firm and secure like an anchor.",
+    "explanation_ta": "தேவனுடைய வாக்குத்தத்தத்திலுள்ள நம்பிக்கை ஆத்துமாவுக்கு உறுதியான நங்கூரம்போல் இருக்கிறது."
+  },
+  {
+    "quiz_date": "2027-10-22",
+    "sort_order": 3,
+    "question_en": "Who was taken captive when Ishmael attacked Gedaliah's gathering?",
+    "question_ta": "கெதலியாவின் கூட்டத்தின்மேல் இஸ்மவேல் தாக்கியபோது யார் சிறைபிடிக்கப்பட்டார்கள்?",
+    "options_en": [
+      "The Egyptian army",
+      "The Babylonian king",
+      "The people staying with Gedaliah",
+      "The priests in Jerusalem"
+    ],
+    "options_ta": [
+      "எகிப்திய சேனை",
+      "பாபிலோன் ராஜா",
+      "கெதலியாவுடன் தங்கியிருந்த மக்கள்",
+      "எருசலேமிலிருந்த ஆசாரியர்கள்"
+    ],
+    "correct_option": "C",
+    "bible_reference": "Jeremiah 41:1–10",
+    "explanation_en": "Ishmael attacked Gedaliah and took many people captive.",
+    "explanation_ta": "இஸ்மவேல் கெதலியாவையும் அவருடன் இருந்தவர்களையும் தாக்கி அநேகரைச் சிறைபிடித்தான்."
+  },
+  {
+    "quiz_date": "2027-10-22",
+    "sort_order": 4,
+    "question_en": "What did Johanan want to do after rescuing the captives?",
+    "question_ta": "சிறைபிடிக்கப்பட்டவர்களை மீட்டபின் யோகனான் என்ன செய்ய விரும்பினான்?",
+    "options_en": [
+      "Return to Babylon",
+      "Build a new temple",
+      "Crown himself king",
+      "Go to Egypt for safety"
+    ],
+    "options_ta": [
+      "பாபிலோனுக்குத் திரும்ப",
+      "புதிய ஆலயத்தைக் கட்ட",
+      "தன்னை ராஜாவாக்க",
+      "பாதுகாப்பிற்காக எகிப்துக்குச் செல்ல"
+    ],
+    "correct_option": "D",
+    "bible_reference": "Jeremiah 41:11–18",
+    "explanation_en": "Johanan gathered the people and considered going to Egypt because of fear of the Chaldeans.",
+    "explanation_ta": "கல்தேயருக்குப் பயந்து யோகனான் மக்களைச் சேர்த்து எகிப்துக்குச் செல்ல எண்ணினான்."
+  },
+  {
+    "quiz_date": "2027-10-22",
+    "sort_order": 5,
+    "question_en": "What did Jeremiah tell the people when they asked him to seek God's direction?",
+    "question_ta": "தேவனுடைய வழிநடத்துதலைக் கேட்கும்படி மக்கள் கேட்டபோது எரேமியா என்ன கூறினார்?",
+    "options_en": [
+      "They must ask Egypt",
+      "They should choose by lot",
+      "He would pray and tell them God's answer",
+      "They should return to Jerusalem immediately"
+    ],
+    "options_ta": [
+      "எகிப்திடம் கேட்க வேண்டும்",
+      "சீட்டுப்போட்டு தீர்மானிக்க வேண்டும்",
+      "அவர் ஜெபித்து தேவனுடைய பதிலை அறிவிப்பார்",
+      "உடனே எருசலேமுக்குத் திரும்ப வேண்டும்"
+    ],
+    "correct_option": "C",
+    "bible_reference": "Jeremiah 42:1–4",
+    "explanation_en": "Jeremiah agreed to pray to the Lord and faithfully report the answer.",
+    "explanation_ta": "கர்த்தரிடத்தில் ஜெபித்து கிடைக்கும் பதிலை உண்மையுடன் அறிவிப்பதாக எரேமியா ஒப்புக்கொண்டார்."
+  },
+  {
+    "quiz_date": "2027-10-23",
+    "sort_order": 1,
+    "question_en": "What did Jeremiah hide in the clay pavement at Tahpanhes?",
+    "question_ta": "தக்பானேசிலுள்ள செங்கல் தளத்தில் எரேமியா எதை மறைத்துவைத்தார்?",
+    "options_en": [
+      "Temple vessels",
+      "A scroll",
+      "Stones",
+      "A silver cup"
+    ],
+    "options_ta": [
+      "ஆலயப் பாத்திரங்களை",
+      "ஒரு சுருளை",
+      "கற்களை",
+      "ஒரு வெள்ளிக் கிண்ணத்தை"
+    ],
+    "correct_option": "C",
+    "bible_reference": "Jeremiah 43:8–10",
+    "explanation_en": "Jeremiah buried large stones in the clay pavement, declaring that Nebuchadnezzar would set his throne there.",
+    "explanation_ta": "நேபுகாத்நேச்சார் அங்கே தன் சிங்காசனத்தை வைப்பான் என்று அறிவித்து எரேமியா பெரிய கற்களைச் செங்கல் தளத்தில் புதைத்தார்."
+  },
+  {
+    "quiz_date": "2027-10-23",
+    "sort_order": 2,
+    "question_en": "What did Jeremiah announce would happen to the sacred pillars and obelisks of Egypt?",
+    "question_ta": "எகிப்தின் சிலைகளுக்கும் தூண்களுக்கும் என்ன சம்பவிக்கும் என்று எரேமியா அறிவித்தார்?",
+    "options_en": [
+      "They would be carried to Jerusalem",
+      "They would be burned and broken",
+      "They would become places of worship",
+      "They would be protected by Pharaoh"
+    ],
+    "options_ta": [
+      "எருசலேமுக்குக் கொண்டுசெல்லப்படும்",
+      "அவை எரிக்கப்பட்டு உடைக்கப்படும்",
+      "அவை ஆராதனை இடங்களாகும்",
+      "பார்வோனால் பாதுகாக்கப்படும்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Jeremiah 43:12–13",
+    "explanation_en": "The Lord would set fire to the temples of Egypt's gods, and their sacred pillars would be broken.",
+    "explanation_ta": "எகிப்தின் தேவர்களுடைய கோவில்களுக்குத் தீ வைப்பதாகவும் அவற்றின் தூண்கள் உடைக்கப்படும் என்றும் கர்த்தர் கூறினார்."
+  },
+  {
+    "quiz_date": "2027-10-23",
+    "sort_order": 3,
+    "question_en": "To whom did the people in Egypt say they had offered incense and drink offerings?",
+    "question_ta": "எகிப்திலிருந்த மக்கள் யாருக்கு தூபங்காட்டி பானபலிகளைச் செலுத்தியதாகக் கூறினார்கள்?",
+    "options_en": [
+      "The king of Babylon",
+      "The God of Israel",
+      "The Queen of Heaven",
+      "The prophet Jeremiah"
+    ],
+    "options_ta": [
+      "பாபிலோன் ராஜாவுக்கு",
+      "இஸ்ரவேலின் தேவனுக்கு",
+      "வானராக்கிக்கி",
+      "எரேமியா தீர்க்கதரிசிக்கு"
+    ],
+    "correct_option": "C",
+    "bible_reference": "Jeremiah 44:15–19",
+    "explanation_en": "The people claimed they had worshipped the Queen of Heaven and blamed their troubles on stopping that practice.",
+    "explanation_ta": "வானராக்கியை வணங்கியதாகவும் அதை நிறுத்தியதால் தங்களுக்கு துன்பம் வந்ததாகவும் மக்கள் கூறினார்கள்."
+  },
+  {
+    "quiz_date": "2027-10-23",
+    "sort_order": 4,
+    "question_en": "What small creature does Proverbs 6 tell the lazy person to observe?",
+    "question_ta": "சோம்பேறி எதைப் பார்த்து கற்றுக்கொள்ளும்படி நீதிமொழிகள் 6 கூறுகிறது?",
+    "options_en": [
+      "The dove",
+      "The eagle",
+      "The lion",
+      "The ant"
+    ],
+    "options_ta": [
+      "புறாவை",
+      "கழுகை",
+      "சிங்கத்தை",
+      "எறும்பை"
+    ],
+    "correct_option": "D",
+    "bible_reference": "Proverbs 6:6–8",
+    "explanation_en": "The ant works diligently and prepares its food without needing a ruler to command it.",
+    "explanation_ta": "எறும்பு தலைவன் இல்லாமலேயே சுறுசுறுப்பாக உழைத்து தனக்கான உணவை ஆயத்தப்படுத்துகிறது."
+  },
+  {
+    "quiz_date": "2027-10-24",
+    "sort_order": 1,
+    "question_en": "How does Proverbs describe wisdom to a young person?",
+    "question_ta": "இளைஞனுக்கு ஞானத்தை எவ்வாறு கருதும்படி நீதிமொழிகள் அறிவுறுத்துகிறது?",
+    "options_en": [
+      "As an enemy",
+      "As a stranger",
+      "As a sister and close companion",
+      "As a burden"
+    ],
+    "options_ta": [
+      "சத்துருவாக",
+      "அந்நியராக",
+      "சகோதரியாகவும் நெருங்கிய தோழியாகவும்",
+      "பாரமாக"
+    ],
+    "correct_option": "C",
+    "bible_reference": "Proverbs 7:4",
+    "explanation_en": "The proverb urges the reader to call wisdom a sister and understanding a close relative.",
+    "explanation_ta": "ஞானத்தைச் சகோதரியாகவும் புத்தியை நெருங்கிய உறவினராகவும் அழைக்கும்படி நீதிமொழி அறிவுறுத்துகிறது."
+  },
+  {
+    "quiz_date": "2027-10-24",
+    "sort_order": 2,
+    "question_en": "What did Abraham give Melchizedek?",
+    "question_ta": "ஆபிரகாம் மெல்கிசேதேக்குக்கு எதைக் கொடுத்தான்?",
+    "options_en": [
+      "A lamb",
+      "A crown",
+      "A tenth of everything",
+      "A silver cup"
+    ],
+    "options_ta": [
+      "ஒரு ஆட்டுக்குட்டி",
+      "ஒரு கிரீடம்",
+      "எல்லாவற்றிலும் பத்தில் ஒரு பங்கு",
+      "ஒரு வெள்ளிக் கிண்ணம்"
+    ],
+    "correct_option": "C",
+    "bible_reference": "Hebrews 7:1–2",
+    "explanation_en": "Abraham gave Melchizedek a tenth of the spoils.",
+    "explanation_ta": "ஆபிரகாம் கொள்ளைப்பொருளில் பத்தில் ஒரு பங்கை மெல்கிசேதேக்குக்குக் கொடுத்தான்."
+  },
+  {
+    "quiz_date": "2027-10-24",
+    "sort_order": 3,
+    "question_en": "What did Jeremiah's scribe Baruch complain about?",
+    "question_ta": "எரேமியாவின் எழுத்தரான பாரூக் எதைக்குறித்து முறையிட்டான்?",
+    "options_en": [
+      "His lack of honour",
+      "The loss of his family",
+      "The destruction of the temple",
+      "His sorrow and weariness"
+    ],
+    "options_ta": [
+      "தனக்குக் கனமில்லாததை",
+      "குடும்பத்தை இழந்ததை",
+      "ஆலயம் அழிக்கப்பட்டதை",
+      "தன் துக்கத்தையும் சோர்வையும்"
+    ],
+    "correct_option": "D",
+    "bible_reference": "Jeremiah 45:1–3",
+    "explanation_en": "Baruch spoke of his sorrow and exhaustion during difficult days.",
+    "explanation_ta": "கடினமான நாட்களில் தன் துக்கத்தையும் சோர்வையும் குறித்து பாரூக் கூறினான்."
+  },
+  {
+    "quiz_date": "2027-10-24",
+    "sort_order": 4,
+    "question_en": "Which nation was the subject of Jeremiah's prophecy in chapter 46?",
+    "question_ta": "எரேமியா 46-ல் யாரைக்குறித்த தீர்க்கதரிசனம் கூறப்பட்டது?",
+    "options_en": [
+      "Edom",
+      "Moab",
+      "Ammon",
+      "Egypt"
+    ],
+    "options_ta": [
+      "ஏதோம்",
+      "மோவாப்",
+      "அம்மோன்",
+      "எகிப்து"
+    ],
+    "correct_option": "D",
+    "bible_reference": "Jeremiah 46:1–2",
+    "explanation_en": "The chapter begins with the word of the Lord concerning Egypt and its army.",
+    "explanation_ta": "இந்த அதிகாரம் எகிப்தையும் அதன் சேனையையும் குறித்த கர்த்தருடைய வார்த்தையுடன் தொடங்குகிறது."
+  },
+  {
+    "quiz_date": "2027-10-24",
+    "sort_order": 5,
+    "question_en": "What does Proverbs urge the reader to keep and treasure?",
+    "question_ta": "எதைக் காத்து பொக்கிஷமாக வைத்துக்கொள்ளும்படி நீதிமொழிகள் அறிவுறுத்துகிறது?",
+    "options_en": [
+      "The commandments and teaching",
+      "The wealth of nations",
+      "The praise of people",
+      "The traditions of kings"
+    ],
+    "options_ta": [
+      "கற்பனைகளையும் போதகத்தையும்",
+      "ஜாதிகளின் செல்வத்தையும்",
+      "மக்களின் புகழையும்",
+      "ராஜாக்களின் பாரம்பரியங்களையும்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Proverbs 7:1–3",
+    "explanation_en": "The reader is urged to keep the commandments and treasure the teaching as something precious.",
+    "explanation_ta": "கற்பனைகளைக் கைக்கொண்டு போதகத்தை விலையேறப்பெற்ற ஒன்றைப்போலப் பொக்கிஷமாக வைக்கும்படி அறிவுறுத்தப்படுகிறது."
+  },
+  {
+    "quiz_date": "2027-10-25",
+    "sort_order": 1,
+    "question_en": "What is the main promise of the new covenant in Hebrews 8?",
+    "question_ta": "எபிரெயர் 8-ல் புதிய உடன்படிக்கையின் முக்கிய வாக்குத்தத்தம் என்ன?",
+    "options_en": [
+      "A larger earthly kingdom",
+      "A rebuilt city",
+      "God writes His laws in their minds and hearts",
+      "A permanent human priesthood"
+    ],
+    "options_ta": [
+      "பெரிய பூமிக்குரிய ராஜ்யம்",
+      "மீண்டும் கட்டப்பட்ட பட்டணம்",
+      "தேவன் தமது நியாயப்பிரமாணங்களை மனதிலும் இருதயத்திலும் எழுதுகிறார்",
+      "நிலையான மனித ஆசாரியத்துவம்"
+    ],
+    "correct_option": "C",
+    "bible_reference": "Hebrews 8:10",
+    "explanation_en": "God promises to put His laws in His people's minds and write them on their hearts.",
+    "explanation_ta": "தமது நியாயப்பிரமாணங்களை மக்களின் மனதில் வைத்து இருதயங்களில் எழுதுவதாக தேவன் வாக்குக்கொடுக்கிறார்."
+  },
+  {
+    "quiz_date": "2027-10-25",
+    "sort_order": 2,
+    "question_en": "What does Jesus' better covenant establish?",
+    "question_ta": "இயேசுவின் மேன்மையான உடன்படிக்கை எதை நிலைநாட்டுகிறது?",
+    "options_en": [
+      "A better ministry and better promises",
+      "An earthly throne",
+      "A return to animal sacrifices",
+      "A human kingdom"
+    ],
+    "options_ta": [
+      "மேன்மையான ஊழியத்தையும் மேன்மையான வாக்குத்தத்தங்களையும்",
+      "ஒரு பூமிக்குரிய சிங்காசனத்தை",
+      "மிருகபலிகளுக்குத் திரும்புதலை",
+      "ஒரு மனித ராஜ்யத்தை"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Hebrews 8:6",
+    "explanation_en": "Jesus is mediator of a better covenant established on better promises.",
+    "explanation_ta": "மேன்மையான வாக்குத்தத்தங்களின்மேல் நிலைநிறுத்தப்பட்ட சிறந்த உடன்படிக்கையின் மத்தியஸ்தர் இயேசு."
+  },
+  {
+    "quiz_date": "2027-10-25",
+    "sort_order": 3,
+    "question_en": "What does Jeremiah say about Moab's pride?",
+    "question_ta": "மோவாபின் அகந்தையைக்குறித்து எரேமியா என்ன கூறுகிறார்?",
+    "options_en": [
+      "It would make Moab secure forever",
+      "It had deceived Moab",
+      "It would bring Moab peace",
+      "It would make Moab ruler of nations"
+    ],
+    "options_ta": [
+      "அது மோவாபை என்றென்றும் பாதுகாப்பாக வைக்கும்",
+      "அது மோவாபை வஞ்சித்தது",
+      "அது மோவாபுக்கு சமாதானத்தைக் கொண்டுவரும்",
+      "அது மோவாபை ஜாதிகளுக்கு ஆளுநராக்கும்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Jeremiah 48:29–30",
+    "explanation_en": "Jeremiah describes Moab's pride and arrogance, which would not protect it from the Lord's judgment.",
+    "explanation_ta": "மோவாபின் பெருமையையும் அகந்தையையும் எரேமியா குறிப்பிடுகிறார்; அவை கர்த்தருடைய நியாயத்தீர்ப்பிலிருந்து அதைக் காக்காது."
+  },
+  {
+    "quiz_date": "2027-10-25",
+    "sort_order": 4,
+    "question_en": "What were the people of Dibon told to do?",
+    "question_ta": "தீபோனின் மக்களிடம் என்ன செய்யும்படி கூறப்பட்டது?",
+    "options_en": [
+      "Flee and save their lives",
+      "Build a new temple",
+      "Return to Egypt",
+      "Join Jerusalem's army"
+    ],
+    "options_ta": [
+      "தப்பி ஓடி தங்கள் ஜீவனைக் காத்துக்கொள்ள",
+      "புதிய ஆலயத்தைக் கட்ட",
+      "எகிப்துக்குத் திரும்ப",
+      "எருசலேமின் சேனையில் சேர"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Jeremiah 48:18–19",
+    "explanation_en": "The inhabitants of Dibon are warned to come down from their glory and listen to the report of the coming danger.",
+    "explanation_ta": "தீபோனின் குடிகள் தங்கள் மகிமையிலிருந்து இறங்கி வந்து வரப்போகும் ஆபத்தைக் குறித்த செய்தியைக் கேட்கும்படி எச்சரிக்கப்படுகிறார்கள்."
+  },
+  {
+    "quiz_date": "2027-10-25",
+    "sort_order": 5,
+    "question_en": "What does God promise concerning the sins of His people?",
+    "question_ta": "தம்முடைய மக்களின் பாவங்களைக்குறித்து தேவன் என்ன வாக்குக்கொடுக்கிறார்?",
+    "options_en": [
+      "He will remember them forever",
+      "He will remember their sins and lawless deeds no more",
+      "He will leave them without hope",
+      "He will count them against their children"
+    ],
+    "options_ta": [
+      "அவற்றை என்றென்றும் நினைவுகூருவார்",
+      "அவர்களுடைய பாவங்களையும் அக்கிரமங்களையும் இனி நினைவுகூரமாட்டார்",
+      "அவர்களை நம்பிக்கையின்றி விட்டுவிடுவார்",
+      "அவற்றை அவர்களுடைய பிள்ளைகளின்மேல் சுமத்துவார்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Hebrews 8:12",
+    "explanation_en": "Under the new covenant, God promises mercy and says He will remember His people's sins no more.",
+    "explanation_ta": "புதிய உடன்படிக்கையின்கீழ் தேவன் இரக்கமாயிருந்து தம்முடைய மக்களின் பாவங்களை இனி நினைவுகூரமாட்டேன் என்று வாக்குக்கொடுக்கிறார்."
+  },
+  {
+    "quiz_date": "2027-10-26",
+    "sort_order": 1,
+    "question_en": "What did the Lord say He would do to the wall of Damascus?",
+    "question_ta": "தமஸ்குவின் மதிலுக்கு என்ன செய்வதாக கர்த்தர் கூறினார்?",
+    "options_en": [
+      "Strengthen it forever",
+      "Make it higher",
+      "Turn it into a temple",
+      "Kindle a fire in it"
+    ],
+    "options_ta": [
+      "அதை என்றென்றும் பலப்படுத்துவார்",
+      "அதை உயரமாக்குவார்",
+      "அதை ஆலயமாக மாற்றுவார்",
+      "அதில் நெருப்பு மூட்டுவார்"
+    ],
+    "correct_option": "D",
+    "bible_reference": "Jeremiah 49:27",
+    "explanation_en": "The Lord declared that He would kindle a fire in the wall of Damascus, consuming the palaces of Ben-hadad.",
+    "explanation_ta": "தமஸ்குவின் மதிலில் நெருப்பு மூட்டி பெனாதாத்தின் அரமனைகளை அழிப்பதாக கர்த்தர் அறிவித்தார்."
+  },
+  {
+    "quiz_date": "2027-10-26",
+    "sort_order": 2,
+    "question_en": "What is said about Babylon's idols?",
+    "question_ta": "பாபிலோனின் விக்கிரகங்களைக்குறித்து என்ன கூறப்படுகிறது?",
+    "options_en": [
+      "They are confused and terrified",
+      "They give life to everyone",
+      "They can save Babylon",
+      "They will rule the nations"
+    ],
+    "options_ta": [
+      "அவை கலங்கி பயப்படுகின்றன",
+      "அவை எல்லோருக்கும் ஜீவன் கொடுக்கின்றன",
+      "அவை பாபிலோனை இரட்சிக்க முடியும்",
+      "அவை ஜாதிகளை ஆளும்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Jeremiah 50:2",
+    "explanation_en": "Babylon's idols are put to shame and its images are shattered.",
+    "explanation_ta": "பாபிலோனின் விக்கிரகங்கள் வெட்கப்படுத்தப்பட்டு அதன் சிலைகள் உடைக்கப்படும்."
+  },
+  {
+    "quiz_date": "2027-10-26",
+    "sort_order": 3,
+    "question_en": "What does Proverbs say about wisdom's value?",
+    "question_ta": "ஞானத்தின் மதிப்பைக்குறித்து நீதிமொழிகள் என்ன கூறுகிறது?",
+    "options_en": [
+      "It is less than silver",
+      "It is better than riches and precious things",
+      "It is useful only to kings",
+      "It can be bought in markets"
+    ],
+    "options_ta": [
+      "அது வெள்ளியைவிடக் குறைவானது",
+      "அது செல்வத்தையும் விலையுயர்ந்த பொருட்களையும் விட மேலானது",
+      "அது ராஜாக்களுக்கு மட்டுமே பயனுள்ளது",
+      "அதை சந்தையில் வாங்கலாம்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Proverbs 8:10–11",
+    "explanation_en": "Wisdom is more valuable than silver, gold, and precious jewels.",
+    "explanation_ta": "ஞானம் வெள்ளி, பொன், விலையுயர்ந்த இரத்தினங்கள் ஆகியவற்றைவிட மேலானது."
+  },
+  {
+    "quiz_date": "2027-10-26",
+    "sort_order": 4,
+    "question_en": "Who is the source of wisdom and understanding in Proverbs 8?",
+    "question_ta": "நீதிமொழிகள் 8-ன்படி ஞானமும் புத்தியும் எங்கிருந்து வருகிறது?",
+    "options_en": [
+      "Babylon's rulers",
+      "Military leaders",
+      "The marketplace",
+      "The Lord's wisdom"
+    ],
+    "options_ta": [
+      "பாபிலோனின் ஆட்சியாளர்கள்",
+      "இராணுவத் தலைவர்கள்",
+      "சந்தை",
+      "கர்த்தருடைய ஞானம்"
+    ],
+    "correct_option": "D",
+    "bible_reference": "Proverbs 8:12–14",
+    "explanation_en": "Wisdom speaks of prudence, knowledge, discretion, counsel, and strength.",
+    "explanation_ta": "ஞானம் விவேகம், அறிவு, யோசனை, ஆலோசனை, வல்லமை ஆகியவற்றைக் கொண்டிருக்கிறது."
+  },
+  {
+    "quiz_date": "2027-10-26",
+    "sort_order": 5,
+    "question_en": "What had deceived Edom, according to Jeremiah?",
+    "question_ta": "எரேமியாவின்படி ஏதோமை வஞ்சித்தது எது?",
+    "options_en": [
+      "Its pride",
+      "Its poverty",
+      "Its friendship with Judah",
+      "Its lack of cities"
+    ],
+    "options_ta": [
+      "அதன் அகந்தை",
+      "அதன் வறுமை",
+      "யூதாவுடனான நட்பு",
+      "அதற்குப் பட்டணங்கள் இல்லாதது"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Jeremiah 49:16",
+    "explanation_en": "Edom's terror and pride deceived it, though its high dwelling could not protect it.",
+    "explanation_ta": "ஏதோமின் பயங்கரமும் அகந்தையும் அதை வஞ்சித்தன; உயரமான வாசஸ்தலம் அதைக் காக்க முடியாது."
+  },
+  {
+    "quiz_date": "2027-10-27",
+    "sort_order": 1,
+    "question_en": "What did Christ obtain through His own blood?",
+    "question_ta": "தமது சொந்த இரத்தத்தினால் கிறிஸ்து எதைப் பெற்றார்?",
+    "options_en": [
+      "An earthly kingdom",
+      "Eternal redemption",
+      "A human crown",
+      "A temporary priesthood"
+    ],
+    "options_ta": [
+      "பூமிக்குரிய ராஜ்யம்",
+      "நித்திய மீட்பு",
+      "மனித கிரீடம்",
+      "தற்காலிக ஆசாரியத்துவம்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Hebrews 9:11–12",
+    "explanation_en": "Christ entered the heavenly sanctuary by His own blood, obtaining eternal redemption.",
+    "explanation_ta": "கிறிஸ்து தமது சொந்த இரத்தத்தினாலே பரலோகப் பரிசுத்த ஸ்தலத்தில் பிரவேசித்து நித்திய மீட்பைப் பெற்றார்."
+  },
+  {
+    "quiz_date": "2027-10-27",
+    "sort_order": 2,
+    "question_en": "According to Hebrews 9, how often did Christ offer Himself?",
+    "question_ta": "எபிரெயர் 9-ன்படி கிறிஸ்து எத்தனைமுறை தம்மை ஒப்புக்கொடுத்தார்?",
+    "options_en": [
+      "Every year",
+      "Every month",
+      "Once for all",
+      "Every Sabbath"
+    ],
+    "options_ta": [
+      "ஒவ்வொரு ஆண்டும்",
+      "ஒவ்வொரு மாதமும்",
+      "ஒரேதரம்",
+      "ஒவ்வொரு ஓய்வுநாளும்"
+    ],
+    "correct_option": "C",
+    "bible_reference": "Hebrews 9:24–28",
+    "explanation_en": "Christ appeared once to put away sin by the sacrifice of Himself.",
+    "explanation_ta": "தம்மையே பலியாகச் செலுத்தி பாவத்தைப் போக்கும்படி கிறிஸ்து ஒரேதரம் வெளிப்பட்டார்."
+  },
+  {
+    "quiz_date": "2027-10-27",
+    "sort_order": 3,
+    "question_en": "What did Jeremiah do after receiving the scroll from Seraiah?",
+    "question_ta": "செராயாவிடமிருந்து சுருளைப் பெற்றபின் எரேமியா என்ன செய்தார்?",
+    "options_en": [
+      "He told him to read it in Babylon and throw it into the Euphrates",
+      "He hid it in the temple",
+      "He burned it in Jerusalem",
+      "He gave it to Pharaoh"
+    ],
+    "options_ta": [
+      "பாபிலோனில் அதை வாசித்து ஐபிராத்தில் எறியும்படி கூறினார்",
+      "ஆலயத்தில் மறைத்தார்",
+      "எருசலேமில் எரித்தார்",
+      "பார்வோனிடம் கொடுத்தார்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Jeremiah 51:59–64",
+    "explanation_en": "Seraiah was to read the words against Babylon and then throw the scroll into the river.",
+    "explanation_ta": "பாபிலோனுக்கு விரோதமான வார்த்தைகளை வாசித்தபின் சுருளை நதியில் எறியும்படி செராயாவிடம் கூறப்பட்டது."
+  },
+  {
+    "quiz_date": "2027-10-27",
+    "sort_order": 4,
+    "question_en": "What happened to Jerusalem's temple vessels after the city fell?",
+    "question_ta": "பட்டணம் வீழ்ந்தபின் எருசலேமின் ஆலயப் பாத்திரங்களுக்கு என்ன நடந்தது?",
+    "options_en": [
+      "They were buried nearby",
+      "They were given to Egypt",
+      "They were melted in the city",
+      "They were taken to Babylon"
+    ],
+    "options_ta": [
+      "அருகில் புதைக்கப்பட்டன",
+      "எகிப்துக்குக் கொடுக்கப்பட்டன",
+      "பட்டணத்தில் உருக்கப்பட்டன",
+      "பாபிலோனுக்குக் கொண்டுசெல்லப்பட்டன"
+    ],
+    "correct_option": "D",
+    "bible_reference": "Jeremiah 52:17–23",
+    "explanation_en": "The Babylonians broke and carried away the bronze items from the temple.",
+    "explanation_ta": "பாபிலோனியர் ஆலயத்திலிருந்த வெண்கலப் பொருட்களை உடைத்து எடுத்துச் சென்றார்கள்."
+  },
+  {
+    "quiz_date": "2027-10-27",
+    "sort_order": 5,
+    "question_en": "What happened to Jehoiachin after many years in Babylonian captivity?",
+    "question_ta": "பாபிலோன் சிறையிருப்பில் பல ஆண்டுகளுக்குப் பின் யோயாக்கீனுக்கு என்ன நடந்தது?",
+    "options_en": [
+      "He was executed",
+      "He was released and honoured by the Babylonian king",
+      "He returned to rule Jerusalem",
+      "He became a priest"
+    ],
+    "options_ta": [
+      "அவர் கொல்லப்பட்டார்",
+      "விடுவிக்கப்பட்டு பாபிலோன் ராஜாவால் கனப்படுத்தப்பட்டார்",
+      "எருசலேமை ஆளத் திரும்பினார்",
+      "ஆசாரியரானார்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Jeremiah 52:31–34",
+    "explanation_en": "Evil-Merodach released Jehoiachin and gave him a place of honour.",
+    "explanation_ta": "ஏவில் மெரொதாக் யோயாக்கீனை விடுவித்து அவனுக்கு கனமான இடத்தைக் கொடுத்தான்."
+  },
+  {
+    "quiz_date": "2027-10-28",
+    "sort_order": 1,
+    "question_en": "What gives believers confidence to enter the Most Holy Place?",
+    "question_ta": "மகா பரிசுத்த ஸ்தலத்தில் பிரவேசிக்க விசுவாசிகளுக்கு எது தைரியம் அளிக்கிறது?",
+    "options_en": [
+      "Their good works",
+      "The blood of Jesus",
+      "Their family heritage",
+      "The temple sacrifices"
+    ],
+    "options_ta": [
+      "அவர்களுடைய நற்செயல்கள்",
+      "இயேசுவின் இரத்தம்",
+      "குடும்பப் பாரம்பரியம்",
+      "ஆலயப் பலிகள்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Hebrews 10:19–22",
+    "explanation_en": "Through Jesus' blood and His new and living way, believers may draw near to God.",
+    "explanation_ta": "இயேசுவின் இரத்தத்தினாலும் அவர் திறந்த புதிய ஜீவனுள்ள வழியினாலும் விசுவாசிகள் தேவனிடத்தில் சேரலாம்."
+  },
+  {
+    "quiz_date": "2027-10-28",
+    "sort_order": 2,
+    "question_en": "What should believers not forsake, according to Hebrews 10?",
+    "question_ta": "எபிரெயர் 10-ன்படி விசுவாசிகள் எதை விட்டுவிடக்கூடாது?",
+    "options_en": [
+      "The assembling of themselves together",
+      "Their possessions",
+      "Their daily work",
+      "Their journeys"
+    ],
+    "options_ta": [
+      "ஒன்றுகூடிவருதலை",
+      "தங்கள் உடைமைகளை",
+      "தினசரி வேலையை",
+      "பயணங்களை"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Hebrews 10:24–25",
+    "explanation_en": "Believers should encourage one another and continue meeting together.",
+    "explanation_ta": "ஒருவரையொருவர் உற்சாகப்படுத்தி ஒன்றுகூடிவருவதை விசுவாசிகள் தொடர வேண்டும்."
+  },
+  {
+    "quiz_date": "2027-10-28",
+    "sort_order": 3,
+    "question_en": "What did the Lord do to the strongholds of the daughter of Judah?",
+    "question_ta": "யூதாவின் மகளுடைய அரண்களுக்கு கர்த்தர் என்ன செய்தார்?",
+    "options_en": [
+      "He strengthened them",
+      "He cast them down and profaned the kingdom",
+      "He gave them to Egypt",
+      "He made them everlasting"
+    ],
+    "options_ta": [
+      "அவற்றைப் பலப்படுத்தினார்",
+      "அவற்றை இடித்து ராஜ்யத்தைக் கனவீனப்படுத்தினார்",
+      "அவற்றை எகிப்துக்குக் கொடுத்தார்",
+      "அவற்றை நித்தியமாக்கினார்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Lamentations 2:2",
+    "explanation_en": "The Lord swallowed up the dwellings of Jacob and brought down the strongholds of Judah in judgment.",
+    "explanation_ta": "நியாயத்தீர்ப்பில் கர்த்தர் யாக்கோபின் வாசஸ்தலங்களை விழுங்கி யூதாவின் அரண்களைத் தாழ்த்தினார்."
+  },
+  {
+    "quiz_date": "2027-10-28",
+    "sort_order": 4,
+    "question_en": "What does the writer of Lamentations ask people to consider?",
+    "question_ta": "புலம்பல் நூலாசிரியர் மக்கள் எதைக் கவனிக்கும்படி கேட்கிறார்?",
+    "options_en": [
+      "Whether any sorrow is like his sorrow",
+      "How strong Jerusalem's walls were",
+      "How many kings ruled Judah",
+      "How wealthy the city had been"
+    ],
+    "options_ta": [
+      "தன் துக்கத்தைப்போன்ற துக்கம் வேறுண்டோ என்று",
+      "எருசலேமின் மதில்கள் எவ்வளவு பலமாக இருந்தன என்று",
+      "யூதாவை எத்தனை ராஜாக்கள் ஆண்டார்கள் என்று",
+      "பட்டணம் எவ்வளவு செல்வந்தமாக இருந்தது என்று"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Lamentations 1:12",
+    "explanation_en": "The speaker invites passers-by to look and see whether there is any sorrow like the sorrow that has come upon him.",
+    "explanation_ta": "தனக்கு வந்த துக்கத்தைப்போன்ற துக்கம் வேறுண்டோ என்று வழிப்போக்கர்கள் பார்த்து உணரும்படி அழைக்கிறார்."
+  },
+  {
+    "quiz_date": "2027-10-28",
+    "sort_order": 5,
+    "question_en": "What does Lamentations 2 urge the people to do during the night?",
+    "question_ta": "இரவில் மக்கள் என்ன செய்யும்படி புலம்பல் 2 அறிவுறுத்துகிறது?",
+    "options_en": [
+      "Celebrate in the streets",
+      "Pour out their hearts like water before the Lord",
+      "Return to Egypt",
+      "Build new city gates"
+    ],
+    "options_ta": [
+      "வீதிகளில் கொண்டாட",
+      "கர்த்தருடைய சந்நிதியில் தங்கள் இருதயத்தைத் தண்ணீரைப்போல ஊற்ற",
+      "எகிப்துக்குத் திரும்ப",
+      "புதிய பட்டண வாசல்களைக் கட்ட"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Lamentations 2:18–19",
+    "explanation_en": "The people are urged to cry out to the Lord and pour out their hearts before Him through the night.",
+    "explanation_ta": "இரவு முழுவதும் கர்த்தரை நோக்கிக் கூப்பிட்டு அவருடைய சந்நிதியில் இருதயத்தை ஊற்றும்படி மக்கள் அறிவுறுத்தப்படுகிறார்கள்."
+  },
+  {
+    "quiz_date": "2027-10-23",
+    "sort_order": 5,
+    "question_en": "Which things does Proverbs say the Lord hates?",
+    "question_ta": "கர்த்தர் வெறுக்கிற காரியங்களில் எவற்றை நீதிமொழிகள் குறிப்பிடுகிறது?",
+    "options_en": [
+      "Proud eyes and a lying tongue",
+      "A humble heart and honest speech",
+      "Diligent work and kindness",
+      "Prayer and thanksgiving"
+    ],
+    "options_ta": [
+      "மேட்டிமையான கண்களையும் பொய்நாவையும்",
+      "தாழ்மையான இருதயத்தையும் உண்மையான பேச்சையும்",
+      "சுறுசுறுப்பான உழைப்பையும் தயவையும்",
+      "ஜெபத்தையும் நன்றியறிதலையும்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Proverbs 6:16–17",
+    "explanation_en": "Proverbs lists things the Lord hates, including proud eyes and a lying tongue.",
+    "explanation_ta": "கர்த்தர் வெறுக்கிற காரியங்களில் மேட்டிமையான கண்களும் பொய்நாவும் அடங்கும் என்று நீதிமொழிகள் கூறுகிறது."
   }
 ]
