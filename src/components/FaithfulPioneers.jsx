@@ -63,7 +63,7 @@ export default function FaithfulPioneers({ supabase, session, language = 'en' })
         <h2>{tamil ? 'விசுவாச முன்னோடிகள் – 365 கதைகள்' : 'Faithful Pioneers – 365 Stories of Faith'}</h2>
         <p className="muted">{tamil ? 'கிறிஸ்துவுக்காக உறுதியாக நின்றவர்களின் வரலாறும் ஆவிக்குரிய பாடங்களும்.' : 'Historical accounts and spiritual lessons from people who stood steadfast in faith.'}</p>
       </div>
-      <div className="faithful-progress"><strong>{completed.length}/365</strong><span>{tamil ? 'படித்த கதைகள்' : 'Stories read'}</span></div>
+      <div className="faithful-progress"><strong>{completed.length}/{stories.length}</strong><span>{tamil ? 'படித்த கதைகள்' : 'Stories read'}</span></div>
     </div>
     {message && <p className="auth-message" role="status">{message}</p>}
     {selected ? <article className="faithful-story">
