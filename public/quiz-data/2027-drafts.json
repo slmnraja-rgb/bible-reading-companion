@@ -27168,5 +27168,775 @@
     "correct_option": "B",
     "explanation_en": "The Lord commands blessing and life where His people dwell in unity.",
     "explanation_ta": "தேவனுடைய ஜனங்கள் ஒற்றுமையாய் வாழும் இடத்தில் கர்த்தர் ஆசீர்வாதத்தையும் ஜீவனையும் கட்டளையிடுகிறார்."
+  },
+  {
+    "quiz_date": "2027-09-10",
+    "sort_order": 1,
+    "question_en": "What did Paul warn believers against in Colossians 2?",
+    "question_ta": "கொலோசெயர் 2-ல் பவுல் விசுவாசிகளை எதைக்குறித்து எச்சரித்தார்?",
+    "options_en": [
+      "Being rooted in Christ",
+      "Human traditions and empty philosophy",
+      "Prayer and thanksgiving",
+      "Serving one another"
+    ],
+    "options_ta": [
+      "கிறிஸ்துவில் வேரூன்றியிருப்பது",
+      "மனித பாரம்பரியங்களும் வீணான தத்துவமும்",
+      "ஜெபமும் ஸ்தோத்திரமும்",
+      "ஒருவருக்கொருவர் சேவை செய்வது"
+    ],
+    "bible_reference": "Colossians 2:8",
+    "correct_option": "B",
+    "explanation_en": "Paul cautions believers not to be taken captive by empty human teaching.",
+    "explanation_ta": "வீணான மனித போதனைகளால் யாரும் சிறைபிடிக்கப்படாதபடி பவுல் எச்சரிக்கிறார்."
+  },
+  {
+    "quiz_date": "2027-09-10",
+    "sort_order": 2,
+    "question_en": "According to Colossians 2, in whom does all the fullness of the Godhead dwell bodily?",
+    "question_ta": "கொலோசெயர் 2-ன்படி தேவத்துவத்தின் பரிபூரணமெல்லாம் சரீரப்பிரகாரமாக யாருக்குள் வாசமாயிருக்கிறது?",
+    "options_en": [
+      "Moses",
+      "Paul",
+      "Christ",
+      "An angel"
+    ],
+    "options_ta": [
+      "மோசே",
+      "பவுல்",
+      "கிறிஸ்து",
+      "ஒரு தூதன்"
+    ],
+    "bible_reference": "Colossians 2:9",
+    "correct_option": "C",
+    "explanation_en": "Paul declares the fullness of the Godhead dwells bodily in Christ.",
+    "explanation_ta": "தேவத்துவத்தின் பரிபூரணமெல்லாம் கிறிஸ்துவுக்குள் சரீரப்பிரகாரமாக வாசமாயிருக்கிறது என்று பவுல் அறிவிக்கிறார்."
+  },
+  {
+    "quiz_date": "2027-09-10",
+    "sort_order": 3,
+    "question_en": "What does Isaiah 23 say will happen to Tyre's trade and pride?",
+    "question_ta": "தீருவின் வியாபாரத்திற்கும் பெருமைக்கும் என்ன நேரிடும் என்று ஏசாயா 23 கூறுகிறது?",
+    "options_en": [
+      "It will be brought low",
+      "It will rule the world",
+      "It will never end",
+      "It will conquer Egypt"
+    ],
+    "options_ta": [
+      "அது தாழ்த்தப்படும்",
+      "அது உலகத்தை ஆளும்",
+      "அது ஒருபோதும் முடிவடையாது",
+      "அது எகிப்தை வெல்லும்"
+    ],
+    "bible_reference": "Isaiah 23:8-9",
+    "correct_option": "A",
+    "explanation_en": "The Lord purposes to humble the pride of human glory.",
+    "explanation_ta": "மனித மகிமையின் பெருமையைத் தாழ்த்துவது கர்த்தருடைய நோக்கமாயிருக்கிறது."
+  },
+  {
+    "quiz_date": "2027-09-10",
+    "sort_order": 4,
+    "question_en": "What does Isaiah 24 describe happening to the earth?",
+    "question_ta": "ஏசாயா 24 பூமிக்கு நேரிடுவதாக எதை வருணிக்கிறது?",
+    "options_en": [
+      "It becomes a garden",
+      "It is emptied and laid waste",
+      "It becomes an empire",
+      "It is filled with gold"
+    ],
+    "options_ta": [
+      "அது தோட்டமாகிறது",
+      "அது வெறுமையாக்கப்பட்டு பாழாக்கப்படுகிறது",
+      "அது பேரரசாகிறது",
+      "அது பொன்னால் நிறைகிறது"
+    ],
+    "bible_reference": "Isaiah 24:1",
+    "correct_option": "B",
+    "explanation_en": "Isaiah describes a sweeping judgment affecting the earth.",
+    "explanation_ta": "பூமியைப் பாதிக்கும் பரந்த நியாயத்தீர்ப்பை ஏசாயா வருணிக்கிறார்."
+  },
+  {
+    "quiz_date": "2027-09-10",
+    "sort_order": 5,
+    "question_en": "What does Psalm 134 invite the servants of the Lord to do?",
+    "question_ta": "சங்கீதம் 134 கர்த்தருடைய ஊழியக்காரரை எதைச் செய்ய அழைக்கிறது?",
+    "options_en": [
+      "Curse the nations",
+      "Praise the Lord",
+      "Seek earthly power",
+      "Forget the sanctuary"
+    ],
+    "options_ta": [
+      "ஜாதிகளைச் சபிக்க",
+      "கர்த்தரைத் துதிக்க",
+      "பூமிக்குரிய அதிகாரத்தைத் தேட",
+      "பரிசுத்த ஸ்தலத்தை மறக்க"
+    ],
+    "bible_reference": "Psalm 134:1-2",
+    "correct_option": "B",
+    "explanation_en": "The psalm calls those serving in the Lord's house to bless Him.",
+    "explanation_ta": "கர்த்தருடைய ஆலயத்தில் ஊழியம் செய்கிறவர்கள் அவரைத் துதிக்கும்படி இந்தச் சங்கீதம் அழைக்கிறது."
+  },
+  {
+    "quiz_date": "2027-09-11",
+    "sort_order": 1,
+    "question_en": "What does Isaiah 25 say the Lord will destroy forever?",
+    "question_ta": "ஏசாயா 25-ன்படி கர்த்தர் எதை என்றென்றைக்கும் அழிப்பார்?",
+    "options_en": [
+      "Death",
+      "The mountains",
+      "The sea",
+      "The temple"
+    ],
+    "options_ta": [
+      "மரணம்",
+      "மலைகள்",
+      "கடல்",
+      "ஆலயம்"
+    ],
+    "bible_reference": "Isaiah 25:8",
+    "correct_option": "A",
+    "explanation_en": "God promises to swallow up death and wipe away tears.",
+    "explanation_ta": "மரணத்தை ஒழித்து கண்ணீரையெல்லாம் துடைப்பதாக தேவன் வாக்குத்தத்தம் செய்கிறார்."
+  },
+  {
+    "quiz_date": "2027-09-11",
+    "sort_order": 2,
+    "question_en": "What is the Lord described as in Isaiah 26?",
+    "question_ta": "ஏசாயா 26-ல் கர்த்தர் எப்படிப்பட்டவராக வருணிக்கப்படுகிறார்?",
+    "options_en": [
+      "A temporary shelter",
+      "An everlasting rock",
+      "A distant ruler",
+      "A hidden treasure"
+    ],
+    "options_ta": [
+      "தற்காலிக அடைக்கலம்",
+      "நித்திய கன்மலை",
+      "தூரத்திலுள்ள ஆளுநர்",
+      "மறைக்கப்பட்ட பொக்கிஷம்"
+    ],
+    "bible_reference": "Isaiah 26:4",
+    "correct_option": "B",
+    "explanation_en": "The Lord is the everlasting Rock, worthy of continual trust.",
+    "explanation_ta": "கர்த்தர் நித்திய கன்மலையாக இருப்பதால் அவரை எப்பொழுதும் நம்பலாம்."
+  },
+  {
+    "quiz_date": "2027-09-11",
+    "sort_order": 3,
+    "question_en": "What does Isaiah 26 promise to the person whose mind is stayed on God?",
+    "question_ta": "தேவன்மேல் மனதை உறுதியாக வைத்திருப்பவருக்கு ஏசாயா 26 என்ன வாக்குத்தத்தம் செய்கிறது?",
+    "options_en": [
+      "Perfect peace",
+      "Earthly fame",
+      "Freedom from all work",
+      "Riches without effort"
+    ],
+    "options_ta": [
+      "பூரண சமாதானம்",
+      "பூமிக்குரிய புகழ்",
+      "எல்லா வேலையிலிருந்தும் விடுதலை",
+      "முயற்சியின்றிச் செல்வம்"
+    ],
+    "bible_reference": "Isaiah 26:3",
+    "correct_option": "A",
+    "explanation_en": "God keeps in perfect peace the one who trusts in Him.",
+    "explanation_ta": "தேவனை நம்புகிறவரை அவர் பூரண சமாதானத்துடன் காத்துக்கொள்கிறார்."
+  },
+  {
+    "quiz_date": "2027-09-11",
+    "sort_order": 4,
+    "question_en": "What does Psalm 134 say the Lord made?",
+    "question_ta": "சங்கீதம் 134-ன்படி கர்த்தர் எவற்றை உண்டாக்கினார்?",
+    "options_en": [
+      "Only the land of Israel",
+      "The heavens and the earth",
+      "Only the stars",
+      "The temple vessels"
+    ],
+    "options_ta": [
+      "இஸ்ரவேல் தேசத்தை மட்டும்",
+      "வானத்தையும் பூமியையும்",
+      "நட்சத்திரங்களை மட்டும்",
+      "ஆலயப் பாத்திரங்களை"
+    ],
+    "bible_reference": "Psalm 134:3",
+    "correct_option": "B",
+    "explanation_en": "The Lord who blesses His people is the Maker of heaven and earth.",
+    "explanation_ta": "தம்முடைய ஜனங்களை ஆசீர்வதிக்கிற கர்த்தரே வானத்தையும் பூமியையும் உண்டாக்கினவர்."
+  },
+  {
+    "quiz_date": "2027-09-11",
+    "sort_order": 5,
+    "question_en": "What does Isaiah 25 say God prepares for all peoples?",
+    "question_ta": "எல்லா ஜனங்களுக்காகவும் தேவன் எதை ஆயத்தம்பண்ணுவார் என்று ஏசாயா 25 கூறுகிறது?",
+    "options_en": [
+      "A feast",
+      "A fortress",
+      "A fleet of ships",
+      "A new army"
+    ],
+    "options_ta": [
+      "ஒரு விருந்து",
+      "ஒரு கோட்டை",
+      "கப்பல் படை",
+      "புதிய சேனை"
+    ],
+    "bible_reference": "Isaiah 25:6",
+    "correct_option": "A",
+    "explanation_en": "The prophecy pictures a rich feast prepared by the Lord for all peoples.",
+    "explanation_ta": "எல்லா ஜனங்களுக்காகவும் கர்த்தர் ஆயத்தம்பண்ணும் சிறந்த விருந்தைத் தீர்க்கதரிசனம் சித்தரிக்கிறது."
+  },
+  {
+    "quiz_date": "2027-09-12",
+    "sort_order": 1,
+    "question_en": "What does Isaiah 27 say the Lord will do to Leviathan?",
+    "question_ta": "லிவியாதானுக்கு கர்த்தர் என்ன செய்வார் என்று ஏசாயா 27 கூறுகிறது?",
+    "options_en": [
+      "Make it king",
+      "Punish and slay it",
+      "Give it to Egypt",
+      "Hide it in the temple"
+    ],
+    "options_ta": [
+      "அதை ராஜாவாக்குவார்",
+      "அதைத் தண்டித்து கொன்றுபோடுவார்",
+      "அதை எகிப்துக்குக் கொடுப்பார்",
+      "அதை ஆலயத்தில் மறைப்பார்"
+    ],
+    "bible_reference": "Isaiah 27:1",
+    "correct_option": "B",
+    "explanation_en": "Isaiah uses the image of Leviathan to portray God's victory over evil powers.",
+    "explanation_ta": "தீய வல்லமைகளின்மேல் தேவன் பெறும் வெற்றியை லிவியாதானின் உருவகத்தின் மூலம் ஏசாயா காட்டுகிறார்."
+  },
+  {
+    "quiz_date": "2027-09-12",
+    "sort_order": 2,
+    "question_en": "What is the vineyard in Isaiah 27 called?",
+    "question_ta": "ஏசாயா 27-ல் திராட்சத்தோட்டம் எப்படிப்பட்டதாக அழைக்கப்படுகிறது?",
+    "options_en": [
+      "A vineyard of red wine",
+      "A vineyard of thorns",
+      "A vineyard without fruit",
+      "A vineyard of strangers"
+    ],
+    "options_ta": [
+      "திராட்சரசமுள்ள திராட்சத்தோட்டம்",
+      "திராட்சரசமுள்ள திராட்சத்தோட்டம்",
+      "முள்ளுள்ள திராட்சத்தோட்டம்",
+      "கனியற்ற திராட்சத்தோட்டம்"
+    ],
+    "bible_reference": "Isaiah 27:2",
+    "correct_option": "A",
+    "explanation_en": "The Lord sings of a vineyard that He watches over and protects.",
+    "explanation_ta": "கர்த்தர் கண்காணித்து பாதுகாக்கும் திராட்சத்தோட்டத்தைக் குறித்து ஏசாயா பாடுகிறார்."
+  },
+  {
+    "quiz_date": "2027-09-12",
+    "sort_order": 3,
+    "question_en": "What does Isaiah 28 identify as the precious cornerstone in Zion?",
+    "question_ta": "ஏசாயா 28-ன்படி சீயோனில் வைக்கப்படும் விலையேறப்பெற்ற மூலைக்கல்லாக எது கூறப்படுகிறது?",
+    "options_en": [
+      "A tested and sure foundation stone",
+      "A golden statue",
+      "A cedar pillar",
+      "A royal crown"
+    ],
+    "options_ta": [
+      "சோதிக்கப்பட்ட உறுதியான அஸ்திபாரக்கல்",
+      "பொன் சிலை",
+      "கேதுரு தூண்",
+      "ராஜ கிரீடம்"
+    ],
+    "bible_reference": "Isaiah 28:16",
+    "correct_option": "A",
+    "explanation_en": "God lays a sure foundation in Zion for those who trust.",
+    "explanation_ta": "நம்புகிறவர்களுக்கு உறுதியான அஸ்திபாரத்தை தேவன் சீயோனில் இடுகிறார்."
+  },
+  {
+    "quiz_date": "2027-09-12",
+    "sort_order": 4,
+    "question_en": "What does Colossians 3 tell believers to set their affection on?",
+    "question_ta": "கொலோசெயர் 3 விசுவாசிகள் எவற்றின்மேல் மனதை வைக்கும்படி கூறுகிறது?",
+    "options_en": [
+      "Things above",
+      "Earthly status",
+      "Human praise",
+      "Temporary riches"
+    ],
+    "options_ta": [
+      "மேலானவைகள்",
+      "பூமிக்குரிய அந்தஸ்து",
+      "மனிதப் புகழ்",
+      "தற்காலிக செல்வம்"
+    ],
+    "bible_reference": "Colossians 3:1-2",
+    "correct_option": "A",
+    "explanation_en": "Believers are directed to seek the things above, where Christ is.",
+    "explanation_ta": "கிறிஸ்து இருக்கிற மேலானவைகளை நாடும்படி விசுவாசிகள் அறிவுறுத்தப்படுகிறார்கள்."
+  },
+  {
+    "quiz_date": "2027-09-12",
+    "sort_order": 5,
+    "question_en": "What should rule in the hearts of believers?",
+    "question_ta": "விசுவாசிகளுடைய இருதயங்களில் எது ஆளவேண்டும்?",
+    "options_en": [
+      "Fear",
+      "The peace of Christ",
+      "Anger",
+      "Jealousy"
+    ],
+    "options_ta": [
+      "பயம்",
+      "கிறிஸ்துவின் சமாதானம்",
+      "கோபம்",
+      "பொறாமை"
+    ],
+    "bible_reference": "Colossians 3:15",
+    "correct_option": "B",
+    "explanation_en": "Paul urges believers to let Christ's peace rule in their hearts.",
+    "explanation_ta": "கிறிஸ்துவின் சமாதானம் தங்கள் இருதயங்களில் ஆளும்படி பவுல் அறிவுறுத்துகிறார்."
+  },
+  {
+    "quiz_date": "2027-09-13",
+    "sort_order": 1,
+    "question_en": "What did Isaiah say the people of Jerusalem had turned justice into?",
+    "question_ta": "எருசலேமின் மக்கள் நியாயத்தை எதுவாக மாற்றினார்கள் என்று ஏசாயா கூறினார்?",
+    "options_en": [
+      "A source of blessing",
+      "A place of wisdom",
+      "A place of righteousness",
+      "A place of bloodshed"
+    ],
+    "options_ta": [
+      "ஆசீர்வாதத்தின் ஊற்றாக",
+      "ஞானத்தின் இடமாக",
+      "நீதியின் இடமாக",
+      "இரத்தஞ்சிந்தும் இடமாக"
+    ],
+    "bible_reference": "Isaiah 29:21; 30:9-10",
+    "correct_option": "D",
+    "explanation_en": "Isaiah rebukes injustice and the people's refusal to hear God's instruction.",
+    "explanation_ta": "அநியாயத்தையும் தேவனுடைய போதனையைக் கேட்க மறுத்ததையும் ஏசாயா கண்டிக்கிறார்."
+  },
+  {
+    "quiz_date": "2027-09-13",
+    "sort_order": 2,
+    "question_en": "What does Isaiah 29 say the Lord will do for the deaf and blind?",
+    "question_ta": "செவிடரும் குருடரும் குறித்து ஏசாயா 29-ல் கர்த்தர் என்ன செய்வார் என்று கூறப்படுகிறது?",
+    "options_en": [
+      "They will hear the words and see",
+      "They will become rulers",
+      "They will leave the land",
+      "They will forget their families"
+    ],
+    "options_ta": [
+      "அவர்கள் வார்த்தைகளைக் கேட்டு காண்பார்கள்",
+      "அவர்கள் ஆளுநர்களாவார்கள்",
+      "அவர்கள் தேசத்தைவிட்டுப் போவார்கள்",
+      "அவர்கள் குடும்பங்களை மறப்பார்கள்"
+    ],
+    "bible_reference": "Isaiah 29:18",
+    "correct_option": "A",
+    "explanation_en": "The prophecy promises restoration so the deaf hear and the blind see.",
+    "explanation_ta": "செவிடர் கேட்கவும் குருடர் காணவும் செய்யும் மீட்பைத் தீர்க்கதரிசனம் வாக்குத்தத்தம் செய்கிறது."
+  },
+  {
+    "quiz_date": "2027-09-13",
+    "sort_order": 3,
+    "question_en": "Where does Isaiah say strength is found when people return and rest?",
+    "question_ta": "திரும்பி அமர்ந்திருப்பதில் பலன் உண்டென்று ஏசாயா எங்கு கூறுகிறார்?",
+    "options_en": [
+      "In Egypt's horses",
+      "In quietness and confidence",
+      "In human alliances",
+      "In weapons"
+    ],
+    "options_ta": [
+      "எகிப்தின் குதிரைகளில்",
+      "அமர்ந்திருப்பதிலும் நம்பிக்கையிலும்",
+      "மனிதக் கூட்டணிகளில்",
+      "ஆயுதங்களில்"
+    ],
+    "bible_reference": "Isaiah 30:15",
+    "correct_option": "B",
+    "explanation_en": "God calls His people to trust Him rather than frantic human schemes.",
+    "explanation_ta": "மனித முயற்சிகளைச் சாராமல் தம்மை நம்பும்படி தேவன் தமது ஜனங்களை அழைக்கிறார்."
+  },
+  {
+    "quiz_date": "2027-09-13",
+    "sort_order": 4,
+    "question_en": "What does Paul say should be done in the name of the Lord Jesus?",
+    "question_ta": "கர்த்தராகிய இயேசுவின் நாமத்தினாலே எதைச் செய்யவேண்டும் என்று பவுல் கூறுகிறார்?",
+    "options_en": [
+      "Only public worship",
+      "Only difficult tasks",
+      "Whatever believers do in word or deed",
+      "Only acts seen by others"
+    ],
+    "options_ta": [
+      "பொது ஆராதனையை மட்டும்",
+      "கடினமான செயல்களை மட்டும்",
+      "வார்த்தையினாலும் செயலினாலும் செய்யும் எல்லாவற்றையும்",
+      "மற்றவர்கள் காணும் செயல்களை மட்டும்"
+    ],
+    "bible_reference": "Colossians 3:17",
+    "correct_option": "C",
+    "explanation_en": "Every word and action should honour the Lord Jesus with thanksgiving.",
+    "explanation_ta": "ஒவ்வொரு வார்த்தையும் செயலும் ஸ்தோத்திரத்துடன் கர்த்தராகிய இயேசுவைக் கனப்படுத்தவேண்டும்."
+  },
+  {
+    "quiz_date": "2027-09-13",
+    "sort_order": 5,
+    "question_en": "What does Psalm 135 say the Lord does for His people?",
+    "question_ta": "சங்கீதம் 135 தம்முடைய ஜனங்களுக்காக கர்த்தர் என்ன செய்கிறார் என்று கூறுகிறது?",
+    "options_en": [
+      "He judges them without mercy",
+      "He forgets their needs",
+      "He helps and blesses them",
+      "He leaves them to idols"
+    ],
+    "options_ta": [
+      "இரக்கமின்றி அவர்களை நியாயந்தீர்க்கிறார்",
+      "அவர்களுடைய தேவைகளை மறக்கிறார்",
+      "அவர்களுக்கு உதவி செய்து ஆசீர்வதிக்கிறார்",
+      "அவர்களை விக்கிரகங்களிடம் விட்டுவிடுகிறார்"
+    ],
+    "bible_reference": "Psalm 135:14",
+    "correct_option": "C",
+    "explanation_en": "The Lord judges His people and has compassion on His servants.",
+    "explanation_ta": "கர்த்தர் தமது ஜனங்களுக்கு நியாயம் செய்து தமது ஊழியக்காரருக்கு இரங்குகிறார்."
+  },
+  {
+    "quiz_date": "2027-09-14",
+    "sort_order": 1,
+    "question_en": "What does Isaiah 31 warn against trusting?",
+    "question_ta": "எதை நம்புவதற்கு எதிராக ஏசாயா 31 எச்சரிக்கிறது?",
+    "options_en": [
+      "The Lord",
+      "Egypt's horses and chariots",
+      "God's promises",
+      "The Holy One of Israel"
+    ],
+    "options_ta": [
+      "கர்த்தரை",
+      "எகிப்தின் குதிரைகளையும் இரதங்களையும்",
+      "தேவனுடைய வாக்குத்தத்தங்களை",
+      "இஸ்ரவேலின் பரிசுத்தரை"
+    ],
+    "bible_reference": "Isaiah 31:1",
+    "correct_option": "B",
+    "explanation_en": "Judah is warned not to rely on Egypt's military strength instead of God.",
+    "explanation_ta": "தேவனைச் சாராமல் எகிப்தின் இராணுவ வல்லமையை நம்பவேண்டாம் என்று யூதா எச்சரிக்கப்படுகிறது."
+  },
+  {
+    "quiz_date": "2027-09-14",
+    "sort_order": 2,
+    "question_en": "What will happen when the Spirit is poured out from on high?",
+    "question_ta": "உன்னதத்திலிருந்து ஆவி ஊற்றப்படும்போது என்ன சம்பவிக்கும்?",
+    "options_en": [
+      "The wilderness becomes a fruitful field",
+      "The sea disappears",
+      "The cities become deserts forever",
+      "The mountains are removed"
+    ],
+    "options_ta": [
+      "வனாந்தரம் செழிப்பான வயலாகும்",
+      "கடல் மறைந்துபோகும்",
+      "பட்டணங்கள் என்றென்றும் பாழாகும்",
+      "மலைகள் அகற்றப்படும்"
+    ],
+    "bible_reference": "Isaiah 32:15",
+    "correct_option": "A",
+    "explanation_en": "The outpouring of the Spirit brings renewal and fruitfulness.",
+    "explanation_ta": "ஆவியின் ஊற்றுதல் புதுப்பித்தலையும் செழிப்பையும் கொண்டுவருகிறது."
+  },
+  {
+    "quiz_date": "2027-09-14",
+    "sort_order": 3,
+    "question_en": "What is the work of righteousness according to Isaiah 32?",
+    "question_ta": "ஏசாயா 32-ன்படி நீதியின் கிரியை எது?",
+    "options_en": [
+      "Fear and confusion",
+      "Peace",
+      "War",
+      "Poverty"
+    ],
+    "options_ta": [
+      "பயமும் குழப்பமும்",
+      "சமாதானம்",
+      "யுத்தம்",
+      "தரித்திரம்"
+    ],
+    "bible_reference": "Isaiah 32:17",
+    "correct_option": "B",
+    "explanation_en": "Righteousness produces peace, quietness and assurance.",
+    "explanation_ta": "நீதி சமாதானத்தையும் அமைதியையும் நிச்சயத்தையும் உண்டாக்குகிறது."
+  },
+  {
+    "quiz_date": "2027-09-14",
+    "sort_order": 4,
+    "question_en": "What should believers do in whatever they do, according to Colossians 3?",
+    "question_ta": "கொலோசெயர் 3-ன்படி விசுவாசிகள் தாங்கள் செய்வதெல்லாவற்றையும் எப்படிச் செய்யவேண்டும்?",
+    "options_en": [
+      "For human applause",
+      "Half-heartedly",
+      "As serving the Lord",
+      "Only when rewarded"
+    ],
+    "options_ta": [
+      "மனிதரின் பாராட்டுக்காக",
+      "அரைமனதுடன்",
+      "கர்த்தருக்குச் செய்வதுபோல",
+      "பலன் கிடைக்கும்போது மட்டும்"
+    ],
+    "bible_reference": "Colossians 3:23-24",
+    "correct_option": "C",
+    "explanation_en": "Believers are to work heartily as serving the Lord Christ.",
+    "explanation_ta": "கர்த்தராகிய கிறிஸ்துவுக்குச் செய்வதுபோல முழு இருதயத்தோடு உழைக்கவேண்டும்."
+  },
+  {
+    "quiz_date": "2027-09-14",
+    "sort_order": 5,
+    "question_en": "What does 1 Thessalonians 1 say the believers became an example of?",
+    "question_ta": "1 தெசலோனிக்கேயர் 1-ன்படி விசுவாசிகள் எதற்கு மாதிரியானார்கள்?",
+    "options_en": [
+      "Faith and patience",
+      "Political leadership",
+      "Wealth and influence",
+      "Military strength"
+    ],
+    "options_ta": [
+      "விசுவாசத்திற்கும் பொறுமைக்கும்",
+      "அரசியல் தலைமைத்துவத்திற்கு",
+      "செல்வத்திற்கும் செல்வாக்கிற்கும்",
+      "இராணுவ வல்லமைக்கு"
+    ],
+    "bible_reference": "1 Thessalonians 1:6-7",
+    "correct_option": "A",
+    "explanation_en": "Their reception of the gospel made them an example to others.",
+    "explanation_ta": "சுவிசேஷத்தை ஏற்றுக்கொண்ட விதத்தினால் அவர்கள் மற்றவர்களுக்கு மாதிரியானார்கள்."
+  },
+  {
+    "quiz_date": "2027-09-15",
+    "sort_order": 1,
+    "question_en": "What does Isaiah 33 say the Lord will be for His people?",
+    "question_ta": "தம்முடைய ஜனங்களுக்கு கர்த்தர் எப்படிப்பட்டவராக இருப்பார் என்று ஏசாயா 33 கூறுகிறது?",
+    "options_en": [
+      "A source of confusion",
+      "A storehouse of salvation, wisdom and knowledge",
+      "A distant stranger",
+      "A temporary king"
+    ],
+    "options_ta": [
+      "குழப்பத்தின் ஊற்று",
+      "இரட்சிப்பு, ஞானம், அறிவு ஆகியவற்றின் பொக்கிஷம்",
+      "தூரத்திலுள்ள அந்நியர்",
+      "தற்காலிக ராஜா"
+    ],
+    "bible_reference": "Isaiah 33:6",
+    "correct_option": "B",
+    "explanation_en": "The Lord is the stability and treasure of His people.",
+    "explanation_ta": "கர்த்தர் தம்முடைய ஜனங்களுக்கு நிலைத்தன்மையும் பொக்கிஷமுமாயிருக்கிறார்."
+  },
+  {
+    "quiz_date": "2027-09-15",
+    "sort_order": 2,
+    "question_en": "What does Isaiah 34 describe concerning the nations?",
+    "question_ta": "ஜாதிகளைக் குறித்து ஏசாயா 34 எதை வருணிக்கிறது?",
+    "options_en": [
+      "A universal celebration",
+      "A lasting alliance",
+      "The Lord's judgment",
+      "A new trade agreement"
+    ],
+    "options_ta": [
+      "உலகளாவிய கொண்டாட்டம்",
+      "நிலையான கூட்டணி",
+      "கர்த்தருடைய நியாயத்தீர்ப்பு",
+      "புதிய வாணிப ஒப்பந்தம்"
+    ],
+    "bible_reference": "Isaiah 34:1-2",
+    "correct_option": "C",
+    "explanation_en": "Isaiah summons the nations to hear the Lord's judgment.",
+    "explanation_ta": "கர்த்தருடைய நியாயத்தீர்ப்பைக் கேட்கும்படி ஏசாயா ஜாதிகளை அழைக்கிறார்."
+  },
+  {
+    "quiz_date": "2027-09-15",
+    "sort_order": 3,
+    "question_en": "What does 1 Thessalonians 1 say the believers turned from?",
+    "question_ta": "1 தெசலோனிக்கேயர் 1-ன்படி விசுவாசிகள் எதிலிருந்து திரும்பினார்கள்?",
+    "options_en": [
+      "The living God",
+      "Their idols",
+      "The gospel",
+      "Prayer"
+    ],
+    "options_ta": [
+      "ஜீவனுள்ள தேவனிடத்திலிருந்து",
+      "தங்கள் விக்கிரகங்களிலிருந்து",
+      "சுவிசேஷத்திலிருந்து",
+      "ஜெபத்திலிருந்து"
+    ],
+    "bible_reference": "1 Thessalonians 1:9",
+    "correct_option": "B",
+    "explanation_en": "They turned from idols to serve the living and true God.",
+    "explanation_ta": "விக்கிரகங்களை விட்டுத் திரும்பி ஜீவனுள்ள மெய்யான தேவனைச் சேவித்தார்கள்."
+  },
+  {
+    "quiz_date": "2027-09-15",
+    "sort_order": 4,
+    "question_en": "What does Paul remember about the Thessalonians in his prayers?",
+    "question_ta": "தெசலோனிக்கேயரைப் பற்றித் தன் ஜெபங்களில் பவுல் எதை நினைவுகூருகிறார்?",
+    "options_en": [
+      "Their work of faith, labour of love and patience of hope",
+      "Their wealth and buildings",
+      "Their political influence",
+      "Their arguments"
+    ],
+    "options_ta": [
+      "விசுவாசத்தின் கிரியையையும் அன்பின் பிரயாசத்தையும் நம்பிக்கையின் பொறுமையையும்",
+      "அவர்களுடைய செல்வத்தையும் கட்டிடங்களையும்",
+      "அவர்களுடைய அரசியல் செல்வாக்கையும்",
+      "அவர்களுடைய வாதங்களையும்"
+    ],
+    "bible_reference": "1 Thessalonians 1:2-3",
+    "correct_option": "A",
+    "explanation_en": "Paul gives thanks for their active faith, love and hope.",
+    "explanation_ta": "அவர்களுடைய செயலுள்ள விசுவாசம், அன்பு, நம்பிக்கை ஆகியவற்றுக்காக பவுல் ஸ்தோத்திரம் செலுத்துகிறார்."
+  },
+  {
+    "quiz_date": "2027-09-15",
+    "sort_order": 5,
+    "question_en": "What does Psalm 136 repeat after each reason for praise?",
+    "question_ta": "துதிக்கான ஒவ்வொரு காரணத்திற்குப் பிறகும் சங்கீதம் 136 எதைத் திரும்பத் திரும்பக் கூறுகிறது?",
+    "options_en": [
+      "His mercy endures forever",
+      "The Lord is distant",
+      "The people are strong",
+      "The temple is great"
+    ],
+    "options_ta": [
+      "அவருடைய கிருபை என்றென்றைக்கும் உள்ளது",
+      "கர்த்தர் தூரத்திலிருக்கிறார்",
+      "ஜனங்கள் பலமுள்ளவர்கள்",
+      "ஆலயம் பெரியது"
+    ],
+    "bible_reference": "Psalm 136",
+    "correct_option": "A",
+    "explanation_en": "The repeated refrain celebrates God's enduring mercy.",
+    "explanation_ta": "தேவனுடைய நிலைத்த கிருபையைத் திரும்பத் திரும்ப வரும் பதில் கொண்டாடுகிறது."
+  },
+  {
+    "quiz_date": "2027-09-16",
+    "sort_order": 1,
+    "question_en": "What does Isaiah 35 say will blossom like a rose?",
+    "question_ta": "ரோஜாவைப்போல எது பூக்கும் என்று ஏசாயா 35 கூறுகிறது?",
+    "options_en": [
+      "The wilderness and solitary place",
+      "The palace of Babylon",
+      "The sea",
+      "The desert city walls"
+    ],
+    "options_ta": [
+      "வனாந்தரமும் வறண்ட நிலமும்",
+      "பாபிலோனின் அரண்மனை",
+      "கடல்",
+      "வனாந்தரப் பட்டண மதில்கள்"
+    ],
+    "bible_reference": "Isaiah 35:1-2",
+    "correct_option": "A",
+    "explanation_en": "God promises joy and restoration for the wilderness.",
+    "explanation_ta": "வனாந்தரத்திற்கு மகிழ்ச்சியும் புதுப்பித்தலும் உண்டாகும் என்று தேவன் வாக்குத்தத்தம் செய்கிறார்."
+  },
+  {
+    "quiz_date": "2027-09-16",
+    "sort_order": 2,
+    "question_en": "What encouragement is given to weak hands and feeble knees?",
+    "question_ta": "சோர்ந்த கைகளுக்கும் தளர்ந்த முழங்கால்களுக்கும் என்ன ஊக்கம் கொடுக்கப்படுகிறது?",
+    "options_en": [
+      "Hide in fear",
+      "Be strong and do not fear",
+      "Return to idols",
+      "Give up hope"
+    ],
+    "options_ta": [
+      "பயந்து மறைந்துகொள்ளுங்கள்",
+      "பலங்கொண்டு பயப்படாதிருங்கள்",
+      "விக்கிரகங்களிடம் திரும்புங்கள்",
+      "நம்பிக்கையை விட்டுவிடுங்கள்"
+    ],
+    "bible_reference": "Isaiah 35:3-4",
+    "correct_option": "B",
+    "explanation_en": "God encourages His people to be strong because He comes to save.",
+    "explanation_ta": "தாம் இரட்சிக்க வருவதால் பலங்கொண்டு பயப்படாதிருக்கும்படி தேவன் தமது ஜனங்களை ஊக்குவிக்கிறார்."
+  },
+  {
+    "quiz_date": "2027-09-16",
+    "sort_order": 3,
+    "question_en": "What will happen to the eyes of the blind in Isaiah 35?",
+    "question_ta": "ஏசாயா 35-ன்படி குருடருடைய கண்களுக்கு என்ன சம்பவிக்கும்?",
+    "options_en": [
+      "They will be covered",
+      "They will see",
+      "They will grow weak",
+      "They will remain closed"
+    ],
+    "options_ta": [
+      "அவை மூடப்படும்",
+      "அவை திறக்கப்பட்டுக் காணும்",
+      "அவை பலவீனமடையும்",
+      "அவை மூடியே இருக்கும்"
+    ],
+    "bible_reference": "Isaiah 35:5",
+    "correct_option": "B",
+    "explanation_en": "The promised restoration includes sight for the blind and hearing for the deaf.",
+    "explanation_ta": "வாக்குத்தத்தம்பண்ணப்பட்ட புதுப்பித்தலில் குருடர் காண்பதும் செவிடர் கேட்பதும் அடங்கும்."
+  },
+  {
+    "quiz_date": "2027-09-16",
+    "sort_order": 4,
+    "question_en": "How did Paul describe his ministry among the Thessalonians?",
+    "question_ta": "தெசலோனிக்கேயரிடையே தன் ஊழியத்தைப் பவுல் எவ்வாறு விவரித்தார்?",
+    "options_en": [
+      "As a burden for money",
+      "As empty words",
+      "As pleasing people only",
+      "As bold proclamation despite opposition"
+    ],
+    "options_ta": [
+      "பணத்திற்கான பாரமாக",
+      "வெறுமையான வார்த்தைகளாக",
+      "மனிதரை மட்டும் பிரியப்படுத்துவதாக",
+      "எதிர்ப்புகள் இருந்தும் தைரியமாக அறிவித்ததாக"
+    ],
+    "bible_reference": "1 Thessalonians 2:1-2",
+    "correct_option": "D",
+    "explanation_en": "Paul proclaimed the gospel boldly despite suffering and opposition.",
+    "explanation_ta": "உபத்திரவமும் எதிர்ப்பும் இருந்தபோதிலும் பவுல் தைரியமாக சுவிசேஷத்தை அறிவித்தார்."
+  },
+  {
+    "quiz_date": "2027-09-16",
+    "sort_order": 5,
+    "question_en": "What did Paul say he shared with the Thessalonians besides the gospel?",
+    "question_ta": "சுவிசேஷத்தைத் தவிர தெசலோனிக்கேயருடன் வேறெதையும் பகிர்ந்ததாக பவுல் கூறினார்?",
+    "options_en": [
+      "His own life",
+      "His possessions only",
+      "Political advice",
+      "A demand for payment"
+    ],
+    "options_ta": [
+      "தன் சொந்த ஜீவனையும்",
+      "தன் உடைமைகளை மட்டும்",
+      "அரசியல் ஆலோசனையை",
+      "பணம் செலுத்தும்படி கோரிக்கையை"
+    ],
+    "bible_reference": "1 Thessalonians 2:8",
+    "correct_option": "A",
+    "explanation_en": "Paul loved them so deeply that he was willing to share his own life.",
+    "explanation_ta": "அவர்களை மிகவும் நேசித்ததால் தன் சொந்த ஜீவனையும் பகிர்ந்துகொள்ள பவுல் விரும்பினார்."
   }
 ]
