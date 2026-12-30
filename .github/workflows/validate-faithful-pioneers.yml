@@ -12,6 +12,10 @@ on:
 permissions:
   contents: read
 
+concurrency:
+  group: faithful-pioneers-validation-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -20,11 +24,19 @@ jobs:
       - uses: actions/setup-node@v6
         with:
           node-version: 22
-          cache: npm
-      - run: npm install
+      - name: Install dependencies and generate lockfile
+        run: npm install
       - name: Build without deploying
         run: npm run build
         env:
           VITE_SUPABASE_URL: ${{ vars.VITE_SUPABASE_URL }}
           VITE_SUPABASE_ANON_KEY: ${{ secrets.VITE_SUPABASE_ANON_KEY }}
           VITE_VAPID_PUBLIC_KEY: ${{ vars.VITE_VAPID_PUBLIC_KEY }}
+      - name: Preserve generated dependency lockfile for review
+        if: success()
+        uses: actions/upload-artifact@v4
+        with:
+          name: faithful-pioneers-package-lock
+          path: package-lock.json
+          if-no-files-found: error
+          retention-days: 7
