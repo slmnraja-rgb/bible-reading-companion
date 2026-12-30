@@ -34140,18 +34140,18 @@
     "question_en": "According to 1 Peter 3, how should believers respond to evil?",
     "question_ta": "1 பேதுரு 3-ன்படி, தீமைக்குப் விசுவாசிகள் எவ்வாறு பதிலளிக்க வேண்டும்?",
     "options_en": [
-      "Repay evil",
       "Return a blessing",
+      "Repay evil",
       "Seek revenge",
       "Boast proudly"
     ],
     "options_ta": [
-      "தீமைக்குத் தீமையால் பதிலளிக்க",
       "ஆசீர்வதிக்க",
+      "தீமைக்குத் தீமையால் பதிலளிக்க",
       "பழிவாங்க",
       "பெருமைபாராட்ட"
     ],
-    "correct_option": "B",
+    "correct_option": "A",
     "bible_reference": "1 Peter 3:9",
     "explanation_en": "Believers are called not to repay evil but to bless.",
     "explanation_ta": "தீமைக்குத் தீமையால் பதிலளிக்காமல் ஆசீர்வதிக்கும்படி விசுவாசிகள் அழைக்கப்படுகிறார்கள்.",
@@ -34163,18 +34163,18 @@
     "question_en": "What is Tyre compared to in Ezekiel 27?",
     "question_ta": "எசேக்கியேல் 27-ல் தீரு எதற்கு ஒப்பிடப்படுகிறது?",
     "options_en": [
-      "A mighty ship",
       "A fruitful vineyard",
+      "A mighty ship",
       "A high mountain",
       "A shepherd's tent"
     ],
     "options_ta": [
-      "வலிமையான கப்பல்",
       "பலனுள்ள திராட்சத்தோட்டம்",
+      "வலிமையான கப்பல்",
       "உயர்ந்த மலை",
       "மேய்ப்பனின் கூடாரம்"
     ],
-    "correct_option": "A",
+    "correct_option": "B",
     "bible_reference": "Ezekiel 27:3–4",
     "explanation_en": "Tyre is pictured as a beautifully built and richly equipped ship.",
     "explanation_ta": "அழகாகக் கட்டப்பட்டு செல்வங்களால் நிரப்பப்பட்ட கப்பலாக தீரு சித்தரிக்கப்படுகிறது.",
@@ -34186,18 +34186,18 @@
     "question_en": "What did the ruler of Tyre claim in his heart?",
     "question_ta": "தீருவின் அதிபதி தன் இருதயத்தில் என்ன உரிமைபாராட்டினான்?",
     "options_en": [
-      "I am a god",
       "I am a prophet",
       "I am Israel's king",
+      "I am a god",
       "I am immortal"
     ],
     "options_ta": [
-      "நான் ஒரு தேவன்",
       "நான் ஒரு தீர்க்கதரிசி",
       "நான் இஸ்ரவேலின் ராஜா",
+      "நான் ஒரு தேவன்",
       "நான் சாவாமையுள்ளவன்"
     ],
-    "correct_option": "A",
+    "correct_option": "C",
     "bible_reference": "Ezekiel 28:2",
     "explanation_en": "His pride led him to claim divine status though he was a man.",
     "explanation_ta": "மனிதனாக இருந்தும் தன்னைத் தேவனாகக் கருதிய பெருமை அவனிடத்தில் இருந்தது.",
@@ -34209,18 +34209,18 @@
     "question_en": "What is a cheerful heart compared to in Proverbs 17?",
     "question_ta": "நீதிமொழிகள் 17-ல் மகிழ்ச்சியான இருதயம் எதற்கு ஒப்பிடப்படுகிறது?",
     "options_en": [
-      "Good medicine",
       "A sharp sword",
       "A heavy burden",
-      "A hidden wall"
+      "A hidden wall",
+      "Good medicine"
     ],
     "options_ta": [
-      "நல்ல மருந்து",
       "கூர்மையான பட்டயம்",
       "பாரமான சுமை",
-      "மறைக்கப்பட்ட மதில்"
+      "மறைக்கப்பட்ட மதில்",
+      "நல்ல மருந்து"
     ],
-    "correct_option": "A",
+    "correct_option": "D",
     "bible_reference": "Proverbs 17:22",
     "explanation_en": "A cheerful heart is like good medicine.",
     "explanation_ta": "மகிழ்ச்சியான இருதயம் நல்ல மருந்துபோல் இருக்கிறது.",
@@ -34255,18 +34255,18 @@
     "question_en": "Against whom was Ezekiel told to prophesy in chapter 29?",
     "question_ta": "29-ஆம் அதிகாரத்தில் யாருக்கு விரோதமாகத் தீர்க்கதரிசனம் சொல்ல எசேக்கியேல் கட்டளையிடப்பட்டார்?",
     "options_en": [
-      "Pharaoh of Egypt",
       "King of Moab",
+      "Pharaoh of Egypt",
       "King of Tyre",
       "King of Judah"
     ],
     "options_ta": [
-      "எகிப்தின் பார்வோன்",
       "மோவாபின் ராஜா",
+      "எகிப்தின் பார்வோன்",
       "தீருவின் ராஜா",
       "யூதாவின் ராஜா"
     ],
-    "correct_option": "A",
+    "correct_option": "B",
     "bible_reference": "Ezekiel 29:1–2",
     "explanation_en": "The prophecy is directed against Pharaoh and Egypt.",
     "explanation_ta": "இந்தத் தீர்க்கதரிசனம் பார்வோனுக்கும் எகிப்துக்கும் விரோதமாகக் கூறப்பட்டது.",
@@ -34278,18 +34278,18 @@
     "question_en": "What river creature pictures Pharaoh in Ezekiel 29?",
     "question_ta": "எசேக்கியேல் 29-ல் நதியிலுள்ள எந்த உயிரினம் பார்வோனைச் சித்தரிக்கிறது?",
     "options_en": [
-      "A great monster",
       "A small fish",
       "A white dove",
+      "A great monster",
       "A wild horse"
     ],
     "options_ta": [
-      "பெரிய முதலை",
       "சிறிய மீன்",
       "வெள்ளைப் புறா",
+      "பெரிய முதலை",
       "காட்டுக் குதிரை"
     ],
-    "correct_option": "A",
+    "correct_option": "C",
     "bible_reference": "Ezekiel 29:3",
     "explanation_en": "Pharaoh is pictured as a great creature lying in the Nile.",
     "explanation_ta": "நைல் நதியில் கிடக்கும் பெரிய உயிரினமாகப் பார்வோன் சித்தரிக்கப்படுகிறான்.",
@@ -34302,17 +34302,17 @@
     "question_ta": "எகிப்து எவ்வளவு காலம் பாழாயிருக்கும்?",
     "options_en": [
       "Seven years",
-      "Forty years",
       "Seventy years",
-      "One hundred years"
+      "One hundred years",
+      "Forty years"
     ],
     "options_ta": [
       "ஏழு ஆண்டுகள்",
-      "நாற்பது ஆண்டுகள்",
       "எழுபது ஆண்டுகள்",
-      "நூறு ஆண்டுகள்"
+      "நூறு ஆண்டுகள்",
+      "நாற்பது ஆண்டுகள்"
     ],
-    "correct_option": "B",
+    "correct_option": "D",
     "bible_reference": "Ezekiel 29:11–12",
     "explanation_en": "The prophecy states that Egypt would be desolate for forty years.",
     "explanation_ta": "எகிப்து நாற்பது ஆண்டுகள் பாழாயிருக்கும் என்று தீர்க்கதரிசனம் கூறுகிறது.",
@@ -34347,18 +34347,18 @@
     "question_en": "Which Egyptian city is named in the judgment against idols?",
     "question_ta": "விக்கிரகங்களுக்கு விரோதமான நியாயத்தீர்ப்பில் எகிப்தின் எந்தப் பட்டணம் குறிப்பிடப்படுகிறது?",
     "options_en": [
-      "Memphis",
       "Jericho",
+      "Memphis",
       "Nineveh",
       "Bethlehem"
     ],
     "options_ta": [
-      "மெம்பிஸ்",
       "எரிகோ",
+      "மெம்பிஸ்",
       "நினிவே",
       "பெத்லெகேம்"
     ],
-    "correct_option": "A",
+    "correct_option": "B",
     "bible_reference": "Ezekiel 30:13",
     "explanation_en": "Memphis is named among the places affected by judgment.",
     "explanation_ta": "நியாயத்தீர்ப்பால் பாதிக்கப்படும் இடங்களில் மெம்பிஸ் குறிப்பிடப்படுகிறது.",
@@ -34370,18 +34370,18 @@
     "question_en": "How should believers use their gifts, according to 1 Peter 4?",
     "question_ta": "1 பேதுரு 4-ன்படி விசுவாசிகள் தங்கள் வரங்களை எவ்வாறு பயன்படுத்த வேண்டும்?",
     "options_en": [
-      "To serve one another",
       "To gain fame",
       "To rule others",
+      "To serve one another",
       "To avoid work"
     ],
     "options_ta": [
-      "ஒருவருக்கொருவர் ஊழியம் செய்ய",
       "புகழ்பெற",
       "மற்றவர்களை ஆள",
+      "ஒருவருக்கொருவர் ஊழியம் செய்ய",
       "வேலையைத் தவிர்க்க"
     ],
-    "correct_option": "A",
+    "correct_option": "C",
     "bible_reference": "1 Peter 4:10",
     "explanation_en": "Each believer should use their gift to serve others.",
     "explanation_ta": "ஒவ்வொருவரும் தங்கள் வரத்தைப் பிறருக்குச் சேவை செய்யப் பயன்படுத்த வேண்டும்.",
@@ -34393,18 +34393,18 @@
     "question_en": "What tree illustrates Assyria's greatness in Ezekiel 31?",
     "question_ta": "எசேக்கியேல் 31-ல் அசீரியாவின் மகத்துவத்தை விளக்கும் மரம் எது?",
     "options_en": [
-      "A cedar of Lebanon",
       "An olive tree",
       "A fig tree",
-      "A palm tree"
+      "A palm tree",
+      "A cedar of Lebanon"
     ],
     "options_ta": [
-      "லீபனோனின் கேதுரு மரம்",
       "ஒலிவமரம்",
       "அத்திமரம்",
-      "பேரீச்சமரம்"
+      "பேரீச்சமரம்",
+      "லீபனோனின் கேதுரு மரம்"
     ],
-    "correct_option": "A",
+    "correct_option": "D",
     "bible_reference": "Ezekiel 31:3",
     "explanation_en": "Assyria is compared to a tall cedar in Lebanon.",
     "explanation_ta": "லீபனோனிலுள்ள உயரமான கேதுரு மரத்துடன் அசீரியா ஒப்பிடப்படுகிறது.",
@@ -34439,18 +34439,18 @@
     "question_en": "What images describe Pharaoh in Ezekiel 32?",
     "question_ta": "எசேக்கியேல் 32-ல் பார்வோனை விவரிக்கும் உருவகங்கள் எவை?",
     "options_en": [
-      "A lion and a sea monster",
       "A lamb and a dove",
+      "A lion and a sea monster",
       "A vine and a branch",
       "A cedar and an olive"
     ],
     "options_ta": [
-      "சிங்கமும் கடல் அரக்கனும்",
       "ஆட்டுக்குட்டியும் புறாவும்",
+      "சிங்கமும் கடல் அரக்கனும்",
       "திராட்சச்செடியும் கிளையும்",
       "கேதுருவும் ஒலிவமரமும்"
     ],
-    "correct_option": "A",
+    "correct_option": "B",
     "bible_reference": "Ezekiel 32:2",
     "explanation_en": "Pharaoh is compared to a lion among nations and a monster in the seas.",
     "explanation_ta": "ஜாதிகளுக்குள்ளே சிங்கமாகவும் சமுத்திரத்தில் அரக்கனாகவும் பார்வோன் ஒப்பிடப்படுகிறான்.",
@@ -34462,18 +34462,18 @@
     "question_en": "What is the name of the LORD compared to in Proverbs 18?",
     "question_ta": "நீதிமொழிகள் 18-ல் கர்த்தருடைய நாமம் எதற்கு ஒப்பிடப்படுகிறது?",
     "options_en": [
-      "A strong tower",
       "A deep well",
       "A golden crown",
+      "A strong tower",
       "A wide river"
     ],
     "options_ta": [
-      "பலத்த துருகம்",
       "ஆழமான கிணறு",
       "பொன்னான கிரீடம்",
+      "பலத்த துருகம்",
       "அகன்ற நதி"
     ],
-    "correct_option": "A",
+    "correct_option": "C",
     "bible_reference": "Proverbs 18:10",
     "explanation_en": "The righteous run to the LORD's name as a strong tower and are safe.",
     "explanation_ta": "நீதிமான்கள் கர்த்தருடைய நாமமாகிய பலத்த துருகத்துக்குள் ஓடி பாதுகாப்படைகிறார்கள்.",
@@ -34485,18 +34485,18 @@
     "question_en": "How should elders care for God's flock?",
     "question_ta": "தேவனுடைய மந்தையை மூப்பர்கள் எவ்வாறு பராமரிக்க வேண்டும்?",
     "options_en": [
-      "Willingly and as examples",
       "By force",
       "Only for payment",
-      "Without concern"
+      "Without concern",
+      "Willingly and as examples"
     ],
     "options_ta": [
-      "மனப்பூர்வமாகவும் முன்மாதிரியாகவும்",
       "பலவந்தமாக",
       "கூலிக்காக மட்டுமே",
-      "அக்கறையின்றி"
+      "அக்கறையின்றி",
+      "மனப்பூர்வமாகவும் முன்மாதிரியாகவும்"
     ],
-    "correct_option": "A",
+    "correct_option": "D",
     "bible_reference": "1 Peter 5:2–3",
     "explanation_en": "Elders should shepherd willingly and be examples, not domineer.",
     "explanation_ta": "மூப்பர்கள் மனப்பூர்வமாக மேய்த்து முன்மாதிரியாக இருக்க வேண்டும்; அதிகாரம் செலுத்தக்கூடாது.",
@@ -34531,18 +34531,18 @@
     "question_en": "What role did God appoint Ezekiel to fulfill?",
     "question_ta": "எசேக்கியேல் என்ன பொறுப்பை நிறைவேற்ற தேவனால் நியமிக்கப்பட்டார்?",
     "options_en": [
-      "A watchman",
       "A palace builder",
+      "A watchman",
       "A tax collector",
       "A military captain"
     ],
     "options_ta": [
-      "காவலாளி",
       "அரண்மனை கட்டுபவர்",
+      "காவலாளி",
       "வரி வசூலிப்பவர்",
       "படைத் தளபதி"
     ],
-    "correct_option": "A",
+    "correct_option": "B",
     "bible_reference": "Ezekiel 33:7",
     "explanation_en": "Ezekiel was appointed to warn the people as a watchman.",
     "explanation_ta": "மக்களை எச்சரிக்கும் காவலாளியாக எசேக்கியேல் நியமிக்கப்பட்டார்.",
@@ -34554,18 +34554,18 @@
     "question_en": "What does God promise to do for His scattered sheep?",
     "question_ta": "சிதறிப்போன தமது ஆடுகளுக்காக தேவன் என்ன செய்வதாக வாக்குத்தத்தம் செய்கிறார்?",
     "options_en": [
-      "Seek and care for them",
       "Abandon them",
       "Sell them",
+      "Seek and care for them",
       "Forget them"
     ],
     "options_ta": [
-      "அவர்களைத் தேடிப் பராமரிப்பார்",
       "கைவிடுவார்",
       "விற்றுவிடுவார்",
+      "அவர்களைத் தேடிப் பராமரிப்பார்",
       "மறந்துவிடுவார்"
     ],
-    "correct_option": "A",
+    "correct_option": "C",
     "bible_reference": "Ezekiel 34:11–16",
     "explanation_en": "God promises personally to search for and care for His sheep.",
     "explanation_ta": "தமது ஆடுகளைத் தாமே தேடிப் பராமரிப்பதாக தேவன் வாக்குத்தத்தம் செய்கிறார்.",
@@ -34577,18 +34577,18 @@
     "question_en": "Who is promised as one shepherd over God's people?",
     "question_ta": "தேவனுடைய ஜனங்கள்மேல் ஒரே மேய்ப்பனாக யார் வாக்குத்தத்தம் செய்யப்படுகிறார்?",
     "options_en": [
-      "David, God's servant",
       "Pharaoh",
       "Nebuchadnezzar",
-      "The ruler of Tyre"
+      "The ruler of Tyre",
+      "David, God's servant"
     ],
     "options_ta": [
-      "தேவனுடைய தாசனாகிய தாவீது",
       "பார்வோன்",
       "நெபுகாத்நேச்சார்",
-      "தீருவின் அதிபதி"
+      "தீருவின் அதிபதி",
+      "தேவனுடைய தாசனாகிய தாவீது"
     ],
-    "correct_option": "A",
+    "correct_option": "D",
     "bible_reference": "Ezekiel 34:23",
     "explanation_en": "God promises one shepherd, His servant David, over His people.",
     "explanation_ta": "தமது ஜனங்கள்மேல் தமது தாசனாகிய தாவீதை ஒரே மேய்ப்பனாக ஏற்படுத்துவதாக தேவன் வாக்குத்தத்தம் செய்கிறார்.",
@@ -34623,18 +34623,18 @@
     "question_en": "Why was Edom condemned in Ezekiel 35?",
     "question_ta": "எசேக்கியேல் 35-ல் ஏதோம் ஏன் கண்டிக்கப்பட்டது?",
     "options_en": [
-      "For hatred and violence against Israel",
       "For helping Israel",
+      "For hatred and violence against Israel",
       "For rebuilding Jerusalem",
       "For worshipping at the temple"
     ],
     "options_ta": [
-      "இஸ்ரவேலுக்கு விரோதமான வெறுப்புக்கும் வன்முறைக்கும்",
       "இஸ்ரவேலுக்கு உதவியதற்காக",
+      "இஸ்ரவேலுக்கு விரோதமான வெறுப்புக்கும் வன்முறைக்கும்",
       "எருசலேமைக் கட்டியதற்காக",
       "ஆலயத்தில் தொழுததற்காக"
     ],
-    "correct_option": "A",
+    "correct_option": "B",
     "bible_reference": "Ezekiel 35:5",
     "explanation_en": "Edom's ancient enmity and bloodshed are condemned.",
     "explanation_ta": "ஏதோமின் பழைய பகையும் இரத்தஞ்சிந்துதலும் கண்டிக்கப்படுகின்றன.",
@@ -34646,18 +34646,18 @@
     "question_en": "What does God promise to sprinkle on His people?",
     "question_ta": "தமது ஜனங்கள்மேல் எதைத் தெளிப்பதாக தேவன் வாக்குத்தத்தம் செய்கிறார்?",
     "options_en": [
-      "Clean water",
       "Olive oil",
       "Wine",
+      "Clean water",
       "Ashes"
     ],
     "options_ta": [
-      "சுத்தமான தண்ணீர்",
       "ஒலிவ எண்ணெய்",
       "திராட்சரசம்",
+      "சுத்தமான தண்ணீர்",
       "சாம்பல்"
     ],
-    "correct_option": "A",
+    "correct_option": "C",
     "bible_reference": "Ezekiel 36:25",
     "explanation_en": "Clean water symbolizes God's cleansing of His people.",
     "explanation_ta": "தூய தண்ணீர் தேவன் தமது ஜனங்களைச் சுத்திகரிப்பதைக் குறிக்கிறது.",
@@ -34669,18 +34669,18 @@
     "question_en": "What will God give instead of a heart of stone?",
     "question_ta": "கல்லான இருதயத்திற்குப் பதிலாக தேவன் எதைக் கொடுப்பார்?",
     "options_en": [
-      "A heart of flesh",
       "A heart of gold",
       "A silver crown",
-      "A stronger body"
+      "A stronger body",
+      "A heart of flesh"
     ],
     "options_ta": [
-      "சதையான இருதயம்",
       "பொன்னான இருதயம்",
       "வெள்ளி கிரீடம்",
-      "பலமான சரீரம்"
+      "பலமான சரீரம்",
+      "சதையான இருதயம்"
     ],
-    "correct_option": "A",
+    "correct_option": "D",
     "bible_reference": "Ezekiel 36:26",
     "explanation_en": "God promises a new heart and a new spirit.",
     "explanation_ta": "புதிய இருதயத்தையும் புதிய ஆவியையும் தருவதாக தேவன் வாக்குத்தத்தம் செய்கிறார்.",
@@ -34715,18 +34715,18 @@
     "question_en": "What has God's power provided for life and godliness?",
     "question_ta": "ஜீவனுக்கும் தேவபக்திக்கும் தேவனுடைய வல்லமை எதை அளித்துள்ளது?",
     "options_en": [
-      "Everything needed",
       "Earthly riches",
+      "Everything needed",
       "Political power",
       "Freedom from every trial"
     ],
     "options_ta": [
-      "தேவையான எல்லாவற்றையும்",
       "பூமிக்குரிய செல்வம்",
+      "தேவையான எல்லாவற்றையும்",
       "அரசியல் அதிகாரம்",
       "எல்லாத் துன்பங்களிலிருந்தும் விடுதலை"
     ],
-    "correct_option": "A",
+    "correct_option": "B",
     "bible_reference": "2 Peter 1:3",
     "explanation_en": "God's power has provided what is needed for life and godliness.",
     "explanation_ta": "ஜீவனுக்கும் தேவபக்திக்கும் தேவையானவற்றை தேவனுடைய வல்லமை அளித்துள்ளது.",
@@ -34738,18 +34738,18 @@
     "question_en": "Which qualities should be added to faith?",
     "question_ta": "விசுவாசத்தோடு எந்தக் குணங்களைச் சேர்க்க வேண்டும்?",
     "options_en": [
-      "Virtue and knowledge",
       "Pride and ambition",
       "Fear and hatred",
+      "Virtue and knowledge",
       "Wealth and status"
     ],
     "options_ta": [
-      "நற்குணமும் அறிவும்",
       "பெருமையும் பேராசையும்",
       "பயமும் வெறுப்பும்",
+      "நற்குணமும் அறிவும்",
       "செல்வமும் அந்தஸ்தும்"
     ],
-    "correct_option": "A",
+    "correct_option": "C",
     "bible_reference": "2 Peter 1:5",
     "explanation_en": "Peter urges growth in virtue, knowledge, and other godly qualities.",
     "explanation_ta": "நற்குணம், அறிவு மற்றும் தேவபக்திக்குரிய குணங்களில் வளர பேதுரு ஊக்குவிக்கிறார்.",
@@ -34761,18 +34761,18 @@
     "question_en": "What did Ezekiel see in the valley?",
     "question_ta": "பள்ளத்தாக்கில் எசேக்கியேல் கண்டது என்ன?",
     "options_en": [
-      "A valley of dry bones",
       "A river of gold",
       "A field of flowers",
-      "A city of silver"
+      "A city of silver",
+      "A valley of dry bones"
     ],
     "options_ta": [
-      "உலர்ந்த எலும்புகள் நிறைந்த பள்ளத்தாக்கு",
       "பொன்னான நதி",
       "மலர்கள் நிறைந்த வயல்",
-      "வெள்ளிப் பட்டணம்"
+      "வெள்ளிப் பட்டணம்",
+      "உலர்ந்த எலும்புகள் நிறைந்த பள்ளத்தாக்கு"
     ],
-    "correct_option": "A",
+    "correct_option": "D",
     "bible_reference": "Ezekiel 37:1–2",
     "explanation_en": "The dry bones vision showed Israel's hopeless condition and God's restoring power.",
     "explanation_ta": "உலர்ந்த எலும்புகளின் தரிசனம் இஸ்ரவேலின் நம்பிக்கையற்ற நிலையையும் தேவனுடைய மீட்டெடுக்கும் வல்லமையையும் காட்டியது.",
@@ -34807,18 +34807,18 @@
     "question_en": "What did the two sticks symbolize?",
     "question_ta": "இரண்டு கோல்கள் எதைக் குறித்தன?",
     "options_en": [
-      "The reunion of Israel and Judah",
       "Two Egyptian armies",
+      "The reunion of Israel and Judah",
       "The division of Babylon",
       "Two temple gates"
     ],
     "options_ta": [
-      "இஸ்ரவேலும் யூதாவும் மீண்டும் ஒன்றாவதை",
       "எகிப்தின் இரண்டு படைகளை",
+      "இஸ்ரவேலும் யூதாவும் மீண்டும் ஒன்றாவதை",
       "பாபிலோனின் பிரிவினையை",
       "ஆலயத்தின் இரண்டு வாசல்களை"
     ],
-    "correct_option": "A",
+    "correct_option": "B",
     "bible_reference": "Ezekiel 37:15–22",
     "explanation_en": "The two sticks represent the divided kingdoms becoming one people again.",
     "explanation_ta": "பிரிந்த ராஜ்யங்கள் மீண்டும் ஒரே ஜனமாக ஒன்றாவதை இரண்டு கோல்கள் குறிக்கின்றன.",
@@ -34830,18 +34830,18 @@
     "question_en": "How do false teachers introduce destructive teachings?",
     "question_ta": "கள்ளப்போதகர்கள் அழிவுக்கேதுவான போதனைகளை எவ்வாறு கொண்டுவருகிறார்கள்?",
     "options_en": [
-      "Secretly",
       "Only in public debates",
       "Through dreams only",
+      "Secretly",
       "By refusing to teach"
     ],
     "options_ta": [
-      "மறைவாக",
       "பொது விவாதங்களில் மட்டுமே",
       "கனவுகள் மூலமாக மட்டுமே",
+      "மறைவாக",
       "போதிக்க மறுப்பதன் மூலம்"
     ],
-    "correct_option": "A",
+    "correct_option": "C",
     "bible_reference": "2 Peter 2:1",
     "explanation_en": "Peter warns that false teachers secretly bring in destructive heresies.",
     "explanation_ta": "கள்ளப்போதகர்கள் அழிவுக்கேதுவான வேதப்புரட்டுகளை மறைவாகக் கொண்டுவருவார்கள் என்று பேதுரு எச்சரிக்கிறார்.",
@@ -34853,18 +34853,18 @@
     "question_en": "Which examples of judgment does 2 Peter 2 recall?",
     "question_ta": "2 பேதுரு 2 நியாயத்தீர்ப்புக்கான எந்த எடுத்துக்காட்டுகளை நினைவுபடுத்துகிறது?",
     "options_en": [
-      "Sinful angels, the ancient world, and Sodom",
       "Egypt, Tyre, and Sidon",
       "Jerusalem, Samaria, and Rome",
-      "Saul, David, and Solomon"
+      "Saul, David, and Solomon",
+      "Sinful angels, the ancient world, and Sodom"
     ],
     "options_ta": [
-      "பாவஞ்செய்த தூதர்கள், பூர்வ உலகம், சோதோம்",
       "எகிப்து, தீரு, சீதோன்",
       "எருசலேம், சமாரியா, ரோம்",
-      "சவுல், தாவீது, சாலொமோன்"
+      "சவுல், தாவீது, சாலொமோன்",
+      "பாவஞ்செய்த தூதர்கள், பூர்வ உலகம், சோதோம்"
     ],
-    "correct_option": "A",
+    "correct_option": "D",
     "bible_reference": "2 Peter 2:4–6",
     "explanation_en": "These examples show that God judges evil and can rescue the godly.",
     "explanation_ta": "தீமையை தேவன் நியாயந்தீர்க்கிறார், பக்தியுள்ளவர்களை விடுவிக்கவும் வல்லவர் என்பதை இவை காட்டுகின்றன.",
@@ -34899,18 +34899,18 @@
     "question_en": "What will the nations know when God makes His holiness known?",
     "question_ta": "தேவன் தமது பரிசுத்தத்தை வெளிப்படுத்தும்போது ஜாதிகள் எதை அறிந்துகொள்வார்கள்?",
     "options_en": [
-      "That He is the LORD",
       "That idols are powerful",
+      "That He is the LORD",
       "That Babylon is eternal",
       "That Israel saved itself"
     ],
     "options_ta": [
-      "அவர் கர்த்தர் என்பதை",
       "விக்கிரகங்கள் வல்லமையுள்ளவை என்பதை",
+      "அவர் கர்த்தர் என்பதை",
       "பாபிலோன் நித்தியமானது என்பதை",
       "இஸ்ரவேல் தன்னைத்தானே இரட்சித்தது என்பதை"
     ],
-    "correct_option": "A",
+    "correct_option": "B",
     "bible_reference": "Ezekiel 39:7",
     "explanation_en": "God will make His holy name known among His people and the nations.",
     "explanation_ta": "தமது ஜனங்களுக்குள்ளும் ஜாதிகளுக்குள்ளும் தமது பரிசுத்த நாமத்தை தேவன் அறிவிப்பார்.",
@@ -34922,18 +34922,18 @@
     "question_en": "What was shown to Ezekiel in chapter 40?",
     "question_ta": "40-ஆம் அதிகாரத்தில் எசேக்கியேலுக்குக் காட்டப்பட்டது என்ன?",
     "options_en": [
-      "A temple complex measured in detail",
       "Noah's ark",
       "Jericho's walls",
+      "A temple complex measured in detail",
       "Pharaoh's palace"
     ],
     "options_ta": [
-      "விரிவாக அளவிடப்பட்ட ஆலயத் தொகுதி",
       "நோவாவின் பேழை",
       "எரிகோவின் மதில்கள்",
+      "விரிவாக அளவிடப்பட்ட ஆலயத் தொகுதி",
       "பார்வோனின் அரண்மனை"
     ],
-    "correct_option": "A",
+    "correct_option": "C",
     "bible_reference": "Ezekiel 40:1–4",
     "explanation_en": "Ezekiel was shown a temple structure and its measurements in a vision.",
     "explanation_ta": "தரிசனத்தில் எசேக்கியேலுக்கு ஆலய அமைப்பும் அதன் அளவுகளும் காட்டப்பட்டன.",
