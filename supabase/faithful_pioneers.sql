@@ -1,5 +1,7 @@
 -- Faithful Pioneers: bilingual, source-backed 365-day story collection.
--- Run in Supabase SQL Editor only after reviewing this migration.
+-- Review and test in a separate Supabase project before applying to production.
+-- This migration assumes the existing public.profiles(id, role) schema.
+
 create table if not exists public.faithful_pioneers_stories (
   id uuid primary key default gen_random_uuid(),
   day_number integer not null unique check (day_number between 1 and 365),
@@ -15,7 +17,7 @@ create table if not exists public.faithful_pioneers_stories (
   lesson_en text not null default '',
   lesson_ta text not null default '',
   verse_reference text not null default '',
-  sources jsonb not null default '[]'::jsonb,
+  sources jsonb not null default '[]'::jsonb check (jsonb_typeof(sources) = 'array'),
   image_url text,
   published boolean not null default false,
   created_by uuid references auth.users(id),
@@ -32,29 +34,42 @@ create table if not exists public.faithful_pioneers_progress (
 );
 
 create index if not exists faithful_pioneers_published_day_idx
-  on public.faithful_pioneers_stories(published, day_number);
+  on public.faithful_pioneers_stories(day_number) where published = true;
 create index if not exists faithful_pioneers_progress_user_idx
   on public.faithful_pioneers_progress(user_id);
 
 alter table public.faithful_pioneers_stories enable row level security;
 alter table public.faithful_pioneers_progress enable row level security;
 
+-- Do not rely on project-wide default grants: explicitly limit API access.
+revoke all on table public.faithful_pioneers_stories from anon, authenticated;
+revoke all on table public.faithful_pioneers_progress from anon, authenticated;
+grant select, insert, update, delete on table public.faithful_pioneers_stories to authenticated;
+grant select, insert, update, delete on table public.faithful_pioneers_progress to authenticated;
+
 drop policy if exists "Published pioneers stories readable" on public.faithful_pioneers_stories;
 create policy "Published pioneers stories readable" on public.faithful_pioneers_stories
-  for select using (
+  for select to authenticated using (
     published = true or exists (
-      select 1 from public.profiles p where p.id = auth.uid() and p.role = 'admin'
+      select 1 from public.profiles p where p.id = (select auth.uid()) and p.role = 'admin'
     )
   );
 
 drop policy if exists "Admins manage pioneers stories" on public.faithful_pioneers_stories;
 create policy "Admins manage pioneers stories" on public.faithful_pioneers_stories
-  for all using (
-    exists (select 1 from public.profiles p where p.id = auth.uid() and p.role = 'admin')
-  ) with check (
-    exists (select 1 from public.profiles p where p.id = auth.uid() and p.role = 'admin')
-  );
+  for all to authenticated
+  using (exists (
+    select 1 from public.profiles p where p.id = (select auth.uid()) and p.role = 'admin'
+  ))
+  with check (exists (
+    select 1 from public.profiles p where p.id = (select auth.uid()) and p.role = 'admin'
+  ));
 
 drop policy if exists "Members manage own pioneers progress" on public.faithful_pioneers_progress;
 create policy "Members manage own pioneers progress" on public.faithful_pioneers_progress
-  for all using (auth.uid() = user_id) with check (auth.uid() = user_id);
+  for all to authenticated
+  using ((select auth.uid()) = user_id)
+  with check ((select auth.uid()) = user_id);
+
+-- Before publishing: test member/admin access and deny anonymous access in a
+-- separate Supabase project. Never place a service_role/secret key in the app.
