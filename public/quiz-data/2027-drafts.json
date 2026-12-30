@@ -31831,17 +31831,17 @@
     "question_ta": "ஆபிரகாமுக்கு தேவன் என்ன வாக்குத்தத்தம் செய்தார் என்று எபிரெயர் கூறுகிறது?",
     "options_en": [
       "To make him a king",
-      "To bless him and multiply him",
+      "To make him a priest",
       "To give him Egypt",
-      "To make him a priest"
+      "To bless him and multiply him"
     ],
     "options_ta": [
       "அவனை ராஜாவாக்குவதாக",
-      "அவனை ஆசீர்வதித்து பெருகப்பண்ணுவதாக",
+      "அவனை ஆசாரியனாக்குவதாக",
       "எகிப்தைக் கொடுப்பதாக",
-      "அவனை ஆசாரியனாக்குவதாக"
+      "அவனை ஆசீர்வதித்து பெருகப்பண்ணுவதாக"
     ],
-    "correct_option": "B",
+    "correct_option": "D",
     "bible_reference": "Hebrews 6:13–14",
     "explanation_en": "God swore by Himself and promised to bless and multiply Abraham.",
     "explanation_ta": "தேவன் தம்மையே சாட்சியாக வைத்து ஆபிரகாமை ஆசீர்வதித்து பெருகப்பண்ணுவதாக வாக்குத்தத்தம் செய்தார்."
@@ -31852,18 +31852,18 @@
     "question_en": "What hope is described as an anchor for the soul?",
     "question_ta": "ஆத்துமாவுக்கு நங்கூரமாக எது வர்ணிக்கப்படுகிறது?",
     "options_en": [
-      "Hope that enters behind the veil",
-      "Human wisdom",
       "Earthly riches",
+      "Human wisdom",
+      "Hope that enters behind the veil",
       "Political power"
     ],
     "options_ta": [
-      "திரைக்குள்ளாகப் பிரவேசிக்கும் நம்பிக்கை",
-      "மனித ஞானம்",
       "உலகச் செல்வம்",
+      "மனித ஞானம்",
+      "திரைக்குள்ளாகப் பிரவேசிக்கும் நம்பிக்கை",
       "அரசியல் வல்லமை"
     ],
-    "correct_option": "A",
+    "correct_option": "C",
     "bible_reference": "Hebrews 6:19",
     "explanation_en": "Our hope in God's promise is firm and secure like an anchor.",
     "explanation_ta": "தேவனுடைய வாக்குத்தத்தத்திலுள்ள நம்பிக்கை ஆத்துமாவுக்கு உறுதியான நங்கூரம்போல் இருக்கிறது."
@@ -31918,18 +31918,18 @@
     "question_en": "What did Jeremiah tell the people when they asked him to seek God's direction?",
     "question_ta": "தேவனுடைய வழிநடத்துதலைக் கேட்கும்படி மக்கள் கேட்டபோது எரேமியா என்ன கூறினார்?",
     "options_en": [
-      "He would pray and tell them God's answer",
-      "They should choose by lot",
       "They must ask Egypt",
+      "They should choose by lot",
+      "He would pray and tell them God's answer",
       "They should return to Jerusalem immediately"
     ],
     "options_ta": [
-      "அவர் ஜெபித்து தேவனுடைய பதிலை அறிவிப்பார்",
-      "சீட்டுப்போட்டு தீர்மானிக்க வேண்டும்",
       "எகிப்திடம் கேட்க வேண்டும்",
+      "சீட்டுப்போட்டு தீர்மானிக்க வேண்டும்",
+      "அவர் ஜெபித்து தேவனுடைய பதிலை அறிவிப்பார்",
       "உடனே எருசலேமுக்குத் திரும்ப வேண்டும்"
     ],
-    "correct_option": "A",
+    "correct_option": "C",
     "bible_reference": "Jeremiah 42:1–4",
     "explanation_en": "Jeremiah agreed to pray to the Lord and faithfully report the answer.",
     "explanation_ta": "கர்த்தரிடத்தில் ஜெபித்து கிடைக்கும் பதிலை உண்மையுடன் அறிவிப்பதாக எரேமியா ஒப்புக்கொண்டார்."
@@ -31940,18 +31940,18 @@
     "question_en": "What did Jeremiah hide in the clay pavement at Tahpanhes?",
     "question_ta": "தக்பானேசிலுள்ள செங்கல் தளத்தில் எரேமியா எதை மறைத்துவைத்தார்?",
     "options_en": [
-      "Stones",
-      "A scroll",
       "Temple vessels",
+      "A scroll",
+      "Stones",
       "A silver cup"
     ],
     "options_ta": [
-      "கற்களை",
-      "ஒரு சுருளை",
       "ஆலயப் பாத்திரங்களை",
+      "ஒரு சுருளை",
+      "கற்களை",
       "ஒரு வெள்ளிக் கிண்ணத்தை"
     ],
-    "correct_option": "A",
+    "correct_option": "C",
     "bible_reference": "Jeremiah 43:8–10",
     "explanation_en": "Jeremiah buried large stones in the clay pavement, declaring that Nebuchadnezzar would set his throne there.",
     "explanation_ta": "நேபுகாத்நேச்சார் அங்கே தன் சிங்காசனத்தை வைப்பான் என்று அறிவித்து எரேமியா பெரிய கற்களைச் செங்கல் தளத்தில் புதைத்தார்."
@@ -31984,18 +31984,18 @@
     "question_en": "To whom did the people in Egypt say they had offered incense and drink offerings?",
     "question_ta": "எகிப்திலிருந்த மக்கள் யாருக்கு தூபங்காட்டி பானபலிகளைச் செலுத்தியதாகக் கூறினார்கள்?",
     "options_en": [
-      "The Queen of Heaven",
-      "The God of Israel",
       "The king of Babylon",
+      "The God of Israel",
+      "The Queen of Heaven",
       "The prophet Jeremiah"
     ],
     "options_ta": [
-      "வானராக்கிக்கி",
-      "இஸ்ரவேலின் தேவனுக்கு",
       "பாபிலோன் ராஜாவுக்கு",
+      "இஸ்ரவேலின் தேவனுக்கு",
+      "வானராக்கிக்கி",
       "எரேமியா தீர்க்கதரிசிக்கு"
     ],
-    "correct_option": "A",
+    "correct_option": "C",
     "bible_reference": "Jeremiah 44:15–19",
     "explanation_en": "The people claimed they had worshipped the Queen of Heaven and blamed their troubles on stopping that practice.",
     "explanation_ta": "வானராக்கியை வணங்கியதாகவும் அதை நிறுத்தியதால் தங்களுக்கு துன்பம் வந்ததாகவும் மக்கள் கூறினார்கள்."
@@ -32006,18 +32006,18 @@
     "question_en": "What small creature does Proverbs 6 tell the lazy person to observe?",
     "question_ta": "சோம்பேறி எதைப் பார்த்து கற்றுக்கொள்ளும்படி நீதிமொழிகள் 6 கூறுகிறது?",
     "options_en": [
-      "The ant",
+      "The dove",
       "The eagle",
       "The lion",
-      "The dove"
+      "The ant"
     ],
     "options_ta": [
-      "எறும்பை",
+      "புறாவை",
       "கழுகை",
       "சிங்கத்தை",
-      "புறாவை"
+      "எறும்பை"
     ],
-    "correct_option": "A",
+    "correct_option": "D",
     "bible_reference": "Proverbs 6:6–8",
     "explanation_en": "The ant works diligently and prepares its food without needing a ruler to command it.",
     "explanation_ta": "எறும்பு தலைவன் இல்லாமலேயே சுறுசுறுப்பாக உழைத்து தனக்கான உணவை ஆயத்தப்படுத்துகிறது."
@@ -32094,18 +32094,18 @@
     "question_en": "Which nation was the subject of Jeremiah's prophecy in chapter 46?",
     "question_ta": "எரேமியா 46-ல் யாரைக்குறித்த தீர்க்கதரிசனம் கூறப்பட்டது?",
     "options_en": [
-      "Egypt",
+      "Edom",
       "Moab",
       "Ammon",
-      "Edom"
+      "Egypt"
     ],
     "options_ta": [
-      "எகிப்து",
+      "ஏதோம்",
       "மோவாப்",
       "அம்மோன்",
-      "ஏதோம்"
+      "எகிப்து"
     ],
-    "correct_option": "A",
+    "correct_option": "D",
     "bible_reference": "Jeremiah 46:1–2",
     "explanation_en": "The chapter begins with the word of the Lord concerning Egypt and its army.",
     "explanation_ta": "இந்த அதிகாரம் எகிப்தையும் அதன் சேனையையும் குறித்த கர்த்தருடைய வார்த்தையுடன் தொடங்குகிறது."
