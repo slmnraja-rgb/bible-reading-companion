@@ -22,6 +22,7 @@ export default function FaithfulPioneers({ supabase, session, language = 'en', i
   const [loading, setLoading] = useState(true);
   const [message, setMessage] = useState('');
   const [refreshKey, setRefreshKey] = useState(0);
+  const [progressBusy, setProgressBusy] = useState(false);
 
   useEffect(() => {
     let active = true;
@@ -48,12 +49,21 @@ export default function FaithfulPioneers({ supabase, session, language = 'en', i
   }), [stories, category, search]);
 
   async function toggleCompleted(story) {
+    if (progressBusy) return;
+    setProgressBusy(true);
+    setMessage('');
     const done = completed.includes(story.day_number);
-    const result = done
-      ? await supabase.from('faithful_pioneers_progress').delete().eq('user_id', session.user.id).eq('day_number', story.day_number)
-      : await supabase.from('faithful_pioneers_progress').insert({ user_id: session.user.id, day_number: story.day_number });
-    if (result.error) { setMessage(result.error.message); return; }
-    setCompleted(previous => done ? previous.filter(day => day !== story.day_number) : [...previous, story.day_number]);
+    try {
+      const result = done
+        ? await supabase.from('faithful_pioneers_progress').delete().eq('user_id', session.user.id).eq('day_number', story.day_number)
+        : await supabase.from('faithful_pioneers_progress').insert({ user_id: session.user.id, day_number: story.day_number });
+      if (result.error) { setMessage(result.error.message); return; }
+      setCompleted(previous => done ? previous.filter(day => day !== story.day_number) : [...previous, story.day_number]);
+    } catch (error) {
+      setMessage(error?.message || 'Could not update reading progress. Please try again.');
+    } finally {
+      setProgressBusy(false);
+    }
   }
 
   const text = (en, ta) => tamil ? (ta || en || '') : (en || ta || '');
@@ -80,7 +90,7 @@ export default function FaithfulPioneers({ supabase, session, language = 'en', i
       {(selected.lesson_en || selected.lesson_ta) && <div className="faithful-lesson"><b>{tamil ? 'ஆவிக்குரிய பாடம்' : 'Spiritual lesson'}</b><p>{text(selected.lesson_en, selected.lesson_ta)}</p></div>}
       {selected.verse_reference && <p><b>{tamil ? 'வேதாகம வசனம்:' : 'Bible reference:'}</b> {selected.verse_reference}</p>}
       {Array.isArray(selected.sources) && selected.sources.length > 0 && <div><b>{tamil ? 'வரலாற்று ஆதாரங்கள்' : 'Historical sources'}</b><ul>{selected.sources.map((source, index) => <li key={index}>{source.url ? <a href={source.url} target="_blank" rel="noreferrer">{source.title || source.url}</a> : (source.title || source)}</li>)}</ul></div>}
-      <button className="primary-btn compact" onClick={() => toggleCompleted(selected)}>{selectedDone ? <><CheckCircle2 size={16}/> {tamil ? 'படித்துவிட்டேன்' : 'Completed'}</> : <>{tamil ? 'படித்ததாகக் குறிக்கவும்' : 'Mark as read'}</>}</button>
+      <button className="primary-btn compact" disabled={progressBusy} onClick={() => toggleCompleted(selected)}>{selectedDone ? <><CheckCircle2 size={16}/> {tamil ? 'படித்துவிட்டேன்' : 'Completed'}</> : <>{tamil ? 'படித்ததாகக் குறிக்கவும்' : 'Mark as read'}</>}</button>
     </article> : <>
       <div className="faithful-filters">
         <label className="faithful-search"><Search size={17}/><input value={search} onChange={event => setSearch(event.target.value)} placeholder={tamil ? 'பெயர் அல்லது தலைப்பைத் தேடுங்கள்' : 'Search names or topics'} /></label>
