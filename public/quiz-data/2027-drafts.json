@@ -35743,5 +35743,810 @@
     "explanation_en": "God sent His angel to shut the lions' mouths, and Daniel was unharmed.",
     "explanation_ta": "தேவன் தமது தூதனை அனுப்பி சிங்கங்களின் வாயைக் கட்டினார்; தானியேலுக்கு சேதம் உண்டாகவில்லை.",
     "published": false
+  },
+  {
+    "quiz_date": "2027-11-26",
+    "sort_order": 1,
+    "question_en": "What did John say gives victory over the world?",
+    "question_ta": "உலகத்தை ஜெயிக்கச் செய்வது எது என்று யோவான் கூறினார்?",
+    "options_en": [
+      "Our faith",
+      "Our wealth",
+      "Our strength",
+      "Our wisdom"
+    ],
+    "options_ta": [
+      "நம்முடைய விசுவாசம்",
+      "நம்முடைய செல்வம்",
+      "நம்முடைய பெலன்",
+      "நம்முடைய ஞானம்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "1 John 5:4",
+    "explanation_en": "Faith in Jesus is the victory that overcomes the world.",
+    "explanation_ta": "இயேசுவின்மேலுள்ள விசுவாசமே உலகத்தை ஜெயிக்கிற ஜெயம்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-11-26",
+    "sort_order": 2,
+    "question_en": "What three bear witness?",
+    "question_ta": "சாட்சி கொடுக்கிற மூன்று எவை?",
+    "options_en": [
+      "The Spirit, the water, and the blood",
+      "The law, the temple, and the king",
+      "The sun, moon, and stars",
+      "The prophets, priests, and judges"
+    ],
+    "options_ta": [
+      "ஆவி, தண்ணீர், இரத்தம்",
+      "நியாயப்பிரமாணம், ஆலயம், ராஜா",
+      "சூரியன், சந்திரன், நட்சத்திரங்கள்",
+      "தீர்க்கதரிசிகள், ஆசாரியர்கள், நியாயாதிபதிகள்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "1 John 5:6-8",
+    "explanation_en": "John names the Spirit, the water, and the blood as witnesses.",
+    "explanation_ta": "ஆவியும் தண்ணீரும் இரத்தமும் சாட்சியிடுகின்றன என்று யோவான் கூறுகிறார்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-11-26",
+    "sort_order": 3,
+    "question_en": "What confidence do believers have when asking according to God's will?",
+    "question_ta": "தேவனுடைய சித்தத்தின்படி கேட்கும்போது விசுவாசிகளுக்கு என்ன நம்பிக்கை உண்டு?",
+    "options_en": [
+      "He hears them",
+      "They never face trials",
+      "They receive everything immediately",
+      "They need no prayer"
+    ],
+    "options_ta": [
+      "அவர் அவர்களுக்குச் செவிகொடுக்கிறார்",
+      "அவர்கள் ஒருபோதும் சோதனைகளைச் சந்திக்கமாட்டார்கள்",
+      "அவர்கள் கேட்பதெல்லாம் உடனே கிடைக்கும்",
+      "அவர்களுக்கு ஜெபம் தேவையில்லை"
+    ],
+    "correct_option": "A",
+    "bible_reference": "1 John 5:14",
+    "explanation_en": "God hears requests made according to His will.",
+    "explanation_ta": "அவருடைய சித்தத்தின்படி நாம் கேட்பதை அவர் கேட்கிறார்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-11-26",
+    "sort_order": 4,
+    "question_en": "In Daniel's vision, what did the four great beasts represent?",
+    "question_ta": "தானியேலின் தரிசனத்தில் நான்கு பெரிய மிருகங்கள் எவற்றைக் குறித்தன?",
+    "options_en": [
+      "Four kings or kingdoms",
+      "Four angels",
+      "Four rivers",
+      "Four faithful prophets"
+    ],
+    "options_ta": [
+      "நான்கு ராஜாக்கள் அல்லது ராஜ்யங்கள்",
+      "நான்கு தூதர்கள்",
+      "நான்கு நதிகள்",
+      "நான்கு உண்மையுள்ள தீர்க்கதரிசிகள்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Daniel 7:17",
+    "explanation_en": "The interpreting angel explained that the beasts represented kings arising from the earth.",
+    "explanation_ta": "மிருகங்கள் பூமியிலிருந்து எழும்பும் ராஜாக்களைக் குறிக்கின்றன என்று தூதன் விளக்கினான்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-11-26",
+    "sort_order": 5,
+    "question_en": "Who received dominion and an everlasting kingdom in Daniel's vision?",
+    "question_ta": "தானியேலின் தரிசனத்தில் யாருக்கு அதிகாரமும் நித்திய ராஜ்யமும் கொடுக்கப்பட்டது?",
+    "options_en": [
+      "One like a Son of Man",
+      "The little horn",
+      "The four beasts",
+      "The kings of the earth"
+    ],
+    "options_ta": [
+      "மனுஷகுமாரனைப்போன்ற ஒருவர்",
+      "சிறிய கொம்பு",
+      "நான்கு மிருகங்கள்",
+      "பூமியின் ராஜாக்கள்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Daniel 7:13-14",
+    "explanation_en": "The One like a Son of Man receives an everlasting dominion and kingdom.",
+    "explanation_ta": "மனுஷகுமாரனைப்போன்றவருக்கு நித்திய அதிகாரமும் ராஜ்யமும் கொடுக்கப்பட்டது.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-11-27",
+    "sort_order": 1,
+    "question_en": "What did Daniel do when he understood Jeremiah's prophecy about Jerusalem's desolation?",
+    "question_ta": "எருசலேமின் பாழாக்குதலைக்குறித்த எரேமியாவின் தீர்க்கதரிசனத்தை தானியேல் அறிந்தபோது என்ன செய்தான்?",
+    "options_en": [
+      "He prayed and sought God with fasting",
+      "He left Babylon immediately",
+      "He built a new temple",
+      "He asked the king to resign"
+    ],
+    "options_ta": [
+      "உபவாசத்தோடும் ஜெபத்தோடும் தேவனைத் தேடினான்",
+      "உடனே பாபிலோனைவிட்டு வெளியேறினான்",
+      "புதிய ஆலயத்தைக் கட்டினான்",
+      "ராஜா பதவியை விட்டு விலகும்படி கேட்டான்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Daniel 9:2-3",
+    "explanation_en": "Daniel responded to the prophecy by seeking God in prayer, confession, and fasting.",
+    "explanation_ta": "தீர்க்கதரிசனத்தை அறிந்த தானியேல் ஜெபத்திலும் அறிக்கையிலும் உபவாசத்திலும் தேவனைத் தேடினான்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-11-27",
+    "sort_order": 2,
+    "question_en": "What did Daniel confess on behalf of his people?",
+    "question_ta": "தன் ஜனங்களுக்காக தானியேல் எதை அறிக்கையிட்டான்?",
+    "options_en": [
+      "They had sinned and rebelled against God",
+      "They had conquered every nation",
+      "They had kept every commandment perfectly",
+      "They had no need of mercy"
+    ],
+    "options_ta": [
+      "அவர்கள் பாவஞ்செய்து தேவனுக்கு விரோதமாகக் கலகம்பண்ணினார்கள்",
+      "அவர்கள் எல்லா ஜாதிகளையும் வென்றார்கள்",
+      "அவர்கள் எல்லாக் கற்பனைகளையும் குறைவின்றிக் கைக்கொண்டார்கள்",
+      "அவர்களுக்கு இரக்கம் தேவையில்லை"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Daniel 9:5",
+    "explanation_en": "Daniel humbly acknowledged the people's sins and rebellion.",
+    "explanation_ta": "ஜனங்களின் பாவத்தையும் கலகத்தையும் தானியேல் தாழ்மையுடன் ஒப்புக்கொண்டான்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-11-27",
+    "sort_order": 3,
+    "question_en": "Who touched Daniel and strengthened him after he became weak?",
+    "question_ta": "தானியேல் பெலனற்றுப்போனபோது அவனைத் தொட்டு பெலப்படுத்தியது யார்?",
+    "options_en": [
+      "A heavenly messenger",
+      "The king of Persia",
+      "His three friends",
+      "A Babylonian soldier"
+    ],
+    "options_ta": [
+      "பரலோகத் தூதன்",
+      "பெர்சியாவின் ராஜா",
+      "அவனுடைய மூன்று நண்பர்கள்",
+      "பாபிலோனியப் படைவீரன்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Daniel 10:18-19",
+    "explanation_en": "The heavenly messenger touched Daniel and gave him strength and peace.",
+    "explanation_ta": "பரலோகத் தூதன் தானியேலைத் தொட்டு அவனுக்குப் பெலனையும் சமாதானத்தையும் அளித்தான்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-11-27",
+    "sort_order": 4,
+    "question_en": "What did Daniel do when the message was beyond his understanding?",
+    "question_ta": "செய்தி தன் அறிவுக்கு எட்டாதபோது தானியேல் என்ன செய்தான்?",
+    "options_en": [
+      "He kept it in his heart and continued seeking understanding",
+      "He changed the message",
+      "He refused to listen",
+      "He announced his own interpretation"
+    ],
+    "options_ta": [
+      "அதைத் தன் இருதயத்தில் வைத்து அறிவைத் தேடிக்கொண்டிருந்தான்",
+      "செய்தியை மாற்றினான்",
+      "கேட்க மறுத்தான்",
+      "தன் சொந்த விளக்கத்தை அறிவித்தான்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Daniel 10:12; 12:8",
+    "explanation_en": "Daniel sought understanding humbly and admitted that he did not understand everything.",
+    "explanation_ta": "தானியேல் தாழ்மையுடன் விளக்கத்தைத் தேடினான்; எல்லாவற்றையும் புரிந்துகொள்ளவில்லை என்று ஒப்புக்கொண்டான்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-11-27",
+    "sort_order": 5,
+    "question_en": "What does Proverbs say is better than great riches?",
+    "question_ta": "மிகுந்த செல்வத்தைவிட சிறந்தது எது என்று நீதிமொழிகள் கூறுகிறது?",
+    "options_en": [
+      "A good name",
+      "A large house",
+      "Many servants",
+      "A powerful army"
+    ],
+    "options_ta": [
+      "நல்ல பெயர்",
+      "பெரிய வீடு",
+      "அநேக வேலைக்காரர்கள்",
+      "பலமுள்ள சேனை"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Proverbs 22:1",
+    "explanation_en": "A good name and favour are more valuable than silver and gold.",
+    "explanation_ta": "நல்ல பெயரும் தயையும் வெள்ளியையும் பொன்னையும் விட மேலானவை.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-11-28",
+    "sort_order": 1,
+    "question_en": "What did John urge believers to do regarding the teaching of Christ?",
+    "question_ta": "கிறிஸ்துவின் உபதேசத்தைக் குறித்து விசுவாசிகள் என்ன செய்யவேண்டும் என்று யோவான் வலியுறுத்தினார்?",
+    "options_en": [
+      "Abide in it",
+      "Replace it with new ideas",
+      "Keep it secret",
+      "Follow only part of it"
+    ],
+    "options_ta": [
+      "அதில் நிலைத்திருக்க வேண்டும்",
+      "புதிய கருத்துகளால் அதை மாற்ற வேண்டும்",
+      "அதை இரகசியமாக வைத்திருக்க வேண்டும்",
+      "அதில் ஒரு பகுதியை மட்டும் பின்பற்ற வேண்டும்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "2 John 1:9",
+    "explanation_en": "Those who remain in Christ's teaching have the Father and the Son.",
+    "explanation_ta": "கிறிஸ்துவின் உபதேசத்தில் நிலைத்திருக்கிறவர்களுக்கு பிதாவும் குமாரனும் உண்டு.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-11-28",
+    "sort_order": 2,
+    "question_en": "How should believers respond to someone who does not bring the teaching of Christ?",
+    "question_ta": "கிறிஸ்துவின் உபதேசத்தைக் கொண்டுவராத ஒருவரிடம் விசுவாசிகள் எவ்வாறு நடந்துகொள்ள வேண்டும்?",
+    "options_en": [
+      "They should not welcome or endorse that teaching",
+      "They should accept every teaching",
+      "They should appoint that person as a teacher",
+      "They should ignore Christ's teaching"
+    ],
+    "options_ta": [
+      "அவரை ஏற்றுக்கொண்டு அந்த உபதேசத்தை ஆதரிக்கக்கூடாது",
+      "எல்லா உபதேசங்களையும் ஏற்றுக்கொள்ள வேண்டும்",
+      "அவரை ஆசிரியராக நியமிக்க வேண்டும்",
+      "கிறிஸ்துவின் உபதேசத்தைப் புறக்கணிக்க வேண்டும்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "2 John 1:10-11",
+    "explanation_en": "John warns believers not to participate in or endorse false teaching.",
+    "explanation_ta": "பொய்யான உபதேசத்தில் பங்குகொள்ளவோ அதை ஆதரிக்கவோ வேண்டாம் என்று யோவான் எச்சரிக்கிறார்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-11-28",
+    "sort_order": 3,
+    "question_en": "What did Daniel understand about the ram and the goat?",
+    "question_ta": "ஆட்டுக்கடாவையும் வெள்ளாட்டுக்கடாவையும் குறித்து தானியேல் எதை அறிந்துகொண்டான்?",
+    "options_en": [
+      "They represented the kings of Media-Persia and Greece",
+      "They represented two priests",
+      "They represented two rivers",
+      "They represented two angels"
+    ],
+    "options_ta": [
+      "அவை மேதிய-பெர்சியாவையும் கிரேக்கத்தையும் குறித்த ராஜாக்கள்",
+      "அவை இரண்டு ஆசாரியர்களைக் குறித்தன",
+      "அவை இரண்டு நதிகளைக் குறித்தன",
+      "அவை இரண்டு தூதர்களைக் குறித்தன"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Daniel 8:20-21",
+    "explanation_en": "The vision identifies the ram with Media and Persia and the goat with Greece.",
+    "explanation_ta": "ஆட்டுக்கடா மேதியாவையும் பெர்சியாவையும், வெள்ளாட்டுக்கடா கிரேக்கத்தையும் குறிக்கிறது.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-11-28",
+    "sort_order": 4,
+    "question_en": "What happened to Daniel when he heard the vision's explanation?",
+    "question_ta": "தரிசனத்தின் விளக்கத்தைக் கேட்டபோது தானியேலுக்கு என்ன நேர்ந்தது?",
+    "options_en": [
+      "He was exhausted and ill for some days",
+      "He became king",
+      "He immediately travelled to Jerusalem",
+      "He forgot the vision"
+    ],
+    "options_ta": [
+      "சில நாட்கள் சோர்வுற்று வியாதிப்பட்டிருந்தான்",
+      "அவன் ராஜாவானான்",
+      "உடனே எருசலேமுக்குப் பயணம் செய்தான்",
+      "தரிசனத்தை மறந்துவிட்டான்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Daniel 8:27",
+    "explanation_en": "The vision deeply affected Daniel, and he was ill for some days.",
+    "explanation_ta": "தரிசனம் தானியேலை மிகவும் பாதித்ததால் அவன் சில நாட்கள் வியாதிப்பட்டிருந்தான்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-11-28",
+    "sort_order": 5,
+    "question_en": "What does Proverbs say about a gentle answer?",
+    "question_ta": "மெதுவான உத்தரவு எதைச் செய்கிறது என்று நீதிமொழிகள் கூறுகிறது?",
+    "options_en": [
+      "It turns away wrath",
+      "It increases anger",
+      "It causes confusion",
+      "It brings shame"
+    ],
+    "options_ta": [
+      "அது உக்கிரத்தை மாற்றும்",
+      "அது கோபத்தை அதிகரிக்கும்",
+      "அது குழப்பத்தை உண்டாக்கும்",
+      "அது அவமானத்தைக் கொண்டுவரும்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Proverbs 15:1",
+    "explanation_en": "A gentle answer calms anger, while harsh words stir it up.",
+    "explanation_ta": "மெதுவான உத்தரவு கோபத்தைத் தணிக்கும்; கடுஞ்சொற்கள் கோபத்தை எழுப்பும்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-11-29",
+    "sort_order": 1,
+    "question_en": "What did John say about Gaius's conduct?",
+    "question_ta": "காயுவின் நடத்தையைக் குறித்து யோவான் என்ன கூறினார்?",
+    "options_en": [
+      "He was walking in the truth",
+      "He was seeking wealth above all",
+      "He had abandoned the church",
+      "He refused to help anyone"
+    ],
+    "options_ta": [
+      "அவன் சத்தியத்தில் நடக்கிறான்",
+      "எல்லாவற்றிற்கும் மேலாகச் செல்வத்தைத் தேடினான்",
+      "சபையை விட்டுவிட்டான்",
+      "யாருக்கும் உதவ மறுத்தான்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "3 John 1:3-4",
+    "explanation_en": "John rejoiced to hear that Gaius was walking in the truth.",
+    "explanation_ta": "காயு சத்தியத்தில் நடக்கிறான் என்று கேட்டதில் யோவான் மகிழ்ந்தார்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-11-29",
+    "sort_order": 2,
+    "question_en": "What did Gaius do for travelling believers?",
+    "question_ta": "பிரயாணம் செய்த விசுவாசிகளுக்காக காயு என்ன செய்தான்?",
+    "options_en": [
+      "He faithfully helped and welcomed them",
+      "He sent them away",
+      "He demanded payment",
+      "He hid their message"
+    ],
+    "options_ta": [
+      "அவர்களுக்கு உண்மையுடன் உதவி செய்து உபசரித்தான்",
+      "அவர்களை அனுப்பிவிட்டான்",
+      "பணம் கேட்டான்",
+      "அவர்களுடைய செய்தியை மறைத்தான்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "3 John 1:5-6",
+    "explanation_en": "Gaius showed faithfulness by helping travelling brothers and sisters.",
+    "explanation_ta": "பிரயாணம் செய்த சகோதரர்களுக்கு உதவியதன் மூலம் காயு உண்மையைக் காட்டினான்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-11-29",
+    "sort_order": 3,
+    "question_en": "What did Diotrephes love to have?",
+    "question_ta": "தியோத்திரேப்பு எதை விரும்பினான்?",
+    "options_en": [
+      "Pre-eminence among them",
+      "A quiet life of service",
+      "The needs of others",
+      "Correction from the elders"
+    ],
+    "options_ta": [
+      "அவர்களுக்குள் முதன்மையான இடம்",
+      "அமைதியான ஊழிய வாழ்க்கை",
+      "மற்றவர்களின் தேவைகள்",
+      "மூப்பர்களிடமிருந்து திருத்தம்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "3 John 1:9",
+    "explanation_en": "Diotrephes loved to be first and rejected John's authority.",
+    "explanation_ta": "தியோத்திரேப்பு முதன்மையானவனாக இருக்க விரும்பி யோவானின் அதிகாரத்தை ஏற்கவில்லை.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-11-29",
+    "sort_order": 4,
+    "question_en": "What did Hosea's marriage and family become a sign of?",
+    "question_ta": "ஓசியாவின் திருமணமும் குடும்பமும் எதற்கு அடையாளமாக அமைந்தன?",
+    "options_en": [
+      "Israel's unfaithfulness to God",
+      "Israel's military victory",
+      "The rebuilding of Babylon",
+      "The end of the priesthood"
+    ],
+    "options_ta": [
+      "தேவனுக்கு இஸ்ரவேல் உண்மையற்றிருந்ததற்கு",
+      "இஸ்ரவேலின் இராணுவ வெற்றிக்கு",
+      "பாபிலோனின் மறுகட்டுமானத்திற்கு",
+      "ஆசாரியத்துவத்தின் முடிவுக்கு"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Hosea 1:2-3",
+    "explanation_en": "Hosea's family life became a prophetic picture of Israel's unfaithfulness.",
+    "explanation_ta": "ஓசியாவின் குடும்ப வாழ்க்கை இஸ்ரவேலின் உண்மையற்ற தன்மையை விளக்கும் தீர்க்கதரிசன அடையாளமாக அமைந்தது.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-11-29",
+    "sort_order": 5,
+    "question_en": "What did God promise to do for Israel in the valley of Achor?",
+    "question_ta": "ஆகோர் பள்ளத்தாக்கில் இஸ்ரவேலுக்காக என்ன செய்வதாக தேவன் வாக்குத்தத்தம் செய்தார்?",
+    "options_en": [
+      "Make it a door of hope",
+      "Make it a place of exile",
+      "Turn it into a battlefield",
+      "Hide it from all people"
+    ],
+    "options_ta": [
+      "அதை நம்பிக்கையின் வாசலாக்குவார்",
+      "அதைச் சிறையிருப்பின் இடமாக்குவார்",
+      "அதைப் போர்க்களமாக மாற்றுவார்",
+      "அதை எல்லாரிடமிருந்தும் மறைப்பார்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Hosea 2:15",
+    "explanation_en": "God promised to turn the valley of Achor into a door of hope.",
+    "explanation_ta": "ஆகோர் பள்ளத்தாக்கை நம்பிக்கையின் வாசலாக்குவதாக தேவன் வாக்குத்தத்தம் செய்தார்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-11-30",
+    "sort_order": 1,
+    "question_en": "What did God say He would do to Israel's unfaithfulness?",
+    "question_ta": "இஸ்ரவேலின் உண்மையற்ற தன்மைக்கு என்ன செய்வதாக தேவன் கூறினார்?",
+    "options_en": [
+      "He would allure her and speak tenderly",
+      "He would forget His covenant",
+      "He would abandon every promise",
+      "He would refuse to restore her"
+    ],
+    "options_ta": [
+      "அவளைத் தேற்றி அன்பாகப் பேசுவார்",
+      "தமது உடன்படிக்கையை மறந்துவிடுவார்",
+      "எல்லா வாக்குத்தத்தங்களையும் கைவிடுவார்",
+      "அவளை மீட்டெடுக்க மறுப்பார்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Hosea 2:14",
+    "explanation_en": "God spoke of drawing Israel back with compassion and tender words.",
+    "explanation_ta": "இரக்கத்தோடும் அன்பான வார்த்தைகளோடும் இஸ்ரவேலைத் தம்மிடத்தில் திரும்ப அழைப்பதாக தேவன் கூறினார்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-11-30",
+    "sort_order": 2,
+    "question_en": "What new relationship name would Israel use for God?",
+    "question_ta": "தேவனைக் குறிக்க இஸ்ரவேல் எந்தப் புதிய உறவுப்பெயரைப் பயன்படுத்தும்?",
+    "options_en": [
+      "Ishi, meaning my husband",
+      "Baal, meaning my master",
+      "Pharaoh, meaning my king",
+      "Dagon, meaning my protector"
+    ],
+    "options_ta": [
+      "இஷி, அதாவது என் கணவர்",
+      "பாகால், அதாவது என் எஜமான்",
+      "பார்வோன், அதாவது என் ராஜா",
+      "தாகோன், அதாவது என் பாதுகாவலர்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Hosea 2:16",
+    "explanation_en": "God promised that Israel would call Him Ishi and no longer call Him Baali.",
+    "explanation_ta": "இஸ்ரவேல் தேவனை இஷி என்று அழைக்கும்; இனி பாகாலி என்று அழைக்காது என்று தேவன் கூறினார்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-11-30",
+    "sort_order": 3,
+    "question_en": "What did Hosea do when God told him to love an adulterous woman?",
+    "question_ta": "விபசாரியான ஒரு பெண்ணை நேசிக்கும்படி தேவன் சொன்னபோது ஓசியா என்ன செய்தான்?",
+    "options_en": [
+      "He loved her as the Lord commanded",
+      "He refused the command",
+      "He left Israel",
+      "He asked the king to do it"
+    ],
+    "options_ta": [
+      "கர்த்தர் கட்டளையிட்டபடி அவளை நேசித்தான்",
+      "கட்டளையை மறுத்தான்",
+      "இஸ்ரவேலை விட்டுச் சென்றான்",
+      "ராஜாவிடம் அதைச் செய்யும்படி கேட்டான்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Hosea 3:1",
+    "explanation_en": "Hosea's love illustrated the Lord's continuing love for Israel.",
+    "explanation_ta": "ஓசியாவின் அன்பு இஸ்ரவேல்மேல் கர்த்தர் தொடர்ந்து வைத்திருக்கும் அன்பை விளக்கியது.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-11-30",
+    "sort_order": 4,
+    "question_en": "What did Hosea say the people lacked?",
+    "question_ta": "ஜனங்களிடம் எது இல்லை என்று ஓசியா கூறினார்?",
+    "options_en": [
+      "Knowledge of God",
+      "Gold and silver",
+      "Military weapons",
+      "Foreign languages"
+    ],
+    "options_ta": [
+      "தேவனை அறிகிற அறிவு",
+      "பொன்னும் வெள்ளியும்",
+      "போராயுதங்கள்",
+      "அந்நிய மொழிகள்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Hosea 4:1,6",
+    "explanation_en": "The people were condemned because they lacked knowledge of God and rejected His law.",
+    "explanation_ta": "ஜனங்கள் தேவனை அறிகிற அறிவில்லாமல் அவருடைய நியாயப்பிரமாணத்தைப் புறக்கணித்ததால் கண்டிக்கப்பட்டார்கள்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-11-30",
+    "sort_order": 5,
+    "question_en": "What did God desire rather than sacrifice?",
+    "question_ta": "பலியைவிட தேவன் எதை விரும்பினார்?",
+    "options_en": [
+      "Mercy and the knowledge of God",
+      "More expensive offerings",
+      "Political power",
+      "Larger buildings"
+    ],
+    "options_ta": [
+      "இரக்கத்தையும் தேவனை அறிகிற அறிவையும்",
+      "இன்னும் விலையுயர்ந்த காணிக்கைகளையும்",
+      "அரசியல் அதிகாரத்தையும்",
+      "பெரிய கட்டிடங்களையும்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Hosea 6:6",
+    "explanation_en": "God values steadfast love and knowing Him more than empty religious ritual.",
+    "explanation_ta": "வெறுமையான மதச்சடங்குகளைவிட நிலையான அன்பையும் தம்மை அறிகிற அறிவையும் தேவன் மதிக்கிறார்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-01",
+    "sort_order": 1,
+    "question_en": "What did Jude urge believers to contend for?",
+    "question_ta": "எதற்காகப் போராடும்படி யூதா விசுவாசிகளை வலியுறுத்தினார்?",
+    "options_en": [
+      "The faith once delivered to the saints",
+      "Earthly wealth",
+      "The traditions of every nation",
+      "Political influence"
+    ],
+    "options_ta": [
+      "பரிசுத்தவான்களுக்கு ஒரேதரம் ஒப்புக்கொடுக்கப்பட்ட விசுவாசம்",
+      "உலகச் செல்வம்",
+      "எல்லா ஜாதிகளின் பாரம்பரியங்கள்",
+      "அரசியல் செல்வாக்கு"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Jude 1:3",
+    "explanation_en": "Jude urged believers to defend the faith entrusted to God's people.",
+    "explanation_ta": "தேவனுடைய ஜனங்களுக்கு ஒப்புக்கொடுக்கப்பட்ட விசுவாசத்திற்காகப் போராடும்படி யூதா வலியுறுத்தினார்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-01",
+    "sort_order": 2,
+    "question_en": "How does Jude describe people who turn God's grace into a licence for immorality?",
+    "question_ta": "தேவனுடைய கிருபையைத் துன்மார்க்கத்திற்கான அனுமதியாக மாற்றுகிறவர்களை யூதா எவ்வாறு விவரிக்கிறார்?",
+    "options_en": [
+      "They deny our only Master and Lord",
+      "They are faithful shepherds",
+      "They are humble servants",
+      "They are true prophets"
+    ],
+    "options_ta": [
+      "நம்முடைய ஒரே ஆண்டவரும் கர்த்தருமானவரை மறுதலிக்கிறார்கள்",
+      "அவர்கள் உண்மையுள்ள மேய்ப்பர்கள்",
+      "அவர்கள் தாழ்மையான ஊழியர்கள்",
+      "அவர்கள் உண்மையான தீர்க்கதரிசிகள்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Jude 1:4",
+    "explanation_en": "Jude warns that some misuse grace and deny the Lord by their conduct.",
+    "explanation_ta": "சிலர் கிருபையைத் தவறாகப் பயன்படுத்தி தங்கள் நடத்தையால் கர்த்தரை மறுதலிக்கிறார்கள் என்று யூதா எச்சரிக்கிறார்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-01",
+    "sort_order": 3,
+    "question_en": "What should believers do to keep themselves in God's love?",
+    "question_ta": "தேவனுடைய அன்பில் தங்களைக் காத்துக்கொள்ள விசுவாசிகள் என்ன செய்யவேண்டும்?",
+    "options_en": [
+      "Build themselves up in faith and pray in the Holy Spirit",
+      "Trust only their own strength",
+      "Avoid all fellow believers",
+      "Seek honour from the world"
+    ],
+    "options_ta": [
+      "விசுவாசத்தில் தங்களைக் கட்டியெழுப்பி பரிசுத்த ஆவியில் ஜெபிக்க வேண்டும்",
+      "தங்கள் சொந்த பெலனை மட்டும் நம்ப வேண்டும்",
+      "விசுவாசிகள் எல்லாரையும் தவிர்க்க வேண்டும்",
+      "உலகத்திலிருந்து கனத்தைத் தேட வேண்டும்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Jude 1:20-21",
+    "explanation_en": "Jude calls believers to grow in faith, pray in the Spirit, and remain in God's love.",
+    "explanation_ta": "விசுவாசத்தில் வளர்ந்து, ஆவியில் ஜெபித்து, தேவனுடைய அன்பில் நிலைத்திருக்க யூதா அழைக்கிறார்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-01",
+    "sort_order": 4,
+    "question_en": "What did Hosea say God would do to the people who sow the wind?",
+    "question_ta": "காற்றை விதைக்கிற ஜனங்களுக்கு என்ன நேரிடும் என்று ஓசியா கூறினார்?",
+    "options_en": [
+      "They would reap the whirlwind",
+      "They would harvest peace",
+      "They would gain wisdom",
+      "They would escape every consequence"
+    ],
+    "options_ta": [
+      "சூறைக்காற்றை அறுப்பார்கள்",
+      "சமாதானத்தை அறுவடை செய்வார்கள்",
+      "ஞானத்தைப் பெறுவார்கள்",
+      "எல்லா விளைவுகளிலிருந்தும் தப்புவார்கள்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Hosea 8:7",
+    "explanation_en": "Their sinful actions would bring destructive consequences.",
+    "explanation_ta": "அவர்களுடைய பாவச் செயல்கள் அழிவான விளைவுகளைக் கொண்டுவரும்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-01",
+    "sort_order": 5,
+    "question_en": "What did God say He desired instead of burnt offerings?",
+    "question_ta": "சர்வாங்க தகனபலிகளைவிட தேவன் எதை விரும்புவதாகக் கூறினார்?",
+    "options_en": [
+      "The knowledge of God",
+      "More animals for sacrifice",
+      "A stronger army",
+      "A royal palace"
+    ],
+    "options_ta": [
+      "தேவனை அறிகிற அறிவு",
+      "பலியிட இன்னும் அதிக மிருகங்கள்",
+      "பலமான சேனை",
+      "ராஜ அரண்மனை"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Hosea 6:6",
+    "explanation_en": "God desires a genuine relationship and knowledge of Him, not ritual without faithfulness.",
+    "explanation_ta": "உண்மையற்ற சடங்குகளை அல்ல, தம்மோடு உண்மையான உறவையும் தம்மை அறிகிற அறிவையும் தேவன் விரும்புகிறார்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-02",
+    "sort_order": 1,
+    "question_en": "How does Revelation describe Jesus Christ?",
+    "question_ta": "இயேசு கிறிஸ்துவை வெளிப்படுத்தின விசேஷம் எவ்வாறு விவரிக்கிறது?",
+    "options_en": [
+      "The faithful witness, firstborn from the dead, and ruler of kings",
+      "A mighty earthly soldier",
+      "A priest in Jerusalem only",
+      "A prophet who never reigns"
+    ],
+    "options_ta": [
+      "உண்மையுள்ள சாட்சி, மரித்தோரிலிருந்து முதற்பிறந்தவர், பூமியின் ராஜாக்களுக்கு அதிபதி",
+      "பலமுள்ள உலகப் படைவீரர்",
+      "எருசலேமில் மட்டும் உள்ள ஆசாரியர்",
+      "ஒருபோதும் ஆளாத தீர்க்கதரிசி"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Revelation 1:5",
+    "explanation_en": "John gives Jesus these titles and praises Him for His love and redemption.",
+    "explanation_ta": "யோவான் இயேசுவுக்கு இந்தப் பட்டங்களை அளித்து, அவருடைய அன்பையும் மீட்பையும் போற்றுகிறார்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-02",
+    "sort_order": 2,
+    "question_en": "What did Jesus do for us through His blood?",
+    "question_ta": "தமது இரத்தத்தினால் இயேசு நமக்காக என்ன செய்தார்?",
+    "options_en": [
+      "He freed us from our sins",
+      "He made us earthly rulers",
+      "He removed the need for faith",
+      "He promised a life without trials"
+    ],
+    "options_ta": [
+      "நம்முடைய பாவங்களிலிருந்து நம்மை விடுதலையாக்கினார்",
+      "நம்மை உலக ஆட்சியாளர்களாக்கினார்",
+      "விசுவாசத்தின் தேவையை நீக்கினார்",
+      "சோதனையில்லாத வாழ்க்கையை வாக்குத்தத்தம் செய்தார்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Revelation 1:5",
+    "explanation_en": "Jesus loves us and frees us from our sins by His blood.",
+    "explanation_ta": "இயேசு நம்மிடத்தில் அன்புகூர்ந்து தமது இரத்தத்தினால் நம்முடைய பாவங்களிலிருந்து நம்மை விடுதலையாக்கினார்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-02",
+    "sort_order": 3,
+    "question_en": "What did John see among the lampstands?",
+    "question_ta": "விளக்குத்தண்டுகளின் நடுவில் யோவான் யாரைக் கண்டார்?",
+    "options_en": [
+      "One like the Son of Man",
+      "A Roman emperor",
+      "The prophet Daniel",
+      "A group of merchants"
+    ],
+    "options_ta": [
+      "மனுஷகுமாரனைப்போன்ற ஒருவரைக்",
+      "ரோமப் பேரரசரைக்",
+      "தானியேல் தீர்க்கதரிசியைக்",
+      "வியாபாரிகளின் கூட்டத்தைக்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Revelation 1:12-13",
+    "explanation_en": "John saw the glorified Christ standing among the seven golden lampstands.",
+    "explanation_ta": "ஏழு பொன் விளக்குத்தண்டுகளின் நடுவில் மகிமைப்படுத்தப்பட்ட கிறிஸ்து நிற்பதை யோவான் கண்டார்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-02",
+    "sort_order": 4,
+    "question_en": "What do the seven stars represent?",
+    "question_ta": "ஏழு நட்சத்திரங்கள் எவற்றைக் குறிக்கின்றன?",
+    "options_en": [
+      "The angels of the seven churches",
+      "Seven earthly kingdoms",
+      "Seven books of Moses",
+      "Seven rivers"
+    ],
+    "options_ta": [
+      "ஏழு சபைகளின் தூதர்கள்",
+      "ஏழு பூமிக்குரிய ராஜ்யங்கள்",
+      "மோசேயின் ஏழு புத்தகங்கள்",
+      "ஏழு நதிகள்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Revelation 1:20",
+    "explanation_en": "Jesus explained that the stars are the angels of the seven churches.",
+    "explanation_ta": "நட்சத்திரங்கள் ஏழு சபைகளின் தூதர்கள் என்று இயேசு விளக்கினார்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-02",
+    "sort_order": 5,
+    "question_en": "What did God promise to those who seek Him early?",
+    "question_ta": "தம்மை அதிகாலையில் தேடுகிறவர்களுக்கு தேவன் என்ன வாக்குத்தத்தம் செய்கிறார்?",
+    "options_en": [
+      "They will find Him",
+      "They will become wealthy",
+      "They will never grow old",
+      "They will rule every nation"
+    ],
+    "options_ta": [
+      "அவர்கள் அவரைக் கண்டடைவார்கள்",
+      "அவர்கள் செல்வந்தர்களாவார்கள்",
+      "அவர்கள் ஒருபோதும் முதிர்வடையமாட்டார்கள்",
+      "அவர்கள் எல்லா ஜாதிகளையும் ஆள்வார்கள்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Proverbs 8:17",
+    "explanation_en": "Wisdom says that those who seek her diligently will find her.",
+    "explanation_ta": "ஞானம் தன்னைக் கவனமாய்த் தேடுகிறவர்கள் தன்னைக் கண்டடைவார்கள் என்று கூறுகிறது.",
+    "published": false
   }
 ]
