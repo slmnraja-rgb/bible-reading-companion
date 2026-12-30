@@ -31937,112 +31937,112 @@
   {
     "quiz_date": "2027-10-23",
     "sort_order": 1,
-    "question_en": "What did the people promise when they asked Jeremiah to pray?",
-    "question_ta": "எரேமியா ஜெபிக்கும்படி கேட்டபோது மக்கள் என்ன வாக்குக்கொடுத்தார்கள்?",
+    "question_en": "What did Jeremiah hide in the clay pavement at Tahpanhes?",
+    "question_ta": "தக்பானேசிலுள்ள செங்கல் தளத்தில் எரேமியா எதை மறைத்துவைத்தார்?",
     "options_en": [
-      "They would return to Babylon",
-      "They would obey the Lord whether the answer was pleasant or difficult",
-      "They would build an altar in Egypt",
-      "They would appoint a new king"
+      "Stones",
+      "A scroll",
+      "Temple vessels",
+      "A silver cup"
     ],
     "options_ta": [
-      "பாபிலோனுக்குத் திரும்புவார்கள்",
-      "பதில் சாதகமாக இருந்தாலும் இல்லாவிட்டாலும் கர்த்தருக்குக் கீழ்ப்படிவார்கள்",
-      "எகிப்தில் பலிபீடம் கட்டுவார்கள்",
-      "புதிய ராஜாவை நியமிப்பார்கள்"
+      "கற்களை",
+      "ஒரு சுருளை",
+      "ஆலயப் பாத்திரங்களை",
+      "ஒரு வெள்ளிக் கிண்ணத்தை"
     ],
-    "correct_option": "B",
-    "bible_reference": "Jeremiah 42:5–6",
-    "explanation_en": "They said they would obey the Lord's voice, whether it seemed good or bad to them.",
-    "explanation_ta": "தங்களுக்கு நலமாகத் தோன்றினாலும் தோன்றாவிட்டாலும் கர்த்தருடைய சத்தத்திற்குக் கீழ்ப்படிவோம் என்று அவர்கள் கூறினார்கள்."
+    "correct_option": "A",
+    "bible_reference": "Jeremiah 43:8–10",
+    "explanation_en": "Jeremiah buried large stones in the clay pavement, declaring that Nebuchadnezzar would set his throne there.",
+    "explanation_ta": "நேபுகாத்நேச்சார் அங்கே தன் சிங்காசனத்தை வைப்பான் என்று அறிவித்து எரேமியா பெரிய கற்களைச் செங்கல் தளத்தில் புதைத்தார்."
   },
   {
     "quiz_date": "2027-10-23",
     "sort_order": 2,
-    "question_en": "What was God's instruction to the remnant in Judah?",
-    "question_ta": "யூதாவில் மீந்திருந்தவர்களுக்கு தேவன் கொடுத்த கட்டளை என்ன?",
+    "question_en": "What did Jeremiah announce would happen to the sacred pillars and obelisks of Egypt?",
+    "question_ta": "எகிப்தின் சிலைகளுக்கும் தூண்களுக்கும் என்ன சம்பவிக்கும் என்று எரேமியா அறிவித்தார்?",
     "options_en": [
-      "Go to Egypt",
-      "Hide in the wilderness",
-      "Remain in the land and do not fear",
-      "Join the Babylonian army"
+      "They would be carried to Jerusalem",
+      "They would be burned and broken",
+      "They would become places of worship",
+      "They would be protected by Pharaoh"
     ],
     "options_ta": [
-      "எகிப்துக்குச் செல்லுங்கள்",
-      "வனாந்தரத்தில் மறைந்துகொள்ளுங்கள்",
-      "தேசத்தில் தங்கி பயப்படாதிருங்கள்",
-      "பாபிலோன் சேனையில் சேருங்கள்"
+      "எருசலேமுக்குக் கொண்டுசெல்லப்படும்",
+      "அவை எரிக்கப்பட்டு உடைக்கப்படும்",
+      "அவை ஆராதனை இடங்களாகும்",
+      "பார்வோனால் பாதுகாக்கப்படும்"
     ],
-    "correct_option": "C",
-    "bible_reference": "Jeremiah 42:9–12",
-    "explanation_en": "God promised to build them up if they remained in the land and did not fear.",
-    "explanation_ta": "தேசத்தில் தங்கிப் பயப்படாதிருந்தால் அவர்களைக் கட்டுவேன் என்று தேவன் வாக்குக்கொடுத்தார்."
+    "correct_option": "B",
+    "bible_reference": "Jeremiah 43:12–13",
+    "explanation_en": "The Lord would set fire to the temples of Egypt's gods, and their sacred pillars would be broken.",
+    "explanation_ta": "எகிப்தின் தேவர்களுடைய கோவில்களுக்குத் தீ வைப்பதாகவும் அவற்றின் தூண்கள் உடைக்கப்படும் என்றும் கர்த்தர் கூறினார்."
   },
   {
     "quiz_date": "2027-10-23",
     "sort_order": 3,
-    "question_en": "Why did the people go to Egypt despite God's warning?",
-    "question_ta": "தேவனுடைய எச்சரிப்பையும் மீறி மக்கள் ஏன் எகிப்துக்குச் சென்றார்கள்?",
+    "question_en": "To whom did the people in Egypt say they had offered incense and drink offerings?",
+    "question_ta": "எகிப்திலிருந்த மக்கள் யாருக்கு தூபங்காட்டி பானபலிகளைச் செலுத்தியதாகக் கூறினார்கள்?",
     "options_en": [
-      "They trusted Jeremiah",
-      "They wanted to worship in Jerusalem",
-      "They were commanded by Gedaliah",
-      "They did not believe Jeremiah's message"
+      "The Queen of Heaven",
+      "The God of Israel",
+      "The king of Babylon",
+      "The prophet Jeremiah"
     ],
     "options_ta": [
-      "எரேமியாவை நம்பினார்கள்",
-      "எருசலேமில் ஆராதிக்க விரும்பினார்கள்",
-      "கெதலியா கட்டளையிட்டான்",
-      "எரேமியாவின் செய்தியை அவர்கள் நம்பவில்லை"
+      "வானராக்கிக்கி",
+      "இஸ்ரவேலின் தேவனுக்கு",
+      "பாபிலோன் ராஜாவுக்கு",
+      "எரேமியா தீர்க்கதரிசிக்கு"
     ],
-    "correct_option": "D",
-    "bible_reference": "Jeremiah 43:1–7",
-    "explanation_en": "The leaders accused Jeremiah of speaking falsely and took the people to Egypt.",
-    "explanation_ta": "தலைவர்கள் எரேமியா பொய் பேசுவதாகக் குற்றஞ்சாட்டி மக்களை எகிப்துக்குக் கொண்டுசென்றார்கள்."
+    "correct_option": "A",
+    "bible_reference": "Jeremiah 44:15–19",
+    "explanation_en": "The people claimed they had worshipped the Queen of Heaven and blamed their troubles on stopping that practice.",
+    "explanation_ta": "வானராக்கியை வணங்கியதாகவும் அதை நிறுத்தியதால் தங்களுக்கு துன்பம் வந்ததாகவும் மக்கள் கூறினார்கள்."
   },
   {
     "quiz_date": "2027-10-23",
     "sort_order": 4,
-    "question_en": "What does Proverbs say guards a person's life?",
-    "question_ta": "ஒருவனுடைய ஜீவனை எது காக்கிறது என்று நீதிமொழிகள் கூறுகிறது?",
+    "question_en": "What small creature does Proverbs 6 tell the lazy person to observe?",
+    "question_ta": "சோம்பேறி எதைப் பார்த்து கற்றுக்கொள்ளும்படி நீதிமொழிகள் 6 கூறுகிறது?",
     "options_en": [
-      "The commandment and teaching",
-      "Gold and silver",
-      "Many friends",
-      "Military strength"
+      "The ant",
+      "The eagle",
+      "The lion",
+      "The dove"
     ],
     "options_ta": [
-      "கற்பனையும் போதகமும்",
-      "பொன்னும் வெள்ளியும்",
-      "அநேக நண்பர்கள்",
-      "இராணுவ வல்லமை"
+      "எறும்பை",
+      "கழுகை",
+      "சிங்கத்தை",
+      "புறாவை"
     ],
     "correct_option": "A",
-    "bible_reference": "Proverbs 6:20–23",
-    "explanation_en": "Keeping a parent's command and teaching close gives guidance and protection.",
-    "explanation_ta": "பெற்றோரின் கற்பனையையும் போதகத்தையும் கைக்கொள்வது வழிநடத்துதலையும் பாதுகாப்பையும் தருகிறது."
+    "bible_reference": "Proverbs 6:6–8",
+    "explanation_en": "The ant works diligently and prepares its food without needing a ruler to command it.",
+    "explanation_ta": "எறும்பு தலைவன் இல்லாமலேயே சுறுசுறுப்பாக உழைத்து தனக்கான உணவை ஆயத்தப்படுத்துகிறது."
   },
   {
     "quiz_date": "2027-10-24",
     "sort_order": 5,
-    "question_en": "Who is described as a priest forever according to the order of Melchizedek?",
-    "question_ta": "மெல்கிசேதேக்கின் முறைமையின்படி என்றென்றைக்கும் ஆசாரியர் என்று யார் கூறப்படுகிறார்?",
+    "question_en": "How does Proverbs describe wisdom to a young person?",
+    "question_ta": "இளைஞனுக்கு ஞானத்தை எவ்வாறு கருதும்படி நீதிமொழிகள் அறிவுறுத்துகிறது?",
     "options_en": [
-      "Aaron",
-      "Christ",
-      "Moses",
-      "David"
+      "As an enemy",
+      "As a stranger",
+      "As a sister and close companion",
+      "As a burden"
     ],
     "options_ta": [
-      "ஆரோன்",
-      "கிறிஸ்து",
-      "மோசே",
-      "தாவீது"
+      "சத்துருவாக",
+      "அந்நியராக",
+      "சகோதரியாகவும் நெருங்கிய தோழியாகவும்",
+      "பாரமாக"
     ],
-    "correct_option": "B",
-    "bible_reference": "Hebrews 7:15–17",
-    "explanation_en": "Jesus is appointed as priest forever according to the order of Melchizedek.",
-    "explanation_ta": "மெல்கிசேதேக்கின் முறைமையின்படி இயேசு என்றென்றைக்கும் ஆசாரியராக நியமிக்கப்பட்டார்."
+    "correct_option": "C",
+    "bible_reference": "Proverbs 7:4",
+    "explanation_en": "The proverb urges the reader to call wisdom a sister and understanding a close relative.",
+    "explanation_ta": "ஞானத்தைச் சகோதரியாகவும் புத்தியை நெருங்கிய உறவினராகவும் அழைக்கும்படி நீதிமொழி அறிவுறுத்துகிறது."
   },
   {
     "quiz_date": "2027-10-24",
@@ -32245,24 +32245,24 @@
   {
     "quiz_date": "2027-10-26",
     "sort_order": 5,
-    "question_en": "Which nation is called to flee from Babylon's destruction in Jeremiah 50?",
-    "question_ta": "எரேமியா 50-ல் பாபிலோனின் அழிவிலிருந்து தப்பும்படி எந்த மக்களுக்கு அழைப்பு கொடுக்கப்படுகிறது?",
+    "question_en": "What does Jeremiah say the Lord will do to Babylon's walls?",
+    "question_ta": "பாபிலோனின் மதில்களுக்கு கர்த்தர் என்ன செய்வார் என்று எரேமியா கூறுகிறார்?",
     "options_en": [
-      "Egypt",
-      "Moab",
-      "Israel and Judah",
-      "Philistia"
+      "Strengthen them forever",
+      "Make them higher",
+      "Turn them into a temple",
+      "Set them on fire"
     ],
     "options_ta": [
-      "எகிப்து",
-      "மோவாப்",
-      "இஸ்ரவேலும் யூதாவும்",
-      "பெலிஸ்தியா"
+      "அவற்றை என்றென்றும் பலப்படுத்துவார்",
+      "அவற்றை உயரமாக்குவார்",
+      "அவற்றை ஆலயமாக மாற்றுவார்",
+      "அவற்றிற்கு நெருப்பு வைப்பார்"
     ],
-    "correct_option": "C",
-    "bible_reference": "Jeremiah 50:4–8",
-    "explanation_en": "The children of Israel and Judah are pictured returning together and seeking the Lord.",
-    "explanation_ta": "இஸ்ரவேல் புத்திரரும் யூதா புத்திரரும் ஒன்றாகத் திரும்பி கர்த்தரைத் தேடுவதாகக் கூறப்படுகிறது."
+    "correct_option": "D",
+    "bible_reference": "Jeremiah 49:27",
+    "explanation_en": "The Lord declared that He would kindle a fire in the wall of Damascus; the prophecy concerns Damascus, not Babylon.",
+    "explanation_ta": "தமஸ்குவின் மதிலில் நெருப்பு மூட்டுவதாக கர்த்தர் கூறுகிறார்; இந்த வசனம் பாபிலோனை அல்ல, தமஸ்குவைக் குறிக்கிறது."
   },
   {
     "quiz_date": "2027-10-26",
@@ -32531,46 +32531,46 @@
   {
     "quiz_date": "2027-10-28",
     "sort_order": 3,
-    "question_en": "What does Lamentations say about God's mercies?",
-    "question_ta": "புலம்பல் நூல் தேவனுடைய இரக்கங்களைக்குறித்து என்ன கூறுகிறது?",
+    "question_en": "What does the writer of Lamentations ask people to consider?",
+    "question_ta": "புலம்பல் நூலாசிரியர் மக்கள் எதைக் கவனிக்கும்படி கேட்கிறார்?",
     "options_en": [
-      "They are exhausted",
-      "They are new every morning",
-      "They belong only to kings",
-      "They come once in a lifetime"
+      "Whether any sorrow is like his sorrow",
+      "How strong Jerusalem's walls were",
+      "How many kings ruled Judah",
+      "How wealthy the city had been"
     ],
     "options_ta": [
-      "அவை தீர்ந்துபோகின்றன",
-      "அவை ஒவ்வொரு காலையிலும் புதிதாக இருக்கின்றன",
-      "அவை ராஜாக்களுக்கு மட்டுமே உரியவை",
-      "அவை வாழ்நாளில் ஒருமுறை வருகின்றன"
+      "தன் துக்கத்தைப்போன்ற துக்கம் வேறுண்டோ என்று",
+      "எருசலேமின் மதில்கள் எவ்வளவு பலமாக இருந்தன என்று",
+      "யூதாவை எத்தனை ராஜாக்கள் ஆண்டார்கள் என்று",
+      "பட்டணம் எவ்வளவு செல்வந்தமாக இருந்தது என்று"
     ],
-    "correct_option": "B",
-    "bible_reference": "Lamentations 3:22–23",
-    "explanation_en": "The Lord's compassions do not fail; His mercies are new every morning.",
-    "explanation_ta": "கர்த்தருடைய கிருபைகள் ஒழியவில்லை; அவருடைய இரக்கங்கள் ஒவ்வொரு காலையிலும் புதிதாயிருக்கின்றன."
+    "correct_option": "A",
+    "bible_reference": "Lamentations 1:12",
+    "explanation_en": "The speaker invites passers-by to look and see whether there is any sorrow like the sorrow that has come upon him.",
+    "explanation_ta": "தனக்கு வந்த துக்கத்தைப்போன்ற துக்கம் வேறுண்டோ என்று வழிப்போக்கர்கள் பார்த்து உணரும்படி அழைக்கிறார்."
   },
   {
     "quiz_date": "2027-10-28",
     "sort_order": 4,
-    "question_en": "What does Proverbs say the fear of the Lord is?",
-    "question_ta": "கர்த்தருக்குப் பயப்படுதல் எது என்று நீதிமொழிகள் கூறுகிறது?",
+    "question_en": "What does Lamentations 2 urge the people to do during the night?",
+    "question_ta": "இரவில் மக்கள் என்ன செய்யும்படி புலம்பல் 2 அறிவுறுத்துகிறது?",
     "options_en": [
-      "The beginning of wisdom",
-      "The end of learning",
-      "A sign of weakness",
-      "A source of riches only"
+      "Celebrate in the streets",
+      "Pour out their hearts like water before the Lord",
+      "Return to Egypt",
+      "Build new city gates"
     ],
     "options_ta": [
-      "ஞானத்தின் ஆரம்பம்",
-      "கல்வியின் முடிவு",
-      "பலவீனத்தின் அடையாளம்",
-      "செல்வத்திற்கான ஆதாரம் மட்டும்"
+      "வீதிகளில் கொண்டாட",
+      "கர்த்தருடைய சந்நிதியில் தங்கள் இருதயத்தைத் தண்ணீரைப்போல ஊற்ற",
+      "எகிப்துக்குத் திரும்ப",
+      "புதிய பட்டண வாசல்களைக் கட்ட"
     ],
-    "correct_option": "A",
-    "bible_reference": "Proverbs 9:10",
-    "explanation_en": "The fear of the Lord is the beginning of wisdom, and knowledge of the Holy One is understanding.",
-    "explanation_ta": "கர்த்தருக்குப் பயப்படுதலே ஞானத்தின் ஆரம்பம்; பரிசுத்தரை அறிதலே புத்தி."
+    "correct_option": "B",
+    "bible_reference": "Lamentations 2:18–19",
+    "explanation_en": "The people are urged to cry out to the Lord and pour out their hearts before Him through the night.",
+    "explanation_ta": "இரவு முழுவதும் கர்த்தரை நோக்கிக் கூப்பிட்டு அவருடைய சந்நிதியில் இருதயத்தை ஊற்றும்படி மக்கள் அறிவுறுத்தப்படுகிறார்கள்."
   },
   {
     "quiz_date": "2027-10-28",
