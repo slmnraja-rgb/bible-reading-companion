@@ -94,3 +94,26 @@ Every entry must move from historical fact to thoughtful reflection without forc
 - These are research candidates, not yet numbered or publishable daily entries. Do not assign permanent day numbers until all candidate entries have been deduplicated and the 365-day calendar has been audited.
 - A candidate may be a biography, community history or translation-history entry; preserve that label in the final app.
 - The sources establish a historical foundation but do not automatically establish every detail needed for a complete bilingual devotional story. Keep uncertain personal details out, and require Tamil proofreading before publication.
+
+### Research update — indigenous Tamil Christian leaders and writers (30 December 2026)
+
+#### Rajanaiken / Rayanayakkan (1700–1771)
+- A scholarly article in *Religions* (MDPI, 2021) identifies Rajanaiken (also spelled Rayanayakkan or Rajanaikkan) as an Indian Protestant leader shaped by the Tranquebar mission. It describes him as a professional soldier who encountered the mission while in the region, bought and studied a Tamil New Testament, and later helped establish a foundation for Schwartz's work in Tanjore.
+- This is a promising **biography** candidate that highlights local initiative and the agency of an Indian Christian leader. Verify details against the cited specialist studies by Daniel Jeyaraj and John C. B. Webster before final publication. Do not invent a conversion scene or persecution account.
+- Source: *Religions* 12, no. 3 (2021), “Dalit Theology and Indian Christian History in Dialogue” (https://www.mdpi.com/2077-1444/12/3/180).
+
+#### Maharasan Vedamanickam (late eighteenth–early nineteenth century)
+- The same scholarly article names Maharasan Vedamanickam among the Indian Christian leaders trained in the Schwartz network who served in Tirunelveli and Travancore. A specialist historical account of Avarna and Adivasi Christian movements describes his work in Travancore and documents severe violence against some newly converted Avarna communities, including assaults, theft, forced labour, destruction of homes and abuse of women.
+- The community suffering is historically important, but individual incidents must not be attributed to Vedamanickam personally unless a source explicitly connects him to them. Treat this as a **biography** plus a separately sourced **community history** entry if the final calendar has room.
+- Sources: *Religions* 12, no. 3 (2021) (https://www.mdpi.com/2077-1444/12/3/180); “Avarna and Adivasi Christians and Missions: A Paradigm for Understanding Christian Movements in India” (https://www.researchgate.net/publication/291384033_Avarna_and_Adivasi_Christians_and_Missions_A_Paradigm_for_Understanding_Christian_Movements_in_India). The latter is a research-hosted copy; locate and cite the original publication before publication-quality use.
+
+#### Vedanayagam Sastriar (1774–1864)
+- Routledge's record for D. Dennis Hudson's scholarly monograph describes Sastriar's early career and his role in the development of an indigenous Tamil Protestant tradition. Cambridge's *World Christianities* chapter describes his Tamil literary work, use of familiar Tamil musical forms, and the controversy over caste customs within the Tanjore Christian congregation.
+- D. Rajarigam's study identifies works composed within the AD 500–1850 scope, including *Perinbakadal* (1813), *Balasarithiram* (1821), *Gnanavula* (1837), and *The Last Judgment* (1844). Use only pre-1850 works as the entry's historical focus; note his death in 1864 as a boundary-crossing biographical fact.
+- A community was publicly flogged in the caste dispute, according to the Cambridge account; do not state that Sastriar himself was flogged. Explain the conflict accurately, including his defence of inherited customs and the criticism of caste discrimination.
+- Sources: D. Dennis Hudson, *Protestant Origins in India: Tamil Evangelical Christians 1706–1835* (Routledge, https://www.routledge.com/Genealogy-of-the-South-Indian-Deities-An-English-Translation-of-Bartho/Jeyaraj/p/book/9780700712441); Cambridge Histories, *World Christianities C.1815–C.1914* (https://www.bethanyipcmm.org/wp-content/uploads/2020/10/Volume-5-World-Christianities-C.1815-C.1914-Sheridan-Gilley-Brian-Stanley.pdf#page=500); D. Rajarigam, “Theological Content in the Tamil Christian Poetical Works” (https://biblicalstudies.org.uk/pdf/ijt/11-4_130.pdf).
+
+#### Evidence and editorial safeguards
+- These sources establish a credible candidate pool, not yet finished devotional stories. Before publishing, verify transliteration, dates, names and local place references against specialist works; have Tamil drafts reviewed by a fluent editor.
+- Where a source describes collective persecution, identify the affected community and the responsible landlords, officials or institutions as precisely as possible. Never transfer community suffering to a named individual without direct evidence.
+- Spiritual reflection should acknowledge both the creativity and agency of Tamil Christians and the unresolved social tensions within Christian communities; avoid portraying the past as either uniformly heroic or uniformly oppressive.
