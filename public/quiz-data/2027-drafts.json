@@ -32600,18 +32600,18 @@
     "question_en": "What did the heroes of faith look forward to?",
     "question_ta": "விசுவாச வீரர்கள் எதை எதிர்நோக்கினார்கள்?",
     "options_en": [
-      "A heavenly country and city",
-      "An earthly empire",
       "A life without trials",
+      "An earthly empire",
+      "A heavenly country and city",
       "A great army"
     ],
     "options_ta": [
-      "பரலோக தேசத்தையும் நகரத்தையும்",
-      "பூமிக்குரிய பேரரசை",
       "சோதனையில்லாத வாழ்க்கையை",
+      "பூமிக்குரிய பேரரசை",
+      "பரலோக தேசத்தையும் நகரத்தையும்",
       "பெரிய சேனையை"
     ],
-    "correct_option": "A",
+    "correct_option": "C",
     "bible_reference": "Hebrews 11:13–16",
     "explanation_en": "They desired a better, heavenly country, and God prepared a city for them.",
     "explanation_ta": "அவர்கள் மேலான பரலோக தேசத்தை விரும்பினார்கள்; தேவன் அவர்களுக்காக ஒரு நகரத்தை ஆயத்தப்படுத்தினார்."
@@ -32623,17 +32623,17 @@
     "question_ta": "ஈசாக்கைக்குறித்து தேவன் சோதித்தபோது ஆபிரகாம் என்ன செய்தான்?",
     "options_en": [
       "He refused to obey",
-      "He offered Isaac, trusting God",
+      "He returned home",
       "He asked Sarah to decide",
-      "He returned home"
+      "He offered Isaac, trusting God"
     ],
     "options_ta": [
       "கீழ்ப்படிய மறுத்தான்",
-      "தேவனை நம்பி ஈசாக்கைச் செலுத்தினான்",
+      "வீட்டிற்குத் திரும்பினான்",
       "சாராளிடம் தீர்மானிக்கச் சொன்னான்",
-      "வீட்டிற்குத் திரும்பினான்"
+      "தேவனை நம்பி ஈசாக்கைச் செலுத்தினான்"
     ],
-    "correct_option": "B",
+    "correct_option": "D",
     "bible_reference": "Hebrews 11:17–19",
     "explanation_en": "Abraham trusted that God was able even to raise Isaac from the dead.",
     "explanation_ta": "ஈசாக்கை மரித்தோரிலிருந்து எழுப்பவும் தேவனால் கூடும் என்று ஆபிரகாம் நம்பினான்."
@@ -32646,16 +32646,16 @@
     "options_en": [
       "They change every hour",
       "They are only for kings",
-      "They never fail",
-      "They ended with Jerusalem"
+      "They ended with Jerusalem",
+      "They never fail"
     ],
     "options_ta": [
       "அவை ஒவ்வொரு மணிநேரமும் மாறும்",
       "அவை ராஜாக்களுக்கு மட்டுமே உரியவை",
-      "அவை ஒருபோதும் ஒழியாது",
-      "அவை எருசலேமுடன் முடிந்தன"
+      "அவை எருசலேமுடன் முடிந்தன",
+      "அவை ஒருபோதும் ஒழியாது"
     ],
-    "correct_option": "C",
+    "correct_option": "D",
     "bible_reference": "Lamentations 3:22–23",
     "explanation_en": "The Lord's compassions do not fail; His mercies are new every morning.",
     "explanation_ta": "கர்த்தருடைய கிருபைகள் ஒழியவில்லை; அவருடைய இரக்கங்கள் ஒவ்வொரு காலையிலும் புதிதாயிருக்கின்றன."
@@ -32688,18 +32688,18 @@
     "question_en": "What did Moses choose according to Hebrews?",
     "question_ta": "எபிரெயரின்படி மோசே எதைத் தெரிந்துகொண்டான்?",
     "options_en": [
-      "To suffer with God's people rather than enjoy sin",
-      "Pharaoh's throne",
       "Egypt's treasures",
+      "Pharaoh's throne",
+      "To suffer with God's people rather than enjoy sin",
       "To leave Israel behind"
     ],
     "options_ta": [
-      "பாவத்தின் சிற்றின்பத்தைவிட தேவமக்களோடு துன்பப்படுவதை",
-      "பார்வோனின் சிங்காசனத்தை",
       "எகிப்தின் பொக்கிஷங்களை",
+      "பார்வோனின் சிங்காசனத்தை",
+      "பாவத்தின் சிற்றின்பத்தைவிட தேவமக்களோடு துன்பப்படுவதை",
       "இஸ்ரவேலை விட்டுச் செல்வதை"
     ],
-    "correct_option": "A",
+    "correct_option": "C",
     "bible_reference": "Hebrews 11:24–26",
     "explanation_en": "Moses valued the reproach of Christ more than Egypt's treasures.",
     "explanation_ta": "எகிப்தின் பொக்கிஷங்களைவிட கிறிஸ்துவினிமித்தமான நிந்தையை மோசே மேலானதாக எண்ணினான்."
@@ -32711,17 +32711,17 @@
     "question_ta": "புலம்பலில் மக்கள் என்ன செய்யும்படி அறிவுறுத்தப்படுகிறார்கள்?",
     "options_en": [
       "Boast in their strength",
-      "Examine their ways and return to the Lord",
+      "Build another city",
       "Seek Egypt's help",
-      "Build another city"
+      "Examine their ways and return to the Lord"
     ],
     "options_ta": [
       "தங்கள் வல்லமையைப் புகழ",
-      "தங்கள் வழிகளை ஆராய்ந்து கர்த்தரிடத்தில் திரும்ப",
+      "வேறொரு பட்டணத்தைக் கட்ட",
       "எகிப்தின் உதவியைத் தேட",
-      "வேறொரு பட்டணத்தைக் கட்ட"
+      "தங்கள் வழிகளை ஆராய்ந்து கர்த்தரிடத்தில் திரும்ப"
     ],
-    "correct_option": "B",
+    "correct_option": "D",
     "bible_reference": "Lamentations 3:40–41",
     "explanation_en": "They are urged to examine their ways, return to the Lord, and pray.",
     "explanation_ta": "தங்கள் வழிகளை ஆராய்ந்து கர்த்தரிடத்தில் திரும்பி ஜெபிக்கும்படி மக்கள் அறிவுறுத்தப்படுகிறார்கள்."
@@ -32734,16 +32734,16 @@
     "options_en": [
       "It is uncertain",
       "It depends on human strength",
-      "It is great",
-      "It lasts one generation"
+      "It lasts one generation",
+      "It is great"
     ],
     "options_ta": [
       "அது நிச்சயமற்றது",
       "அது மனித வல்லமையைச் சார்ந்தது",
-      "அது மகத்தானது",
-      "அது ஒரே தலைமுறைக்கு உரியது"
+      "அது ஒரே தலைமுறைக்கு உரியது",
+      "அது மகத்தானது"
     ],
-    "correct_option": "C",
+    "correct_option": "D",
     "bible_reference": "Lamentations 3:22–24",
     "explanation_en": "The Lord is the writer's portion, and His faithfulness is great.",
     "explanation_ta": "கர்த்தரே ஆசிரியருடைய பங்கு; அவருடைய உண்மைத்தன்மை மகத்தானது."
@@ -32754,18 +32754,18 @@
     "question_en": "What did Ezekiel see coming from the north?",
     "question_ta": "வடக்கிலிருந்து வருவதை எசேக்கியேல் என்ன கண்டார்?",
     "options_en": [
-      "A great cloud with fire and brightness",
+      "A silver city",
       "A river of gold",
       "A company of horses only",
-      "A silver city"
+      "A great cloud with fire and brightness"
     ],
     "options_ta": [
-      "அக்கினியும் பிரகாசமும் கொண்ட பெரிய மேகம்",
+      "வெள்ளிப் பட்டணம்",
       "பொன்னாலான நதி",
       "குதிரைகளின் கூட்டம் மட்டும்",
-      "வெள்ளிப் பட்டணம்"
+      "அக்கினியும் பிரகாசமும் கொண்ட பெரிய மேகம்"
     ],
-    "correct_option": "A",
+    "correct_option": "D",
     "bible_reference": "Ezekiel 1:4",
     "explanation_en": "He saw a great cloud, flashing fire, and brightness around it.",
     "explanation_ta": "பெரிய மேகத்தையும் மின்னுகிற அக்கினியையும் அதைச் சுற்றிய பிரகாசத்தையும் அவர் கண்டார்."
@@ -32864,18 +32864,18 @@
     "question_en": "What happened when the Spirit entered Ezekiel?",
     "question_ta": "ஆவி எசேக்கியேலுக்குள் பிரவேசித்தபோது என்ன நடந்தது?",
     "options_en": [
-      "He was set on his feet",
+      "He fell asleep",
       "He received a crown",
       "He became a king",
-      "He fell asleep"
+      "He was set on his feet"
     ],
     "options_ta": [
-      "அவர் காலூன்றி நிற்கச் செய்யப்பட்டார்",
+      "அவர் தூங்கினார்",
       "அவர் கிரீடம் பெற்றார்",
       "அவர் ராஜாவானார்",
-      "அவர் தூங்கினார்"
+      "அவர் காலூன்றி நிற்கச் செய்யப்பட்டார்"
     ],
-    "correct_option": "A",
+    "correct_option": "D",
     "bible_reference": "Ezekiel 2:1–2",
     "explanation_en": "The Spirit entered Ezekiel and set him on his feet as God spoke.",
     "explanation_ta": "தேவன் பேசும்போது ஆவி எசேக்கியேலுக்குள் பிரவேசித்து அவரைக் காலூன்றி நிற்கச் செய்தது."
@@ -32974,18 +32974,18 @@
     "question_en": "What did Ezekiel's lying on his side represent?",
     "question_ta": "எசேக்கியேல் ஒருக்களித்துப் படுத்திருந்தது எதைக் குறித்தது?",
     "options_en": [
-      "The years of Israel's and Judah's iniquity",
+      "The temple construction",
       "The wilderness journey",
       "The kings' reigns",
-      "The temple construction"
+      "The years of Israel's and Judah's iniquity"
     ],
     "options_ta": [
-      "இஸ்ரவேலினதும் யூதாவினதும் அக்கிரம ஆண்டுகளை",
+      "ஆலயக் கட்டுமானத்தை",
       "வனாந்தரப் பயணத்தை",
       "ராஜாக்களின் ஆட்சிக்காலங்களை",
-      "ஆலயக் கட்டுமானத்தை"
+      "இஸ்ரவேலினதும் யூதாவினதும் அக்கிரம ஆண்டுகளை"
     ],
-    "correct_option": "A",
+    "correct_option": "D",
     "bible_reference": "Ezekiel 4:4–8",
     "explanation_en": "His symbolic action represented the years of the people's iniquity.",
     "explanation_ta": "அவருடைய அடையாளச் செயல் மக்களின் அக்கிரம ஆண்டுகளைக் குறித்தது."
@@ -33018,18 +33018,18 @@
     "question_en": "What does Proverbs say about honest scales?",
     "question_ta": "நீதியான தராசுகளைக்குறித்து நீதிமொழிகள் என்ன கூறுகிறது?",
     "options_en": [
-      "They are the Lord's delight",
+      "They have no value",
       "They are an abomination",
       "They are only for merchants",
-      "They have no value"
+      "They are the Lord's delight"
     ],
     "options_ta": [
-      "அவை கர்த்தருக்கு உகந்தவை",
+      "அவற்றிற்கு மதிப்பில்லை",
       "அவை அருவருப்பானவை",
       "அவை வியாபாரிகளுக்கு மட்டுமே",
-      "அவற்றிற்கு மதிப்பில்லை"
+      "அவை கர்த்தருக்கு உகந்தவை"
     ],
-    "correct_option": "A",
+    "correct_option": "D",
     "bible_reference": "Proverbs 11:1",
     "explanation_en": "A just weight is the Lord's delight, but a false balance is an abomination.",
     "explanation_ta": "நீதியான நிறைகல் கர்த்தருக்கு உகந்தது; கள்ளத்தராசு அவருக்கு அருவருப்பானது."
@@ -33040,18 +33040,18 @@
     "question_en": "What did Ezekiel say had come upon the land in his prophecy?",
     "question_ta": "எசேக்கியேலின் தீர்க்கதரிசனத்தின்படி தேசத்தின்மேல் என்ன வந்தது?",
     "options_en": [
-      "The end and judgment",
+      "A time of great harvest",
       "A season of endless peace",
       "A new king's celebration",
-      "A time of great harvest"
+      "The end and judgment"
     ],
     "options_ta": [
-      "முடிவும் நியாயத்தீர்ப்பும்",
+      "மகத்தான அறுவடைக் காலம்",
       "முடிவில்லாத சமாதான காலம்",
       "புதிய ராஜாவின் கொண்டாட்டம்",
-      "மகத்தான அறுவடைக் காலம்"
+      "முடிவும் நியாயத்தீர்ப்பும்"
     ],
-    "correct_option": "A",
+    "correct_option": "D",
     "bible_reference": "Ezekiel 7:2–7",
     "explanation_en": "Ezekiel announced that the end had come upon the land and judgment was near.",
     "explanation_ta": "தேசத்தின்மேல் முடிவு வந்தது, நியாயத்தீர்ப்பு சமீபமாயிற்று என்று எசேக்கியேல் அறிவித்தார்."
