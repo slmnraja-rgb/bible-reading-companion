@@ -117,3 +117,24 @@ Every entry must move from historical fact to thoughtful reflection without forc
 - These sources establish a credible candidate pool, not yet finished devotional stories. Before publishing, verify transliteration, dates, names and local place references against specialist works; have Tamil drafts reviewed by a fluent editor.
 - Where a source describes collective persecution, identify the affected community and the responsible landlords, officials or institutions as precisely as possible. Never transfer community suffering to a named individual without direct evidence.
 - Spiritual reflection should acknowledge both the creativity and agency of Tamil Christians and the unresolved social tensions within Christian communities; avoid portraying the past as either uniformly heroic or uniformly oppressive.
+
+### Research update — stronger individual evidence and source cross-checks (30 December 2026)
+
+#### Rajanaiken: ministry, literacy and caste exclusion
+- The 2021 *Religions* scholarly article gives a fuller account: Rajanaiken (1700–1771), a Paraiyar Christian and former professional soldier, obtained and studied a Tamil New Testament, returned to Tanjore, and persuaded the king to permit European mission personnel to enter. He became an evangelist. Missionaries considered ordaining him but chose a higher-caste Christian, Aaron, because they feared Rajanaiken would not be accepted by other Indian Christians. Rajanaiken nevertheless continued his ministry.
+- This is a powerful documented reflection on Scripture, local initiative and the contradiction between Christian proclamation and caste prejudice. Do not turn this into an invented martyrdom or physical persecution narrative. His exclusion from ordination is the documented injustice in this account.
+- Source: “Dalit Theology and Indian Christian History in Dialogue,” *Religions* 12 (2021), https://www.mdpi.com/2077-1444/12/3/180; see also the same article's PDF, https://res.mdpi.com/d_attachment/religions/religions-12-00180/article_deploy/religions-12-00180-v2.pdf.
+
+#### Maharasan Vedamanickam: a documented threat to his life
+- A digitized nineteenth-century account of the London Mission in Travancore reports that during the 1809 conflict between the Dewan and the British, a group of Sudras allegedly plotted to kill Vethamanickam, accusing him of bringing the English into the country. A friendly neighbour warned him; he escaped to the mountains and hid until the danger passed.
+- This is a specific individual threat and may be included in a biography with clear attribution to the historical account. It is not evidence that he was killed or physically tortured. The account is retrospective and uses period terminology; explain the political context carefully and avoid repeating caste labels as neutral descriptions.
+- His dates are given as 1763–1827 in the 2017 Lutheran Mission Matters article; the older narrative confirms his activity and survival after the 1809 threat. Reconcile variants in baptism and arrival dates before finalising the timeline.
+- Sources: *The Land of Charity: A Descriptive Account of Travancore and Its People* (digitized historical account, relevant chapter, https://www.rarebooksocietyofindia.org/book_archive/196174216674_10152112262136675.pdf#page=285); Christudas, “Conversion of Maharasan,” *Lutheran Mission Matters* 25, no. 2 (2017), https://lsfm.global/uploads/files/LMM_11-17_Christudas.pdf#page=5; CSI Kanyakumari Diocese, historical overview, https://csikkd.org/history-2/.
+
+#### Vedanayagam Sastriar: pre-1850 works
+- D. Rajarigam's study lists *Perinbakadal* (1813), *Balasarithiram* (1821), *Gnanavula* (1837), and *The Last Judgment* (1844) among Sastriar's works. These dates make it possible to keep the calendar entry within the AD 500–1850 scope even though his life continued until 1864.
+- Cambridge's *World Christianities* account documents both his creative use of Tamil literary forms and the painful caste dispute in Tanjore. It says Tanjore Christians were publicly flogged after refusing to abandon caste practices; do not state that Sastriar himself was flogged. His defence of inherited customs and the criticism of caste discrimination should both be represented.
+- Sources: D. Rajarigam, https://biblicalstudies.org.uk/pdf/ijt/11-4_130.pdf; Cambridge Histories, https://www.bethanyipcmm.org/wp-content/uploads/2020/10/Volume-5-World-Christianities-C.1815-C.1914-Sheridan-Gilley-Brian-Stanley.pdf#page=500; Sastriar digitized works archive, https://www.sastriar.org/vedanayagamsastriar.
+
+#### Source quality note
+- Use academic and institutional sources for core claims. Church histories and digitized older narratives can add local detail, but label their perspective and cross-check dates. A ResearchGate-hosted text is a discovery lead, not a substitute for locating and citing the original publication.
