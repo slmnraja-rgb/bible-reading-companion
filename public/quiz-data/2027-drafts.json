@@ -32023,6 +32023,28 @@
     "explanation_ta": "எறும்பு தலைவன் இல்லாமலேயே சுறுசுறுப்பாக உழைத்து தனக்கான உணவை ஆயத்தப்படுத்துகிறது."
   },
   {
+    "quiz_date": "2027-10-23",
+    "sort_order": 5,
+    "question_en": "Which things does Proverbs say the Lord hates?",
+    "question_ta": "கர்த்தர் வெறுக்கிற காரியங்களில் எவற்றை நீதிமொழிகள் குறிப்பிடுகிறது?",
+    "options_en": [
+      "Proud eyes and a lying tongue",
+      "A humble heart and honest speech",
+      "Diligent work and kindness",
+      "Prayer and thanksgiving"
+    ],
+    "options_ta": [
+      "மேட்டிமையான கண்களையும் பொய்நாவையும்",
+      "தாழ்மையான இருதயத்தையும் உண்மையான பேச்சையும்",
+      "சுறுசுறுப்பான உழைப்பையும் தயவையும்",
+      "ஜெபத்தையும் நன்றியறிதலையும்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Proverbs 6:16–17",
+    "explanation_en": "Proverbs lists things the Lord hates, including proud eyes and a lying tongue.",
+    "explanation_ta": "கர்த்தர் வெறுக்கிற காரியங்களில் மேட்டிமையான கண்களும் பொய்நாவும் அடங்கும் என்று நீதிமொழிகள் கூறுகிறது."
+  },
+  {
     "quiz_date": "2027-10-24",
     "sort_order": 1,
     "question_en": "How does Proverbs describe wisdom to a young person?",
@@ -32571,28 +32593,6 @@
     "bible_reference": "Lamentations 2:18–19",
     "explanation_en": "The people are urged to cry out to the Lord and pour out their hearts before Him through the night.",
     "explanation_ta": "இரவு முழுவதும் கர்த்தரை நோக்கிக் கூப்பிட்டு அவருடைய சந்நிதியில் இருதயத்தை ஊற்றும்படி மக்கள் அறிவுறுத்தப்படுகிறார்கள்."
-  },
-  {
-    "quiz_date": "2027-10-23",
-    "sort_order": 5,
-    "question_en": "Which things does Proverbs say the Lord hates?",
-    "question_ta": "கர்த்தர் வெறுக்கிற காரியங்களில் எவற்றை நீதிமொழிகள் குறிப்பிடுகிறது?",
-    "options_en": [
-      "Proud eyes and a lying tongue",
-      "A humble heart and honest speech",
-      "Diligent work and kindness",
-      "Prayer and thanksgiving"
-    ],
-    "options_ta": [
-      "மேட்டிமையான கண்களையும் பொய்நாவையும்",
-      "தாழ்மையான இருதயத்தையும் உண்மையான பேச்சையும்",
-      "சுறுசுறுப்பான உழைப்பையும் தயவையும்",
-      "ஜெபத்தையும் நன்றியறிதலையும்"
-    ],
-    "correct_option": "A",
-    "bible_reference": "Proverbs 6:16–17",
-    "explanation_en": "Proverbs lists things the Lord hates, including proud eyes and a lying tongue.",
-    "explanation_ta": "கர்த்தர் வெறுக்கிற காரியங்களில் மேட்டிமையான கண்களும் பொய்நாவும் அடங்கும் என்று நீதிமொழிகள் கூறுகிறது."
   },
   {
     "quiz_date": "2027-10-29",
@@ -33363,5 +33363,797 @@
     "bible_reference": "James 2:1–4",
     "explanation_en": "Showing partiality makes people judges with evil thoughts and contradicts faith in Christ.",
     "explanation_ta": "பட்சபாதம் காட்டுவது தீய எண்ணமுள்ள நியாயாதிபதிகளாக்கி கிறிஸ்துவின்மேலுள்ள விசுவாசத்திற்கு முரணாகிறது."
+  },
+  {
+    "quiz_date": "2027-11-05",
+    "sort_order": 1,
+    "question_en": "What does James say about the tongue?",
+    "question_ta": "நாவைக்குறித்து யாக்கோபு என்ன கூறுகிறார்?",
+    "options_en": [
+      "The tongue cannot cause harm",
+      "The tongue is a small member that can boast great things",
+      "The tongue is stronger than faith",
+      "The tongue never needs control"
+    ],
+    "options_ta": [
+      "நாவினால் தீங்கு நேராது",
+      "நாவு சிறிய அவயவமாயிருந்தும் பெருமையான காரியங்களைப் பேசுகிறது",
+      "நாவு விசுவாசத்தைவிட வலிமையானது",
+      "நாவைக் கட்டுப்படுத்த வேண்டியதில்லை"
+    ],
+    "correct_option": "B",
+    "bible_reference": "James 3:5",
+    "explanation_en": "A small tongue can kindle a great fire, so it must be controlled.",
+    "explanation_ta": "சிறிய நாவு பெரிய காட்டை எரியப்பண்ணும்; ஆகையால் அதைக் கட்டுப்படுத்த வேண்டும்."
+  },
+  {
+    "quiz_date": "2027-11-05",
+    "sort_order": 2,
+    "question_en": "What should not come from the same mouth?",
+    "question_ta": "ஒரே வாயிலிருந்து எவை புறப்படக்கூடாது?",
+    "options_en": [
+      "Truth and wisdom",
+      "Prayer and praise",
+      "Blessing and cursing",
+      "Questions and answers"
+    ],
+    "options_ta": [
+      "சத்தியமும் ஞானமும்",
+      "ஜெபமும் துதியும்",
+      "ஆசீர்வாதமும் சாபமும்",
+      "கேள்விகளும் பதில்களும்"
+    ],
+    "correct_option": "C",
+    "bible_reference": "James 3:9–10",
+    "explanation_en": "James warns that blessing God and cursing people made in His likeness should not come from one mouth.",
+    "explanation_ta": "தேவனைத் துதித்து, அவருடைய சாயலாக உண்டாக்கப்பட்ட மனிதரைச் சபிப்பது ஒரே வாயிலிருந்து வரக்கூடாது என்று யாக்கோபு எச்சரிக்கிறார்."
+  },
+  {
+    "quiz_date": "2027-11-05",
+    "sort_order": 3,
+    "question_en": "What is the wisdom from above first described as?",
+    "question_ta": "மேலான ஞானம் முதலாவது எப்படிப்பட்டது என்று கூறப்படுகிறது?",
+    "options_en": [
+      "Secret",
+      "Proud",
+      "Fearful",
+      "Pure"
+    ],
+    "options_ta": [
+      "மறைவானது",
+      "பெருமையுள்ளது",
+      "பயமுள்ளது",
+      "சுத்தமுள்ளது"
+    ],
+    "correct_option": "D",
+    "bible_reference": "James 3:17",
+    "explanation_en": "Wisdom from above is first pure, then peaceable, gentle, and willing to yield.",
+    "explanation_ta": "மேலான ஞானம் முதலாவது சுத்தமுள்ளதாயும் பின்னர் சமாதானமுள்ளதாயும் சாந்தமுள்ளதாயும் இருக்கிறது."
+  },
+  {
+    "quiz_date": "2027-11-05",
+    "sort_order": 4,
+    "question_en": "What did Ezekiel say would happen to the vine planted in the vineyard?",
+    "question_ta": "திராட்சத்தோட்டத்தில் நடப்பட்ட திராட்சச்செடிக்கு என்ன நேரிடும் என்று எசேக்கியேல் கூறினார்?",
+    "options_en": [
+      "It would be burned in the fire",
+      "It would become a cedar",
+      "It would bear fruit forever",
+      "It would cover the whole earth"
+    ],
+    "options_ta": [
+      "அது அக்கினியில் சுட்டெரிக்கப்படும்",
+      "அது கேதுருவாகும்",
+      "அது என்றென்றும் கனிகொடுக்கும்",
+      "அது பூமியையெல்லாம் மூடும்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Ezekiel 15:6–8",
+    "explanation_en": "Jerusalem is compared to a vine whose wood is useful for little and is given to the fire.",
+    "explanation_ta": "எருசலேம் சிறிதும் பயன்படாத திராட்சச்செடியுடன் ஒப்பிடப்பட்டு அக்கினிக்கு ஒப்புக்கொடுக்கப்படுகிறது."
+  },
+  {
+    "quiz_date": "2027-11-05",
+    "sort_order": 5,
+    "question_en": "What did God promise to do for His people in Ezekiel 14?",
+    "question_ta": "எசேக்கியேல் 14-ல் தமது ஜனங்களுக்காக தேவன் என்ன செய்வதாக வாக்குத்தத்தம் செய்தார்?",
+    "options_en": [
+      "He would make them rulers of Egypt",
+      "He would preserve a remnant",
+      "He would remove all memory of Jerusalem",
+      "He would give them the Babylonian throne"
+    ],
+    "options_ta": [
+      "எகிப்தின் ஆளுநர்களாக்குவார்",
+      "மீதியானவர்களைக் காப்பாற்றுவார்",
+      "எருசலேமின் நினைவையெல்லாம் நீக்குவார்",
+      "பாபிலோனின் சிங்காசனத்தைக் கொடுப்பார்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Ezekiel 14:22",
+    "explanation_en": "God said a remnant would be brought out, showing their conduct and the reason for His judgment.",
+    "explanation_ta": "மீதியானவர்கள் வெளியே கொண்டுவரப்படுவார்கள் என்றும் அவர்களுடைய நடத்தையினால் நியாயத்தீர்ப்பின் காரணம் விளங்கும் என்றும் தேவன் கூறினார்."
+  },
+  {
+    "quiz_date": "2027-11-06",
+    "sort_order": 1,
+    "question_en": "What did God compare Jerusalem to in Ezekiel 16?",
+    "question_ta": "எசேக்கியேல் 16-ல் தேவன் எருசலேமை எதற்கு ஒப்பிட்டார்?",
+    "options_en": [
+      "A merchant ship",
+      "A mighty cedar tree",
+      "A helpless abandoned infant whom He cared for",
+      "A fortified mountain"
+    ],
+    "options_ta": [
+      "வியாபாரக் கப்பலுக்கு",
+      "வலிமையான கேதுருமரத்திற்கு",
+      "அவர் பராமரித்த ஆதரவற்ற கைவிடப்பட்ட குழந்தைக்கு",
+      "அரணான மலைக்கு"
+    ],
+    "correct_option": "C",
+    "bible_reference": "Ezekiel 16:4–6",
+    "explanation_en": "God pictures Jerusalem as an abandoned infant whom He compassionately cared for.",
+    "explanation_ta": "கைவிடப்பட்ட குழந்தையை இரக்கத்தோடு பராமரித்ததுபோல எருசலேமைக் குறித்து தேவன் உருவகமாகக் கூறுகிறார்."
+  },
+  {
+    "quiz_date": "2027-11-06",
+    "sort_order": 2,
+    "question_en": "What did God do when He passed by the helpless infant?",
+    "question_ta": "ஆதரவற்ற குழந்தையைக் கடந்து சென்றபோது தேவன் என்ன செய்தார்?",
+    "options_en": [
+      "He sent it to Babylon",
+      "He turned away",
+      "He left it in the field",
+      "He said, Live"
+    ],
+    "options_ta": [
+      "பாபிலோனுக்கு அனுப்பினார்",
+      "திரும்பிப் போனார்",
+      "வெளியில் விட்டுச் சென்றார்",
+      "பிழைத்திரு என்று சொன்னார்"
+    ],
+    "correct_option": "D",
+    "bible_reference": "Ezekiel 16:6",
+    "explanation_en": "God saw the child struggling and commanded it to live.",
+    "explanation_ta": "அந்தக் குழந்தை தத்தளிப்பதைக் கண்டு பிழைத்திருக்கும்படி தேவன் கட்டளையிட்டார்."
+  },
+  {
+    "quiz_date": "2027-11-06",
+    "sort_order": 3,
+    "question_en": "What did Jerusalem's beauty lead her to do?",
+    "question_ta": "எருசலேமின் அழகு அவளை எதைச் செய்யத் தூண்டியது?",
+    "options_en": [
+      "Trust in her beauty and commit unfaithfulness",
+      "Give all her wealth to the poor",
+      "Return to the Lord",
+      "Build a house for strangers"
+    ],
+    "options_ta": [
+      "தன் அழகை நம்பி துரோகம் செய்ய",
+      "தன் செல்வத்தையெல்லாம் ஏழைகளுக்குக் கொடுக்க",
+      "கர்த்தரிடத்திற்குத் திரும்ப",
+      "அந்நியருக்கு வீடு கட்ட"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Ezekiel 16:15",
+    "explanation_en": "Jerusalem trusted in her beauty and used her fame for unfaithfulness.",
+    "explanation_ta": "எருசலேம் தன் அழகை நம்பி தன் புகழைத் துரோகத்திற்குப் பயன்படுத்தினாள்."
+  },
+  {
+    "quiz_date": "2027-11-06",
+    "sort_order": 4,
+    "question_en": "What did God say He would remember?",
+    "question_ta": "தாம் எதை நினைவுகூருவதாக தேவன் கூறினார்?",
+    "options_en": [
+      "Babylon's victories",
+      "His covenant",
+      "The people's wealth",
+      "The idols of Jerusalem"
+    ],
+    "options_ta": [
+      "பாபிலோனின் வெற்றிகளை",
+      "தமது உடன்படிக்கையை",
+      "ஜனங்களின் செல்வத்தை",
+      "எருசலேமின் விக்கிரகங்களை"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Ezekiel 16:60",
+    "explanation_en": "Despite Jerusalem's unfaithfulness, God promised to remember His covenant.",
+    "explanation_ta": "எருசலேமின் துரோகத்திற்கிடையிலும் தமது உடன்படிக்கையை நினைவுகூருவதாக தேவன் வாக்குத்தத்தம் செய்தார்."
+  },
+  {
+    "quiz_date": "2027-11-06",
+    "sort_order": 5,
+    "question_en": "What does Ezekiel 16 teach about God's character?",
+    "question_ta": "எசேக்கியேல் 16 தேவனுடைய குணத்தைப்பற்றி என்ன கற்பிக்கிறது?",
+    "options_en": [
+      "He cannot forgive",
+      "He delights in abandoning people",
+      "He is merciful and remembers His covenant",
+      "He forgets His promises"
+    ],
+    "options_ta": [
+      "அவரால் மன்னிக்க முடியாது",
+      "மனிதரைக் கைவிடுவதில் மகிழ்கிறார்",
+      "அவர் இரக்கமுள்ளவர்; தமது உடன்படிக்கையை நினைவுகூருகிறார்",
+      "தமது வாக்குத்தத்தங்களை மறந்துவிடுகிறார்"
+    ],
+    "correct_option": "C",
+    "bible_reference": "Ezekiel 16:60–63",
+    "explanation_en": "God's covenant mercy stands out even while He confronts His people's unfaithfulness.",
+    "explanation_ta": "தமது ஜனங்களின் துரோகத்தைச் சுட்டிக்காட்டினாலும் தேவனுடைய உடன்படிக்கை இரக்கம் வெளிப்படுகிறது."
+  },
+  {
+    "quiz_date": "2027-11-07",
+    "sort_order": 1,
+    "question_en": "What does James say causes fights and quarrels?",
+    "question_ta": "சண்டைகளும் வாக்குவாதங்களும் எதனால் உண்டாகின்றன என்று யாக்கோபு கூறுகிறார்?",
+    "options_en": [
+      "Different languages",
+      "Lack of travel",
+      "Too much rain",
+      "Desires that battle within people"
+    ],
+    "options_ta": [
+      "வேறுபட்ட மொழிகளினால்",
+      "பயணமின்மையால்",
+      "அதிக மழையினால்",
+      "மனிதருக்குள் போராடும் இச்சைகளினால்"
+    ],
+    "correct_option": "D",
+    "bible_reference": "James 4:1",
+    "explanation_en": "James traces conflicts to selfish desires at war within people.",
+    "explanation_ta": "மனிதருக்குள் போராடும் சுயநல இச்சைகளே மோதல்களுக்கு காரணம் என்று யாக்கோபு கூறுகிறார்."
+  },
+  {
+    "quiz_date": "2027-11-07",
+    "sort_order": 2,
+    "question_en": "What should believers do to the devil?",
+    "question_ta": "விசுவாசிகள் பிசாசுக்கு என்ன செய்ய வேண்டும்?",
+    "options_en": [
+      "Resist him",
+      "Follow him",
+      "Make peace with him",
+      "Ignore God's word"
+    ],
+    "options_ta": [
+      "அவனை எதிர்த்து நில்லுங்கள்",
+      "அவனைப் பின்பற்றுங்கள்",
+      "அவனோடு சமாதானம் செய்யுங்கள்",
+      "தேவனுடைய வார்த்தையைப் புறக்கணியுங்கள்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "James 4:7",
+    "explanation_en": "James commands believers to submit to God and resist the devil.",
+    "explanation_ta": "தேவனுக்குக் கீழ்ப்படிந்து பிசாசை எதிர்த்து நிற்கும்படி யாக்கோபு கட்டளையிடுகிறார்."
+  },
+  {
+    "quiz_date": "2027-11-07",
+    "sort_order": 3,
+    "question_en": "What happens when people draw near to God?",
+    "question_ta": "மனிதர் தேவனிடத்தில் சேர்ந்தால் என்ன நடக்கும்?",
+    "options_en": [
+      "God hides from them",
+      "God draws near to them",
+      "They become self-sufficient",
+      "They lose their hope"
+    ],
+    "options_ta": [
+      "தேவன் அவர்களுக்கு மறைந்திருப்பார்",
+      "தேவன் அவர்களிடத்தில் சேருவார்",
+      "அவர்கள் தன்னிறைவு அடைவார்கள்",
+      "அவர்கள் நம்பிக்கையை இழப்பார்கள்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "James 4:8",
+    "explanation_en": "The promise invites believers to draw near to God, who will draw near to them.",
+    "explanation_ta": "தேவனிடத்தில் சேரும்படி விசுவாசிகளை அழைக்கும் இந்த வாக்குத்தத்தம், அவர் அவர்களிடத்தில் சேருவார் என்று கூறுகிறது."
+  },
+  {
+    "quiz_date": "2027-11-07",
+    "sort_order": 4,
+    "question_en": "What should people say instead of boasting about tomorrow?",
+    "question_ta": "நாளையைக் குறித்து பெருமைபேசுவதற்குப் பதிலாக மனிதர் என்ன சொல்ல வேண்டும்?",
+    "options_en": [
+      "Our plans cannot fail",
+      "Tomorrow belongs to us",
+      "If the Lord wills, we shall live and do this or that",
+      "We control every event"
+    ],
+    "options_ta": [
+      "நமது திட்டங்கள் தவறாது",
+      "நாளை நமக்கே சொந்தம்",
+      "கர்த்தருக்குச் சித்தமானால் உயிரோடிருந்து இதை அல்லது அதைச் செய்வோம்",
+      "ஒவ்வொரு நிகழ்வையும் நாம் கட்டுப்படுத்துகிறோம்"
+    ],
+    "correct_option": "C",
+    "bible_reference": "James 4:13–15",
+    "explanation_en": "James reminds readers that life and plans depend on the Lord's will.",
+    "explanation_ta": "வாழ்க்கையும் திட்டங்களும் கர்த்தருடைய சித்தத்தைச் சார்ந்தவை என்று யாக்கோபு நினைவூட்டுகிறார்."
+  },
+  {
+    "quiz_date": "2027-11-07",
+    "sort_order": 5,
+    "question_en": "What did God say about the one who humbles himself?",
+    "question_ta": "தன்னைத் தாழ்த்துகிறவனைக்குறித்து தேவன் என்ன கூறுகிறார்?",
+    "options_en": [
+      "He will be rejected forever",
+      "He will be forgotten",
+      "He will lose wisdom",
+      "He will be lifted up"
+    ],
+    "options_ta": [
+      "அவன் என்றென்றும் புறக்கணிக்கப்படுவான்",
+      "அவன் மறக்கப்படுவான்",
+      "அவன் ஞானத்தை இழப்பான்",
+      "அவன் உயர்த்தப்படுவான்"
+    ],
+    "correct_option": "D",
+    "bible_reference": "James 4:10",
+    "explanation_en": "God promises to exalt those who humble themselves before Him.",
+    "explanation_ta": "தமக்கு முன்பாகத் தங்களைத் தாழ்த்துகிறவர்களை உயர்த்துவதாக தேவன் வாக்குத்தத்தம் செய்கிறார்."
+  },
+  {
+    "quiz_date": "2027-11-08",
+    "sort_order": 1,
+    "question_en": "What should believers do while waiting for the Lord's coming?",
+    "question_ta": "கர்த்தருடைய வருகைக்காகக் காத்திருக்கும்போது விசுவாசிகள் என்ன செய்ய வேண்டும்?",
+    "options_en": [
+      "Be patient and establish their hearts",
+      "Give up doing good",
+      "Judge one another",
+      "Store up anger"
+    ],
+    "options_ta": [
+      "பொறுமையாயிருந்து இருதயங்களை ஸ்திரப்படுத்த வேண்டும்",
+      "நன்மை செய்வதை விட்டுவிட வேண்டும்",
+      "ஒருவரையொருவர் நியாயந்தீர்க்க வேண்டும்",
+      "கோபத்தைச் சேர்த்துவைக்க வேண்டும்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "James 5:7–8",
+    "explanation_en": "James calls believers to patience and steadfast hearts because the Lord's coming is near.",
+    "explanation_ta": "கர்த்தருடைய வருகை சமீபமாயிருப்பதால் பொறுமையோடும் உறுதியான இருதயத்தோடும் இருக்கும்படி யாக்கோபு அழைக்கிறார்."
+  },
+  {
+    "quiz_date": "2027-11-08",
+    "sort_order": 2,
+    "question_en": "Whose patience does James give as an example?",
+    "question_ta": "பொறுமைக்கு யாருடைய முன்மாதிரியை யாக்கோபு கூறுகிறார்?",
+    "options_en": [
+      "The kings of Babylon",
+      "The prophets who spoke in the Lord's name",
+      "The merchants of Tyre",
+      "The soldiers of Egypt"
+    ],
+    "options_ta": [
+      "பாபிலோனின் ராஜாக்கள்",
+      "கர்த்தருடைய நாமத்தினாலே பேசின தீர்க்கதரிசிகள்",
+      "தீருவின் வியாபாரிகள்",
+      "எகிப்தின் வீரர்கள்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "James 5:10",
+    "explanation_en": "The prophets endured suffering and are examples of patience.",
+    "explanation_ta": "தீர்க்கதரிசிகள் உபத்திரவங்களைச் சகித்ததால் பொறுமைக்கு முன்மாதிரிகளாக இருக்கிறார்கள்."
+  },
+  {
+    "quiz_date": "2027-11-08",
+    "sort_order": 3,
+    "question_en": "What should a sick person do?",
+    "question_ta": "வியாதியுள்ளவன் என்ன செய்ய வேண்டும்?",
+    "options_en": [
+      "Stop praying",
+      "Hide the sickness from everyone",
+      "Call the elders of the church to pray over him",
+      "Trust only in wealth"
+    ],
+    "options_ta": [
+      "ஜெபிப்பதை நிறுத்த வேண்டும்",
+      "வியாதியை எல்லாரிடமிருந்தும் மறைக்க வேண்டும்",
+      "தனக்காக ஜெபிக்க சபையின் மூப்பர்களை அழைக்க வேண்டும்",
+      "செல்வத்தை மட்டுமே நம்ப வேண்டும்"
+    ],
+    "correct_option": "C",
+    "bible_reference": "James 5:14",
+    "explanation_en": "James instructs the sick to call the church elders for prayer and anointing in the Lord's name.",
+    "explanation_ta": "வியாதியுள்ளவன் ஜெபத்திற்காகவும் கர்த்தருடைய நாமத்தில் எண்ணெய் பூசப்படுவதற்காகவும் சபையின் மூப்பர்களை அழைக்க வேண்டும் என்று யாக்கோபு அறிவுறுத்துகிறார்."
+  },
+  {
+    "quiz_date": "2027-11-08",
+    "sort_order": 4,
+    "question_en": "What can the prayer of a righteous person accomplish?",
+    "question_ta": "நீதிமானுடைய ஜெபம் எதைச் செய்ய வல்லது?",
+    "options_en": [
+      "It guarantees riches",
+      "It is always ignored",
+      "It replaces repentance",
+      "It is powerful and effective"
+    ],
+    "options_ta": [
+      "அது செல்வத்தை உறுதிசெய்யும்",
+      "அது எப்போதும் புறக்கணிக்கப்படும்",
+      "அது மனந்திரும்புதலை மாற்றிவிடும்",
+      "அது வல்லமையுள்ளதாய்ச் செயல்படும்"
+    ],
+    "correct_option": "D",
+    "bible_reference": "James 5:16",
+    "explanation_en": "James teaches that fervent prayer has great power and effect.",
+    "explanation_ta": "ஊக்கமாய் ஏறெடுக்கப்படும் ஜெபத்திற்கு மிகுந்த வல்லமை உண்டு என்று யாக்கோபு கற்பிக்கிறார்."
+  },
+  {
+    "quiz_date": "2027-11-08",
+    "sort_order": 5,
+    "question_en": "What did Elijah pray for concerning rain?",
+    "question_ta": "மழையைக்குறித்து எலியா என்ன ஜெபம் செய்தான்?",
+    "options_en": [
+      "That it would not rain, and later that it would rain",
+      "That snow would cover Israel",
+      "That the sea would dry up",
+      "That the Jordan would overflow"
+    ],
+    "options_ta": [
+      "மழை பெய்யாதிருக்கவும் பின்னர் மழை பெய்யவும்",
+      "பனி இஸ்ரவேலை மூடவும்",
+      "கடல் வற்றிப்போகவும்",
+      "யோர்தான் பெருக்கெடுக்கவும்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "James 5:17–18",
+    "explanation_en": "Elijah prayed earnestly, and the rain stopped and later returned.",
+    "explanation_ta": "எலியா ஊக்கமாக ஜெபித்தான்; மழை நின்று பின்னர் மறுபடியும் பெய்தது."
+  },
+  {
+    "quiz_date": "2027-11-09",
+    "sort_order": 1,
+    "question_en": "What did God say about the sword against Jerusalem?",
+    "question_ta": "எருசலேமுக்கு விரோதமான பட்டயத்தைக்குறித்து தேவன் என்ன கூறினார்?",
+    "options_en": [
+      "It was buried forever",
+      "It was sharpened and polished for slaughter",
+      "It was given to the priests",
+      "It was turned into a plough"
+    ],
+    "options_ta": [
+      "அது என்றென்றும் புதைக்கப்பட்டது",
+      "அது கொலைசெய்வதற்காகக் கூர்மையாக்கப்பட்டு மினுக்கப்பட்டது",
+      "அது ஆசாரியருக்குக் கொடுக்கப்பட்டது",
+      "அது கலப்பையாக மாற்றப்பட்டது"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Ezekiel 21:9–11",
+    "explanation_en": "The sharpened sword symbolized the coming judgment.",
+    "explanation_ta": "கூர்மையாக்கப்பட்ட பட்டயம் வரவிருந்த நியாயத்தீர்ப்பை அடையாளப்படுத்தியது."
+  },
+  {
+    "quiz_date": "2027-11-09",
+    "sort_order": 2,
+    "question_en": "What did God say He would do to the crown and turban?",
+    "question_ta": "கிரீடத்தையும் தலைப்பாகையையும் குறித்து தேவன் என்ன செய்வதாகக் கூறினார்?",
+    "options_en": [
+      "Give them to Babylon's king",
+      "Make them more glorious",
+      "Remove the turban and take off the crown",
+      "Hide them in the temple"
+    ],
+    "options_ta": [
+      "பாபிலோன் ராஜாவுக்குக் கொடுப்பார்",
+      "அவற்றை இன்னும் மகிமையாக்குவார்",
+      "தலைப்பாகையை அகற்றி கிரீடத்தைக் கழற்றுவார்",
+      "ஆலயத்தில் மறைப்பார்"
+    ],
+    "correct_option": "C",
+    "bible_reference": "Ezekiel 21:26",
+    "explanation_en": "God declared that the crown would be removed and things would be overturned.",
+    "explanation_ta": "கிரீடம் அகற்றப்பட்டு எல்லாம் தலைகீழாக மாற்றப்படும் என்று தேவன் அறிவித்தார்."
+  },
+  {
+    "quiz_date": "2027-11-09",
+    "sort_order": 3,
+    "question_en": "What sins were condemned in Jerusalem in Ezekiel 22?",
+    "question_ta": "எசேக்கியேல் 22-ல் எருசலேமில் கண்டிக்கப்பட்ட பாவங்கள் எவை?",
+    "options_en": [
+      "Singing and worship",
+      "Fasting and prayer",
+      "Hospitality and generosity",
+      "Bloodshed, idolatry, oppression, and injustice"
+    ],
+    "options_ta": [
+      "பாடலும் ஆராதனையும்",
+      "உபவாசமும் ஜெபமும்",
+      "உபசரிப்பும் தாராளமும்",
+      "இரத்தப்பழி, விக்கிரகாராதனை, ஒடுக்குதல், அநியாயம்"
+    ],
+    "correct_option": "D",
+    "bible_reference": "Ezekiel 22:6–12",
+    "explanation_en": "The chapter exposes violence, idolatry, oppression, and corruption among the people.",
+    "explanation_ta": "ஜனங்களிடையே இருந்த வன்முறை, விக்கிரகாராதனை, ஒடுக்குதல், ஊழல் ஆகியவற்றை இந்த அதிகாரம் வெளிப்படுத்துகிறது."
+  },
+  {
+    "quiz_date": "2027-11-09",
+    "sort_order": 4,
+    "question_en": "What did God seek among the people to stand in the gap?",
+    "question_ta": "இடைவெளியில் நின்று தடைசெய்ய ஜனங்களுக்குள் தேவன் யாரைத் தேடினார்?",
+    "options_en": [
+      "A person to build up the wall and stand before Him",
+      "A wealthy merchant",
+      "A foreign king",
+      "A skilled musician"
+    ],
+    "options_ta": [
+      "மதிலை அடைத்து தமக்கு முன்பாக நிற்க ஒருவனை",
+      "செல்வந்த வியாபாரியை",
+      "அந்நிய ராஜாவை",
+      "திறமையான இசைக்கலைஞனை"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Ezekiel 22:30",
+    "explanation_en": "God sought someone to stand in the gap, but found no one.",
+    "explanation_ta": "இடைவெளியில் நின்று தடைசெய்ய ஒருவனை தேவன் தேடினார்; ஒருவனையும் காணவில்லை."
+  },
+  {
+    "quiz_date": "2027-11-09",
+    "sort_order": 5,
+    "question_en": "What does Proverbs 15 say a soft answer does?",
+    "question_ta": "நீதிமொழிகள் 15-ன்படி மென்மையான உத்தரம் என்ன செய்கிறது?",
+    "options_en": [
+      "Increases anger",
+      "Turns away wrath",
+      "Hides wisdom",
+      "Causes fear"
+    ],
+    "options_ta": [
+      "கோபத்தை அதிகரிக்கும்",
+      "உக்கிரத்தை மாற்றும்",
+      "ஞானத்தை மறைக்கும்",
+      "பயத்தை உண்டாக்கும்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Proverbs 15:1",
+    "explanation_en": "A soft answer turns away wrath, while a harsh word stirs up anger.",
+    "explanation_ta": "மென்மையான உத்தரம் உக்கிரத்தை மாற்றும்; கடுஞ்சொல் கோபத்தை எழுப்பும்."
+  },
+  {
+    "quiz_date": "2027-11-10",
+    "sort_order": 1,
+    "question_en": "What kind of hope does Peter describe in 1 Peter 1?",
+    "question_ta": "1 பேதுரு 1-ல் பேதுரு எப்படிப்பட்ட நம்பிக்கையை விவரிக்கிறார்?",
+    "options_en": [
+      "A hope that depends on rulers",
+      "A hope based on earthly wealth",
+      "A living hope through Jesus' resurrection",
+      "A hope that ends at death"
+    ],
+    "options_ta": [
+      "ஆளுநர்களைச் சார்ந்த நம்பிக்கை",
+      "உலகச் செல்வத்தைச் சார்ந்த நம்பிக்கை",
+      "இயேசுவின் உயிர்த்தெழுதலினால் உண்டான ஜீவனுள்ள நம்பிக்கை",
+      "மரணத்தோடு முடியும் நம்பிக்கை"
+    ],
+    "correct_option": "C",
+    "bible_reference": "1 Peter 1:3",
+    "explanation_en": "Through Jesus' resurrection, God has given believers a living hope.",
+    "explanation_ta": "இயேசுவின் உயிர்த்தெழுதலினால் தேவன் விசுவாசிகளுக்கு ஜீவனுள்ள நம்பிக்கையைக் கொடுத்திருக்கிறார்."
+  },
+  {
+    "quiz_date": "2027-11-10",
+    "sort_order": 2,
+    "question_en": "How is the believer's inheritance described?",
+    "question_ta": "விசுவாசியின் சுதந்தரம் எவ்வாறு விவரிக்கப்படுகிறது?",
+    "options_en": [
+      "Hidden from God's care",
+      "Temporary and uncertain",
+      "Earthly and perishable",
+      "Incorruptible, undefiled, and unfading"
+    ],
+    "options_ta": [
+      "தேவனுடைய பராமரிப்பிலிருந்து மறைக்கப்பட்டது",
+      "தற்காலிகமும் நிச்சயமற்றதுமாயிருக்கிறது",
+      "பூமிக்குரியதும் அழிந்துபோகிறதுமாயிருக்கிறது",
+      "அழியாததும் மாசற்றதும் வாடாததுமாயிருக்கிறது"
+    ],
+    "correct_option": "D",
+    "bible_reference": "1 Peter 1:4",
+    "explanation_en": "The inheritance kept in heaven cannot perish, be defiled, or fade away.",
+    "explanation_ta": "பரலோகத்தில் வைக்கப்பட்டுள்ள சுதந்தரம் அழியவோ மாசுபடவோ வாடிப்போகவோ முடியாது."
+  },
+  {
+    "quiz_date": "2027-11-10",
+    "sort_order": 3,
+    "question_en": "What should believers be holy in?",
+    "question_ta": "விசுவாசிகள் எதில் பரிசுத்தமுள்ளவர்களாயிருக்க வேண்டும்?",
+    "options_en": [
+      "All their conduct",
+      "Only public worship",
+      "Only their speech",
+      "Only their work"
+    ],
+    "options_ta": [
+      "தங்கள் எல்லா நடத்தையிலும்",
+      "பொது ஆராதனையில் மட்டுமே",
+      "பேச்சில் மட்டுமே",
+      "வேலையில் மட்டுமே"
+    ],
+    "correct_option": "A",
+    "bible_reference": "1 Peter 1:15",
+    "explanation_en": "God's call to holiness applies to the believer's whole way of life.",
+    "explanation_ta": "பரிசுத்தத்திற்கான தேவனுடைய அழைப்பு விசுவாசியின் முழு வாழ்க்கை நடத்தைக்கும் பொருந்தும்."
+  },
+  {
+    "quiz_date": "2027-11-10",
+    "sort_order": 4,
+    "question_en": "With what were believers redeemed?",
+    "question_ta": "விசுவாசிகள் எதினால் மீட்கப்பட்டார்கள்?",
+    "options_en": [
+      "Silver and gold",
+      "The precious blood of Christ",
+      "Human traditions",
+      "Their own good works"
+    ],
+    "options_ta": [
+      "வெள்ளியினாலும் பொன்னினாலும்",
+      "கிறிஸ்துவின் விலையேறப்பெற்ற இரத்தத்தினால்",
+      "மனித பாரம்பரியங்களினால்",
+      "தங்கள் நற்செயல்களினால்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "1 Peter 1:18–19",
+    "explanation_en": "Believers were redeemed not with perishable things but with Christ's precious blood.",
+    "explanation_ta": "அழிந்துபோகிற பொருட்களினால் அல்ல, கிறிஸ்துவின் விலையேறப்பெற்ற இரத்தத்தினால் விசுவாசிகள் மீட்கப்பட்டார்கள்."
+  },
+  {
+    "quiz_date": "2027-11-10",
+    "sort_order": 5,
+    "question_en": "What does Ezekiel say God will do with the two sticks?",
+    "question_ta": "இரண்டு கோல்களைக்குறித்து தேவன் என்ன செய்வதாக எசேக்கியேல் கூறுகிறார்?",
+    "options_en": [
+      "Burn them in the fire",
+      "Break them into pieces",
+      "Join them into one stick",
+      "Bury them separately"
+    ],
+    "options_ta": [
+      "அவற்றை அக்கினியில் எரிப்பார்",
+      "அவற்றைத் துண்டுகளாக்குவார்",
+      "அவற்றை ஒன்றாக இணைப்பார்",
+      "அவற்றைத் தனித்தனியாகப் புதைப்பார்"
+    ],
+    "correct_option": "C",
+    "bible_reference": "Ezekiel 37:16–17",
+    "explanation_en": "The two sticks symbolized the reunification of Israel and Judah under one rule.",
+    "explanation_ta": "இரண்டு கோல்கள் ஒரே ஆட்சியின்கீழ் இஸ்ரவேலும் யூதாவும் ஒன்றிணைவதை அடையாளப்படுத்தின."
+  },
+  {
+    "quiz_date": "2027-11-10",
+    "sort_order": 6,
+    "question_en": "What does Proverbs 16 say the Lord weighs?",
+    "question_ta": "நீதிமொழிகள் 16-ன்படி கர்த்தர் எதை நிறுக்கிறார்?",
+    "options_en": [
+      "The rivers",
+      "The mountains",
+      "The harvests",
+      "The spirits"
+    ],
+    "options_ta": [
+      "நதிகளை",
+      "மலைகளை",
+      "அறுவடைகளை",
+      "ஆவிகளை"
+    ],
+    "correct_option": "D",
+    "bible_reference": "Proverbs 16:2",
+    "explanation_en": "People may think their ways are pure, but the Lord weighs the spirits.",
+    "explanation_ta": "மனிதர் தங்கள் வழிகள் சுத்தமானவை என்று எண்ணினாலும் கர்த்தர் ஆவிகளை நிறுக்கிறார்."
+  },
+  {
+    "quiz_date": "2027-11-11",
+    "sort_order": 1,
+    "question_en": "What are believers called in 1 Peter 2?",
+    "question_ta": "1 பேதுரு 2-ல் விசுவாசிகள் எவ்வாறு அழைக்கப்படுகிறார்கள்?",
+    "options_en": [
+      "A people without mercy",
+      "A nation without a calling",
+      "A kingdom of earthly rulers",
+      "A chosen generation, a royal priesthood, a holy nation"
+    ],
+    "options_ta": [
+      "இரக்கமில்லாத ஜனங்கள்",
+      "அழைப்பில்லாத ஜாதி",
+      "பூமிக்குரிய ஆளுநர்களின் ராஜ்யம்",
+      "தெரிந்துகொள்ளப்பட்ட சந்ததி, ராஜரீகமான ஆசாரியக்கூட்டம், பரிசுத்த ஜாதி"
+    ],
+    "correct_option": "D",
+    "bible_reference": "1 Peter 2:9",
+    "explanation_en": "Peter describes believers as God's chosen people called to proclaim His praises.",
+    "explanation_ta": "தேவனுடைய துதிகளை அறிவிக்க அழைக்கப்பட்ட அவருடைய தெரிந்துகொள்ளப்பட்ட ஜனங்களாக விசுவாசிகளைப் பேதுரு விவரிக்கிறார்."
+  },
+  {
+    "quiz_date": "2027-11-11",
+    "sort_order": 2,
+    "question_en": "What should believers desire like newborn babies?",
+    "question_ta": "புதிதாய்ப் பிறந்த குழந்தைகளைப்போல் விசுவாசிகள் எதை விரும்ப வேண்டும்?",
+    "options_en": [
+      "The pure milk of the word",
+      "Earthly power",
+      "Human praise",
+      "Rich food"
+    ],
+    "options_ta": [
+      "வசனமாகிய களங்கமில்லாத பாலைக்",
+      "உலக அதிகாரத்தை",
+      "மனித புகழை",
+      "செல்வமிக்க உணவை"
+    ],
+    "correct_option": "A",
+    "bible_reference": "1 Peter 2:2",
+    "explanation_en": "The pure word nourishes believers so they may grow.",
+    "explanation_ta": "விசுவாசிகள் வளரும்படி வசனமாகிய களங்கமில்லாத பால் அவர்களைப் போஷிக்கிறது."
+  },
+  {
+    "quiz_date": "2027-11-11",
+    "sort_order": 3,
+    "question_en": "What did Christ leave for believers when He suffered?",
+    "question_ta": "கிறிஸ்து பாடுபட்டபோது விசுவாசிகளுக்காக எதை விட்டுச் சென்றார்?",
+    "options_en": [
+      "A promise of earthly riches",
+      "An example to follow in His steps",
+      "A command to seek revenge",
+      "A throne in Jerusalem"
+    ],
+    "options_ta": [
+      "உலகச் செல்வத்திற்கான வாக்குத்தத்தம்",
+      "அவருடைய அடிச்சுவடுகளைப் பின்பற்றும்படியான முன்மாதிரி",
+      "பழிவாங்கும்படியான கட்டளை",
+      "எருசலேமில் ஒரு சிங்காசனம்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "1 Peter 2:21",
+    "explanation_en": "Christ suffered for believers, leaving an example for them to follow.",
+    "explanation_ta": "கிறிஸ்து விசுவாசிகளுக்காகப் பாடுபட்டு அவர்கள் பின்பற்றும்படி முன்மாதிரியை விட்டுச் சென்றார்."
+  },
+  {
+    "quiz_date": "2027-11-11",
+    "sort_order": 4,
+    "question_en": "How did Christ respond when He was reviled?",
+    "question_ta": "கிறிஸ்து நிந்திக்கப்பட்டபோது எவ்வாறு பதிலளித்தார்?",
+    "options_en": [
+      "He called down fire",
+      "He threatened His enemies",
+      "He did not revile in return",
+      "He sought revenge"
+    ],
+    "options_ta": [
+      "அக்கினியை வரவழைத்தார்",
+      "தமது சத்துருக்களைப் பயமுறுத்தினார்",
+      "திரும்ப நிந்திக்கவில்லை",
+      "பழிவாங்கினார்"
+    ],
+    "correct_option": "C",
+    "bible_reference": "1 Peter 2:23",
+    "explanation_en": "Jesus entrusted Himself to the righteous Judge instead of retaliating.",
+    "explanation_ta": "பதிலுக்குப் பழிவாங்காமல் இயேசு தம்மை நீதியாய் நியாயந்தீர்க்கிறவரிடத்தில் ஒப்புக்கொடுத்தார்."
+  },
+  {
+    "quiz_date": "2027-11-11",
+    "sort_order": 5,
+    "question_en": "What does Ezekiel 26 describe concerning Tyre?",
+    "question_ta": "தீருவைக்குறித்து எசேக்கியேல் 26 எதை விவரிக்கிறது?",
+    "options_en": [
+      "Its rebuilding of Jerusalem",
+      "Its coronation as ruler of Israel",
+      "Its covenant with David",
+      "Its coming destruction"
+    ],
+    "options_ta": [
+      "எருசலேமைக் கட்டுதல்",
+      "இஸ்ரவேலின் ஆளுநராக முடிசூட்டப்படுதல்",
+      "தாவீதுடன் செய்த உடன்படிக்கை",
+      "அதற்கு வரவிருந்த அழிவு"
+    ],
+    "correct_option": "D",
+    "bible_reference": "Ezekiel 26:3–5",
+    "explanation_en": "God announced judgment against Tyre, describing its ruin and desolation.",
+    "explanation_ta": "தீருவுக்கு விரோதமாக நியாயத்தீர்ப்பை அறிவித்து அதன் அழிவையும் பாழாக்குதலையும் தேவன் விவரித்தார்."
   }
 ]
