@@ -34938,5 +34938,810 @@
     "explanation_en": "Ezekiel was shown a temple structure and its measurements in a vision.",
     "explanation_ta": "தரிசனத்தில் எசேக்கியேலுக்கு ஆலய அமைப்பும் அதன் அளவுகளும் காட்டப்பட்டன.",
     "published": false
+  },
+  {
+    "quiz_date": "2027-11-19",
+    "sort_order": 1,
+    "question_en": "What new creation do believers await?",
+    "question_ta": "விசுவாசிகள் எதிர்பார்க்கும் புதிய சிருஷ்டிப்பு எது?",
+    "options_en": [
+      "A new heaven and earth",
+      "A new Babylon",
+      "An earthly throne",
+      "A rebuilt Egypt"
+    ],
+    "options_ta": [
+      "புதிய வானமும் பூமியும்",
+      "புதிய பாபிலோன்",
+      "பூமிக்குரிய சிங்காசனம்",
+      "மீண்டும் கட்டப்பட்ட எகிப்து"
+    ],
+    "correct_option": "A",
+    "bible_reference": "2 Peter 3:13",
+    "explanation_en": "God promises a new heaven and earth where righteousness dwells.",
+    "explanation_ta": "நீதி வாசமாயிருக்கும் புதிய வானத்தையும் பூமியையும் தேவன் வாக்குத்தத்தம் செய்கிறார்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-11-19",
+    "sort_order": 2,
+    "question_en": "Why is the Lord patient?",
+    "question_ta": "கர்த்தர் ஏன் பொறுமையாயிருக்கிறார்?",
+    "options_en": [
+      "He forgot His promise",
+      "He wants people to repent",
+      "He cannot act",
+      "He will not return"
+    ],
+    "options_ta": [
+      "வாக்குத்தத்தத்தை மறந்தார்",
+      "மக்கள் மனந்திரும்பவேண்டும் என்று விரும்புகிறார்",
+      "செயல்பட முடியாது",
+      "திரும்பிவரமாட்டார்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "2 Peter 3:9",
+    "explanation_en": "The Lord is patient, desiring people to repent.",
+    "explanation_ta": "மக்கள் மனந்திரும்பவேண்டும் என்று கர்த்தர் பொறுமையாயிருக்கிறார்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-11-19",
+    "sort_order": 3,
+    "question_en": "What does Ezekiel measure in the vision?",
+    "question_ta": "தரிசனத்தில் எசேக்கியேல் எதை அளவிடுகிறார்?",
+    "options_en": [
+      "Babylon's walls",
+      "Egypt's army",
+      "The temple and its rooms",
+      "Tyre's ships"
+    ],
+    "options_ta": [
+      "பாபிலோனின் மதில்கள்",
+      "எகிப்தின் படை",
+      "ஆலயத்தையும் அதன் அறைகளையும்",
+      "தீருவின் கப்பல்கள்"
+    ],
+    "correct_option": "C",
+    "bible_reference": "Ezekiel 41:1–4",
+    "explanation_en": "Ezekiel records detailed measurements of the temple.",
+    "explanation_ta": "ஆலயத்தின் விரிவான அளவுகளை எசேக்கியேல் பதிவு செய்கிறார்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-11-19",
+    "sort_order": 4,
+    "question_en": "What surrounded the temple structure?",
+    "question_ta": "ஆலயக் கட்டிடத்தைச் சுற்றி இருந்தவை எவை?",
+    "options_en": [
+      "City walls",
+      "Market stalls",
+      "Military towers",
+      "Side chambers"
+    ],
+    "options_ta": [
+      "பட்டண மதில்கள்",
+      "சந்தைக் கடைகள்",
+      "படைக் கோபுரங்கள்",
+      "பக்க அறைகள்"
+    ],
+    "correct_option": "D",
+    "bible_reference": "Ezekiel 41:5–11",
+    "explanation_en": "The chapter describes chambers built around the temple.",
+    "explanation_ta": "ஆலயத்தைச் சுற்றி அமைக்கப்பட்ட அறைகளை இந்த அதிகாரம் விவரிக்கிறது.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-11-19",
+    "sort_order": 5,
+    "question_en": "What were the holy chambers designated for?",
+    "question_ta": "பரிசுத்த அறைகள் எதற்காக ஒதுக்கப்பட்டன?",
+    "options_en": [
+      "Priestly use and holy offerings",
+      "Soldiers' training",
+      "Merchants' trade",
+      "Prisoners' lodging"
+    ],
+    "options_ta": [
+      "ஆசாரியர்களின் பயன்பாட்டிற்கும் பரிசுத்த காணிக்கைகளுக்கும்",
+      "படைவீரர் பயிற்சி",
+      "வணிகம்",
+      "கைதிகள் தங்குதல்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Ezekiel 42:13",
+    "explanation_en": "The chambers were for priestly use and holy offerings.",
+    "explanation_ta": "அந்த அறைகள் ஆசாரியர்களின் பயன்பாட்டிற்கும் பரிசுத்த காணிக்கைகளுக்கும் ஒதுக்கப்பட்டன.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-11-20",
+    "sort_order": 1,
+    "question_en": "What entered the temple from the east?",
+    "question_ta": "கிழக்கிலிருந்து ஆலயத்திற்குள் வந்தது எது?",
+    "options_en": [
+      "Babylon's king",
+      "The glory of the LORD",
+      "An Egyptian army",
+      "A storm"
+    ],
+    "options_ta": [
+      "பாபிலோனின் ராஜா",
+      "கர்த்தருடைய மகிமை",
+      "எகிப்தின் படை",
+      "புயல்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Ezekiel 43:1–5",
+    "explanation_en": "The glory of the LORD came from the east and filled the temple.",
+    "explanation_ta": "கர்த்தருடைய மகிமை கிழக்கிலிருந்து வந்து ஆலயத்தை நிரப்பியது.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-11-20",
+    "sort_order": 2,
+    "question_en": "What did God call the temple in relation to His presence?",
+    "question_ta": "தமது பிரசன்னத்தைக் குறித்து தேவன் ஆலயத்தை எவ்வாறு குறிப்பிட்டார்?",
+    "options_en": [
+      "A marketplace",
+      "A fortress",
+      "The place of His throne and feet",
+      "A prison"
+    ],
+    "options_ta": [
+      "சந்தை",
+      "கோட்டை",
+      "தமது சிங்காசனமும் பாதங்களும் இருக்கும் இடம்",
+      "சிறை"
+    ],
+    "correct_option": "C",
+    "bible_reference": "Ezekiel 43:7",
+    "explanation_en": "God described the temple as the place of His throne and feet.",
+    "explanation_ta": "தமது சிங்காசனமும் பாதங்களும் இருக்கும் இடமாக ஆலயத்தை தேவன் விவரித்தார்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-11-20",
+    "sort_order": 3,
+    "question_en": "What is more acceptable than sacrifice?",
+    "question_ta": "பலியைவிட கர்த்தருக்குப் பிரியமானது எது?",
+    "options_en": [
+      "Building a palace",
+      "Gaining riches",
+      "Winning arguments",
+      "Doing righteousness and justice"
+    ],
+    "options_ta": [
+      "அரண்மனை கட்டுவது",
+      "செல்வம் பெறுவது",
+      "வாதங்களில் வெல்வது",
+      "நீதியையும் நியாயத்தையும் செய்வது"
+    ],
+    "correct_option": "D",
+    "bible_reference": "Proverbs 21:3",
+    "explanation_en": "Doing righteousness and justice is more acceptable than sacrifice.",
+    "explanation_ta": "பலியைவிட நீதியையும் நியாயத்தையும் செய்வது கர்த்தருக்குப் பிரியமானது.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-11-20",
+    "sort_order": 4,
+    "question_en": "What happened to the east gate after the LORD entered?",
+    "question_ta": "கர்த்தர் பிரவேசித்தபின் கிழக்கு வாசலுக்கு என்ன நேரிட்டது?",
+    "options_en": [
+      "It remained shut",
+      "It was destroyed",
+      "It became a market",
+      "It moved north"
+    ],
+    "options_ta": [
+      "அது அடைக்கப்பட்டிருந்தது",
+      "அது அழிக்கப்பட்டது",
+      "அது சந்தையானது",
+      "அது வடக்கே மாற்றப்பட்டது"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Ezekiel 44:1–2",
+    "explanation_en": "The east gate was to remain shut because the LORD entered through it.",
+    "explanation_ta": "கர்த்தர் அதின் வழியாகப் பிரவேசித்ததால் கிழக்கு வாசல் அடைக்கப்பட்டிருக்க வேண்டும்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-11-20",
+    "sort_order": 5,
+    "question_en": "Which priests could minister before the LORD?",
+    "question_ta": "கர்த்தருக்கு முன்பாக ஊழியம் செய்ய அனுமதிக்கப்பட்ட ஆசாரியர்கள் யார்?",
+    "options_en": [
+      "Egyptian priests",
+      "The sons of Zadok",
+      "Tyrian rulers",
+      "Babylonian soldiers"
+    ],
+    "options_ta": [
+      "எகிப்தின் ஆசாரியர்கள்",
+      "சாதோக்கின் புத்திரர்கள்",
+      "தீருவின் ஆளுநர்கள்",
+      "பாபிலோனின் படைவீரர்கள்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Ezekiel 44:15–16",
+    "explanation_en": "The faithful sons of Zadok were permitted to minister before God.",
+    "explanation_ta": "உண்மையுள்ள சாதோக்கின் புத்திரர்கள் தேவனுக்கு முன்பாக ஊழியம் செய்ய அனுமதிக்கப்பட்டார்கள்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-11-21",
+    "sort_order": 1,
+    "question_en": "How does John describe God?",
+    "question_ta": "யோவான் தேவனை எவ்வாறு விவரிக்கிறார்?",
+    "options_en": [
+      "God is darkness",
+      "God is uncertain",
+      "God is light",
+      "God is changing"
+    ],
+    "options_ta": [
+      "தேவன் இருளாயிருக்கிறார்",
+      "தேவன் நிச்சயமற்றவர்",
+      "தேவன் ஒளியாயிருக்கிறார்",
+      "தேவன் மாறுகிறவர்"
+    ],
+    "correct_option": "C",
+    "bible_reference": "1 John 1:5",
+    "explanation_en": "God is light, and no darkness is in Him.",
+    "explanation_ta": "தேவன் ஒளியாயிருக்கிறார்; அவரில் இருளே இல்லை.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-11-21",
+    "sort_order": 2,
+    "question_en": "What happens when we walk in the light?",
+    "question_ta": "நாம் ஒளியில் நடக்கும்போது என்ன நடக்கிறது?",
+    "options_en": [
+      "No need for forgiveness",
+      "Worldly power",
+      "Freedom from all duties",
+      "Fellowship and cleansing through Jesus' blood"
+    ],
+    "options_ta": [
+      "மன்னிப்பு தேவையில்லை",
+      "உலக அதிகாரம்",
+      "எல்லாக் கடமைகளிலிருந்தும் விடுதலை",
+      "ஐக்கியமும் இயேசுவின் இரத்தத்தினால் சுத்திகரிப்பும்"
+    ],
+    "correct_option": "D",
+    "bible_reference": "1 John 1:7",
+    "explanation_en": "Walking in the light brings fellowship and cleansing through Jesus' blood.",
+    "explanation_ta": "ஒளியில் நடப்பதால் ஐக்கியமும் இயேசுவின் இரத்தத்தினால் சுத்திகரிப்பும் உண்டாகின்றன.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-11-21",
+    "sort_order": 3,
+    "question_en": "What does God do when we confess our sins?",
+    "question_ta": "நாம் பாவங்களை அறிக்கையிடும்போது தேவன் என்ன செய்கிறார்?",
+    "options_en": [
+      "He forgives and cleanses us",
+      "He ignores us",
+      "He demands payment",
+      "He forgets righteousness"
+    ],
+    "options_ta": [
+      "மன்னித்து நம்மைச் சுத்திகரிக்கிறார்",
+      "நம்மைப் புறக்கணிக்கிறார்",
+      "கட்டணம் கேட்கிறார்",
+      "நீதியை மறக்கிறார்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "1 John 1:9",
+    "explanation_en": "God is faithful and just to forgive and cleanse us.",
+    "explanation_ta": "மன்னித்து நம்மைச் சுத்திகரிக்க தேவன் உண்மையும் நீதியும் உள்ளவராக இருக்கிறார்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-11-21",
+    "sort_order": 4,
+    "question_en": "What was set apart for the sanctuary?",
+    "question_ta": "பரிசுத்த ஸ்தலத்திற்காக எது ஒதுக்கப்பட்டது?",
+    "options_en": [
+      "A fleet of ships",
+      "A holy portion of land",
+      "A palace",
+      "A forest"
+    ],
+    "options_ta": [
+      "கப்பல்களின் தொகுதி",
+      "தேசத்தில் பரிசுத்தமான பங்கு",
+      "அரண்மனை",
+      "காடு"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Ezekiel 45:1–4",
+    "explanation_en": "A holy portion was set apart for the sanctuary and its ministers.",
+    "explanation_ta": "பரிசுத்த ஸ்தலத்திற்கும் அதன் ஊழியக்காரர்களுக்கும் பரிசுத்தமான பங்கு ஒதுக்கப்பட்டது.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-11-21",
+    "sort_order": 5,
+    "question_en": "What kind of weights and measures were required?",
+    "question_ta": "எப்படிப்பட்ட நிறைகளும் அளவுகளும் தேவைப்பட்டன?",
+    "options_en": [
+      "Secretly altered weights",
+      "Different measures for the poor",
+      "Just and honest measures",
+      "No measures"
+    ],
+    "options_ta": [
+      "மறைவாக மாற்றப்பட்ட நிறைகள்",
+      "ஏழைகளுக்கு வேறு அளவுகள்",
+      "நியாயமான நேர்மையான அளவுகள்",
+      "அளவுகளே வேண்டாம்"
+    ],
+    "correct_option": "C",
+    "bible_reference": "Ezekiel 45:10",
+    "explanation_en": "God commanded just balances, measures, and weights.",
+    "explanation_ta": "நியாயமான தராசுகளையும் அளவுகளையும் நிறைகளையும் தேவன் கட்டளையிட்டார்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-11-22",
+    "sort_order": 1,
+    "question_en": "What warning does John give about the world?",
+    "question_ta": "உலகத்தைக் குறித்து யோவான் என்ன எச்சரிக்கை கொடுக்கிறார்?",
+    "options_en": [
+      "Seek the world's praise",
+      "Trust worldly riches",
+      "Follow every desire",
+      "Do not love the world or its sinful desires"
+    ],
+    "options_ta": [
+      "உலகப் புகழைத் தேடுங்கள்",
+      "உலகச் செல்வத்தை நம்புங்கள்",
+      "எல்லா ஆசைகளையும் பின்பற்றுங்கள்",
+      "உலகத்தையும் அதன் பாவ ஆசைகளையும் நேசிக்காதிருங்கள்"
+    ],
+    "correct_option": "D",
+    "bible_reference": "1 John 2:15–17",
+    "explanation_en": "Worldly desires pass away, but the one who does God's will remains forever.",
+    "explanation_ta": "உலக ஆசைகள் ஒழிந்துபோகும்; தேவனுடைய சித்தத்தின்படி செய்கிறவன் என்றென்றும் நிலைத்திருப்பான்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-11-22",
+    "sort_order": 2,
+    "question_en": "What flowed from the temple?",
+    "question_ta": "ஆலயத்திலிருந்து பாய்ந்தது எது?",
+    "options_en": [
+      "Water that became a river",
+      "A stream of oil",
+      "A road of stones",
+      "A cloud of smoke"
+    ],
+    "options_ta": [
+      "நதியாகப் பெருகிய தண்ணீர்",
+      "எண்ணெய் ஓடை",
+      "கற்களாலான பாதை",
+      "புகை மேகம்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Ezekiel 47:1–5",
+    "explanation_en": "Water flowed from the temple and became a deep river.",
+    "explanation_ta": "ஆலயத்திலிருந்து தண்ணீர் பாய்ந்து ஆழமான நதியாகியது.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-11-22",
+    "sort_order": 3,
+    "question_en": "What effect did the river have on the waters it reached?",
+    "question_ta": "நதி சென்றடைந்த தண்ணீருக்கு என்ன விளைவு ஏற்பட்டது?",
+    "options_en": [
+      "They became poisonous",
+      "They were healed and life flourished",
+      "They dried up",
+      "They turned to blood"
+    ],
+    "options_ta": [
+      "அவை நஞ்சாயின",
+      "அவை சுகமடைந்து உயிரினங்கள் பெருகின",
+      "அவை வற்றின",
+      "அவை இரத்தமானது"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Ezekiel 47:8–9",
+    "explanation_en": "The river made the waters fresh and brought life.",
+    "explanation_ta": "அந்த நதி தண்ணீரை ஆரோக்கியமாக்கி ஜீவனைக் கொண்டுவந்தது.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-11-22",
+    "sort_order": 4,
+    "question_en": "What name is given to the city?",
+    "question_ta": "அந்தப் பட்டணத்திற்கு என்ன பெயர் கொடுக்கப்படுகிறது?",
+    "options_en": [
+      "City of Gold",
+      "Gate of Egypt",
+      "The LORD is there",
+      "House of David"
+    ],
+    "options_ta": [
+      "பொற்பட்டணம்",
+      "எகிப்தின் வாசல்",
+      "கர்த்தர் அங்கே இருக்கிறார்",
+      "தாவீதின் வீடு"
+    ],
+    "correct_option": "C",
+    "bible_reference": "Ezekiel 48:35",
+    "explanation_en": "The city's name declares that the LORD is there.",
+    "explanation_ta": "அந்தப் பட்டணத்தின் பெயர் கர்த்தர் அங்கே இருக்கிறார் என்பதை அறிவிக்கிறது.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-11-22",
+    "sort_order": 5,
+    "question_en": "What is better than great riches?",
+    "question_ta": "மிகுந்த செல்வத்தைவிட மேன்மையானது எது?",
+    "options_en": [
+      "A large house",
+      "A strong army",
+      "A royal title",
+      "A good name"
+    ],
+    "options_ta": [
+      "பெரிய வீடு",
+      "வலிமையான படை",
+      "ராஜ பட்டம்",
+      "நற்பெயர்"
+    ],
+    "correct_option": "D",
+    "bible_reference": "Proverbs 22:1",
+    "explanation_en": "A good name and favour are more desirable than great riches.",
+    "explanation_ta": "மிகுந்த செல்வத்தைவிட நற்பெயரும் தயையும் விரும்பத்தக்கவை.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-11-23",
+    "sort_order": 1,
+    "question_en": "What Babylonian name was given to Daniel?",
+    "question_ta": "தானியேலுக்கு பாபிலோனில் கொடுக்கப்பட்ட பெயர் என்ன?",
+    "options_en": [
+      "Belteshazzar",
+      "Shadrach",
+      "Meshach",
+      "Abednego"
+    ],
+    "options_ta": [
+      "பெல்தெஷாத்சார்",
+      "சாத்ராக்",
+      "மேஷாக்",
+      "ஆபேத்நேகோ"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Daniel 1:7",
+    "explanation_en": "The chief official gave Daniel the name Belteshazzar.",
+    "explanation_ta": "பிரதான அதிகாரி தானியேலுக்கு பெல்தெஷாத்சார் என்ற பெயரைக் கொடுத்தான்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-11-23",
+    "sort_order": 2,
+    "question_en": "What did Daniel resolve not to do?",
+    "question_ta": "தானியேல் எதைச் செய்யக்கூடாது என்று தீர்மானித்தான்?",
+    "options_en": [
+      "Leave Babylon",
+      "Defile himself with the king's food",
+      "Become a soldier",
+      "Stop praying"
+    ],
+    "options_ta": [
+      "பாபிலோனை விட்டு வெளியேற",
+      "ராஜாவின் போஜனத்தினால் தன்னைத் தீட்டுப்படுத்திக்கொள்ள",
+      "படைவீரனாக ஆக",
+      "ஜெபிப்பதை நிறுத்த"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Daniel 1:8",
+    "explanation_en": "Daniel resolved not to defile himself with the king's food and wine.",
+    "explanation_ta": "ராஜாவின் போஜனத்தினாலும் திராட்சரசத்தினாலும் தன்னைத் தீட்டுப்படுத்திக்கொள்ளாதிருக்க தானியேல் தீர்மானித்தான்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-11-23",
+    "sort_order": 3,
+    "question_en": "Who revealed the king's dream to Daniel?",
+    "question_ta": "ராஜாவின் சொப்பனத்தை தானியேலுக்கு வெளிப்படுத்தியது யார்?",
+    "options_en": [
+      "The astrologers",
+      "The commander",
+      "God in heaven",
+      "The queen"
+    ],
+    "options_ta": [
+      "சோதிடர்கள்",
+      "படைத்தளபதி",
+      "பரலோகத்திலுள்ள தேவன்",
+      "ராணி"
+    ],
+    "correct_option": "C",
+    "bible_reference": "Daniel 2:19–23",
+    "explanation_en": "God revealed the mystery to Daniel in a night vision.",
+    "explanation_ta": "தேவன் இரவுத் தரிசனத்தில் அந்த இரகசியத்தை தானியேலுக்கு வெளிப்படுத்தினார்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-11-23",
+    "sort_order": 4,
+    "question_en": "What did the head of gold represent?",
+    "question_ta": "பொன்னான தலை எதைக் குறித்தது?",
+    "options_en": [
+      "Greece",
+      "Rome",
+      "Israel",
+      "Nebuchadnezzar's kingdom"
+    ],
+    "options_ta": [
+      "கிரேக்கம்",
+      "ரோமம்",
+      "இஸ்ரவேல்",
+      "நெபுகாத்நேச்சாரின் ராஜ்யம்"
+    ],
+    "correct_option": "D",
+    "bible_reference": "Daniel 2:37–38",
+    "explanation_en": "Daniel said Nebuchadnezzar and his kingdom were the head of gold.",
+    "explanation_ta": "நெபுகாத்நேச்சாரும் அவனுடைய ராஜ்யமும் பொன்னான தலை என்று தானியேல் கூறினார்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-11-23",
+    "sort_order": 5,
+    "question_en": "What happened to the stone that struck the statue?",
+    "question_ta": "சிலையைத் தாக்கிய கல்லுக்கு என்ன நேரிட்டது?",
+    "options_en": [
+      "It became a great mountain and filled the earth",
+      "It became dust",
+      "It turned into water",
+      "It disappeared"
+    ],
+    "options_ta": [
+      "அது பெரிய மலையாகி பூமியையெல்லாம் நிரப்பியது",
+      "அது தூளானது",
+      "அது தண்ணீரானது",
+      "அது மறைந்தது"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Daniel 2:34–35",
+    "explanation_en": "The stone became a great mountain, symbolizing God's everlasting kingdom.",
+    "explanation_ta": "அந்தக் கல் பெரிய மலையாகி தேவனுடைய நித்திய ராஜ்யத்தைக் குறித்தது.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-11-24",
+    "sort_order": 1,
+    "question_en": "What has the Father called believers?",
+    "question_ta": "பிதா விசுவாசிகளை எவ்வாறு அழைத்திருக்கிறார்?",
+    "options_en": [
+      "Servants of Babylon",
+      "Children of God",
+      "Rulers of earth",
+      "Teachers of angels"
+    ],
+    "options_ta": [
+      "பாபிலோனின் ஊழியக்காரர்கள்",
+      "தேவனுடைய பிள்ளைகள்",
+      "பூமியின் ஆளுநர்கள்",
+      "தூதர்களின் போதகர்கள்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "1 John 3:1",
+    "explanation_en": "The Father has shown great love by calling us His children.",
+    "explanation_ta": "நம்மைத் தமது பிள்ளைகள் என்று அழைப்பதன் மூலம் பிதா மிகுந்த அன்பைக் காட்டியுள்ளார்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-11-24",
+    "sort_order": 2,
+    "question_en": "How should believers love?",
+    "question_ta": "விசுவாசிகள் எவ்வாறு அன்புகூர வேண்டும்?",
+    "options_en": [
+      "Only in words",
+      "Only when rewarded",
+      "In deed and truth",
+      "By seeking status"
+    ],
+    "options_ta": [
+      "வார்த்தைகளில் மட்டுமே",
+      "பலன் கிடைக்கும்போது மட்டுமே",
+      "செயலிலும் உண்மையிலும்",
+      "அந்தஸ்தைத் தேடுவதன் மூலம்"
+    ],
+    "correct_option": "C",
+    "bible_reference": "1 John 3:18",
+    "explanation_en": "John calls believers to love in action and truth, not merely in words.",
+    "explanation_ta": "வார்த்தைகளினால் மாத்திரமல்ல, செயலிலும் உண்மையிலும் அன்புகூரும்படி யோவான் அழைக்கிறார்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-11-24",
+    "sort_order": 3,
+    "question_en": "How many figures did the king see in the fiery furnace?",
+    "question_ta": "அக்கினிச் சூளையில் ராஜா எத்தனை உருவங்களைக் கண்டான்?",
+    "options_en": [
+      "Two",
+      "Three",
+      "Seven",
+      "Four"
+    ],
+    "options_ta": [
+      "இரண்டு",
+      "மூன்று",
+      "ஏழு",
+      "நான்கு"
+    ],
+    "correct_option": "D",
+    "bible_reference": "Daniel 3:24–25",
+    "explanation_en": "The king saw four unharmed figures walking in the fire.",
+    "explanation_ta": "அக்கினிக்குள் சேதமின்றி உலாவுகிற நான்கு உருவங்களை ராஜா கண்டான்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-11-24",
+    "sort_order": 4,
+    "question_en": "What did Nebuchadnezzar acknowledge?",
+    "question_ta": "நெபுகாத்நேச்சார் எதை ஒப்புக்கொண்டான்?",
+    "options_en": [
+      "God's everlasting dominion",
+      "His own eternal power",
+      "The power of idols",
+      "Babylon's endless rule"
+    ],
+    "options_ta": [
+      "தேவனுடைய நித்திய ஆளுகை",
+      "தனது நித்திய வல்லமை",
+      "விக்கிரகங்களின் வல்லமை",
+      "பாபிலோனின் முடிவில்லாத ஆட்சி"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Daniel 4:34–35",
+    "explanation_en": "Nebuchadnezzar acknowledged God's everlasting dominion and authority.",
+    "explanation_ta": "நெபுகாத்நேச்சார் தேவனுடைய நித்திய ஆளுகையையும் அதிகாரத்தையும் ஒப்புக்கொண்டான்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-11-24",
+    "sort_order": 5,
+    "question_en": "What should a person always maintain?",
+    "question_ta": "ஒருவன் எப்போதும் எதை நிலைநிறுத்த வேண்டும்?",
+    "options_en": [
+      "Envy of sinners",
+      "The fear of the LORD",
+      "Pride in wealth",
+      "Trust in evil"
+    ],
+    "options_ta": [
+      "பாவிகள்மேல் பொறாமை",
+      "கர்த்தருக்குப் பயப்படுதல்",
+      "செல்வத்தில் பெருமை",
+      "தீமையில் நம்பிக்கை"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Proverbs 23:17–18",
+    "explanation_en": "The passage urges continual reverence for the LORD because there is future hope.",
+    "explanation_ta": "எதிர்கால நம்பிக்கை இருப்பதால் கர்த்தருக்குப் பயப்படுதலை எப்போதும் நிலைநிறுத்தும்படி இப்பகுதி அறிவுறுத்துகிறது.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-11-25",
+    "sort_order": 1,
+    "question_en": "What does John say about God?",
+    "question_ta": "தேவனைக் குறித்து யோவான் என்ன கூறுகிறார்?",
+    "options_en": [
+      "God is uncertain",
+      "God is changing",
+      "God is love",
+      "God is distant"
+    ],
+    "options_ta": [
+      "தேவன் நிச்சயமற்றவர்",
+      "தேவன் மாறுகிறவர்",
+      "தேவன் அன்பாகவே இருக்கிறார்",
+      "தேவன் தொலைவில் இருக்கிறார்"
+    ],
+    "correct_option": "C",
+    "bible_reference": "1 John 4:8",
+    "explanation_en": "John teaches that love is central to God's character.",
+    "explanation_ta": "தேவனுடைய குணத்தின் மையமாக அன்பு இருக்கிறது என்று யோவான் போதிக்கிறார்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-11-25",
+    "sort_order": 2,
+    "question_en": "How is the Spirit of God recognized?",
+    "question_ta": "தேவனுடைய ஆவியை எவ்வாறு அறியலாம்?",
+    "options_en": [
+      "By denying Jesus",
+      "By seeking fame",
+      "By predicting dates",
+      "By confessing Jesus came in the flesh"
+    ],
+    "options_ta": [
+      "இயேசுவை மறுப்பதன் மூலம்",
+      "புகழைத் தேடுவதன் மூலம்",
+      "தேதிகளை முன்னறிவிப்பதன் மூலம்",
+      "இயேசு மாம்சத்தில் வந்தார் என்று அறிக்கையிடுவதன் மூலம்"
+    ],
+    "correct_option": "D",
+    "bible_reference": "1 John 4:2–3",
+    "explanation_en": "The Spirit leads to the true confession of Jesus Christ come in the flesh.",
+    "explanation_ta": "மாம்சத்தில் வந்த இயேசுகிறிஸ்துவைப் பற்றிய உண்மையான அறிக்கைக்கு தேவனுடைய ஆவி வழிநடத்துகிறார்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-11-25",
+    "sort_order": 3,
+    "question_en": "What did the writing on the wall announce?",
+    "question_ta": "சுவரில் எழுதப்பட்ட எழுத்து எதை அறிவித்தது?",
+    "options_en": [
+      "Belshazzar's kingdom was numbered, weighed, and divided",
+      "Babylon would rule forever",
+      "A new temple would be built",
+      "The king would live forever"
+    ],
+    "options_ta": [
+      "பெல்ஷாத்சாரின் ராஜ்யம் எண்ணப்பட்டு நிறுக்கப்பட்டு பிரிக்கப்பட்டது",
+      "பாபிலோன் என்றென்றும் ஆளும்",
+      "புதிய ஆலயம் கட்டப்படும்",
+      "ராஜா என்றென்றும் வாழ்வான்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Daniel 5:25–28",
+    "explanation_en": "The message announced judgment on Belshazzar and the end of his kingdom.",
+    "explanation_ta": "பெல்ஷாத்சாருக்கு நியாயத்தீர்ப்பும் அவனுடைய ராஜ்யத்தின் முடிவும் அறிவிக்கப்பட்டன.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-11-25",
+    "sort_order": 4,
+    "question_en": "Why was Daniel thrown into the lions' den?",
+    "question_ta": "தானியேல் ஏன் சிங்கங்களின் கெபியில் போடப்பட்டான்?",
+    "options_en": [
+      "He stole from the palace",
+      "He continued praying to God",
+      "He led an army",
+      "He refused to read"
+    ],
+    "options_ta": [
+      "அரண்மனையிலிருந்து திருடினான்",
+      "அவன் தேவனை நோக்கி ஜெபித்துக்கொண்டிருந்தான்",
+      "படையை நடத்தினான்",
+      "வாசிக்க மறுத்தான்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Daniel 6:10–16",
+    "explanation_en": "Daniel continued praying despite the decree, and his enemies accused him.",
+    "explanation_ta": "ராஜாவின் கட்டளையையும் மீறி தானியேல் ஜெபித்தான்; அவனுடைய எதிரிகள் அவன்மேல் குற்றஞ்சாட்டினர்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-11-25",
+    "sort_order": 5,
+    "question_en": "How did God protect Daniel?",
+    "question_ta": "தேவன் தானியேலை எவ்வாறு காத்தார்?",
+    "options_en": [
+      "He moved the den",
+      "He made Daniel invisible",
+      "He sent an angel to shut the lions' mouths",
+      "He removed the lions"
+    ],
+    "options_ta": [
+      "கெபியை மாற்றினார்",
+      "தானியேலைக் காணமுடியாதபடி செய்தார்",
+      "சிங்கங்களின் வாயைக் கட்டத் தூதனை அனுப்பினார்",
+      "சிங்கங்களை அகற்றினார்"
+    ],
+    "correct_option": "C",
+    "bible_reference": "Daniel 6:22",
+    "explanation_en": "God sent His angel to shut the lions' mouths, and Daniel was unharmed.",
+    "explanation_ta": "தேவன் தமது தூதனை அனுப்பி சிங்கங்களின் வாயைக் கட்டினார்; தானியேலுக்கு சேதம் உண்டாகவில்லை.",
+    "published": false
   }
 ]
