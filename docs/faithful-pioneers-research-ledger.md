@@ -169,3 +169,23 @@ Every entry must move from historical fact to thoughtful reflection without forc
 - A Cambridge *Church History* article summarises the current scholarly consensus: twelfth-century Lyon origins; later refuge in Alpine valleys, Calabria and southern Germany; Reformation alignment in 1532; and later oppression by both French and Savoyard authorities.
 - Sources: Gabriel Audisio, Cambridge University Press, https://www.cambridge.org/core/books/waldensian-dissent/43EF7E69BA573B254BFB03432E57BF8F; “A Waldensian Pastor Between the Confessional Myth and National Genealogy,” *Church History*, https://www.cambridge.org/core/journals/church-history/article/waldensian-pastor-between-the-confessional-myth-and-national-genealogy-history-and-religious-reform-in-emilio-comba-18391904/CE2A8986AEBBBF6F815960603D7C2048.
 
+
+
+### Research update — early Tamil Christian texts and translation collaborators (30 December 2026)
+
+#### Henrique Henriques (1520–1600): early Tamil Christian printing
+- Recent specialist scholarship identifies the Jesuit Henrique Henriques as an early European missionary who learned Tamil and translated Christian catechetical texts. His *Tampirāṉ Vaṇakkam* (1578), a Tamil rendering of Christian doctrine, is widely identified as the first printed book in Tamil. A second catechism, *Kirīcittiyāṉi Vaṇakkam*, followed in 1579.
+- This is a **Bible and Christian literature history** candidate, not a Protestant biography. Label the Catholic/Jesuit context clearly and avoid implying that this was a Bible translation. The significance is the early use of Tamil in print and the development of Tamil Christian literature.
+- Sources: Springer scholarly chapter, “Ñāṉa Upatēcam: The Teaching of (Religious) Knowledge,” https://link.springer.com/chapter/10.1007/978-3-662-72538-2_14; *Humanities and Social Sciences Communications* academic article on early modern Tamil translation, https://www.nature.com/articles/s41599-020-00566-z.
+
+#### Bartholomäus Ziegenbalg (1682–1719): translation with Tamil partners
+- Boston University's History of Missiology biography records Ziegenbalg's arrival at Tranquebar in 1706, his learning of Tamil, his grammar and dictionary work, schools for boys and girls, training of Indian assistants, and his Tamil New Testament translation. It says the New Testament was printed in 1715 and that his Old Testament work reached Ruth before his death.
+- Academic work on early Bible translation in Tamil identifies Tamil assistants and language partners, including Peter Malaiyappan, as essential collaborators. Tell the story as a shared scholarly and linguistic effort, not a solitary European achievement.
+- Sources: Boston University, History of Missiology, “Ziegenbalg, Bartholomäus (1682–1719),” https://www.bu.edu/missiology/missionary-biography/w-x-y-z/ziegenbalg-bartholomaus-1682-1719/; Daniel Jeyaraj, *Embodying Memories: Early Bible Translations in Tamil*, https://hira.hope.ac.uk/id/eprint/1022/1/Essay%20Embodying%20Memories%20-%20Daniel%20Jeyaraj.pdf; Cambridge University Press, “A Survey of Tamil Christian Writings in European Libraries,” https://www.cambridge.org/core/journals/journal-of-the-royal-asiatic-society/article/abs/survey-of-tamil-christian-writings-in-european-libraries/3DAF4728BB8367954920A714AE1B4843.
+- Date caution: sources vary in how they describe the beginning and printing sequence of the translation (1714/1715). For a concise entry, say “the Tamil New Testament was printed in 1715” and reserve the detailed printing chronology for a translation-history note.
+
+#### Editorial implications for the 365-day collection
+- Include both Catholic and Protestant Tamil Christian literary history. The app should not silently equate “Christian pioneer” with “Protestant pioneer.”
+- Distinguish catechisms, devotional works, New Testament translation, complete Bible printing and later revisions. These are different historical achievements and should not be collapsed into one vague “first Tamil Bible” claim.
+- Tamil-language collaborators must be named when sources identify them. Where individual biographies are thin, use a clearly labelled translation-history entry rather than inventing personal details.
+- These are research candidates only. Do not assign permanent day numbers until the complete candidate list is deduplicated and the 365-day calendar is audited.
