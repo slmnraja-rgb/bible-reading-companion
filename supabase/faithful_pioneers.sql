@@ -28,7 +28,7 @@ create table if not exists public.faithful_pioneers_stories (
 create table if not exists public.faithful_pioneers_progress (
   id uuid primary key default gen_random_uuid(),
   user_id uuid not null references auth.users(id) on delete cascade,
-  day_number integer not null references public.faithful_pioneers_stories(day_number) on delete cascade,
+  day_number integer not null references public.faithful_pioneers_stories(day_number) on delete restrict on update cascade,
   completed_at timestamptz not null default now(),
   unique(user_id, day_number)
 );
@@ -71,5 +71,8 @@ create policy "Members manage own pioneers progress" on public.faithful_pioneers
   using ((select auth.uid()) = user_id)
   with check ((select auth.uid()) = user_id);
 
+-- Progress rows are deliberately preserved: deleting a story with existing
+-- reading progress is blocked instead of silently erasing members' history.
+-- Changing a story's day number updates the related progress references.
 -- Before publishing: test member/admin access and deny anonymous access in a
 -- separate Supabase project. Never place a service_role/secret key in the app.
