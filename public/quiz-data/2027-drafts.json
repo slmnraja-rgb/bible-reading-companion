@@ -32024,7 +32024,7 @@
   },
   {
     "quiz_date": "2027-10-24",
-    "sort_order": 5,
+    "sort_order": 1,
     "question_en": "How does Proverbs describe wisdom to a young person?",
     "question_ta": "இளைஞனுக்கு ஞானத்தை எவ்வாறு கருதும்படி நீதிமொழிகள் அறிவுறுத்துகிறது?",
     "options_en": [
@@ -32046,7 +32046,7 @@
   },
   {
     "quiz_date": "2027-10-24",
-    "sort_order": 1,
+    "sort_order": 2,
     "question_en": "What did Abraham give Melchizedek?",
     "question_ta": "ஆபிரகாம் மெல்கிசேதேக்குக்கு எதைக் கொடுத்தான்?",
     "options_en": [
@@ -32068,7 +32068,7 @@
   },
   {
     "quiz_date": "2027-10-24",
-    "sort_order": 2,
+    "sort_order": 3,
     "question_en": "What did Jeremiah's scribe Baruch complain about?",
     "question_ta": "எரேமியாவின் எழுத்தரான பாரூக் எதைக்குறித்து முறையிட்டான்?",
     "options_en": [
@@ -32090,7 +32090,7 @@
   },
   {
     "quiz_date": "2027-10-24",
-    "sort_order": 3,
+    "sort_order": 4,
     "question_en": "Which nation was the subject of Jeremiah's prophecy in chapter 46?",
     "question_ta": "எரேமியா 46-ல் யாரைக்குறித்த தீர்க்கதரிசனம் கூறப்பட்டது?",
     "options_en": [
@@ -32112,29 +32112,29 @@
   },
   {
     "quiz_date": "2027-10-24",
-    "sort_order": 4,
-    "question_en": "What does Proverbs say wisdom will be to those who find it?",
-    "question_ta": "ஞானத்தைக் கண்டடைகிறவர்களுக்கு அது என்னவாக இருக்கும் என்று நீதிமொழிகள் கூறுகிறது?",
+    "sort_order": 5,
+    "question_en": "What does Proverbs urge the reader to keep and treasure?",
+    "question_ta": "எதைக் காத்து பொக்கிஷமாக வைத்துக்கொள்ளும்படி நீதிமொழிகள் அறிவுறுத்துகிறது?",
     "options_en": [
-      "A burden",
-      "A source of long life and peace",
-      "A cause of shame",
-      "A path to riches only"
+      "The commandments and teaching",
+      "The wealth of nations",
+      "The praise of people",
+      "The traditions of kings"
     ],
     "options_ta": [
-      "ஒரு பாரம்",
-      "நீண்ட ஆயுளுக்கும் சமாதானத்திற்கும் ஆதாரம்",
-      "அவமானத்திற்குக் காரணம்",
-      "செல்வத்திற்கான வழி மட்டும்"
+      "கற்பனைகளையும் போதகத்தையும்",
+      "ஜாதிகளின் செல்வத்தையும்",
+      "மக்களின் புகழையும்",
+      "ராஜாக்களின் பாரம்பரியங்களையும்"
     ],
-    "correct_option": "B",
-    "bible_reference": "Proverbs 3:13–18; 7:4",
-    "explanation_en": "Wisdom is more valuable than riches and is described as a tree of life.",
-    "explanation_ta": "ஞானம் செல்வத்தைவிட மேலானது; அது ஜீவவிருட்சமாக வர்ணிக்கப்படுகிறது."
+    "correct_option": "A",
+    "bible_reference": "Proverbs 7:1–3",
+    "explanation_en": "The reader is urged to keep the commandments and treasure the teaching as something precious.",
+    "explanation_ta": "கற்பனைகளைக் கைக்கொண்டு போதகத்தை விலையேறப்பெற்ற ஒன்றைப்போலப் பொக்கிஷமாக வைக்கும்படி அறிவுறுத்தப்படுகிறது."
   },
   {
     "quiz_date": "2027-10-25",
-    "sort_order": 5,
+    "sort_order": 1,
     "question_en": "What is the main promise of the new covenant in Hebrews 8?",
     "question_ta": "எபிரெயர் 8-ல் புதிய உடன்படிக்கையின் முக்கிய வாக்குத்தத்தம் என்ன?",
     "options_en": [
@@ -32156,7 +32156,7 @@
   },
   {
     "quiz_date": "2027-10-25",
-    "sort_order": 1,
+    "sort_order": 2,
     "question_en": "What does Jesus' better covenant establish?",
     "question_ta": "இயேசுவின் மேன்மையான உடன்படிக்கை எதை நிலைநாட்டுகிறது?",
     "options_en": [
@@ -32178,51 +32178,51 @@
   },
   {
     "quiz_date": "2027-10-25",
-    "sort_order": 2,
-    "question_en": "What did the Lord promise concerning Babylon's pride?",
-    "question_ta": "பாபிலோனின் அகந்தையைக்குறித்து கர்த்தர் என்ன வாக்குரைத்தார்?",
-    "options_en": [
-      "It would rule forever",
-      "It would become Jerusalem",
-      "It would be protected by Egypt",
-      "It would be brought low"
-    ],
-    "options_ta": [
-      "அது என்றென்றும் ஆளும்",
-      "அது எருசலேமாகும்",
-      "எகிப்தால் பாதுகாக்கப்படும்",
-      "அது தாழ்த்தப்படும்"
-    ],
-    "correct_option": "D",
-    "bible_reference": "Jeremiah 48:29–30",
-    "explanation_en": "Jeremiah describes Moab's pride and the Lord's judgment against it.",
-    "explanation_ta": "மோவாபின் அகந்தையையும் அதற்கு விரோதமான கர்த்தருடைய நியாயத்தீர்ப்பையும் எரேமியா விவரிக்கிறார்."
-  },
-  {
-    "quiz_date": "2027-10-25",
     "sort_order": 3,
     "question_en": "What does Jeremiah say about Moab's pride?",
     "question_ta": "மோவாபின் அகந்தையைக்குறித்து எரேமியா என்ன கூறுகிறார்?",
     "options_en": [
-      "The inhabitants of Dibon",
-      "The priests of Jerusalem",
-      "The people of Egypt",
-      "The army of Babylon"
+      "It would make Moab secure forever",
+      "It had deceived Moab",
+      "It would bring Moab peace",
+      "It would make Moab ruler of nations"
     ],
     "options_ta": [
-      "தீபோனின் குடிகள்",
-      "எருசலேமின் ஆசாரியர்கள்",
-      "எகிப்தின் மக்கள்",
-      "பாபிலோன் சேனை"
+      "அது மோவாபை என்றென்றும் பாதுகாப்பாக வைக்கும்",
+      "அது மோவாபை வஞ்சித்தது",
+      "அது மோவாபுக்கு சமாதானத்தைக் கொண்டுவரும்",
+      "அது மோவாபை ஜாதிகளுக்கு ஆளுநராக்கும்"
     ],
-    "correct_option": "A",
-    "bible_reference": "Jeremiah 48:18–19",
-    "explanation_en": "The prophecy warns Dibon to come down from its glory and escape the coming destruction.",
-    "explanation_ta": "தீபோன் தன் மகிமையிலிருந்து இறங்கி வரவும் வரப்போகும் அழிவிலிருந்து தப்பவும் எச்சரிக்கப்படுகிறது."
+    "correct_option": "B",
+    "bible_reference": "Jeremiah 48:29–30",
+    "explanation_en": "Jeremiah describes Moab's pride and arrogance, which would not protect it from the Lord's judgment.",
+    "explanation_ta": "மோவாபின் பெருமையையும் அகந்தையையும் எரேமியா குறிப்பிடுகிறார்; அவை கர்த்தருடைய நியாயத்தீர்ப்பிலிருந்து அதைக் காக்காது."
   },
   {
     "quiz_date": "2027-10-25",
     "sort_order": 4,
+    "question_en": "What were the people of Dibon told to do?",
+    "question_ta": "தீபோனின் மக்களிடம் என்ன செய்யும்படி கூறப்பட்டது?",
+    "options_en": [
+      "Flee and save their lives",
+      "Build a new temple",
+      "Return to Egypt",
+      "Join Jerusalem's army"
+    ],
+    "options_ta": [
+      "தப்பி ஓடி தங்கள் ஜீவனைக் காத்துக்கொள்ள",
+      "புதிய ஆலயத்தைக் கட்ட",
+      "எகிப்துக்குத் திரும்ப",
+      "எருசலேமின் சேனையில் சேர"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Jeremiah 48:18–19",
+    "explanation_en": "The inhabitants of Dibon are warned to come down from their glory and listen to the report of the coming danger.",
+    "explanation_ta": "தீபோனின் குடிகள் தங்கள் மகிமையிலிருந்து இறங்கி வந்து வரப்போகும் ஆபத்தைக் குறித்த செய்தியைக் கேட்கும்படி எச்சரிக்கப்படுகிறார்கள்."
+  },
+  {
+    "quiz_date": "2027-10-25",
+    "sort_order": 5,
     "question_en": "What does Hebrews say about the Lord's covenant with His people?",
     "question_ta": "தம்முடைய மக்களுடனான கர்த்தருடைய உடன்படிக்கையைக்குறித்து எபிரெயர் என்ன கூறுகிறது?",
     "options_en": [
@@ -32244,7 +32244,7 @@
   },
   {
     "quiz_date": "2027-10-26",
-    "sort_order": 5,
+    "sort_order": 1,
     "question_en": "What did the Lord say He would do to the wall of Damascus?",
     "question_ta": "தமஸ்குவின் மதிலுக்கு என்ன செய்வதாக கர்த்தர் கூறினார்?",
     "options_en": [
@@ -32266,7 +32266,7 @@
   },
   {
     "quiz_date": "2027-10-26",
-    "sort_order": 1,
+    "sort_order": 2,
     "question_en": "What is said about Babylon's idols?",
     "question_ta": "பாபிலோனின் விக்கிரகங்களைக்குறித்து என்ன கூறப்படுகிறது?",
     "options_en": [
@@ -32288,7 +32288,7 @@
   },
   {
     "quiz_date": "2027-10-26",
-    "sort_order": 2,
+    "sort_order": 3,
     "question_en": "What does Proverbs say about wisdom's value?",
     "question_ta": "ஞானத்தின் மதிப்பைக்குறித்து நீதிமொழிகள் என்ன கூறுகிறது?",
     "options_en": [
@@ -32310,7 +32310,7 @@
   },
   {
     "quiz_date": "2027-10-26",
-    "sort_order": 3,
+    "sort_order": 4,
     "question_en": "Who is the source of wisdom and understanding in Proverbs 8?",
     "question_ta": "நீதிமொழிகள் 8-ன்படி ஞானமும் புத்தியும் எங்கிருந்து வருகிறது?",
     "options_en": [
@@ -32332,29 +32332,29 @@
   },
   {
     "quiz_date": "2027-10-26",
-    "sort_order": 4,
-    "question_en": "What does Jeremiah say the Lord searches and knows?",
-    "question_ta": "கர்த்தர் ஆராய்ந்து அறிகிறதை எரேமியா எவ்வாறு குறிப்பிடுகிறார்?",
+    "sort_order": 5,
+    "question_en": "What had deceived Edom, according to Jeremiah?",
+    "question_ta": "எரேமியாவின்படி ஏதோமை வஞ்சித்தது எது?",
     "options_en": [
-      "The heart and mind",
-      "Only outward actions",
-      "The wealth of nations",
-      "The number of soldiers"
+      "Its pride",
+      "Its poverty",
+      "Its friendship with Judah",
+      "Its lack of cities"
     ],
     "options_ta": [
-      "இருதயத்தையும் மனதையும்",
-      "வெளிப்புறச் செயல்களை மட்டும்",
-      "ஜாதிகளின் செல்வத்தை",
-      "சேவகரின் எண்ணிக்கையை"
+      "அதன் அகந்தை",
+      "அதன் வறுமை",
+      "யூதாவுடனான நட்பு",
+      "அதற்குப் பட்டணங்கள் இல்லாதது"
     ],
     "correct_option": "A",
-    "bible_reference": "Jeremiah 17:9–10",
-    "explanation_en": "The Lord searches the heart and tests the mind, giving according to one's ways.",
-    "explanation_ta": "கர்த்தர் இருதயத்தை ஆராய்ந்து உள்ளிந்திரியங்களைச் சோதித்து ஒருவனுடைய வழிகளுக்குத்தக்க பலனளிக்கிறார்."
+    "bible_reference": "Jeremiah 49:16",
+    "explanation_en": "Edom's terror and pride deceived it, though its high dwelling could not protect it.",
+    "explanation_ta": "ஏதோமின் பயங்கரமும் அகந்தையும் அதை வஞ்சித்தன; உயரமான வாசஸ்தலம் அதைக் காக்க முடியாது."
   },
   {
     "quiz_date": "2027-10-27",
-    "sort_order": 5,
+    "sort_order": 1,
     "question_en": "What did Christ obtain through His own blood?",
     "question_ta": "தமது சொந்த இரத்தத்தினால் கிறிஸ்து எதைப் பெற்றார்?",
     "options_en": [
@@ -32376,7 +32376,7 @@
   },
   {
     "quiz_date": "2027-10-27",
-    "sort_order": 1,
+    "sort_order": 2,
     "question_en": "According to Hebrews 9, how often did Christ offer Himself?",
     "question_ta": "எபிரெயர் 9-ன்படி கிறிஸ்து எத்தனைமுறை தம்மை ஒப்புக்கொடுத்தார்?",
     "options_en": [
@@ -32398,7 +32398,7 @@
   },
   {
     "quiz_date": "2027-10-27",
-    "sort_order": 2,
+    "sort_order": 3,
     "question_en": "What did Jeremiah do after receiving the scroll from Seraiah?",
     "question_ta": "செராயாவிடமிருந்து சுருளைப் பெற்றபின் எரேமியா என்ன செய்தார்?",
     "options_en": [
@@ -32420,7 +32420,7 @@
   },
   {
     "quiz_date": "2027-10-27",
-    "sort_order": 3,
+    "sort_order": 4,
     "question_en": "What happened to Jerusalem's temple vessels after the city fell?",
     "question_ta": "பட்டணம் வீழ்ந்தபின் எருசலேமின் ஆலயப் பாத்திரங்களுக்கு என்ன நடந்தது?",
     "options_en": [
@@ -32442,7 +32442,7 @@
   },
   {
     "quiz_date": "2027-10-27",
-    "sort_order": 4,
+    "sort_order": 5,
     "question_en": "What happened to Jehoiachin after many years in Babylonian captivity?",
     "question_ta": "பாபிலோன் சிறையிருப்பில் பல ஆண்டுகளுக்குப் பின் யோயாக்கீனுக்கு என்ன நடந்தது?",
     "options_en": [
@@ -32464,7 +32464,7 @@
   },
   {
     "quiz_date": "2027-10-28",
-    "sort_order": 5,
+    "sort_order": 1,
     "question_en": "What gives believers confidence to enter the Most Holy Place?",
     "question_ta": "மகா பரிசுத்த ஸ்தலத்தில் பிரவேசிக்க விசுவாசிகளுக்கு எது தைரியம் அளிக்கிறது?",
     "options_en": [
@@ -32486,7 +32486,7 @@
   },
   {
     "quiz_date": "2027-10-28",
-    "sort_order": 1,
+    "sort_order": 2,
     "question_en": "What should believers not forsake, according to Hebrews 10?",
     "question_ta": "எபிரெயர் 10-ன்படி விசுவாசிகள் எதை விட்டுவிடக்கூடாது?",
     "options_en": [
@@ -32508,29 +32508,29 @@
   },
   {
     "quiz_date": "2027-10-28",
-    "sort_order": 2,
-    "question_en": "What did Jeremiah see in his vision of the basket of good figs?",
-    "question_ta": "நல்ல அத்திப்பழக் கூடையைப்பற்றிய தரிசனத்தில் எரேமியா எதைக் கண்டார்?",
+    "sort_order": 3,
+    "question_en": "What did the Lord do to the strongholds of the daughter of Judah?",
+    "question_ta": "யூதாவின் மகளுடைய அரண்களுக்கு கர்த்தர் என்ன செய்தார்?",
     "options_en": [
-      "A sign of Egypt's victory",
-      "A promise that all would return immediately",
-      "A sign of God's favour toward the exiles",
-      "A warning to destroy the temple"
+      "He strengthened them",
+      "He cast them down and profaned the kingdom",
+      "He gave them to Egypt",
+      "He made them everlasting"
     ],
     "options_ta": [
-      "எகிப்தின் வெற்றிக்கான அடையாளம்",
-      "எல்லோரும் உடனே திரும்புவார்கள் என்ற வாக்குத்தத்தம்",
-      "சிறைப்பட்டவர்கள்மேல் தேவனுடைய தயவின் அடையாளம்",
-      "ஆலயத்தை அழிக்க வேண்டிய எச்சரிக்கை"
+      "அவற்றைப் பலப்படுத்தினார்",
+      "அவற்றை இடித்து ராஜ்யத்தைக் கனவீனப்படுத்தினார்",
+      "அவற்றை எகிப்துக்குக் கொடுத்தார்",
+      "அவற்றை நித்தியமாக்கினார்"
     ],
-    "correct_option": "C",
-    "bible_reference": "Jeremiah 24:1–7",
-    "explanation_en": "The good figs represented the exiles whom God would regard favourably and bring back.",
-    "explanation_ta": "நல்ல அத்திப்பழங்கள் தேவன் தயவுடன் நோக்கி மீண்டும் கொண்டுவரப்போகிற சிறைப்பட்டவர்களைக் குறித்தன."
+    "correct_option": "B",
+    "bible_reference": "Lamentations 2:2",
+    "explanation_en": "The Lord swallowed up the dwellings of Jacob and brought down the strongholds of Judah in judgment.",
+    "explanation_ta": "நியாயத்தீர்ப்பில் கர்த்தர் யாக்கோபின் வாசஸ்தலங்களை விழுங்கி யூதாவின் அரண்களைத் தாழ்த்தினார்."
   },
   {
     "quiz_date": "2027-10-28",
-    "sort_order": 3,
+    "sort_order": 4,
     "question_en": "What does the writer of Lamentations ask people to consider?",
     "question_ta": "புலம்பல் நூலாசிரியர் மக்கள் எதைக் கவனிக்கும்படி கேட்கிறார்?",
     "options_en": [
@@ -32552,7 +32552,7 @@
   },
   {
     "quiz_date": "2027-10-28",
-    "sort_order": 4,
+    "sort_order": 5,
     "question_en": "What does Lamentations 2 urge the people to do during the night?",
     "question_ta": "இரவில் மக்கள் என்ன செய்யும்படி புலம்பல் 2 அறிவுறுத்துகிறது?",
     "options_en": [
@@ -32574,7 +32574,7 @@
   },
   {
     "quiz_date": "2027-10-28",
-    "sort_order": 5,
+    "sort_order": 6,
     "question_en": "What does Hebrews say about the promise of God?",
     "question_ta": "தேவனுடைய வாக்குத்தத்தத்தைக்குறித்து எபிரெயர் என்ன கூறுகிறது?",
     "options_en": [
@@ -32593,5 +32593,27 @@
     "bible_reference": "Hebrews 10:23",
     "explanation_en": "Believers should hold fast their hope because the One who promised is faithful.",
     "explanation_ta": "வாக்குத்தத்தம்பண்ணினவர் உண்மையுள்ளவராயிருப்பதால் விசுவாசிகள் தங்கள் நம்பிக்கையை உறுதியாகப் பற்றிக்கொள்ள வேண்டும்."
+  },
+  {
+    "quiz_date": "2027-10-23",
+    "sort_order": 5,
+    "question_en": "Which things does Proverbs say the Lord hates?",
+    "question_ta": "கர்த்தர் வெறுக்கிற காரியங்களில் எவற்றை நீதிமொழிகள் குறிப்பிடுகிறது?",
+    "options_en": [
+      "Proud eyes and a lying tongue",
+      "A humble heart and honest speech",
+      "Diligent work and kindness",
+      "Prayer and thanksgiving"
+    ],
+    "options_ta": [
+      "மேட்டிமையான கண்களையும் பொய்நாவையும்",
+      "தாழ்மையான இருதயத்தையும் உண்மையான பேச்சையும்",
+      "சுறுசுறுப்பான உழைப்பையும் தயவையும்",
+      "ஜெபத்தையும் நன்றியறிதலையும்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Proverbs 6:16–17",
+    "explanation_en": "Proverbs lists things the Lord hates, including proud eyes and a lying tongue.",
+    "explanation_ta": "கர்த்தர் வெறுக்கிற காரியங்களில் மேட்டிமையான கண்களும் பொய்நாவும் அடங்கும் என்று நீதிமொழிகள் கூறுகிறது."
   }
 ]
