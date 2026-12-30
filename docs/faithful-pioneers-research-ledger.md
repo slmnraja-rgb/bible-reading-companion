@@ -147,3 +147,25 @@ Every entry must move from historical fact to thoughtful reflection without forc
 - GitHub Actions has created build jobs for the feature branch, but the observed runs/checks are still queued. No successful build has been verified yet. Do not describe the build as passed until GitHub reports a completed successful run.
 - package-lock.json is not present in the branch at this point. The current workflow uses npm install with the package manifest's latest dependency ranges; this makes the build less reproducible than a lockfile-based install. Before release, pin dependencies and commit a lockfile, then use npm ci in CI after validating the selected versions.
 - Remaining release gates: successful clean build; browser/device smoke test; bilingual content proofread; separate Supabase test project and RLS verification; user approval before any production migration or merge.
+
+
+### Additional Waldensian research — 30 December 2026
+
+#### Henri Arnaud (1643–1721): pastor, exile and the Glorious Return
+- The American Waldensian Society's biographical account identifies Arnaud as a Waldensian pastor from 1670 to 1698. It describes the 1686 expulsion and imprisonment of Waldensians under the Duke of Savoy, the survivors' exile, and Arnaud's leadership in the 1689 return to the valleys. It also notes that he and other Waldensians were exiled again in 1698 and that he later served Waldensian refugee communities in Germany.
+- The Musée protestant's institutional history independently confirms the 1686 decree against Waldensian pastors and public worship, the imprisonment and flight of survivors, and the 1689 return. Use this institutional account for the broad chronology.
+- Editorial balance: Arnaud's decision to support armed resistance is historically significant and contested. Do not present him as a pacifist, nor glorify violence. Explain the context as a community resisting coercive expulsion and religious suppression; distinguish defence of a persecuted community from an uncomplicated ideal of warfare.
+- Suitable category: Biography. Keep the 1686 persecution and later exile accurately attributed to the community and Arnaud's documented leadership; do not claim he personally endured every hardship suffered by imprisoned families.
+- Sources: American Waldensian Society, “Henri Arnaud,” https://www.waldensian.org/history/henri-arnaud/; Musée protestant, “A History of the Waldensians,” https://museeprotestant.org/en/notice/a-history-of-the-waldensians/; Cambridge University Press, Gabriel Audisio, *The Waldensian Dissent: Persecution and Survival, c. 1170–c. 1570*, https://www.cambridge.org/core/books/waldensian-dissent/43EF7E69BA573B254BFB03432E57BF8F.
+
+#### Josué Janavel: local Waldensian resistance leader after 1655
+- A Waldensian historical overview identifies Janavel as a local farmer who became a leader of resistance after the 1655 Piedmont crisis. The same account notes that he and his followers were ultimately exiled. This provides a promising individual story about a lay believer rather than another missionary or pastor.
+- Research status: candidate for a future biography, not yet ready for publication. The current source is a denominational historical overview rather than a critical scholarly biography. Seek independent academic or archival corroboration for his dates, family background, and later life before assigning a final calendar day.
+- Editorial safeguards: do not turn the 1655 violence into a tactical narrative or repeat graphic details. Keep the focus on the community's religious vulnerability, Janavel's leadership, the consequences of exile, and the moral complexity of armed resistance.
+- Source lead: *The Plague* / Waldensian history PDF, https://www.waldensian.info/other-documents/WaldensianHistory.pdf (section on the Piedmont crisis and Janavel).
+
+#### Waldensian chronology and identity — reinforcement
+- Cambridge scholarship describes the movement's emergence among the Poor of Lyons around 1170 and its later survival through dispersed networks. It also cautions against claiming an unchanged apostolic identity: the surviving Alpine Waldensians adopted the Reformation in 1532 and entered wider Protestant networks.
+- A Cambridge *Church History* article summarises the current scholarly consensus: twelfth-century Lyon origins; later refuge in Alpine valleys, Calabria and southern Germany; Reformation alignment in 1532; and later oppression by both French and Savoyard authorities.
+- Sources: Gabriel Audisio, Cambridge University Press, https://www.cambridge.org/core/books/waldensian-dissent/43EF7E69BA573B254BFB03432E57BF8F; “A Waldensian Pastor Between the Confessional Myth and National Genealogy,” *Church History*, https://www.cambridge.org/core/journals/church-history/article/waldensian-pastor-between-the-confessional-myth-and-national-genealogy-history-and-religious-reform-in-emilio-comba-18391904/CE2A8986AEBBBF6F815960603D7C2048.
+
