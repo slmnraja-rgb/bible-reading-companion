@@ -138,3 +138,12 @@ Every entry must move from historical fact to thoughtful reflection without forc
 
 #### Source quality note
 - Use academic and institutional sources for core claims. Church histories and digitized older narratives can add local detail, but label their perspective and cross-check dates. A ResearchGate-hosted text is a discovery lead, not a substitute for locating and citing the original publication.
+
+### Engineering status correction — 30 December 2026
+- The bilingual story reader and administrator story editor are now implemented on the feature branch. The editor supports draft save, edit, publish and deletion of unpublished drafts; this is code-level status, not a claim that the feature has passed end-to-end testing.
+- The reader fetches published stories only, and images are loaded only when a story is opened. Per-user reading progress is stored separately.
+- The SQL migration remains a review artifact only. It has not been applied to the production Supabase project.
+- Pull request #83 remains open and in draft state. It has not been merged; the live app and main remain unchanged.
+- GitHub Actions has created build jobs for the feature branch, but the observed runs/checks are still queued. No successful build has been verified yet. Do not describe the build as passed until GitHub reports a completed successful run.
+- package-lock.json is not present in the branch at this point. The current workflow uses npm install with the package manifest's latest dependency ranges; this makes the build less reproducible than a lockfile-based install. Before release, pin dependencies and commit a lockfile, then use npm ci in CI after validating the selected versions.
+- Remaining release gates: successful clean build; browser/device smoke test; bilingual content proofread; separate Supabase test project and RLS verification; user approval before any production migration or merge.
