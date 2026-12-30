@@ -37353,5 +37353,810 @@
     "explanation_en": "The sixth seal describes great cosmic signs, including the darkened sun and blood-like moon.",
     "explanation_ta": "ஆறாம் முத்திரை சூரியன் கறுப்பாவதும் சந்திரன் இரத்தம்போலாவதும் போன்ற பெரிய வான அடையாளங்களை விவரிக்கிறது.",
     "published": false
+  },
+  {
+    "quiz_date": "2027-12-10",
+    "sort_order": 1,
+    "question_en": "What did the great multitude hold?",
+    "question_ta": "திரளான கூட்டத்தார் எதைப் பிடித்திருந்தார்கள்?",
+    "options_en": [
+      "Palm branches",
+      "Golden crowns",
+      "Books",
+      "Trumpets"
+    ],
+    "options_ta": [
+      "குருத்தோலைகள்",
+      "பொன் கிரீடங்கள்",
+      "புத்தகங்கள்",
+      "எக்காளங்கள்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Revelation 7:9",
+    "explanation_en": "They stood before the throne with palm branches.",
+    "explanation_ta": "அவர்கள் சிங்காசனத்திற்கு முன்பாகக் குருத்தோலைகளைப் பிடித்திருந்தார்கள்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-10",
+    "sort_order": 2,
+    "question_en": "How were the robes of the redeemed made white?",
+    "question_ta": "மீட்கப்பட்டவர்களின் அங்கிகள் எவ்வாறு வெண்மையாக்கப்பட்டன?",
+    "options_en": [
+      "Dyed in a river",
+      "In the blood of the Lamb",
+      "Given by angels",
+      "Woven from silk"
+    ],
+    "options_ta": [
+      "ஆற்றில் சாயமிடப்பட்டன",
+      "ஆட்டுக்குட்டியானவருடைய இரத்தத்தில்",
+      "தூதர்களால் கொடுக்கப்பட்டன",
+      "பட்டினால் நெய்யப்பட்டன"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Revelation 7:14",
+    "explanation_en": "They made their robes white in the Lamb's blood.",
+    "explanation_ta": "அவர்கள் தங்கள் அங்கிகளை ஆட்டுக்குட்டியானவருடைய இரத்தத்தில் வெண்மையாக்கினார்கள்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-10",
+    "sort_order": 3,
+    "question_en": "What will the Lamb do for the redeemed?",
+    "question_ta": "மீட்கப்பட்டவர்களுக்கு ஆட்டுக்குட்டியானவர் என்ன செய்வார்?",
+    "options_en": [
+      "Send them into the wilderness",
+      "Give earthly riches",
+      "Shepherd them and lead them to living waters",
+      "Make them build a city"
+    ],
+    "options_ta": [
+      "வனாந்தரத்திற்கு அனுப்புவார்",
+      "பூமிக்குரிய செல்வம் கொடுப்பார்",
+      "அவர்களை மேய்த்து ஜீவத்தண்ணீரண்டைக்கு நடத்துவார்",
+      "பட்டணம் கட்டச் செய்வார்"
+    ],
+    "correct_option": "C",
+    "bible_reference": "Revelation 7:17",
+    "explanation_en": "The Lamb will shepherd them and God will wipe away every tear.",
+    "explanation_ta": "ஆட்டுக்குட்டியானவர் அவர்களை மேய்ப்பார்; தேவன் கண்ணீர் யாவையும் துடைப்பார்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-10",
+    "sort_order": 4,
+    "question_en": "What will God spread over those before His throne?",
+    "question_ta": "சிங்காசனத்திற்கு முன்பாக இருப்பவர்கள்மேல் தேவன் எதை விரிப்பார்?",
+    "options_en": [
+      "A cloud of darkness",
+      "A stone wall",
+      "A royal banner",
+      "His tabernacle"
+    ],
+    "options_ta": [
+      "இருளின் மேகம்",
+      "கற்சுவர்",
+      "ராஜாவின் கொடி",
+      "தமது கூடாரத்தை"
+    ],
+    "correct_option": "D",
+    "bible_reference": "Revelation 7:15",
+    "explanation_en": "God promises His presence and shelter to those who serve Him.",
+    "explanation_ta": "அவரைச் சேவிப்பவர்களுக்கு தேவன் தமது பிரசன்னத்தையும் பாதுகாப்பையும் வாக்குத்தத்தம் செய்கிறார்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-10",
+    "sort_order": 5,
+    "question_en": "What had the people turned justice into?",
+    "question_ta": "ஜனங்கள் நியாயத்தை எதுவாக மாற்றினார்கள்?",
+    "options_en": [
+      "Wormwood",
+      "Honey",
+      "Oil",
+      "Gold"
+    ],
+    "options_ta": [
+      "எட்டிக்காயாக",
+      "தேன்",
+      "எண்ணெய்",
+      "பொன்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Amos 6:12",
+    "explanation_en": "Amos rebuked those who turned justice into bitterness.",
+    "explanation_ta": "நியாயத்தை கசப்பாக மாற்றியவர்களை ஆமோஸ் கடிந்துகொண்டார்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-11",
+    "sort_order": 1,
+    "question_en": "What kind of famine did the LORD announce?",
+    "question_ta": "எப்படிப்பட்ட பஞ்சம் வருமென்று கர்த்தர் அறிவித்தார்?",
+    "options_en": [
+      "A famine of bread only",
+      "A famine of hearing the words of the LORD",
+      "A shortage of water",
+      "A famine of livestock"
+    ],
+    "options_ta": [
+      "அப்பத்திற்கான பஞ்சம்",
+      "கர்த்தருடைய வார்த்தைகளைக் கேட்கக் கிடையாத பஞ்சம்",
+      "தண்ணீரின் பற்றாக்குறை",
+      "கால்நடைப் பஞ்சம்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Amos 8:11",
+    "explanation_en": "The famine would be a lack of hearing the LORD's words.",
+    "explanation_ta": "அந்தப் பஞ்சம் கர்த்தருடைய வார்த்தையைக் கேட்கக்கிடைக்காத பஞ்சமாக இருக்கும்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-11",
+    "sort_order": 2,
+    "question_en": "What did Amos see in his vision in chapter 8?",
+    "question_ta": "8-ஆம் அதிகாரத்தின் தரிசனத்தில் ஆமோஸ் எதைக் கண்டார்?",
+    "options_en": [
+      "A golden altar",
+      "A river of blood",
+      "A basket of summer fruit",
+      "A flock of doves"
+    ],
+    "options_ta": [
+      "பொன் பலிபீடம்",
+      "இரத்த நதி",
+      "கோடைக்காலப் பழக்கூடை",
+      "புறாக்களின் கூட்டம்"
+    ],
+    "correct_option": "C",
+    "bible_reference": "Amos 8:1-2",
+    "explanation_en": "The basket signified that Israel's end had come.",
+    "explanation_ta": "கூடை இஸ்ரவேலின் முடிவு வந்துவிட்டதைக் குறித்தது.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-11",
+    "sort_order": 3,
+    "question_en": "What did God promise to restore in Amos 9?",
+    "question_ta": "ஆமோஸ் 9-ல் எதைத் திரும்ப எடுப்பதாக தேவன் வாக்குத்தத்தம் செய்தார்?",
+    "options_en": [
+      "Egypt's palace",
+      "Jericho's walls",
+      "Babel's tower",
+      "David's fallen booth"
+    ],
+    "options_ta": [
+      "எகிப்தின் அரண்மனை",
+      "எரிகோவின் மதில்கள்",
+      "பாபேலின் கோபுரம்",
+      "விழுந்துபோன தாவீதின் கூடாரம்"
+    ],
+    "correct_option": "D",
+    "bible_reference": "Amos 9:11",
+    "explanation_en": "God promised to raise up David's fallen booth.",
+    "explanation_ta": "விழுந்துபோன தாவீதின் கூடாரத்தை மீண்டும் எழுப்புவதாக தேவன் வாக்குத்தத்தம் செய்தார்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-11",
+    "sort_order": 4,
+    "question_en": "What would drip from the mountains in Amos's vision of restoration?",
+    "question_ta": "சீரமைப்பின் தரிசனத்தில் மலைகளிலிருந்து எது சொரியும்?",
+    "options_en": [
+      "Sweet wine",
+      "Water",
+      "Oil",
+      "Honey"
+    ],
+    "options_ta": [
+      "திராட்சரசம்",
+      "தண்ணீர்",
+      "எண்ணெய்",
+      "தேன்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Amos 9:13",
+    "explanation_en": "The prophecy describes abundant restoration and harvest.",
+    "explanation_ta": "மிகுந்த செழிப்பும் அறுவடையும் உண்டாகும் என்று தீர்க்கதரிசனம் விவரிக்கிறது.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-11",
+    "sort_order": 5,
+    "question_en": "What did the Teacher say about the eye and ear?",
+    "question_ta": "கண்ணையும் காதையும் குறித்து பிரசங்கி என்ன கூறுகிறார்?",
+    "options_en": [
+      "The eye never tires",
+      "The eye is not satisfied with seeing, nor the ear with hearing",
+      "The ear knows everything",
+      "Both are stronger than the heart"
+    ],
+    "options_ta": [
+      "கண் சோர்வடைவதில்லை",
+      "கண் காண்கிறதினால் திருப்தியடைவதில்லை; காது கேட்கிறதினால் நிரம்புவதில்லை",
+      "காது எல்லாம் அறியும்",
+      "இரண்டும் இருதயத்தைவிட வலிமை"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Ecclesiastes 1:8",
+    "explanation_en": "Human desires are not fully satisfied by seeing and hearing more.",
+    "explanation_ta": "மேலும் காண்பதாலும் கேட்பதாலும் மனித ஆசைகள் முழுமையாகத் திருப்தியடைவதில்லை.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-12",
+    "sort_order": 1,
+    "question_en": "What happened when the seventh seal was opened?",
+    "question_ta": "ஏழாம் முத்திரை திறக்கப்பட்டபோது என்ன நிகழ்ந்தது?",
+    "options_en": [
+      "A great earthquake",
+      "A song from the sea",
+      "Silence in heaven for about half an hour",
+      "The fall of Jerusalem"
+    ],
+    "options_ta": [
+      "பெரிய பூமியதிர்ச்சி",
+      "கடலிலிருந்து பாடல்",
+      "ஏறக்குறைய அரைமணி நேரம் பரலோகத்தில் அமைதி உண்டாயிற்று",
+      "எருசலேமின் வீழ்ச்சி"
+    ],
+    "correct_option": "C",
+    "bible_reference": "Revelation 8:1",
+    "explanation_en": "When the seventh seal opened, heaven became silent.",
+    "explanation_ta": "ஏழாம் முத்திரை திறக்கப்பட்டபோது பரலோகத்தில் அமைதி உண்டாயிற்று.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-12",
+    "sort_order": 2,
+    "question_en": "What was offered with the prayers of the saints?",
+    "question_ta": "பரிசுத்தவான்களுடைய ஜெபங்களோடு எது செலுத்தப்பட்டது?",
+    "options_en": [
+      "Wine",
+      "Oil",
+      "Grain",
+      "Incense"
+    ],
+    "options_ta": [
+      "திராட்சரசம்",
+      "எண்ணெய்",
+      "தானியம்",
+      "தூபவர்க்கம்"
+    ],
+    "correct_option": "D",
+    "bible_reference": "Revelation 8:3-4",
+    "explanation_en": "Incense was offered with the prayers before God.",
+    "explanation_ta": "ஜெபங்களோடு தூபவர்க்கம் தேவனுக்கு முன்பாகச் செலுத்தப்பட்டது.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-12",
+    "sort_order": 3,
+    "question_en": "What did the star called Wormwood make bitter?",
+    "question_ta": "எட்டிக்காய் என்று அழைக்கப்பட்ட நட்சத்திரம் எதை கசப்பாக்கியது?",
+    "options_en": [
+      "A third of the rivers and springs",
+      "The whole sea",
+      "The sun and moon",
+      "The mountains"
+    ],
+    "options_ta": [
+      "நதிகளிலும் நீரூற்றுகளிலும் மூன்றில் ஒரு பங்கு",
+      "முழுக் கடல்",
+      "சூரியனும் சந்திரனும்",
+      "மலைகள்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Revelation 8:10-11",
+    "explanation_en": "Wormwood made many waters bitter.",
+    "explanation_ta": "எட்டிக்காய் அநேக தண்ணீர்களைக் கசப்பாக்கியது.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-12",
+    "sort_order": 4,
+    "question_en": "Against which nation was Obadiah's prophecy directed?",
+    "question_ta": "ஒபதியாவின் தீர்க்கதரிசனம் எந்த ஜாதிக்கு விரோதமாகக் கூறப்பட்டது?",
+    "options_en": [
+      "Egypt",
+      "Edom",
+      "Assyria",
+      "Moab"
+    ],
+    "options_ta": [
+      "எகிப்து",
+      "ஏதோம்",
+      "அசீரியா",
+      "மோவாப்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Obadiah 1:1",
+    "explanation_en": "Obadiah's vision concerned Edom.",
+    "explanation_ta": "ஒபதியாவின் தரிசனம் ஏதோமைக் குறித்தது.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-12",
+    "sort_order": 5,
+    "question_en": "Where did Jonah try to flee when God called him?",
+    "question_ta": "தேவன் அழைத்தபோது யோனா எங்கே தப்பியோட முயன்றான்?",
+    "options_en": [
+      "Nineveh",
+      "Jerusalem",
+      "Tarshish",
+      "Bethel"
+    ],
+    "options_ta": [
+      "நினிவே",
+      "எருசலேம்",
+      "தர்ஷீசு",
+      "பெத்தேல்"
+    ],
+    "correct_option": "C",
+    "bible_reference": "Jonah 1:1-3",
+    "explanation_en": "Jonah disobeyed and fled toward Tarshish.",
+    "explanation_ta": "கீழ்ப்படியாமல் தர்ஷீசை நோக்கி யோனா தப்பியோடினான்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-13",
+    "sort_order": 1,
+    "question_en": "What happened when the fifth trumpet sounded?",
+    "question_ta": "ஐந்தாம் எக்காளம் ஊதப்பட்டபோது என்ன நிகழ்ந்தது?",
+    "options_en": [
+      "A river was dried",
+      "The temple fell",
+      "The sun stopped",
+      "The abyss was opened and smoke rose from it"
+    ],
+    "options_ta": [
+      "நதி வற்றியது",
+      "ஆலயம் விழுந்தது",
+      "சூரியன் நின்றது",
+      "பாதாளக் குழி திறக்கப்பட்டு அதிலிருந்து புகை எழும்பியது"
+    ],
+    "correct_option": "D",
+    "bible_reference": "Revelation 9:1-2",
+    "explanation_en": "The abyss opened and smoke rose from it.",
+    "explanation_ta": "பாதாளக் குழி திறக்கப்பட்டு அதிலிருந்து புகை எழும்பியது.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-13",
+    "sort_order": 2,
+    "question_en": "What were the creatures from the abyss like?",
+    "question_ta": "பாதாளக் குழியிலிருந்து வந்த உயிரினங்கள் எதைப்போலிருந்தன?",
+    "options_en": [
+      "Locusts",
+      "Lions",
+      "Horses",
+      "Eagles"
+    ],
+    "options_ta": [
+      "வெட்டுக்கிளிகளைப்போல",
+      "சிங்கங்கள்",
+      "குதிரைகள்",
+      "கழுகுகள்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Revelation 9:3",
+    "explanation_en": "The creatures were like locusts.",
+    "explanation_ta": "அந்த உயிரினங்கள் வெட்டுக்கிளிகளைப்போலிருந்தன.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-13",
+    "sort_order": 3,
+    "question_en": "What did Jonah do inside the great fish?",
+    "question_ta": "பெரிய மீனின் வயிற்றுக்குள் யோனா என்ன செய்தான்?",
+    "options_en": [
+      "He slept",
+      "He prayed to the LORD",
+      "He built an altar",
+      "He wrote a letter"
+    ],
+    "options_ta": [
+      "தூங்கினான்",
+      "கர்த்தரை நோக்கி ஜெபித்தான்",
+      "பலிபீடம் கட்டினான்",
+      "கடிதம் எழுதினான்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Jonah 2:1",
+    "explanation_en": "Jonah prayed to the LORD from inside the fish.",
+    "explanation_ta": "மீனின் வயிற்றிலிருந்து யோனா கர்த்தரை நோக்கி ஜெபித்தான்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-13",
+    "sort_order": 4,
+    "question_en": "What did Jonah declare belongs to the LORD?",
+    "question_ta": "கர்த்தருக்கே உரியது என்று யோனா எதை அறிவித்தான்?",
+    "options_en": [
+      "Judgment only",
+      "The sea",
+      "Salvation",
+      "The temple"
+    ],
+    "options_ta": [
+      "நியாயத்தீர்ப்பு மட்டும்",
+      "கடல்",
+      "இரட்சிப்பு",
+      "ஆலயம்"
+    ],
+    "correct_option": "C",
+    "bible_reference": "Jonah 2:9",
+    "explanation_en": "Jonah declared salvation belongs to the LORD.",
+    "explanation_ta": "இரட்சிப்பு கர்த்தருக்கே உரியது என்று யோனா அறிவித்தான்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-13",
+    "sort_order": 5,
+    "question_en": "How did Nineveh respond to Jonah's message?",
+    "question_ta": "யோனாவின் செய்திக்கு நினிவே எவ்வாறு பதிலளித்தது?",
+    "options_en": [
+      "They attacked Jonah",
+      "They fled the city",
+      "They crowned a king",
+      "They believed God and proclaimed a fast"
+    ],
+    "options_ta": [
+      "யோனாவைத் தாக்கினார்கள்",
+      "பட்டணத்தைவிட்டு ஓடினார்கள்",
+      "ராஜாவை முடிசூட்டினார்கள்",
+      "தேவனை விசுவாசித்து உபவாசத்தைப் பிரசித்தப்படுத்தினார்கள்"
+    ],
+    "correct_option": "D",
+    "bible_reference": "Jonah 3:5",
+    "explanation_en": "The people believed God and fasted.",
+    "explanation_ta": "ஜனங்கள் தேவனை விசுவாசித்து உபவாசித்தார்கள்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-14",
+    "sort_order": 1,
+    "question_en": "What did Jonah say about God's character?",
+    "question_ta": "தேவனுடைய குணத்தைப்பற்றி யோனா என்ன கூறினான்?",
+    "options_en": [
+      "God is gracious, merciful, slow to anger, and abundant in lovingkindness",
+      "God wanted to destroy all people",
+      "God could not forgive",
+      "God had forgotten Nineveh"
+    ],
+    "options_ta": [
+      "தேவன் கிருபையும் இரக்கமும் உள்ளவர்; கோபிக்கத் தாமதமும் மிகுந்த கிருபையும் உடையவர்",
+      "எல்லாரையும் அழிக்க தேவன் விரும்பினார்",
+      "தேவனால் மன்னிக்க முடியவில்லை",
+      "தேவன் நினிவேயை மறந்தார்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Jonah 4:2",
+    "explanation_en": "Jonah knew God was gracious and merciful.",
+    "explanation_ta": "தேவன் கிருபையும் இரக்கமும் உள்ளவர் என்று யோனா அறிந்திருந்தான்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-14",
+    "sort_order": 2,
+    "question_en": "What did God appoint to give Jonah shade?",
+    "question_ta": "யோனாவுக்கு நிழல் கொடுக்கும்படி தேவன் எதை ஏற்படுத்தினார்?",
+    "options_en": [
+      "A cedar tree",
+      "A plant",
+      "A palm tree",
+      "A vine"
+    ],
+    "options_ta": [
+      "கேதுரு மரம்",
+      "ஒரு செடி",
+      "பேரீச்சை மரம்",
+      "திராட்சக்கொடி"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Jonah 4:6",
+    "explanation_en": "God appointed a plant to shade Jonah.",
+    "explanation_ta": "யோனாவுக்கு நிழல் கொடுக்க தேவன் ஒரு செடியை ஏற்படுத்தினார்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-14",
+    "sort_order": 3,
+    "question_en": "What did Micah say would happen to Samaria?",
+    "question_ta": "சமாரியாவுக்கு என்ன சம்பவிக்கும் என்று மீகா கூறினார்?",
+    "options_en": [
+      "It became a royal city",
+      "It was moved to Egypt",
+      "It would become a heap in the field",
+      "It ruled Assyria"
+    ],
+    "options_ta": [
+      "ராஜ பட்டணமானது",
+      "எகிப்துக்கு மாற்றப்பட்டது",
+      "அது வயல்வெளியின் குவியலாகும்",
+      "அசீரியாவை ஆண்டது"
+    ],
+    "correct_option": "C",
+    "bible_reference": "Micah 1:6",
+    "explanation_en": "Micah announced judgment against Samaria.",
+    "explanation_ta": "சமாரியாவுக்கு விரோதமாக மீகா நியாயத்தீர்ப்பை அறிவித்தார்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-14",
+    "sort_order": 4,
+    "question_en": "What did the Teacher say there is a time for?",
+    "question_ta": "ஒவ்வொன்றுக்கும் ஒரு காலம் உண்டு என்று பிரசங்கி எதைப்பற்றிக் கூறுகிறார்?",
+    "options_en": [
+      "Only work and sleep",
+      "Only birth and death",
+      "Only war and peace",
+      "Every activity under heaven"
+    ],
+    "options_ta": [
+      "வேலையும் தூக்கமும் மட்டும்",
+      "பிறப்பும் இறப்பும் மட்டும்",
+      "யுத்தமும் சமாதானமும் மட்டும்",
+      "வானத்தின்கீழ் நடைபெறும் ஒவ்வொரு காரியத்திற்கும்"
+    ],
+    "correct_option": "D",
+    "bible_reference": "Ecclesiastes 3:1",
+    "explanation_en": "The Teacher describes times for life's activities.",
+    "explanation_ta": "வாழ்க்கையின் பல்வேறு செயல்களுக்கும் வெவ்வேறு காலங்கள் உண்டு என்று பிரசங்கி கூறுகிறார்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-14",
+    "sort_order": 5,
+    "question_en": "What has God made beautiful in its time?",
+    "question_ta": "அதினதின் காலத்திலே தேவன் எதை அழகாகச் செய்திருக்கிறார்?",
+    "options_en": [
+      "Everything",
+      "Only the harvest",
+      "Only sunrise",
+      "Only the temple"
+    ],
+    "options_ta": [
+      "எல்லாவற்றையும்",
+      "அறுவடை மட்டும்",
+      "சூரிய உதயம் மட்டும்",
+      "ஆலயம் மட்டும்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Ecclesiastes 3:11",
+    "explanation_en": "God has made everything beautiful in its time.",
+    "explanation_ta": "தேவன் எல்லாவற்றையும் அதினதின் காலத்திலே அழகாகச் செய்திருக்கிறார்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-15",
+    "sort_order": 1,
+    "question_en": "What did John eat before prophesying again?",
+    "question_ta": "மீண்டும் தீர்க்கதரிசனம் சொல்லுவதற்கு முன்பு யோவான் எதைத் தின்றான்?",
+    "options_en": [
+      "A loaf of bread",
+      "A little book",
+      "A cluster of grapes",
+      "A golden coin"
+    ],
+    "options_ta": [
+      "அப்பத்துண்டு",
+      "ஒரு சிறிய புஸ்தகம்",
+      "திராட்சைக் குலை",
+      "பொன் நாணயம்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Revelation 10:8-11",
+    "explanation_en": "The little book tasted sweet in John's mouth but bitter in his stomach.",
+    "explanation_ta": "சிறிய புஸ்தகம் யோவானுடைய வாயில் இனிப்பாகவும் வயிற்றில் கசப்பாகவும் இருந்தது.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-15",
+    "sort_order": 2,
+    "question_en": "What did the mighty angel place one foot upon?",
+    "question_ta": "வல்லமையுள்ள தூதன் ஒரு காலை எதன்மேல் வைத்தான்?",
+    "options_en": [
+      "The temple",
+      "The throne",
+      "The sea",
+      "The mountain"
+    ],
+    "options_ta": [
+      "ஆலயம்",
+      "சிங்காசனம்",
+      "கடலின்மேல்",
+      "மலை"
+    ],
+    "correct_option": "C",
+    "bible_reference": "Revelation 10:2",
+    "explanation_en": "The angel placed one foot on the sea and one on the earth.",
+    "explanation_ta": "தூதன் ஒரு காலை கடலின்மேலும் மற்றொரு காலை பூமியின்மேலும் வைத்தான்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-15",
+    "sort_order": 3,
+    "question_en": "What did Micah condemn powerful people for doing?",
+    "question_ta": "வல்லமையுள்ளவர்கள் என்ன செய்ததற்காக மீகா அவர்களைக் கண்டித்தார்?",
+    "options_en": [
+      "They gave land to the poor",
+      "They built schools",
+      "They planted vineyards",
+      "Coveting fields and taking them by violence"
+    ],
+    "options_ta": [
+      "ஏழைகளுக்கு நிலம் கொடுத்தார்கள்",
+      "பள்ளிகள் கட்டினார்கள்",
+      "திராட்சத்தோட்டம் நட்டார்கள்",
+      "வயல்களை இச்சித்து பலவந்தமாகப் பறித்துக்கொண்டதற்காக"
+    ],
+    "correct_option": "D",
+    "bible_reference": "Micah 2:1-2",
+    "explanation_en": "Micah condemned those who seized fields and houses.",
+    "explanation_ta": "வயல்களையும் வீடுகளையும் பறித்துக்கொண்டவர்களை மீகா கண்டித்தார்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-15",
+    "sort_order": 4,
+    "question_en": "What did Micah say the leaders were doing to the people?",
+    "question_ta": "தலைவர்கள் ஜனங்களுக்கு என்ன செய்தார்கள் என்று மீகா கூறினார்?",
+    "options_en": [
+      "They oppressed and exploited them",
+      "They protected the poor",
+      "They rebuilt the temple",
+      "They taught faithfully"
+    ],
+    "options_ta": [
+      "அவர்களை ஒடுக்கிச் சுரண்டினார்கள்",
+      "ஏழைகளைப் பாதுகாத்தார்கள்",
+      "ஆலயத்தை மீண்டும் கட்டினார்கள்",
+      "உண்மையுடன் போதித்தார்கள்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Micah 3:1-3",
+    "explanation_en": "Micah rebuked leaders who oppressed the people.",
+    "explanation_ta": "ஜனங்களை ஒடுக்கிய தலைவர்களை மீகா கடிந்துகொண்டார்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-15",
+    "sort_order": 5,
+    "question_en": "What were the two witnesses compared to?",
+    "question_ta": "இரண்டு சாட்சிகள் எவற்றுக்கு ஒப்பிடப்பட்டார்கள்?",
+    "options_en": [
+      "Two rivers and mountains",
+      "Two olive trees and two lampstands",
+      "Two kings and armies",
+      "Two scrolls and trumpets"
+    ],
+    "options_ta": [
+      "இரண்டு நதிகளும் மலைகளும்",
+      "இரண்டு ஒலிவமரங்களுக்கும் இரண்டு குத்துவிளக்குகளுக்கும்",
+      "இரண்டு ராஜாக்களும் படைகளும்",
+      "இரண்டு சுருள்களும் எக்காளங்களும்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Revelation 11:3-4",
+    "explanation_en": "The witnesses are symbolically described as olive trees and lampstands.",
+    "explanation_ta": "இரண்டு சாட்சிகள் ஒலிவமரங்களாகவும் குத்துவிளக்குகளாகவும் அடையாளப்படுத்தப்படுகிறார்கள்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-16",
+    "sort_order": 1,
+    "question_en": "What was announced when the seventh trumpet sounded?",
+    "question_ta": "ஏழாம் எக்காளம் ஊதப்பட்டபோது என்ன அறிவிக்கப்பட்டது?",
+    "options_en": [
+      "Babylon became eternal",
+      "The sea disappeared",
+      "The kingdom of the world became the kingdom of the Lord and His Christ",
+      "The temple was destroyed"
+    ],
+    "options_ta": [
+      "பாபிலோன் நித்தியமானது",
+      "கடல் மறைந்தது",
+      "உலகத்தின் ராஜ்யம் கர்த்தருக்கும் அவருடைய கிறிஸ்துவுக்கும் உரியதாயிற்று",
+      "ஆலயம் அழிந்தது"
+    ],
+    "correct_option": "C",
+    "bible_reference": "Revelation 11:15",
+    "explanation_en": "The seventh trumpet announces God's and Christ's reign.",
+    "explanation_ta": "ஏழாம் எக்காளம் தேவனும் கிறிஸ்துவும் ஆளுவதை அறிவிக்கிறது.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-16",
+    "sort_order": 2,
+    "question_en": "What will people do with their swords in Micah 4?",
+    "question_ta": "மீகா 4-ல் ஜனங்கள் தங்கள் பட்டயங்களை என்ன செய்வார்கள்?",
+    "options_en": [
+      "They hid them in caves",
+      "They sold them",
+      "They built walls with them",
+      "Beat them into plowshares"
+    ],
+    "options_ta": [
+      "குகைகளில் மறைத்தார்கள்",
+      "விற்றார்கள்",
+      "மதில்களைக் கட்டினார்கள்",
+      "அவற்றை மண்வெட்டிகளாக அடிப்பார்கள்"
+    ],
+    "correct_option": "D",
+    "bible_reference": "Micah 4:3",
+    "explanation_en": "The prophecy pictures weapons turned into peaceful tools.",
+    "explanation_ta": "யுத்த ஆயுதங்கள் சமாதானக் கருவிகளாக மாற்றப்படுவதை இந்தத் தீர்க்கதரிசனம் சித்தரிக்கிறது.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-16",
+    "sort_order": 3,
+    "question_en": "What did Micah say each person would sit under?",
+    "question_ta": "ஒவ்வொருவரும் எதின்கீழ் உட்காருவார்கள் என்று மீகா கூறுகிறார்?",
+    "options_en": [
+      "His vine and fig tree",
+      "A cedar and palm tree",
+      "A royal tent",
+      "A temple gate"
+    ],
+    "options_ta": [
+      "தன்தன் திராட்சச்செடியின் கீழும் அத்திமரத்தின் கீழும்",
+      "கேதுருவும் பேரீச்சையும்",
+      "ராஜாவின் கூடாரம்",
+      "ஆலய வாசல்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Micah 4:4",
+    "explanation_en": "The vine and fig tree picture peace and security.",
+    "explanation_ta": "திராட்சச்செடியும் அத்திமரமும் சமாதானத்தையும் பாதுகாப்பையும் சித்தரிக்கின்றன.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-16",
+    "sort_order": 4,
+    "question_en": "What would the ruler from Bethlehem do?",
+    "question_ta": "பெத்லெகேமிலிருந்து வருகிற ஆளுநர் என்ன செய்வார்?",
+    "options_en": [
+      "He built Egypt's palace",
+      "He would shepherd God's people",
+      "He destroyed all nations",
+      "He ruled one day"
+    ],
+    "options_ta": [
+      "எகிப்தின் அரண்மனையைக் கட்டுவார்",
+      "தேவனுடைய ஜனங்களை மேய்ப்பார்",
+      "எல்லா ஜாதிகளையும் அழிப்பார்",
+      "ஒரு நாள்மட்டும் ஆள்வார்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Micah 5:2-4",
+    "explanation_en": "The promised ruler would shepherd God's people.",
+    "explanation_ta": "வாக்குத்தத்தம்பண்ணப்பட்ட ஆளுநர் தமது ஜனங்களை மேய்ப்பார்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-16",
+    "sort_order": 5,
+    "question_en": "What is said about a threefold cord?",
+    "question_ta": "முப்புரிநூலைக் குறித்து என்ன கூறப்படுகிறது?",
+    "options_en": [
+      "It is always weak",
+      "It cannot be seen",
+      "It is not quickly broken",
+      "It is made of gold"
+    ],
+    "options_ta": [
+      "எப்போதும் பலவீனமானது",
+      "காணமுடியாது",
+      "அது சீக்கிரமாய் அறாது",
+      "பொன்னால் செய்யப்பட்டது"
+    ],
+    "correct_option": "C",
+    "bible_reference": "Ecclesiastes 4:12",
+    "explanation_en": "A threefold cord pictures strength through joined support.",
+    "explanation_ta": "மூன்று இழைகள் இணைந்திருப்பதால் கிடைக்கும் வலிமையை முப்புரிநூல் சித்தரிக்கிறது.",
+    "published": false
   }
 ]
