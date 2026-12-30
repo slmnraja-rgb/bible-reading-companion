@@ -16,11 +16,15 @@ export default function FaithfulPioneersAdmin({ supabase, language = 'en', onSav
   const [message, setMessage] = useState('');
 
   async function loadStories() {
-    const { data, error } = await supabase.from('faithful_pioneers_stories')
-      .select('*')
-      .order('day_number');
-    if (error) setMessage(error.message);
-    else setStories(data || []);
+    try {
+      const { data, error } = await supabase.from('faithful_pioneers_stories')
+        .select('*')
+        .order('day_number');
+      if (error) setMessage(error.message);
+      else setStories(data || []);
+    } catch (error) {
+      setMessage(error?.message || 'Could not load stories. Check your connection and try again.');
+    }
   }
   useEffect(() => { loadStories(); }, [supabase]);
 
@@ -80,22 +84,41 @@ export default function FaithfulPioneersAdmin({ supabase, language = 'en', onSav
       published: Boolean(form.published)
     };
     setBusy(true);
-    const result = editingId
-      ? await supabase.from('faithful_pioneers_stories').update(payload).eq('id', editingId)
-      : await supabase.from('faithful_pioneers_stories').insert(payload);
-    setBusy(false);
-    if (result.error) { setMessage(result.error.message); return; }
-    setMessage(form.published ? 'Story saved and published.' : 'Draft saved. It is not visible to members.');
-    resetForm();
-    await loadStories();
-    onSaved?.();
+    try {
+      const result = editingId
+        ? await supabase.from('faithful_pioneers_stories').update(payload).eq('id', editingId)
+        : await supabase.from('faithful_pioneers_stories').insert(payload);
+      if (result.error) { setMessage(result.error.message); return; }
+      setMessage(form.published ? 'Story saved and published.' : 'Draft saved. It is not visible to members.');
+      resetForm();
+      await loadStories();
+      onSaved?.();
+    } catch (error) {
+      setMessage(error?.message || 'Could not save the story. Check your connection and try again.');
+    } finally {
+      setBusy(false);
+    }
   }
 
   async function deleteDraft(story) {
     if (story.published) { setMessage('Unpublish this story before deleting it.'); return; }
-    const { error } = await supabase.from('faithful_pioneers_stories').delete().eq('id', story.id);
-    if (error) setMessage(error.message);
-    else { setMessage('Draft deleted.'); await loadStories(); onSaved?.(); }
+    setBusy(true);
+    try {
+      const { error } = await supabase.from('faithful_pioneers_stories').delete().eq('id', story.id);
+      if (error) {
+        setMessage(error.message.includes('foreign key')
+          ? 'This story has reading progress recorded. It cannot be deleted without risking members’ history.'
+          : error.message);
+      } else {
+        setMessage('Draft deleted.');
+        await loadStories();
+        onSaved?.();
+      }
+    } catch (error) {
+      setMessage(error?.message || 'Could not delete the draft. Check your connection and try again.');
+    } finally {
+      setBusy(false);
+    }
   }
 
   return <section className="data-panel faithful-admin">
@@ -138,6 +161,6 @@ export default function FaithfulPioneersAdmin({ supabase, language = 'en', onSav
       </form>
     </div>
     <h3>{tamil ? 'சேமிக்கப்பட்ட கதைகள்' : 'Saved stories'}</h3>
-    <ul>{stories.map(story => <li key={story.id}>Day {story.day_number}: {story.title_en} — {story.published ? 'Published' : 'Draft'} {!story.published && <button type="button" className="text-btn" onClick={() => deleteDraft(story)}>Delete draft</button>}</li>)}</ul>
+    <ul>{stories.map(story => <li key={story.id}>Day {story.day_number}: {story.title_en} — {story.published ? 'Published' : 'Draft'} {!story.published && <button type="button" className="text-btn" disabled={busy} onClick={() => deleteDraft(story)}>Delete draft</button>}</li>)}</ul>
   </section>;
 }
