@@ -4,7 +4,7 @@ const emptyStory = {
   day_number: '', category: 'biography', title_en: '', title_ta: '',
   life_en: '', life_ta: '', suffering_en: '', suffering_ta: '',
   body_en: '', body_ta: '', lesson_en: '', lesson_ta: '',
-  verse_reference: '', sources_text: '[]', published: false
+  verse_reference: '', image_url: '', sources_text: '[]', published: false
 };
 
 export default function FaithfulPioneersAdmin({ supabase, language = 'en', onSaved }) {
@@ -42,6 +42,26 @@ export default function FaithfulPioneersAdmin({ supabase, language = 'en', onSav
     try { sources = JSON.parse(form.sources_text || '[]'); }
     catch { setMessage('Sources must be valid JSON.'); return; }
     if (!Array.isArray(sources)) { setMessage('Sources must be a JSON array.'); return; }
+    for (const source of sources) {
+      if (source && typeof source === 'object' && source.url) {
+        try {
+          const url = new URL(source.url);
+          if (!['https:', 'http:'].includes(url.protocol)) throw new Error('Invalid protocol');
+        } catch {
+          setMessage('Each source URL must be a valid http or https link.');
+          return;
+        }
+      }
+    }
+    if (form.image_url.trim()) {
+      try {
+        const imageUrl = new URL(form.image_url.trim());
+        if (imageUrl.protocol !== 'https:') throw new Error('HTTPS required');
+      } catch {
+        setMessage('Image URL must be a valid HTTPS link.');
+        return;
+      }
+    }
     const day = Number(form.day_number);
     if (!Number.isInteger(day) || day < 1 || day > 365) {
       setMessage('Day number must be between 1 and 365.'); return;
@@ -56,7 +76,7 @@ export default function FaithfulPioneersAdmin({ supabase, language = 'en', onSav
       suffering_en: form.suffering_en, suffering_ta: form.suffering_ta,
       body_en: form.body_en, body_ta: form.body_ta,
       lesson_en: form.lesson_en, lesson_ta: form.lesson_ta,
-      verse_reference: form.verse_reference, sources,
+      verse_reference: form.verse_reference, image_url: form.image_url.trim() || null, sources,
       published: Boolean(form.published)
     };
     setBusy(true);
@@ -106,7 +126,7 @@ export default function FaithfulPioneersAdmin({ supabase, language = 'en', onSav
           ['suffering_en','Documented suffering / opposition (English)'],['suffering_ta','ஆதாரமுள்ள துன்புறுத்தல் (தமிழ்)'],
           ['body_en','Story (English)'],['body_ta','கதை (தமிழ்)'],
           ['lesson_en','Spiritual lesson (English)'],['lesson_ta','ஆவிக்குரிய பாடம் (தமிழ்)'],
-          ['verse_reference','Bible verse reference']
+          ['verse_reference','Bible verse reference'],['image_url','Image URL (HTTPS; optional)']
         ].map(([field,label]) => <label key={field}>{label}<textarea required={field==='title_en'||field==='title_ta'} rows="3" value={form[field] || ''} onChange={event => update(field,event.target.value)}/></label>)}
         <label>Sources (JSON array with title and url)</label>
         <textarea rows="5" value={form.sources_text} onChange={event => update('sources_text',event.target.value)} placeholder='[{"title":"Source","url":"https://..."}]'/>
