@@ -36548,5 +36548,810 @@
     "explanation_en": "Wisdom says that those who seek her diligently will find her.",
     "explanation_ta": "ஞானம் தன்னைக் கவனமாய்த் தேடுகிறவர்கள் தன்னைக் கண்டடைவார்கள் என்று கூறுகிறது.",
     "published": false
+  },
+  {
+    "quiz_date": "2027-12-03",
+    "sort_order": 1,
+    "question_en": "Which warning did Jesus give Ephesus?",
+    "question_ta": "எபேசு சபைக்கு இயேசு கொடுத்த எச்சரிக்கை என்ன?",
+    "options_en": [
+      "It had left its first love",
+      "It denied the resurrection",
+      "It forgot the Sabbath",
+      "It rejected the prophets"
+    ],
+    "options_ta": [
+      "அது தன் ஆதிமுதலான அன்பை விட்டுவிட்டது",
+      "அது உயிர்த்தெழுதலை மறுத்தது",
+      "அது ஓய்வுநாளை மறந்தது",
+      "அது தீர்க்கதரிசிகளைப் புறக்கணித்தது"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Revelation 2:4-5",
+    "explanation_en": "Jesus called the church to remember, repent, and return to its first works.",
+    "explanation_ta": "நினைவுகூர்ந்து மனந்திரும்பி ஆதியில் செய்த கிரியைகளுக்குத் திரும்பும்படி இயேசு அழைத்தார்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-03",
+    "sort_order": 2,
+    "question_en": "What did Jesus say about Smyrna despite its poverty?",
+    "question_ta": "தரித்திரமாக இருந்தபோதிலும் சிமிர்னா சபையைக் குறித்து இயேசு என்ன கூறினார்?",
+    "options_en": [
+      "It was spiritually dead",
+      "It was rich",
+      "It had no faith",
+      "It had lost its crown"
+    ],
+    "options_ta": [
+      "அது ஆவிக்குரியவிதத்தில் செத்திருந்தது",
+      "அது ஐசுவரியமுள்ளதாயிருந்தது",
+      "அதற்கு விசுவாசம் இல்லை",
+      "அது தன் கிரீடத்தை இழந்தது"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Revelation 2:9",
+    "explanation_en": "The church was spiritually rich despite material poverty.",
+    "explanation_ta": "உலகப்பிரகாரமான தரித்திரத்திலும் அந்தச் சபை ஆவிக்குரிய செல்வமுள்ளதாயிருந்தது.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-03",
+    "sort_order": 3,
+    "question_en": "Which practice was linked to Balaam's teaching at Pergamum?",
+    "question_ta": "பெர்கமு சபைக்கான செய்தியில் பிலேயாமின் போதனையுடன் தொடர்புடையது எது?",
+    "options_en": [
+      "Building the temple",
+      "Leaving the country",
+      "Eating food sacrificed to idols and immorality",
+      "Stopping prayer"
+    ],
+    "options_ta": [
+      "ஆலயத்தைக் கட்டுதல்",
+      "தேசத்தைவிட்டு வெளியேறுதல்",
+      "விக்கிரகங்களுக்குப் படைத்தவற்றைப் புசித்தலும் வேசித்தனமும்",
+      "ஜெபிப்பதை நிறுத்துதல்"
+    ],
+    "correct_option": "C",
+    "bible_reference": "Revelation 2:14",
+    "explanation_en": "Balaam's influence led people into idolatry and immorality.",
+    "explanation_ta": "பிலேயாமின் செல்வாக்கு ஜனங்களை விக்கிரகாராதனைக்கும் வேசித்தனத்திற்கும் வழிநடத்தியது.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-03",
+    "sort_order": 4,
+    "question_en": "What promise is given to the one who overcomes in Thyatira?",
+    "question_ta": "தியத்தீரா சபையில் ஜெயங்கொள்ளுகிறவனுக்கு என்ன வாக்குத்தத்தம் கொடுக்கப்படுகிறது?",
+    "options_en": [
+      "A place among merchants",
+      "An earthly throne in Rome",
+      "A life without trials",
+      "Authority over the nations"
+    ],
+    "options_ta": [
+      "வியாபாரிகளுக்குள் ஓர் இடம்",
+      "ரோமாபுரியில் பூமிக்குரிய சிங்காசனம்",
+      "சோதனையில்லாத வாழ்க்கை",
+      "ஜாதிகள்மேல் அதிகாரம்"
+    ],
+    "correct_option": "D",
+    "bible_reference": "Revelation 2:26-27",
+    "explanation_en": "Jesus promises the overcomer a share in His rule.",
+    "explanation_ta": "ஜெயங்கொள்ளுகிறவனுக்கு தமது ஆளுகையில் பங்குகொடுக்க இயேசு வாக்குத்தத்தம் செய்கிறார்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-03",
+    "sort_order": 5,
+    "question_en": "What are the righteous compared to in Proverbs 28?",
+    "question_ta": "நீதிமான்கள் எதற்கு ஒப்பிடப்படுகிறார்கள் என்று நீதிமொழிகள் 28 கூறுகிறது?",
+    "options_en": [
+      "A lion",
+      "An eagle",
+      "A horse",
+      "A bear"
+    ],
+    "options_ta": [
+      "சிங்கம்",
+      "கழுகு",
+      "குதிரை",
+      "கரடி"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Proverbs 28:1",
+    "explanation_en": "The righteous are bold like a lion.",
+    "explanation_ta": "நீதிமான்கள் சிங்கத்தைப்போலத் துணிவுள்ளவர்களாயிருக்கிறார்கள்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-04",
+    "sort_order": 1,
+    "question_en": "How did God describe His care for Israel in Hosea 11?",
+    "question_ta": "ஓசியா 11-ல் இஸ்ரவேல்மேல் தமது பராமரிப்பை தேவன் எவ்வாறு விவரித்தார்?",
+    "options_en": [
+      "A king training soldiers",
+      "As a father teaching a child to walk",
+      "A merchant counting goods",
+      "A judge building a prison"
+    ],
+    "options_ta": [
+      "ஒரு ராஜா படைவீரர்களுக்குப் பயிற்சி அளிப்பதுபோல",
+      "ஒரு தகப்பன் தன் பிள்ளைக்குக் நடக்கக் கற்றுக்கொடுப்பதுபோல",
+      "ஒரு வியாபாரி பொருட்களைக் கணக்கிடுவதுபோல",
+      "ஒரு நியாயாதிபதி சிறைச்சாலையைக் கட்டுவதுபோல"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Hosea 11:1-4",
+    "explanation_en": "God portrayed His tender care like that of a loving parent.",
+    "explanation_ta": "அன்புள்ள பெற்றோரின் மென்மையான பராமரிப்பைப்போல தேவன் தமது அன்பை விளக்கினார்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-04",
+    "sort_order": 2,
+    "question_en": "From which country did God call His son?",
+    "question_ta": "தமது குமாரனை எந்த தேசத்திலிருந்து அழைத்ததாக தேவன் கூறினார்?",
+    "options_en": [
+      "Assyria",
+      "Babylon",
+      "Egypt",
+      "Moab"
+    ],
+    "options_ta": [
+      "அசீரியா",
+      "பாபிலோன்",
+      "எகிப்து",
+      "மோவாப்"
+    ],
+    "correct_option": "C",
+    "bible_reference": "Hosea 11:1",
+    "explanation_en": "God recalled calling Israel, His son, out of Egypt.",
+    "explanation_ta": "தமது குமாரனாகிய இஸ்ரவேலை எகிப்திலிருந்து அழைத்ததை தேவன் நினைவுகூர்ந்தார்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-04",
+    "sort_order": 3,
+    "question_en": "What did Jacob do when he was grown, according to Hosea?",
+    "question_ta": "ஓசியாவின்படி யாக்கோபு வளர்ந்தபோது என்ன செய்தான்?",
+    "options_en": [
+      "He became king of Egypt",
+      "He built the temple",
+      "He defeated Assyria",
+      "He wrestled with God and prevailed"
+    ],
+    "options_ta": [
+      "அவன் எகிப்தின் ராஜாவானான்",
+      "அவன் ஆலயத்தைக் கட்டினான்",
+      "அவன் அசீரியாவைத் தோற்கடித்தான்",
+      "அவன் தேவனோடு போராடி மேற்கொண்டான்"
+    ],
+    "correct_option": "D",
+    "bible_reference": "Hosea 12:3-4",
+    "explanation_en": "Hosea recalled Jacob's struggle and his encounter with God.",
+    "explanation_ta": "யாக்கோபின் போராட்டத்தையும் தேவனைச் சந்தித்ததையும் ஓசியா நினைவுகூருகிறார்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-04",
+    "sort_order": 4,
+    "question_en": "What did Jacob do at Bethel?",
+    "question_ta": "பெத்தேலில் யாக்கோபு என்ன செய்தான்?",
+    "options_en": [
+      "He found God and spoke with Him",
+      "He crowned a king",
+      "He built a ship",
+      "He divided the land"
+    ],
+    "options_ta": [
+      "அவன் தேவனைக் கண்டடைந்து அவரோடு பேசினான்",
+      "அவன் ஒரு ராஜாவுக்கு முடிசூட்டினான்",
+      "அவன் ஒரு கப்பலைக் கட்டினான்",
+      "அவன் தேசத்தைப் பிரித்தான்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Hosea 12:4",
+    "explanation_en": "At Bethel Jacob found God, and the LORD spoke with him.",
+    "explanation_ta": "பெத்தேலில் யாக்கோபு தேவனைக் கண்டடைந்தான்; அங்கே கர்த்தர் அவனோடு பேசினார்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-04",
+    "sort_order": 5,
+    "question_en": "What did dishonest merchants use?",
+    "question_ta": "நேர்மையற்ற வியாபாரிகள் எதைப் பயன்படுத்தினார்கள்?",
+    "options_en": [
+      "A broken net",
+      "A deceitful balance",
+      "A false trumpet",
+      "A hidden sword"
+    ],
+    "options_ta": [
+      "உடைந்த வலை",
+      "வஞ்சகமான தராசு",
+      "பொய்யான எக்காளம்",
+      "மறைக்கப்பட்ட பட்டயம்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Hosea 12:7",
+    "explanation_en": "Hosea condemned merchants who used dishonest scales.",
+    "explanation_ta": "வஞ்சகமான தராசைப் பயன்படுத்திய வியாபாரிகளை ஓசியா கண்டித்தார்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-05",
+    "sort_order": 1,
+    "question_en": "What did Jesus say about Sardis?",
+    "question_ta": "சர்தை சபையைக் குறித்து இயேசு என்ன கூறினார்?",
+    "options_en": [
+      "It was the richest church",
+      "It needed no repentance",
+      "It had a reputation for being alive but was dead",
+      "It had kept every command perfectly"
+    ],
+    "options_ta": [
+      "அது மிகவும் செல்வந்தமான சபை",
+      "அது மனந்திரும்பத் தேவையில்லாத சபை",
+      "உயிருள்ளதென்று பெயர்கொண்டிருந்தும் செத்ததாயிருந்தது",
+      "அது எல்லாக் கட்டளைகளையும் பூரணமாகக் கைக்கொண்டது"
+    ],
+    "correct_option": "C",
+    "bible_reference": "Revelation 3:1-2",
+    "explanation_en": "Jesus urged Sardis to wake up and strengthen what remained.",
+    "explanation_ta": "விழித்துக்கொண்டு மீதியானவற்றை ஸ்திரப்படுத்தும்படி இயேசு அழைத்தார்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-05",
+    "sort_order": 2,
+    "question_en": "What did Jesus set before Philadelphia?",
+    "question_ta": "பிலதெல்பியா சபைக்கு முன்பாக இயேசு எதை வைத்தார்?",
+    "options_en": [
+      "A closed gate",
+      "A crown taken away",
+      "A new temple to build",
+      "An open door no one could shut"
+    ],
+    "options_ta": [
+      "மூடப்பட்ட வாசல்",
+      "எடுக்கப்பட்ட கிரீடம்",
+      "கட்டுவதற்கான புதிய ஆலயம்",
+      "ஒருவனும் பூட்டக்கூடாத திறந்த வாசல்"
+    ],
+    "correct_option": "D",
+    "bible_reference": "Revelation 3:7-8",
+    "explanation_en": "Jesus set an open door before the faithful church.",
+    "explanation_ta": "உண்மையுள்ள சபைக்கு முன்பாக இயேசு திறந்த வாசலை வைத்தார்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-05",
+    "sort_order": 3,
+    "question_en": "How did Jesus describe Laodicea?",
+    "question_ta": "லவோதிக்கேயா சபையை இயேசு எவ்வாறு விவரித்தார்?",
+    "options_en": [
+      "Lukewarm",
+      "Cold",
+      "Hot",
+      "Completely asleep"
+    ],
+    "options_ta": [
+      "வெதுவெதுப்பானது",
+      "குளிர்ந்தது",
+      "அனலானது",
+      "முற்றிலும் தூங்கிக்கொண்டிருந்தது"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Revelation 3:15-16",
+    "explanation_en": "Jesus warned the church because it was neither cold nor hot.",
+    "explanation_ta": "அந்தச் சபை குளிர்ந்ததுமல்ல அனலானதுமல்ல என்பதால் இயேசு எச்சரித்தார்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-05",
+    "sort_order": 4,
+    "question_en": "What did God invite Israel to do in Hosea 14?",
+    "question_ta": "ஓசியா 14-ல் இஸ்ரவேலை தேவன் என்ன செய்யும்படி அழைத்தார்?",
+    "options_en": [
+      "Trust in Egypt",
+      "Return to the LORD",
+      "Build an idol altar",
+      "Hide from the prophets"
+    ],
+    "options_ta": [
+      "எகிப்தை நம்புதல்",
+      "கர்த்தரிடத்தில் திரும்பிவருதல்",
+      "விக்கிரக பலிபீடத்தைக் கட்டுதல்",
+      "தீர்க்கதரிசிகளிடமிருந்து மறைதல்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Hosea 14:1-2",
+    "explanation_en": "God invited Israel to return with words of repentance.",
+    "explanation_ta": "மனந்திரும்புகிற வார்த்தைகளோடு திரும்பிவரும்படி தேவன் இஸ்ரவேலை அழைத்தார்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-05",
+    "sort_order": 5,
+    "question_en": "What does Proverbs say fear of people brings?",
+    "question_ta": "மனுஷருக்குப் பயப்படுதல் எதைக் கொண்டுவரும் என்று நீதிமொழிகள் கூறுகிறது?",
+    "options_en": [
+      "Wisdom",
+      "Long life",
+      "A snare",
+      "Riches"
+    ],
+    "options_ta": [
+      "ஞானம்",
+      "நீண்ட ஆயுள்",
+      "கண்ணி",
+      "செல்வம்"
+    ],
+    "correct_option": "C",
+    "bible_reference": "Proverbs 29:25",
+    "explanation_en": "Fear of people traps a person, but trust in the LORD brings safety.",
+    "explanation_ta": "மனுஷருக்குப் பயப்படுதல் கண்ணியாகும்; கர்த்தரை நம்புகிறவன் பாதுகாப்பாயிருப்பான்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-06",
+    "sort_order": 1,
+    "question_en": "What surrounded the throne John saw?",
+    "question_ta": "யோவான் கண்ட சிங்காசனத்தைச் சுற்றி என்ன இருந்தது?",
+    "options_en": [
+      "A wall of fire",
+      "A sea of sand",
+      "A golden mountain",
+      "A rainbow like an emerald"
+    ],
+    "options_ta": [
+      "அக்கினி மதில்",
+      "மணல் கடல்",
+      "பொன் மலை",
+      "மரகதம்போல் தோன்றிய வானவில்"
+    ],
+    "correct_option": "D",
+    "bible_reference": "Revelation 4:3",
+    "explanation_en": "John saw an emerald-like rainbow around the throne.",
+    "explanation_ta": "சிங்காசனத்தைச் சுற்றி மரகதம்போல் தோன்றிய வானவில்லை யோவான் கண்டார்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-06",
+    "sort_order": 2,
+    "question_en": "What did the four living creatures continually say?",
+    "question_ta": "நான்கு ஜீவன்களும் இடைவிடாமல் என்ன கூறின?",
+    "options_en": [
+      "Holy, holy, holy, Lord God Almighty",
+      "Peace to all nations",
+      "The temple is finished",
+      "The king has returned"
+    ],
+    "options_ta": [
+      "சர்வவல்லமையுள்ள கர்த்தராகிய தேவன் பரிசுத்தர், பரிசுத்தர், பரிசுத்தர்",
+      "எல்லா ஜாதிகளுக்கும் சமாதானம்",
+      "ஆலயம் முடிக்கப்பட்டது",
+      "ராஜா திரும்பிவந்தார்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Revelation 4:8",
+    "explanation_en": "The living creatures praised God's holiness without ceasing.",
+    "explanation_ta": "ஜீவன்கள் தேவனுடைய பரிசுத்தத்தை இடைவிடாமல் துதித்தன.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-06",
+    "sort_order": 3,
+    "question_en": "What did the twenty-four elders do before the throne?",
+    "question_ta": "சிங்காசனத்திற்கு முன்பாக இருபத்துநான்கு மூப்பர்கள் என்ன செய்தார்கள்?",
+    "options_en": [
+      "They left the throne room",
+      "They cast their crowns before it",
+      "They opened the scroll",
+      "They sounded trumpets"
+    ],
+    "options_ta": [
+      "அவர்கள் சிங்காசன அறையைவிட்டு வெளியேறினார்கள்",
+      "தங்கள் கிரீடங்களைச் சிங்காசனத்திற்கு முன்பாக எறிந்தார்கள்",
+      "அவர்கள் சுருளைத் திறந்தார்கள்",
+      "அவர்கள் எக்காளங்களை ஊதினார்கள்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Revelation 4:10-11",
+    "explanation_en": "The elders worshipped God and laid their crowns before Him.",
+    "explanation_ta": "மூப்பர்கள் தேவனைத் தொழுது தங்கள் கிரீடங்களை அவருக்கு முன்பாக வைத்தார்கள்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-06",
+    "sort_order": 4,
+    "question_en": "What did Joel tell people to do instead of merely tearing clothes?",
+    "question_ta": "வஸ்திரங்களைக் கிழிப்பதற்குப் பதிலாக என்ன செய்யும்படி யோவேல் கூறினார்?",
+    "options_en": [
+      "Build a tower",
+      "Offer silver",
+      "Rend their hearts and return to God",
+      "Leave the land"
+    ],
+    "options_ta": [
+      "ஒரு கோபுரத்தைக் கட்டுதல்",
+      "வெள்ளியைச் செலுத்துதல்",
+      "இருதயங்களைக் கிழித்து தேவனிடத்தில் திரும்புதல்",
+      "தேசத்தைவிட்டு வெளியேறுதல்"
+    ],
+    "correct_option": "C",
+    "bible_reference": "Joel 2:12-13",
+    "explanation_en": "God desires sincere repentance of the heart, not outward display alone.",
+    "explanation_ta": "வெளிப்புறச் செயலைமட்டும் அல்ல, இருதயத்தின் உண்மையான மனந்திரும்புதலையே தேவன் விரும்புகிறார்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-06",
+    "sort_order": 5,
+    "question_en": "Upon whom did God promise to pour out His Spirit?",
+    "question_ta": "யார்மேல் தமது ஆவியை ஊற்றுவதாக தேவன் வாக்குத்தத்தம் செய்தார்?",
+    "options_en": [
+      "Only kings",
+      "Only priests",
+      "Only the elderly",
+      "All people"
+    ],
+    "options_ta": [
+      "ராஜாக்கள்மேல் மட்டும்",
+      "ஆசாரியர்கள்மேல் மட்டும்",
+      "முதியவர்கள்மேல் மட்டும்",
+      "மாம்சமான யாவர்மேலும்"
+    ],
+    "correct_option": "D",
+    "bible_reference": "Joel 2:28-29",
+    "explanation_en": "God promised His Spirit on all people, including sons, daughters, and servants.",
+    "explanation_ta": "குமாரரும் குமாரத்திகளும் ஊழியக்காரரும் உட்பட மாம்சமான யாவர்மேலும் தமது ஆவியை ஊற்றுவதாக தேவன் வாக்குத்தத்தம் செய்தார்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-07",
+    "sort_order": 1,
+    "question_en": "Where would the nations be gathered for judgment?",
+    "question_ta": "நியாயத்தீர்ப்புக்காக ஜாதிகள் எங்கே கூட்டப்படுவார்கள்?",
+    "options_en": [
+      "The valley of Jehoshaphat",
+      "The valley of Egypt",
+      "Mount Sinai",
+      "Jericho"
+    ],
+    "options_ta": [
+      "யெகோசாபாத் பள்ளத்தாக்கு",
+      "எகிப்தின் பள்ளத்தாக்கு",
+      "சீனாய் மலை",
+      "எரிகோ"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Joel 3:2",
+    "explanation_en": "Joel describes the nations gathered there for God's judgment.",
+    "explanation_ta": "தேவனுடைய நியாயத்தீர்ப்புக்காக ஜாதிகள் அங்கே கூட்டப்படுவார்கள் என்று யோவேல் கூறுகிறார்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-07",
+    "sort_order": 2,
+    "question_en": "What should the weak say, according to Joel?",
+    "question_ta": "பலவீனமானவன் என்ன சொல்லவேண்டும் என்று யோவேல் கூறுகிறார்?",
+    "options_en": [
+      "I am forgotten",
+      "I am strong",
+      "I am alone",
+      "I am defeated"
+    ],
+    "options_ta": [
+      "நான் மறக்கப்பட்டவன்",
+      "நான் பலமுள்ளவன்",
+      "நான் தனிமையானவன்",
+      "நான் தோற்கடிக்கப்பட்டவன்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Joel 3:10",
+    "explanation_en": "Joel calls even the weak to say, “I am strong.”",
+    "explanation_ta": "பலவீனமானவனும் “நான் பலமுள்ளவன்” என்று சொல்லும்படி யோவேல் அழைக்கிறார்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-07",
+    "sort_order": 3,
+    "question_en": "What judgment was announced against Damascus?",
+    "question_ta": "தமஸ்குவுக்கு விரோதமாக என்ன நியாயத்தீர்ப்பு அறிவிக்கப்பட்டது?",
+    "options_en": [
+      "Its walls would become a garden",
+      "Its king would rule Israel",
+      "Its palaces would be burned",
+      "Its river would turn to gold"
+    ],
+    "options_ta": [
+      "அதன் மதில்கள் தோட்டமாகும்",
+      "அதன் ராஜா இஸ்ரவேலை ஆள்வான்",
+      "அதன் அரண்மனைகள் அக்கினியால் அழிக்கப்படும்",
+      "அதன் நதி பொன்னாக மாறும்"
+    ],
+    "correct_option": "C",
+    "bible_reference": "Amos 1:4-5",
+    "explanation_en": "The LORD announced judgment on Damascus for its cruelty toward Gilead.",
+    "explanation_ta": "கீலேயாத்தின்மேல் செய்த கொடுமைக்காக தமஸ்குவுக்கு விரோதமாக கர்த்தர் நியாயத்தீர்ப்பை அறிவித்தார்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-07",
+    "sort_order": 4,
+    "question_en": "What did the LORD condemn Gaza for?",
+    "question_ta": "காசாவை கர்த்தர் எதற்காகக் கண்டித்தார்?",
+    "options_en": [
+      "Refusing to plant vineyards",
+      "Building a tower",
+      "Destroying Jerusalem's temple",
+      "Taking whole communities into captivity"
+    ],
+    "options_ta": [
+      "திராட்சத்தோட்டங்களை நட மறுத்ததற்காக",
+      "கோபுரத்தைக் கட்டியதற்காக",
+      "எருசலேம் ஆலயத்தை அழித்ததற்காக",
+      "முழு ஜனக்கூட்டங்களையும் சிறைபிடித்துச் சென்றதற்காக"
+    ],
+    "correct_option": "D",
+    "bible_reference": "Amos 1:6-7",
+    "explanation_en": "The LORD condemned Gaza for carrying away whole communities.",
+    "explanation_ta": "முழு ஜனக்கூட்டங்களையும் சிறைபிடித்துச் சென்றதற்காக கர்த்தர் காசாவைக் கண்டித்தார்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-07",
+    "sort_order": 5,
+    "question_en": "Who was worthy to open the sealed scroll?",
+    "question_ta": "முத்திரிக்கப்பட்ட சுருளைத் திறக்கப் பாத்திரராகக் காணப்பட்டவர் யார்?",
+    "options_en": [
+      "The Lamb who had been slain",
+      "One of the elders",
+      "The Roman emperor",
+      "The prophet Amos"
+    ],
+    "options_ta": [
+      "அடிக்கப்பட்ட ஆட்டுக்குட்டியானவர்",
+      "மூப்பர்களில் ஒருவர்",
+      "ரோமப் பேரரசர்",
+      "ஆமோஸ் தீர்க்கதரிசி"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Revelation 5:5-9",
+    "explanation_en": "The Lamb was worthy because He was slain and redeemed people for God.",
+    "explanation_ta": "அவர் அடிக்கப்பட்டு தமது இரத்தத்தினால் ஜனங்களை தேவனுக்கென்று மீட்டதால் ஆட்டுக்குட்டியானவர் பாத்திரராயிருந்தார்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-08",
+    "sort_order": 1,
+    "question_en": "What did the Lamb's seven horns and seven eyes represent?",
+    "question_ta": "ஆட்டுக்குட்டியானவருடைய ஏழு கொம்புகளும் ஏழு கண்களும் எவற்றைக் குறித்தன?",
+    "options_en": [
+      "Seven earthly kingdoms",
+      "The seven Spirits of God sent into all the earth",
+      "Seven books and prophets",
+      "Seven rivers in heaven"
+    ],
+    "options_ta": [
+      "ஏழு பூமிக்குரிய ராஜ்யங்கள்",
+      "பூமியெங்கும் அனுப்பப்பட்ட தேவனுடைய ஏழு ஆவிகள்",
+      "ஏழு புத்தகங்களும் தீர்க்கதரிசிகளும்",
+      "பரலோகத்திலுள்ள ஏழு நதிகள்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Revelation 5:6",
+    "explanation_en": "The vision identifies the seven eyes with God's seven Spirits sent throughout the earth.",
+    "explanation_ta": "பூமியெங்கும் அனுப்பப்பட்ட தேவனுடைய ஏழு ஆவிகளே அந்த ஏழு கண்கள் என்று தரிசனம் அடையாளப்படுத்துகிறது.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-08",
+    "sort_order": 2,
+    "question_en": "From whom had the Lamb redeemed people for God?",
+    "question_ta": "ஆட்டுக்குட்டியானவர் யாரிடமிருந்து ஜனங்களை தேவனுக்கென்று மீட்டார்?",
+    "options_en": [
+      "One nation only",
+      "Priests only",
+      "Every tribe, language, people, and nation",
+      "The wealthy only"
+    ],
+    "options_ta": [
+      "ஒரே ஜாதியிலிருந்து மட்டும்",
+      "ஆசாரியர்களிடமிருந்து மட்டும்",
+      "சகல கோத்திரம், பாஷை, ஜனக்கூட்டம், ஜாதிகளிலிருந்தும்",
+      "செல்வந்தர்களிடமிருந்து மட்டும்"
+    ],
+    "correct_option": "C",
+    "bible_reference": "Revelation 5:9",
+    "explanation_en": "Christ's redemption reaches people from every people group and nation.",
+    "explanation_ta": "கிறிஸ்துவின் மீட்பு சகல ஜனக்கூட்டங்களையும் ஜாதிகளையும் சேர்ந்த மக்களை அடைகிறது.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-08",
+    "sort_order": 3,
+    "question_en": "Why was Moab judged in Amos 2?",
+    "question_ta": "ஆமோஸ் 2-ல் மோவாப் எதற்காக நியாயந்தீர்க்கப்பட்டது?",
+    "options_en": [
+      "It built a high tower",
+      "It refused to plant vineyards",
+      "It destroyed Jerusalem's temple",
+      "It burned the bones of Edom's king to lime"
+    ],
+    "options_ta": [
+      "உயரமான கோபுரத்தைக் கட்டியதற்காக",
+      "திராட்சத்தோட்டங்களை நட மறுத்ததற்காக",
+      "எருசலேம் ஆலயத்தை அழித்ததற்காக",
+      "ஏதோமின் ராஜாவின் எலும்புகளைச் சுண்ணாம்பாக்கும்படி சுட்டதற்காக"
+    ],
+    "correct_option": "D",
+    "bible_reference": "Amos 2:1",
+    "explanation_en": "Moab was judged for desecrating the bones of Edom's king.",
+    "explanation_ta": "ஏதோமின் ராஜாவின் எலும்புகளை அவமதித்ததற்காக மோவாப் நியாயந்தீர்க்கப்பட்டது.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-08",
+    "sort_order": 4,
+    "question_en": "What did Israel sell the righteous for?",
+    "question_ta": "நீதிமான்களை எதற்காக இஸ்ரவேலர் விற்றார்கள்?",
+    "options_en": [
+      "Silver",
+      "A loaf of bread",
+      "A royal horse",
+      "A field"
+    ],
+    "options_ta": [
+      "வெள்ளி",
+      "ஒரு அப்பத்துண்டு",
+      "ராஜாவின் குதிரை",
+      "ஒரு வயல்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Amos 2:6",
+    "explanation_en": "Amos condemned Israel for selling the righteous for silver.",
+    "explanation_ta": "வெள்ளிக்காக நீதிமான்களை விற்றதற்காக ஆமோஸ் இஸ்ரவேலைக் கண்டித்தார்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-08",
+    "sort_order": 5,
+    "question_en": "What did the opening of the second seal reveal?",
+    "question_ta": "இரண்டாம் முத்திரை திறக்கப்பட்டபோது என்ன வெளிப்பட்டது?",
+    "options_en": [
+      "A white horse",
+      "A red horse",
+      "A black horse",
+      "A pale horse"
+    ],
+    "options_ta": [
+      "வெள்ளைக் குதிரை",
+      "சிவப்புக் குதிரை",
+      "கருங்குதிரை",
+      "வெளிறிய குதிரை"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Revelation 6:3-4",
+    "explanation_en": "The second seal revealed a red horse whose rider took peace from the earth.",
+    "explanation_ta": "இரண்டாம் முத்திரை சிவப்புக் குதிரையை வெளிப்படுத்தியது; அதன் மேல் ஏறியவன் பூமியிலிருந்து சமாதானத்தை எடுத்தான்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-09",
+    "sort_order": 1,
+    "question_en": "What did the souls under the altar ask God?",
+    "question_ta": "பலிபீடத்தின் கீழிருந்த ஆத்துமாக்கள் தேவனிடம் என்ன கேட்டார்கள்?",
+    "options_en": [
+      "When they could return to earth",
+      "Where the temple was built",
+      "How long until He judged and avenged their blood",
+      "Who would become king"
+    ],
+    "options_ta": [
+      "தாங்கள் எப்போது பூமிக்குத் திரும்பலாம் என்று",
+      "ஆலயம் எங்கே கட்டப்பட்டது என்று",
+      "அவர் எதுவரை நியாயந்தீர்த்து தங்கள் இரத்தத்திற்குப் பழிவாங்குவார் என்று",
+      "யார் ராஜாவாவார் என்று"
+    ],
+    "correct_option": "C",
+    "bible_reference": "Revelation 6:9-10",
+    "explanation_en": "They cried out for God's righteous judgment and justice.",
+    "explanation_ta": "தேவனுடைய நீதியான நியாயத்தீர்ப்பும் நீதியும் வெளிப்படவேண்டும் என்று அவர்கள் கூப்பிட்டார்கள்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-09",
+    "sort_order": 2,
+    "question_en": "What invitation did Amos give Israel so they might live?",
+    "question_ta": "இஸ்ரவேலர் பிழைத்திருக்கும்படி ஆமோஸ் என்ன அழைப்பு கொடுத்தார்?",
+    "options_en": [
+      "Seek the king",
+      "Seek Egypt",
+      "Seek wealth",
+      "Seek the LORD"
+    ],
+    "options_ta": [
+      "ராஜாவைத் தேடுங்கள்",
+      "எகிப்தைத் தேடுங்கள்",
+      "செல்வத்தைத் தேடுங்கள்",
+      "கர்த்தரைத் தேடுங்கள்"
+    ],
+    "correct_option": "D",
+    "bible_reference": "Amos 5:4-6",
+    "explanation_en": "The LORD called Israel to seek Him and live.",
+    "explanation_ta": "தம்மைத் தேடி பிழைக்கும்படி கர்த்தர் இஸ்ரவேலை அழைத்தார்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-09",
+    "sort_order": 3,
+    "question_en": "What did the LORD desire to roll down like waters?",
+    "question_ta": "தண்ணீரைப்போல புரண்டுவரவேண்டும் என்று கர்த்தர் விரும்பியது எது?",
+    "options_en": [
+      "Justice",
+      "Gold and silver",
+      "Military strength",
+      "National fame"
+    ],
+    "options_ta": [
+      "நியாயம்",
+      "பொன்னும் வெள்ளியும்",
+      "இராணுவ வல்லமை",
+      "தேசப் புகழ்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Amos 5:24",
+    "explanation_en": "God desired justice like waters and righteousness like a mighty stream.",
+    "explanation_ta": "நியாயம் தண்ணீரைப்போலவும் நீதி வலுமையான ஆற்றைப்போலவும் புரண்டுவரவேண்டும் என்று தேவன் விரும்பினார்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-09",
+    "sort_order": 4,
+    "question_en": "How is the excellent woman described in Proverbs 31?",
+    "question_ta": "நீதிமொழிகள் 31-ல் குணசாலியான ஸ்திரீ எவ்வாறு விவரிக்கப்படுகிறாள்?",
+    "options_en": [
+      "Seeking only public praise",
+      "Clothed with strength and honour",
+      "Fearing every future day",
+      "Speaking without wisdom"
+    ],
+    "options_ta": [
+      "பொதுப் புகழைமட்டும் நாடுகிறாள்",
+      "பெலத்தினாலும் கனத்தினாலும் உடையணிந்திருக்கிறாள்",
+      "எதிர்காலத்தின் ஒவ்வொரு நாளுக்கும் பயப்படுகிறாள்",
+      "ஞானமில்லாமல் பேசுகிறாள்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Proverbs 31:25-26",
+    "explanation_en": "She is clothed with strength and honour and speaks with wisdom.",
+    "explanation_ta": "அவள் பெலத்தினாலும் கனத்தினாலும் உடையணிந்திருக்கிறாள்; ஞானத்தோடு பேசுகிறாள்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-09",
+    "sort_order": 5,
+    "question_en": "What happened when the sixth seal was opened?",
+    "question_ta": "ஆறாம் முத்திரை திறக்கப்பட்டபோது என்ன நடந்தது?",
+    "options_en": [
+      "The sea dried up",
+      "The temple disappeared",
+      "The sun became black and the moon like blood",
+      "The stars became angels"
+    ],
+    "options_ta": [
+      "கடல் வற்றிப்போனது",
+      "ஆலயம் மறைந்துபோனது",
+      "சூரியன் கறுப்பாகவும் சந்திரன் இரத்தம்போலவும் ஆனது",
+      "நட்சத்திரங்கள் தூதர்களாயின"
+    ],
+    "correct_option": "C",
+    "bible_reference": "Revelation 6:12-14",
+    "explanation_en": "The sixth seal describes great cosmic signs, including the darkened sun and blood-like moon.",
+    "explanation_ta": "ஆறாம் முத்திரை சூரியன் கறுப்பாவதும் சந்திரன் இரத்தம்போலாவதும் போன்ற பெரிய வான அடையாளங்களை விவரிக்கிறது.",
+    "published": false
   }
 ]
