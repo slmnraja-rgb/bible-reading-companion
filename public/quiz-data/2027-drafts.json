@@ -38963,5 +38963,925 @@
     "explanation_en": "The Lord promised to return to Jerusalem with mercies and that His house would be built there.",
     "explanation_ta": "கர்த்தர் இரக்கத்தோடு எருசலேமுக்குத் திரும்பி அங்கே தமது ஆலயம் கட்டப்படும் என்று வாக்குக்கொடுத்தார்.",
     "published": false
+  },
+  {
+    "quiz_date": "2027-12-24",
+    "sort_order": 1,
+    "question_en": "What did the woman in Revelation 17 ride?",
+    "question_ta": "வெளிப்படுத்தின விசேஷம் 17-ல் அந்த ஸ்திரீ எதின்மேல் ஏறியிருந்தாள்?",
+    "options_en": [
+      "A scarlet beast",
+      "A white horse",
+      "A chariot of fire",
+      "A great ship"
+    ],
+    "options_ta": [
+      "சிவப்புநிறமுள்ள மிருகத்தின்மேல்",
+      "வெள்ளைக் குதிரையின்மேல்",
+      "அக்கினி இரதத்தின்மேல்",
+      "பெரிய கப்பலின்மேல்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Revelation 17:3",
+    "explanation_en": "John saw the woman sitting on a scarlet-coloured beast.",
+    "explanation_ta": "ஸ்திரீ சிவப்புநிறமுள்ள மிருகத்தின்மேல் உட்கார்ந்திருப்பதை யோவான் கண்டார்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-24",
+    "sort_order": 2,
+    "question_en": "What name was written on the woman's forehead?",
+    "question_ta": "அந்த ஸ்திரீயின் நெற்றியில் என்ன பெயர் எழுதப்பட்டிருந்தது?",
+    "options_en": [
+      "Faithful Witness",
+      "Mystery, Babylon the Great",
+      "New Jerusalem",
+      "The Holy City"
+    ],
+    "options_ta": [
+      "உண்மையுள்ள சாட்சி",
+      "இரகசியம், மகா பாபிலோன்",
+      "புதிய எருசலேம்",
+      "பரிசுத்த நகரம்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Revelation 17:5",
+    "explanation_en": "The forehead bore the name Mystery, Babylon the Great.",
+    "explanation_ta": "அவளுடைய நெற்றியில் இரகசியம், மகா பாபிலோன் என்ற பெயர் எழுதப்பட்டிருந்தது.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-24",
+    "sort_order": 3,
+    "question_en": "What did Zechariah see in the vision of the high priest Joshua?",
+    "question_ta": "பிரதான ஆசாரியனாகிய யோசுவாவைக் குறித்த தரிசனத்தில் சகரியா எதைக் கண்டார்?",
+    "options_en": [
+      "Joshua in filthy garments",
+      "Joshua riding a horse",
+      "Joshua carrying the ark",
+      "Joshua building a wall"
+    ],
+    "options_ta": [
+      "அசுத்தமான வஸ்திரம் தரித்த யோசுவாவை",
+      "குதிரையின்மேல் ஏறிய யோசுவாவை",
+      "பெட்டியைச் சுமந்த யோசுவாவை",
+      "மதிலைக் கட்டிய யோசுவாவை"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Zechariah 3:3-5",
+    "explanation_en": "Joshua stood before the angel in filthy garments, and God provided clean garments.",
+    "explanation_ta": "யோசுவா தூதனுக்கு முன்பாக அசுத்தமான வஸ்திரத்தோடு நின்றார்; தேவன் அவருக்குச் சுத்தமான வஸ்திரங்களைக் கொடுத்தார்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-24",
+    "sort_order": 4,
+    "question_en": "What did the angel say would remove Joshua's iniquity?",
+    "question_ta": "யோசுவாவின் அக்கிரமத்தை நீக்குவது எது என்று தூதன் கூறினார்?",
+    "options_en": [
+      "A costly offering",
+      "A journey to Babylon",
+      "The removal of his filthy garments",
+      "A golden crown"
+    ],
+    "options_ta": [
+      "விலையுயர்ந்த காணிக்கை",
+      "பாபிலோனுக்குப் பயணம்",
+      "அவருடைய அசுத்தமான வஸ்திரங்களை அகற்றுதல்",
+      "பொற்கிரீடம்"
+    ],
+    "correct_option": "C",
+    "bible_reference": "Zechariah 3:4",
+    "explanation_en": "The filthy garments were removed as a sign that his iniquity had been taken away.",
+    "explanation_ta": "அவருடைய அக்கிரமம் நீக்கப்பட்டதற்கு அடையாளமாக அசுத்தமான வஸ்திரங்கள் அகற்றப்பட்டன.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-24",
+    "sort_order": 5,
+    "question_en": "What does Ecclesiastes say about keeping a king's command?",
+    "question_ta": "ராஜாவின் கட்டளையைக் கைக்கொள்வதைக் குறித்து பிரசங்கி என்ன கூறுகிறது?",
+    "options_en": [
+      "Because of the oath to God",
+      "Only when people are watching",
+      "Only when it is profitable",
+      "It is never necessary"
+    ],
+    "options_ta": [
+      "தேவனுக்குமுன் செய்த ஆணையினிமித்தம்",
+      "மக்கள் பார்த்துக்கொண்டிருக்கும்போது மட்டுமே",
+      "லாபம் கிடைக்கும்போது மட்டுமே",
+      "அது ஒருபோதும் அவசியமில்லை"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Ecclesiastes 8:2",
+    "explanation_en": "Ecclesiastes advises obedience to the king's command because of the oath made before God.",
+    "explanation_ta": "தேவனுக்குமுன் செய்த ஆணையினிமித்தம் ராஜாவின் கட்டளையைக் கைக்கொள்ளும்படி பிரசங்கி அறிவுறுத்துகிறது.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-25",
+    "sort_order": 1,
+    "question_en": "What did Zechariah see in the vision of the golden lampstand?",
+    "question_ta": "பொன் குத்துவிளக்கைக் குறித்த தரிசனத்தில் சகரியா எதைக் கண்டார்?",
+    "options_en": [
+      "A golden lampstand with a bowl and seven lamps",
+      "A silver altar",
+      "A bronze serpent",
+      "A stone throne"
+    ],
+    "options_ta": [
+      "கிண்ணமும் ஏழு விளக்குகளும் உடைய பொன் குத்துவிளக்கை",
+      "வெள்ளிப் பலிபீடத்தை",
+      "வெண்கலச் சர்ப்பத்தை",
+      "கல் சிங்காசனத்தை"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Zechariah 4:2-3",
+    "explanation_en": "The vision showed a golden lampstand supplied with oil.",
+    "explanation_ta": "எண்ணெய் அளிக்கப்படும் பொன் குத்துவிளக்கை அந்தத் தரிசனம் காட்டியது.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-25",
+    "sort_order": 2,
+    "question_en": "What does Zechariah 4:6 say God's work is accomplished by?",
+    "question_ta": "தேவனுடைய கிரியை எதினால் நிறைவேறும் என்று சகரியா 4:6 கூறுகிறது?",
+    "options_en": [
+      "Human strength alone",
+      "Might and military power",
+      "God's Spirit",
+      "Political influence"
+    ],
+    "options_ta": [
+      "மனித பெலத்தினால் மட்டுமே",
+      "இராணுவ வல்லமையினால்",
+      "தேவனுடைய ஆவியினால்",
+      "அரசியல் செல்வாக்கினால்"
+    ],
+    "correct_option": "C",
+    "bible_reference": "Zechariah 4:6",
+    "explanation_en": "The Lord says His work is accomplished by His Spirit, not by human might.",
+    "explanation_ta": "மனித பெலத்தினாலும் வல்லமையினாலும் அல்ல, தேவனுடைய ஆவியினாலேயே கிரியை நிறைவேறும் என்று கர்த்தர் கூறுகிறார்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-25",
+    "sort_order": 3,
+    "question_en": "What was written on the flying scroll?",
+    "question_ta": "பறக்கும் சுருளில் என்ன எழுதப்பட்டிருந்தது?",
+    "options_en": [
+      "A blessing for every nation",
+      "A curse going out over the land",
+      "The names of the twelve tribes",
+      "A song of victory"
+    ],
+    "options_ta": [
+      "ஒவ்வொரு ஜாதிக்கும் ஆசீர்வாதம்",
+      "தேசமெங்கும் புறப்பட்டுப்போகும் சாபம்",
+      "பன்னிரண்டு கோத்திரங்களின் பெயர்கள்",
+      "ஜெயத்தின் பாடல்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Zechariah 5:1-3",
+    "explanation_en": "The flying scroll represented a curse going out over the whole land.",
+    "explanation_ta": "பறக்கும் சுருள் தேசமெங்கும் புறப்பட்டுப்போகும் சாபத்தைக் குறித்தது.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-25",
+    "sort_order": 4,
+    "question_en": "What did the woman in the ephah basket represent in Zechariah's vision?",
+    "question_ta": "சகரியாவின் தரிசனத்தில் மரக்காலுக்குள் இருந்த ஸ்திரீ எதைக் குறித்தாள்?",
+    "options_en": [
+      "Wickedness",
+      "Wisdom",
+      "Jerusalem",
+      "The harvest"
+    ],
+    "options_ta": [
+      "துன்மார்க்கம்",
+      "ஞானம்",
+      "எருசலேம்",
+      "அறுவடை"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Zechariah 5:7-8",
+    "explanation_en": "The angel identified the woman as Wickedness.",
+    "explanation_ta": "அந்த ஸ்திரீ துன்மார்க்கம் என்று தூதன் விளக்கினார்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-25",
+    "sort_order": 5,
+    "question_en": "What did Zechariah say the Lord of hosts would do for His people?",
+    "question_ta": "தமது ஜனங்களுக்காக சேனைகளின் கர்த்தர் என்ன செய்வார் என்று சகரியா கூறினார்?",
+    "options_en": [
+      "Scatter them forever",
+      "Gather and save them",
+      "Make them servants of Egypt",
+      "Forget their covenant"
+    ],
+    "options_ta": [
+      "அவர்களை என்றென்றும் சிதறடிப்பார்",
+      "அவர்களைக் கூட்டிச்சேர்த்து இரட்சிப்பார்",
+      "அவர்களை எகிப்தின் அடிமைகளாக்குவார்",
+      "அவருடைய உடன்படிக்கையை மறந்துவிடுவார்"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Zechariah 8:7-8",
+    "explanation_en": "God promised to save His people and bring them back.",
+    "explanation_ta": "தேவன் தமது ஜனங்களை இரட்சித்து அவர்களைத் திரும்பக் கொண்டுவருவதாக வாக்குக்கொடுத்தார்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-26",
+    "sort_order": 1,
+    "question_en": "What happened to Babylon in Revelation 18?",
+    "question_ta": "வெளிப்படுத்தின விசேஷம் 18-ல் பாபிலோனுக்கு என்ன நேரிட்டது?",
+    "options_en": [
+      "It became a holy city",
+      "It fell",
+      "It ruled forever",
+      "It was rebuilt by the kings"
+    ],
+    "options_ta": [
+      "அது பரிசுத்த நகரமானது",
+      "அது விழுந்தது",
+      "அது என்றென்றும் ஆட்சி செய்தது",
+      "ராஜாக்களால் மறுபடியும் கட்டப்பட்டது"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Revelation 18:2",
+    "explanation_en": "The angel announced that Babylon the great had fallen.",
+    "explanation_ta": "மகா பாபிலோன் விழுந்தது என்று தூதன் அறிவித்தான்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-26",
+    "sort_order": 2,
+    "question_en": "What did the voice from heaven tell God's people to do concerning Babylon?",
+    "question_ta": "பாபிலோனைக் குறித்து தேவனுடைய ஜனங்கள் என்ன செய்யும்படி பரலோகத்திலிருந்து வந்த சத்தம் கூறியது?",
+    "options_en": [
+      "Come out of her",
+      "Build her walls",
+      "Worship her kings",
+      "Trade only with her"
+    ],
+    "options_ta": [
+      "அவளைவிட்டு வெளியே வாருங்கள்",
+      "அவளுடைய மதில்களைக் கட்டுங்கள்",
+      "அவளுடைய ராஜாக்களை வணங்குங்கள்",
+      "அவளோடு மட்டுமே வியாபாரம் செய்யுங்கள்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Revelation 18:4",
+    "explanation_en": "God's people are called to come out of Babylon so they do not share in her sins.",
+    "explanation_ta": "அவளுடைய பாவங்களில் பங்குகொள்ளாதபடிக்கு தேவனுடைய ஜனங்கள் பாபிலோனைவிட்டு வெளியே வரும்படி அழைக்கப்படுகிறார்கள்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-26",
+    "sort_order": 3,
+    "question_en": "What did the four chariots in Zechariah 6 come out from between?",
+    "question_ta": "சகரியா 6-ல் நான்கு இரதங்கள் எதற்கிடையிலிருந்து புறப்பட்டுவந்தன?",
+    "options_en": [
+      "Two bronze mountains",
+      "Two rivers",
+      "Two golden pillars",
+      "Two armies"
+    ],
+    "options_ta": [
+      "இரண்டு வெண்கல மலைகளுக்கிடையில்",
+      "இரண்டு நதிகளுக்கிடையில்",
+      "இரண்டு பொன் தூண்களுக்கிடையில்",
+      "இரண்டு படைகளுக்கிடையில்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Zechariah 6:1",
+    "explanation_en": "The four chariots came out from between two mountains of bronze.",
+    "explanation_ta": "நான்கு இரதங்களும் இரண்டு வெண்கல மலைகளுக்கிடையிலிருந்து புறப்பட்டுவந்தன.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-26",
+    "sort_order": 4,
+    "question_en": "What was the Branch in Zechariah's prophecy going to do?",
+    "question_ta": "சகரியாவின் தீர்க்கதரிசனத்தில் கிளையானவர் என்ன செய்யப்போகிறார்?",
+    "options_en": [
+      "Build the temple of the Lord",
+      "Destroy every city",
+      "Return the people to Egypt",
+      "Close the temple"
+    ],
+    "options_ta": [
+      "கர்த்தருடைய ஆலயத்தைக் கட்டுவார்",
+      "ஒவ்வொரு நகரத்தையும் அழிப்பார்",
+      "ஜனங்களை எகிப்துக்குத் திரும்பக் கொண்டுபோவார்",
+      "ஆலயத்தை மூடுவார்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Zechariah 6:12-13",
+    "explanation_en": "The Branch would build the temple of the Lord and bear royal honour.",
+    "explanation_ta": "கிளையானவர் கர்த்தருடைய ஆலயத்தைக் கட்டி ராஜமகிமையை உடையவராயிருப்பார்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-26",
+    "sort_order": 5,
+    "question_en": "What did the people ask the priests and prophets about?",
+    "question_ta": "ஆசாரியர்களிடமும் தீர்க்கதரிசிகளிடமும் ஜனங்கள் எதைக்குறித்து கேட்டார்கள்?",
+    "options_en": [
+      "Whether to continue fasting in the fifth month",
+      "How to build a ship",
+      "Where to find gold",
+      "When to crown a king"
+    ],
+    "options_ta": [
+      "ஐந்தாம் மாதத்தில் தொடர்ந்து உபவாசம் இருக்க வேண்டுமா என்று",
+      "ஒரு கப்பலை எப்படிக் கட்டுவது என்று",
+      "பொன்னை எங்கே கண்டுபிடிப்பது என்று",
+      "ராஜாவுக்கு எப்போது முடிசூட்டுவது என்று"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Zechariah 7:3",
+    "explanation_en": "They asked whether they should continue the fast they had observed in the fifth month.",
+    "explanation_ta": "ஐந்தாம் மாதத்தில் அனுசரித்துவந்த உபவாசத்தைத் தொடர்ந்து அனுசரிக்க வேண்டுமா என்று அவர்கள் கேட்டார்கள்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-27",
+    "sort_order": 1,
+    "question_en": "What was heard in heaven in Revelation 19?",
+    "question_ta": "வெளிப்படுத்தின விசேஷம் 19-ல் பரலோகத்தில் என்ன சத்தம் கேட்கப்பட்டது?",
+    "options_en": [
+      "A great multitude praising God",
+      "A call to rebuild Babylon",
+      "A warning to return to Egypt",
+      "A command to hide"
+    ],
+    "options_ta": [
+      "திரளான ஜனங்கள் தேவனைத் துதிக்கும் சத்தம்",
+      "பாபிலோனை மறுபடியும் கட்டும் அழைப்பு",
+      "எகிப்துக்குத் திரும்பும் எச்சரிக்கை",
+      "ஒளிந்துகொள்ளும் கட்டளை"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Revelation 19:1",
+    "explanation_en": "A great multitude in heaven praised God for His salvation, glory, and judgment.",
+    "explanation_ta": "இரட்சிப்பும் மகிமையும் நியாயத்தீர்ப்பும் தேவனுக்கே உரியது என்று பரலோகத்தில் திரளான ஜனங்கள் துதித்தார்கள்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-27",
+    "sort_order": 2,
+    "question_en": "What name is written on the rider's robe and thigh?",
+    "question_ta": "குதிரையின்மேல் ஏறியிருந்தவருடைய வஸ்திரத்தின்மேலும் தொடையின்மேலும் என்ன பெயர் எழுதப்பட்டிருந்தது?",
+    "options_en": [
+      "Prince of Peace",
+      "King of kings and Lord of lords",
+      "Mighty Prophet",
+      "Son of David only"
+    ],
+    "options_ta": [
+      "சமாதானப் பிரபு",
+      "ராஜாதி ராஜா, கர்த்தாதி கர்த்தா",
+      "வல்லமையுள்ள தீர்க்கதரிசி",
+      "தாவீதின் குமாரன் மட்டுமே"
+    ],
+    "correct_option": "B",
+    "bible_reference": "Revelation 19:16",
+    "explanation_en": "The rider bears the title King of kings and Lord of lords.",
+    "explanation_ta": "குதிரையின்மேல் ஏறியிருந்தவர் ராஜாதி ராஜா, கர்த்தாதி கர்த்தா என்ற பெயரை உடையவராயிருந்தார்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-27",
+    "sort_order": 3,
+    "question_en": "What did Zechariah say the nations would do in Jerusalem?",
+    "question_ta": "எருசலேமில் ஜாதிகள் என்ன செய்வார்கள் என்று சகரியா கூறினார்?",
+    "options_en": [
+      "They would seek the Lord and pray before Him",
+      "They would destroy the temple",
+      "They would refuse to hear truth",
+      "They would crown Babylon"
+    ],
+    "options_ta": [
+      "கர்த்தரைத் தேடி அவருக்கு முன்பாக விண்ணப்பம்பண்ணுவார்கள்",
+      "ஆலயத்தை அழிப்பார்கள்",
+      "சத்தியத்தைக் கேட்க மறுப்பார்கள்",
+      "பாபிலோனுக்கு முடிசூட்டுவார்கள்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Zechariah 8:20-22",
+    "explanation_en": "Many peoples and nations would come to seek the Lord in Jerusalem.",
+    "explanation_ta": "அநேக ஜனங்களும் பலத்த ஜாதிகளும் எருசலேமில் கர்த்தரைத் தேடிவருவார்கள்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-27",
+    "sort_order": 4,
+    "question_en": "What did Zechariah prophesy about Zion's king?",
+    "question_ta": "சீயோனின் ராஜாவைக் குறித்து சகரியா என்ன தீர்க்கதரிசனம் உரைத்தார்?",
+    "options_en": [
+      "He would come humble and riding on a donkey",
+      "He would arrive in a war chariot",
+      "He would come with a fleet of ships",
+      "He would remain hidden in a palace"
+    ],
+    "options_ta": [
+      "அவர் தாழ்மையுள்ளவராய் கழுதையின்மேல் ஏறிவருவார்",
+      "யுத்த இரதத்தில் வருவார்",
+      "கப்பற்படையோடு வருவார்",
+      "அரண்மனையில் மறைந்திருப்பார்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Zechariah 9:9",
+    "explanation_en": "Zion's king is described as righteous, bringing salvation, and riding on a donkey.",
+    "explanation_ta": "சீயோனின் ராஜா நீதியுள்ளவராகவும் இரட்சிப்பையுடையவராகவும் கழுதையின்மேல் ஏறிவருகிறவராகவும் விவரிக்கப்படுகிறார்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-27",
+    "sort_order": 5,
+    "question_en": "What does Zechariah say the Lord will be to His people?",
+    "question_ta": "தமது ஜனங்களுக்கு கர்த்தர் எப்படிப்பட்டவராயிருப்பார் என்று சகரியா கூறுகிறார்?",
+    "options_en": [
+      "A shield and strength",
+      "A distant stranger",
+      "A silent idol",
+      "A weak refuge"
+    ],
+    "options_ta": [
+      "கேடகமும் பெலனுமாயிருப்பார்",
+      "தூரத்திலுள்ள அந்நியராயிருப்பார்",
+      "மௌனமான விக்கிரகமாயிருப்பார்",
+      "பலவீனமான அடைக்கலமாயிருப்பார்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Zechariah 9:15-16",
+    "explanation_en": "The Lord promises to strengthen and protect His people.",
+    "explanation_ta": "கர்த்தர் தமது ஜனங்களைப் பலப்படுத்திப் பாதுகாப்பதாக வாக்குக்கொடுக்கிறார்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-28",
+    "sort_order": 1,
+    "question_en": "What does Ecclesiastes say about words spoken by a wise person?",
+    "question_ta": "ஞானமுள்ளவன் பேசும் வார்த்தைகளைக் குறித்து பிரசங்கி என்ன கூறுகிறது?",
+    "options_en": [
+      "They bring favour",
+      "They always cause war",
+      "They are never understood",
+      "They are worthless"
+    ],
+    "options_ta": [
+      "அவை தயவை உண்டாக்கும்",
+      "அவை எப்போதும் யுத்தத்தை உண்டாக்கும்",
+      "அவற்றை ஒருபோதும் புரிந்துகொள்ள முடியாது",
+      "அவை பயனற்றவை"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Ecclesiastes 10:12",
+    "explanation_en": "The words of a wise person's mouth are gracious.",
+    "explanation_ta": "ஞானமுள்ளவனுடைய வாயின் வார்த்தைகள் தயவுள்ளவைகளாயிருக்கும்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-28",
+    "sort_order": 2,
+    "question_en": "What does Zechariah say God will do for His people like a shepherd?",
+    "question_ta": "மேய்ப்பனைப்போல தேவன் தமது ஜனங்களுக்கு என்ன செய்வார் என்று சகரியா கூறுகிறார்?",
+    "options_en": [
+      "He will care for and strengthen them",
+      "He will scatter them among the sea",
+      "He will sell them to merchants",
+      "He will forget them"
+    ],
+    "options_ta": [
+      "அவர்களைக் கவனித்து பலப்படுத்துவார்",
+      "அவர்களைச் சமுத்திரத்தில் சிதறடிப்பார்",
+      "அவர்களை வியாபாரிகளுக்கு விற்றுவிடுவார்",
+      "அவர்களை மறந்துவிடுவார்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Zechariah 10:3",
+    "explanation_en": "The Lord of hosts will visit His flock and make them like a majestic horse.",
+    "explanation_ta": "சேனைகளின் கர்த்தர் தமது மந்தையைச் சந்தித்து அவர்களை மகத்துவமுள்ள குதிரையைப்போலாக்குவார்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-28",
+    "sort_order": 3,
+    "question_en": "What did Zechariah's second shepherd staff represent?",
+    "question_ta": "சகரியாவின் மேய்ப்பனுடைய இரண்டாம் கோல் எதைக் குறித்தது?",
+    "options_en": [
+      "Bands or union",
+      "Judgment",
+      "The harvest",
+      "A new covenant"
+    ],
+    "options_ta": [
+      "கட்டுகள் அல்லது ஐக்கியம்",
+      "நியாயத்தீர்ப்பு",
+      "அறுவடை",
+      "புதிய உடன்படிக்கை"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Zechariah 11:14",
+    "explanation_en": "The staff called Bands represented the breaking of brotherhood between Judah and Israel.",
+    "explanation_ta": "கட்டுகள் என்று அழைக்கப்பட்ட கோல் யூதாவுக்கும் இஸ்ரவேலுக்கும் இடையிலான சகோதர ஐக்கியம் முறிந்ததைக் குறித்தது.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-28",
+    "sort_order": 4,
+    "question_en": "What warning does Ecclesiastes give about a ruler's anger?",
+    "question_ta": "ஆளுகிறவனுடைய கோபத்தைக் குறித்து பிரசங்கி என்ன எச்சரிக்கிறது?",
+    "options_en": [
+      "A soft response can calm great offences",
+      "Anger should always be answered with anger",
+      "A ruler never becomes angry",
+      "Silence always makes matters worse"
+    ],
+    "options_ta": [
+      "மெதுவான பதில் பெரிய குற்றங்களையும் அடக்கலாம்",
+      "கோபத்துக்கு எப்போதும் கோபத்தால் பதிலளிக்க வேண்டும்",
+      "ஆளுகிறவன் ஒருபோதும் கோபப்படமாட்டான்",
+      "மௌனம் எப்போதும் நிலைமையை மோசமாக்கும்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Ecclesiastes 10:4",
+    "explanation_en": "A calm spirit can quiet great offences, while anger can lead to greater harm.",
+    "explanation_ta": "அமர்ந்த மனம் பெரிய குற்றங்களையும் அடக்கக்கூடும்; கோபம் அதிக தீங்கை உண்டாக்கலாம்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-28",
+    "sort_order": 5,
+    "question_en": "What does Ecclesiastes teach about the work of God?",
+    "question_ta": "தேவனுடைய கிரியையைக் குறித்து பிரசங்கி என்ன கற்பிக்கிறது?",
+    "options_en": [
+      "People cannot fully discover all that God does",
+      "God's work can be measured by wealth",
+      "Only kings can understand it",
+      "It changes every day"
+    ],
+    "options_ta": [
+      "தேவன் செய்கிற எல்லாவற்றையும் மனிதனால் முழுமையாக அறிந்துகொள்ள முடியாது",
+      "தேவனுடைய கிரியையைச் செல்வத்தால் அளக்கலாம்",
+      "ராஜாக்கள் மட்டுமே அதை அறிய முடியும்",
+      "அது ஒவ்வொரு நாளும் மாறுகிறது"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Ecclesiastes 8:17",
+    "explanation_en": "Human beings cannot find out the whole work of God from beginning to end.",
+    "explanation_ta": "ஆரம்பம்முதல் முடிவுவரை தேவன் செய்கிற கிரியை முழுவதையும் மனிதனால் கண்டுபிடிக்க முடியாது.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-29",
+    "sort_order": 1,
+    "question_en": "What happened to Satan after the thousand years?",
+    "question_ta": "ஆயிரம் வருஷங்களுக்குப் பிறகு சாத்தானுக்கு என்ன நேரிட்டது?",
+    "options_en": [
+      "He was released for a little season",
+      "He became an angel of light",
+      "He ruled the New Jerusalem",
+      "He disappeared without judgment"
+    ],
+    "options_ta": [
+      "கொஞ்சக்காலம் விடுதலையாக்கப்பட்டான்",
+      "ஒளியின் தூதனானான்",
+      "புதிய எருசலேமை ஆட்சி செய்தான்",
+      "நியாயத்தீர்ப்பின்றி மறைந்துபோனான்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Revelation 20:7",
+    "explanation_en": "After the thousand years Satan is released for a short time.",
+    "explanation_ta": "ஆயிரம் வருஷங்களுக்குப் பிறகு சாத்தான் கொஞ்சக்காலம் விடுதலையாக்கப்படுகிறான்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-29",
+    "sort_order": 2,
+    "question_en": "What is the name of the final judgment before the great white throne?",
+    "question_ta": "மகா வெள்ளைச் சிங்காசனத்திற்கு முன்பாக நடைபெறும் இறுதி நியாயத்தீர்ப்பில் என்ன திறக்கப்பட்டது?",
+    "options_en": [
+      "The books, including the book of life",
+      "Only the book of kings",
+      "The book of nature alone",
+      "No books were opened"
+    ],
+    "options_ta": [
+      "ஜீவபுஸ்தகம் உட்பட புஸ்தகங்கள்",
+      "ராஜாக்களின் புஸ்தகம் மட்டுமே",
+      "இயற்கையின் புஸ்தகம் மட்டுமே",
+      "புஸ்தகங்கள் எதுவும் திறக்கப்படவில்லை"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Revelation 20:12",
+    "explanation_en": "The dead were judged from the things written in the books, and the book of life was also opened.",
+    "explanation_ta": "புஸ்தகங்களில் எழுதப்பட்டவைகளின்படி மரித்தவர்கள் நியாயந்தீர்க்கப்பட்டார்கள்; ஜீவபுஸ்தகமும் திறக்கப்பட்டது.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-29",
+    "sort_order": 3,
+    "question_en": "What did Zechariah say the people would look upon and mourn for?",
+    "question_ta": "ஜனங்கள் யாரை நோக்கிப்பார்த்து புலம்புவார்கள் என்று சகரியா கூறினார்?",
+    "options_en": [
+      "The one whom they pierced",
+      "The king of Babylon",
+      "The prophet Elijah",
+      "The high priest Joshua"
+    ],
+    "options_ta": [
+      "தாங்கள் குத்தினவரை",
+      "பாபிலோன் ராஜாவை",
+      "எலியா தீர்க்கதரிசியை",
+      "பிரதான ஆசாரியனாகிய யோசுவாவை"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Zechariah 12:10",
+    "explanation_en": "They will look upon the one whom they pierced and mourn.",
+    "explanation_ta": "தாங்கள் குத்தினவரை நோக்கிப்பார்த்து அவர்கள் புலம்புவார்கள்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-29",
+    "sort_order": 4,
+    "question_en": "What fountain is opened for sin and uncleanness in Zechariah 13?",
+    "question_ta": "பாவத்தையும் அசுத்தத்தையும் நீக்குவதற்காக எத்தகைய ஊற்று திறக்கப்படும் என்று சகரியா 13 கூறுகிறது?",
+    "options_en": [
+      "A fountain for cleansing",
+      "A river of gold",
+      "A fountain of oil",
+      "A well of bitter water"
+    ],
+    "options_ta": [
+      "சுத்திகரிப்புக்கான ஊற்று",
+      "பொன்னின் நதி",
+      "எண்ணெயின் ஊற்று",
+      "கசப்பான தண்ணீருள்ள கிணறு"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Zechariah 13:1",
+    "explanation_en": "A fountain is opened for the house of David to cleanse sin and uncleanness.",
+    "explanation_ta": "பாவத்தையும் அசுத்தத்தையும் நீக்குவதற்காக தாவீதின் வீட்டாருக்கு ஒரு ஊற்று திறக்கப்படும்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-29",
+    "sort_order": 5,
+    "question_en": "What does Zechariah say the Lord will become king over?",
+    "question_ta": "கர்த்தர் எதின்மேல் ராஜாவாயிருப்பார் என்று சகரியா கூறுகிறார்?",
+    "options_en": [
+      "All the earth",
+      "Only Judah",
+      "Egypt alone",
+      "The sea alone"
+    ],
+    "options_ta": [
+      "பூமியனைத்தின்மேல்",
+      "யூதாவின்மேல் மட்டுமே",
+      "எகிப்தின்மேல் மட்டுமே",
+      "சமுத்திரத்தின்மேல் மட்டுமே"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Zechariah 14:9",
+    "explanation_en": "The Lord will be king over all the earth, and His name will be one.",
+    "explanation_ta": "கர்த்தர் பூமியனைத்தின்மேலும் ராஜாவாயிருப்பார்; அவருடைய நாமம் ஒன்றாயிருக்கும்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-30",
+    "sort_order": 1,
+    "question_en": "What will God make new in Revelation 21?",
+    "question_ta": "வெளிப்படுத்தின விசேஷம் 21-ல் தேவன் எவற்றைப் புதிதாக்குவார்?",
+    "options_en": [
+      "A new heaven and a new earth",
+      "Only the old temple",
+      "The kingdoms of Babylon",
+      "The former sea"
+    ],
+    "options_ta": [
+      "புதிய வானத்தையும் புதிய பூமியையும்",
+      "பழைய ஆலயத்தை மட்டுமே",
+      "பாபிலோனின் ராஜ்யங்களை",
+      "முந்தின சமுத்திரத்தை"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Revelation 21:1",
+    "explanation_en": "John saw a new heaven and a new earth, for the first heaven and earth had passed away.",
+    "explanation_ta": "முந்தின வானமும் பூமியும் ஒழிந்துபோனபடியால் புதிய வானத்தையும் புதிய பூமியையும் யோவான் கண்டார்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-30",
+    "sort_order": 2,
+    "question_en": "What will God wipe away from every eye?",
+    "question_ta": "ஒவ்வொரு கண்ணிலிருந்தும் தேவன் எதைத் துடைப்பார்?",
+    "options_en": [
+      "Every tear",
+      "Every memory",
+      "Every name",
+      "Every dream"
+    ],
+    "options_ta": [
+      "ஒவ்வொரு கண்ணீரையும்",
+      "ஒவ்வொரு நினைவையும்",
+      "ஒவ்வொரு பெயரையும்",
+      "ஒவ்வொரு கனவையும்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Revelation 21:4",
+    "explanation_en": "God will wipe away every tear; death, sorrow, crying, and pain will be no more.",
+    "explanation_ta": "தேவன் கண்ணீர் யாவையும் துடைப்பார்; மரணமும் துக்கமும் அலறுதலும் வேதனையும் இனி இராது.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-30",
+    "sort_order": 3,
+    "question_en": "What did Zechariah say would happen to the Lord's feet on the Mount of Olives?",
+    "question_ta": "ஒலிவமலையின்மேல் கர்த்தருடைய பாதங்களுக்கு என்ன நேரிடும் என்று சகரியா கூறினார்?",
+    "options_en": [
+      "They would stand on the mountain",
+      "They would never touch the earth",
+      "They would be carried by a chariot",
+      "They would turn the mountain into water"
+    ],
+    "options_ta": [
+      "அவை அந்த மலையின்மேல் நிற்கும்",
+      "அவை ஒருபோதும் பூமியைத் தொடாது",
+      "அவை இரதத்தினால் சுமக்கப்படும்",
+      "அவை மலையைத் தண்ணீராக்கும்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Zechariah 14:4",
+    "explanation_en": "Zechariah prophesies that the Lord will stand upon the Mount of Olives.",
+    "explanation_ta": "கர்த்தர் ஒலிவமலையின்மேல் நிற்பார் என்று சகரியா தீர்க்கதரிசனம் உரைக்கிறார்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-30",
+    "sort_order": 4,
+    "question_en": "What did the Lord say He had loved in Malachi 1?",
+    "question_ta": "மல்கியா 1-ல் கர்த்தர் எதைச் சிநேகித்ததாகக் கூறினார்?",
+    "options_en": [
+      "Jacob",
+      "Esau",
+      "Pharaoh",
+      "Babylon"
+    ],
+    "options_ta": [
+      "யாக்கோபை",
+      "ஏசாவை",
+      "பார்வோனை",
+      "பாபிலோனை"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Malachi 1:2-3",
+    "explanation_en": "The Lord declared His love for Jacob in contrast with Esau.",
+    "explanation_ta": "ஏசாவுக்கு மாறாக யாக்கோபின்மேல் தாம் அன்புகூர்ந்ததாக கர்த்தர் அறிவித்தார்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-30",
+    "sort_order": 5,
+    "question_en": "What kind of offering did the Lord reject in Malachi 1?",
+    "question_ta": "மல்கியா 1-ல் கர்த்தர் எத்தகைய காணிக்கையை ஏற்றுக்கொள்ளவில்லை?",
+    "options_en": [
+      "A blind or lame animal",
+      "A perfect lamb",
+      "A willing thank offering",
+      "The first fruits"
+    ],
+    "options_ta": [
+      "குருடான அல்லது நொண்டியான மிருகத்தை",
+      "குறைவற்ற ஆட்டுக்குட்டியை",
+      "மனப்பூர்வமான ஸ்தோத்திரபலியை",
+      "முதற்பலனை"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Malachi 1:8",
+    "explanation_en": "The Lord rebuked offerings that were blind, lame, or sick.",
+    "explanation_ta": "குருடும் நொண்டியும் வியாதியுள்ளதுமான காணிக்கைகளைக் குறித்து கர்த்தர் கடிந்துகொண்டார்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-31",
+    "sort_order": 1,
+    "question_en": "What is promised to those who overcome in Revelation 22?",
+    "question_ta": "வெளிப்படுத்தின விசேஷம் 22-ல் ஜெயங்கொள்ளுகிறவர்களுக்கு என்ன வாக்குக்கொடுக்கப்படுகிறது?",
+    "options_en": [
+      "They will have the right to the tree of life",
+      "They will rule Babylon",
+      "They will never see God",
+      "They will return to Egypt"
+    ],
+    "options_ta": [
+      "ஜீவவிருட்சத்தினிடத்தில் செல்லும் உரிமை அவர்களுக்கு உண்டாகும்",
+      "அவர்கள் பாபிலோனை ஆள்வார்கள்",
+      "அவர்கள் ஒருபோதும் தேவனைக் காணமாட்டார்கள்",
+      "அவர்கள் எகிப்துக்குத் திரும்புவார்கள்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Revelation 22:14",
+    "explanation_en": "Those who keep God's commandments are blessed with access to the tree of life and entry into the city.",
+    "explanation_ta": "தேவனுடைய கற்பனைகளைக் கைக்கொள்ளுகிறவர்கள் ஜீவவிருட்சத்தினிடத்தில் செல்லவும் நகரத்திற்குள் பிரவேசிக்கவும் பாக்கியவான்களாயிருக்கிறார்கள்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-31",
+    "sort_order": 2,
+    "question_en": "What invitation is given at the end of Revelation?",
+    "question_ta": "வெளிப்படுத்தின விசேஷத்தின் முடிவில் என்ன அழைப்பு கொடுக்கப்படுகிறது?",
+    "options_en": [
+      "The Spirit and the bride say, Come",
+      "Return to Babylon",
+      "Hide from the Lamb",
+      "Build another temple"
+    ],
+    "options_ta": [
+      "ஆவியும் மணவாட்டியும், வாரும் என்று சொல்லுகிறார்கள்",
+      "பாபிலோனுக்குத் திரும்புங்கள்",
+      "ஆட்டுக்குட்டியானவரை விட்டு ஒளிந்துகொள்ளுங்கள்",
+      "மற்றொரு ஆலயத்தைக் கட்டுங்கள்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Revelation 22:17",
+    "explanation_en": "The Spirit and the bride invite people to come, and the thirsty are invited to receive the water of life freely.",
+    "explanation_ta": "ஆவியும் மணவாட்டியும் வரும்படி அழைக்கிறார்கள்; தாகமுள்ளவன் ஜீவத்தண்ணீரை இலவசமாய் பெற்றுக்கொள்ள அழைக்கப்படுகிறான்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-31",
+    "sort_order": 3,
+    "question_en": "What does Malachi say the Lord is like when He comes to purify?",
+    "question_ta": "சுத்திகரிக்க வரும்போது கர்த்தர் எதைப்போலிருப்பார் என்று மல்கியா கூறுகிறார்?",
+    "options_en": [
+      "A refiner's fire and fullers' soap",
+      "A gentle summer breeze",
+      "A dry river",
+      "A broken vessel"
+    ],
+    "options_ta": [
+      "புடமிடுகிறவனுடைய அக்கினியையும் வெளுக்கிறவனுடைய சவர்க்காரத்தையும் போல",
+      "மென்மையான கோடைக்காற்றைப்போல",
+      "வற்றிய நதியைப்போல",
+      "உடைந்த பாத்திரத்தைப்போல"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Malachi 3:2-3",
+    "explanation_en": "The Lord is pictured as a refiner who purifies and cleanses.",
+    "explanation_ta": "சுத்திகரித்து சுத்தம்பண்ணுகிற புடமிடுகிறவனைப்போல கர்த்தர் சித்தரிக்கப்படுகிறார்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-31",
+    "sort_order": 4,
+    "question_en": "What does Malachi say God will open if the people bring the whole tithe?",
+    "question_ta": "ஜனங்கள் தசமபாகம் முழுவதையும் கொண்டுவந்தால் தேவன் எதைத் திறப்பதாக மல்கியா கூறுகிறார்?",
+    "options_en": [
+      "The windows of heaven",
+      "The gates of Babylon",
+      "The doors of Egypt",
+      "The sea"
+    ],
+    "options_ta": [
+      "வானத்தின் பலகணிகளை",
+      "பாபிலோனின் வாசல்களை",
+      "எகிப்தின் கதவுகளை",
+      "சமுத்திரத்தை"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Malachi 3:10",
+    "explanation_en": "God promises to open the windows of heaven and pour out a blessing.",
+    "explanation_ta": "வானத்தின் பலகணிகளைத் திறந்து ஆசீர்வாதத்தைப் பொழிவதாக தேவன் வாக்குக்கொடுக்கிறார்.",
+    "published": false
+  },
+  {
+    "quiz_date": "2027-12-31",
+    "sort_order": 5,
+    "question_en": "What does Malachi say the Sun of righteousness will bring?",
+    "question_ta": "நீதியின் சூரியன் எதைக் கொண்டுவருவார் என்று மல்கியா கூறுகிறார்?",
+    "options_en": [
+      "Healing in His wings",
+      "A sword for every child",
+      "Darkness over the earth",
+      "A crown for Babylon"
+    ],
+    "options_ta": [
+      "தமது செட்டைகளின்கீழ் ஆரோக்கியம்",
+      "ஒவ்வொரு பிள்ளைக்கும் ஒரு பட்டயம்",
+      "பூமியின்மேல் இருள்",
+      "பாபிலோனுக்கு ஒரு கிரீடம்"
+    ],
+    "correct_option": "A",
+    "bible_reference": "Malachi 4:2",
+    "explanation_en": "The Sun of righteousness will arise with healing in His wings.",
+    "explanation_ta": "நீதியின் சூரியன் தமது செட்டைகளின்கீழ் ஆரோக்கியத்தோடு உதிப்பார்.",
+    "published": false
   }
 ]
