@@ -34004,28 +34004,6 @@
   },
   {
     "quiz_date": "2027-11-10",
-    "sort_order": 5,
-    "question_en": "What does Ezekiel say God will do with the two sticks?",
-    "question_ta": "இரண்டு கோல்களைக்குறித்து தேவன் என்ன செய்வதாக எசேக்கியேல் கூறுகிறார்?",
-    "options_en": [
-      "Burn them in the fire",
-      "Break them into pieces",
-      "Join them into one stick",
-      "Bury them separately"
-    ],
-    "options_ta": [
-      "அவற்றை அக்கினியில் எரிப்பார்",
-      "அவற்றைத் துண்டுகளாக்குவார்",
-      "அவற்றை ஒன்றாக இணைப்பார்",
-      "அவற்றைத் தனித்தனியாகப் புதைப்பார்"
-    ],
-    "correct_option": "C",
-    "bible_reference": "Ezekiel 37:16–17",
-    "explanation_en": "The two sticks symbolized the reunification of Israel and Judah under one rule.",
-    "explanation_ta": "இரண்டு கோல்கள் ஒரே ஆட்சியின்கீழ் இஸ்ரவேலும் யூதாவும் ஒன்றிணைவதை அடையாளப்படுத்தின."
-  },
-  {
-    "quiz_date": "2027-11-10",
     "sort_order": 6,
     "question_en": "What does Proverbs 16 say the Lord weighs?",
     "question_ta": "நீதிமொழிகள் 16-ன்படி கர்த்தர் எதை நிறுக்கிறார்?",
