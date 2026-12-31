@@ -2,6 +2,15 @@ import { useEffect, useMemo, useState } from 'react';
 import { BookOpen, CheckCircle2, Clock3, Search } from 'lucide-react';
 
 // Story content is fetched on demand from Supabase. Images are not preloaded.
+function safeSourceUrl(value) {
+  if (typeof value !== 'string' || !value.trim()) return null;
+  try {
+    const parsed = new URL(value);
+    return parsed.protocol === 'https:' || parsed.protocol === 'http:' ? parsed.href : null;
+  } catch {
+    return null;
+  }
+}
 const categories = [
   { value: 'all', en: 'All categories', ta: 'அனைத்து வகைகள்' },
   { value: 'biography', en: 'Biography', ta: 'வாழ்க்கை வரலாறு' },
@@ -93,7 +102,11 @@ export default function FaithfulPioneers({ supabase, session, language = 'en', i
       {(selected.body_en || selected.body_ta) && <p>{text(selected.body_en, selected.body_ta)}</p>}
       {(selected.lesson_en || selected.lesson_ta) && <div className="faithful-lesson"><b>{tamil ? 'ஆவிக்குரிய பாடம்' : 'Spiritual lesson'}</b><p>{text(selected.lesson_en, selected.lesson_ta)}</p></div>}
       {selected.verse_reference && <p><b>{tamil ? 'வேதாகம வசனம்:' : 'Bible reference:'}</b> {selected.verse_reference}</p>}
-      {Array.isArray(selected.sources) && selected.sources.length > 0 && <div><b>{tamil ? 'வரலாற்று ஆதாரங்கள்' : 'Historical sources'}</b><ul>{selected.sources.map((source, index) => <li key={index}>{source.url ? <a href={source.url} target="_blank" rel="noreferrer">{source.title || source.url}</a> : (source.title || source)}</li>)}</ul></div>}
+      {Array.isArray(selected.sources) && selected.sources.length > 0 && <div><b>{tamil ? 'வரலாற்று ஆதாரங்கள்' : 'Historical sources'}</b><ul>{selected.sources.map((source, index) => {
+        const sourceTitle = source && typeof source === 'object' && !Array.isArray(source) && typeof source.title === 'string' ? source.title.trim() : '';
+        const sourceUrl = source && typeof source === 'object' && !Array.isArray(source) ? safeSourceUrl(source.url) : null;
+        return <li key={index}>{sourceUrl ? <a href={sourceUrl} target="_blank" rel="noopener noreferrer">{sourceTitle || sourceUrl}</a> : (sourceTitle || (tamil ? 'ஆதார விவரம் கிடைக்கவில்லை' : 'Source details unavailable'))}</li>;
+      })}</ul></div>}
       <button className="primary-btn compact" disabled={progressBusy} onClick={() => toggleCompleted(selected)}>{selectedDone ? <><CheckCircle2 size={16}/> {tamil ? 'படித்துவிட்டேன்' : 'Completed'}</> : <>{tamil ? 'படித்ததாகக் குறிக்கவும்' : 'Mark as read'}</>}</button>
     </article> : <>
       <div className="faithful-filters">
