@@ -41,13 +41,19 @@ export default function FaithfulPioneersAdmin({ supabase, language = 'en', onSav
 
   async function save(event) {
     event.preventDefault();
+    if (busy) return;
+    const shouldPublish = event.nativeEvent.submitter?.value === 'publish';
     setMessage('');
     let sources;
     try { sources = JSON.parse(form.sources_text || '[]'); }
     catch { setMessage('Sources must be valid JSON.'); return; }
     if (!Array.isArray(sources)) { setMessage('Sources must be a JSON array.'); return; }
     for (const source of sources) {
-      if (source && typeof source === 'object' && source.url) {
+      if (!source || typeof source !== 'object' || Array.isArray(source)) {
+        setMessage('Each source must be an object with a title and URL.');
+        return;
+      }
+      if (source.url) {
         try {
           const url = new URL(source.url);
           if (!['https:', 'http:'].includes(url.protocol)) throw new Error('Invalid protocol');
@@ -73,6 +79,19 @@ export default function FaithfulPioneersAdmin({ supabase, language = 'en', onSav
     if (!form.title_en.trim() || !form.title_ta.trim()) {
       setMessage('Please enter both English and Tamil titles.'); return;
     }
+    if (shouldPublish) {
+      const required = ['body_en', 'body_ta', 'lesson_en', 'lesson_ta'];
+      if (required.some(field => !String(form[field] || '').trim())) {
+        setMessage('Before publishing, complete the story and spiritual lesson in both English and Tamil.');
+        return;
+      }
+      if (!sources.some(source => source.title?.trim() && source.url?.trim())) {
+        setMessage('Before publishing, add at least one titled historical source with a URL.');
+        return;
+      }
+      const confirmed = window.confirm('Publish this story for all signed-in members? Please confirm that its historical sources and Tamil wording have been reviewed.');
+      if (!confirmed) return;
+    }
     const payload = {
       day_number: day, category: form.category,
       title_en: form.title_en.trim(), title_ta: form.title_ta.trim(),
@@ -81,7 +100,7 @@ export default function FaithfulPioneersAdmin({ supabase, language = 'en', onSav
       body_en: form.body_en, body_ta: form.body_ta,
       lesson_en: form.lesson_en, lesson_ta: form.lesson_ta,
       verse_reference: form.verse_reference, image_url: form.image_url.trim() || null, sources,
-      published: Boolean(form.published)
+      published: shouldPublish
     };
     setBusy(true);
     try {
@@ -89,7 +108,9 @@ export default function FaithfulPioneersAdmin({ supabase, language = 'en', onSav
         ? await supabase.from('faithful_pioneers_stories').update(payload).eq('id', editingId)
         : await supabase.from('faithful_pioneers_stories').insert(payload);
       if (result.error) { setMessage(result.error.message); return; }
-      setMessage(form.published ? 'Story saved and published.' : 'Draft saved. It is not visible to members.');
+      setMessage(shouldPublish
+        ? 'Story published for members.'
+        : form.published ? 'Story saved as a draft and hidden from members.' : 'Draft saved. It is not visible to members.');
       resetForm();
       await loadStories();
       onSaved?.();
@@ -102,11 +123,12 @@ export default function FaithfulPioneersAdmin({ supabase, language = 'en', onSav
 
   async function deleteDraft(story) {
     if (story.published) { setMessage('Unpublish this story before deleting it.'); return; }
+    if (!window.confirm(`Delete the draft “${story.title_en}”? This cannot be undone.`)) return;
     setBusy(true);
     try {
       const { error } = await supabase.from('faithful_pioneers_stories').delete().eq('id', story.id);
       if (error) {
-        setMessage(error.message.includes('foreign key')
+        setMessage(error.code === '23503' || error.message?.toLowerCase().includes('foreign key')
           ? 'This story has reading progress recorded. It cannot be deleted without risking members’ history.'
           : error.message);
       } else {
@@ -123,7 +145,7 @@ export default function FaithfulPioneersAdmin({ supabase, language = 'en', onSav
 
   return <section className="data-panel faithful-admin">
     <h2>{tamil ? 'விசுவாச முன்னோடிகள் – உள்ளடக்க நிர்வாகம்' : 'Faithful Pioneers – Story Manager'}</h2>
-    <p className="muted">{tamil ? 'முதலில் வரைவைச் சேமித்து சரிபார்க்கவும். உறுதிப்படுத்திய பிறகே வெளியிடவும்.' : 'Save drafts first. Publish only after historical and Tamil-language review.'}</p>
+    <p className="muted">{tamil ? 'முதலில் வரைவைச் சேமித்து சரிபார்க்கவும். வரலாற்று ஆதாரங்களும் தமிழ் உரையும் சரிபார்க்கப்பட்ட பிறகே வெளியிடவும்.' : 'Save drafts first. Publishing is a separate, confirmed action and requires bilingual story text plus a cited historical source.'}</p>
     {message && <p className="auth-message" role="status">{message}</p>}
     <div className="admin-form">
       <label>{tamil ? 'கதையைத் தேர்ந்தெடுக்கவும்' : 'Edit an existing story'}</label>
@@ -151,12 +173,12 @@ export default function FaithfulPioneersAdmin({ supabase, language = 'en', onSav
           ['lesson_en','Spiritual lesson (English)'],['lesson_ta','ஆவிக்குரிய பாடம் (தமிழ்)'],
           ['verse_reference','Bible verse reference'],['image_url','Image URL (HTTPS; optional)']
         ].map(([field,label]) => <label key={field}>{label}<textarea required={field==='title_en'||field==='title_ta'} rows="3" value={form[field] || ''} onChange={event => update(field,event.target.value)}/></label>)}
-        <label>Sources (JSON array with title and url)</label>
+        <label>Sources (JSON array; each source needs a title and URL before publishing)</label>
         <textarea rows="5" value={form.sources_text} onChange={event => update('sources_text',event.target.value)} placeholder='[{"title":"Source","url":"https://..."}]'/>
-        <label className="check-row"><input type="checkbox" checked={Boolean(form.published)} onChange={event => update('published',event.target.checked)}/> Publish this story (only after review)</label>
         <div className="admin-actions">
-          <button className="primary-btn compact" disabled={busy}>{busy ? 'Saving…' : editingId ? 'Update story' : 'Save story'}</button>
-          <button type="button" className="text-btn" onClick={resetForm}>Clear form</button>
+          <button className="primary-btn compact" name="save_action" value="draft" disabled={busy}>{busy ? 'Saving…' : 'Save as draft'}</button>
+          <button className="primary-btn compact" name="save_action" value="publish" disabled={busy}>{busy ? 'Saving…' : 'Publish story'}</button>
+          <button type="button" className="text-btn" disabled={busy} onClick={resetForm}>Clear form</button>
         </div>
       </form>
     </div>
