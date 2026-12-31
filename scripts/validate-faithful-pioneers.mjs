@@ -1,7 +1,6 @@
 import { readFileSync } from 'node:fs';
 
 const path = 'content/faithful-pioneers/drafts/initial-verified-drafts.json';
-const stories = JSON.parse(readFileSync(path, 'utf8'));
 const categories = new Set(['biography', 'community', 'episode', 'translation', 'book_fact']);
 const requiredText = [
   'title_en', 'title_ta', 'life_en', 'life_ta',
@@ -9,11 +8,28 @@ const requiredText = [
 ];
 const days = new Set();
 const errors = [];
+let stories;
 
-if (!Array.isArray(stories)) errors.push('Draft file must contain a JSON array.');
+try {
+  stories = JSON.parse(readFileSync(path, 'utf8'));
+} catch (error) {
+  console.error(`Could not read or parse ${path}: ${error.message}`);
+  process.exit(1);
+}
+
+if (!Array.isArray(stories)) {
+  console.error('Faithful Pioneers draft validation failed:');
+  console.error('- Draft file must contain a JSON array.');
+  process.exit(1);
+}
 
 for (const [index, story] of stories.entries()) {
   const label = `Draft ${index + 1}`;
+  if (!story || typeof story !== 'object' || Array.isArray(story)) {
+    errors.push(`${label}: each draft must be a JSON object.`);
+    continue;
+  }
+
   if (!Number.isInteger(story.day_number) || story.day_number < 1 || story.day_number > 365) {
     errors.push(`${label}: day_number must be an integer from 1 to 365.`);
   } else if (days.has(story.day_number)) {
@@ -32,14 +48,20 @@ for (const [index, story] of stories.entries()) {
     errors.push(`${label}: at least one historical source is required.`);
   } else {
     for (const [sourceIndex, source] of story.sources.entries()) {
-      if (!source || typeof source.title !== 'string' || !source.title.trim()) {
-        errors.push(`${label}: source ${sourceIndex + 1} needs a title.`);
+      const sourceLabel = `${label}: source ${sourceIndex + 1}`;
+      if (!source || typeof source !== 'object' || Array.isArray(source)) {
+        errors.push(`${sourceLabel} must be an object with a title and URL.`);
+        continue;
+      }
+      if (typeof source.title !== 'string' || !source.title.trim()) {
+        errors.push(`${sourceLabel} needs a title.`);
       }
       try {
+        if (typeof source.url !== 'string' || !source.url.trim()) throw new Error('missing URL');
         const url = new URL(source.url);
         if (!['http:', 'https:'].includes(url.protocol)) throw new Error('unsupported protocol');
       } catch {
-        errors.push(`${label}: source ${sourceIndex + 1} needs a valid HTTP(S) URL.`);
+        errors.push(`${sourceLabel} needs a valid HTTP(S) URL.`);
       }
     }
   }
