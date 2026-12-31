@@ -733,5 +733,84 @@ export const januaryPioneerStories = [
         "event_ta": "கான்ஸ்டன்ஸில் கண்டிக்கப்பட்டு தீயிட்டு கொல்லப்பட்டார்."
       }
     ]
+  },
+  {
+    "id": 14,
+    "category": "biography",
+    "title_en": "Pandita Ramabai: Making Scripture accessible to women",
+    "title_ta": "பண்டிதா ராமாபாய்: பெண்களுக்கும் வேதாகமம் எளிதில் கிடைக்க உழைத்தவர்",
+    "life_en": "Pandita Ramabai (1858–1922) was an Indian scholar, educator, social reformer and Christian Bible translator. Raised in a family that valued women's learning, she became known for her mastery of Sanskrit and was honoured with the titles Pandita and Sarasvati in Calcutta. After a long spiritual search, she was baptized in England in 1883. Returning to India, she founded Sharada Sadan in 1889 to educate young widows and later established the Mukti Mission at Kedgaon in 1898 as a refuge and community for women and children in need. Ramabai learned Hebrew and Greek and led a major translation of the Bible into simple, everyday Marathi, seeking to make Scripture understandable to women who found existing language difficult. Her students and fellow women at Mukti contributed to the translation and its production. Ramabai completed the final checking shortly before her death; the Marathi Bible was published posthumously in 1924. Her life joined biblical faith with education, dignity and practical care for vulnerable people.",
+    "life_ta": "பண்டிதா ராமாபாய் (1858–1922) இந்திய அறிஞரும் கல்வியாளரும் சமூகச் சீர்திருத்தவாதியும் கிறிஸ்தவ வேதாகம மொழிபெயர்ப்பாளரும் ஆவார். பெண்களின் கல்விக்கு மதிப்பளித்த குடும்பத்தில் வளர்ந்த அவர், சமஸ்கிருதப் புலமையால் புகழ்பெற்று கல்கத்தாவில் “பண்டிதா”, “சரஸ்வதி” என்ற பட்டங்களைப் பெற்றார். நீண்ட ஆன்மிகத் தேடலுக்குப் பிறகு 1883-ஆம் ஆண்டு இங்கிலாந்தில் ஞானஸ்நானம் பெற்றார். இந்தியா திரும்பியபின், இளம் விதவைகளுக்குக் கல்வி அளிக்க 1889-ஆம் ஆண்டு ஷாரதா சதனை நிறுவினார். பின்னர் தேவையிலிருந்த பெண்களுக்கும் குழந்தைகளுக்கும் அடைக்கலமும் ஆதரவும் அளிக்க 1898-ஆம் ஆண்டு கேட்காவ்னில் முக்தி மிஷனை நிறுவினார். ஏற்கெனவே இருந்த மொழிநடை கடினமாக இருந்த பெண்களும் வேதாகமத்தைப் புரிந்துகொள்ள வேண்டும் என்ற நோக்கில், எபிரெயு மற்றும் கிரேக்க மொழிகளைக் கற்று எளிய அன்றாட மராத்தி மொழியில் வேதாகம மொழிபெயர்ப்புப் பணியை வழிநடத்தினார். முக்தியில் இருந்த மாணவிகளும் பெண்களும் மொழிபெயர்ப்பிலும் அதன் தயாரிப்பிலும் பங்காற்றினர். மரணத்திற்கு சற்று முன்பே இறுதிச் சரிபார்ப்பை முடித்தார்; மராத்தி வேதாகமம் 1924-ஆம் ஆண்டு அவரது மரணத்திற்குப் பிறகு வெளியிடப்பட்டது. வேதாகம விசுவாசத்தையும் கல்வி, மனித மாண்பு, தேவையிலிருப்போருக்கான நடைமுறை அக்கறையையும் அவரது வாழ்க்கை ஒன்றிணைத்தது.",
+    "suffering_en": "Ramabai experienced severe hardship, including poverty, the deaths of close family members during famine, and widowhood at a young age. Her work also challenged social attitudes that restricted women's education and opportunities. This reading does not add dramatic persecution stories that are not established by the sources cited.",
+    "suffering_ta": "பஞ்சத்தின் போது நெருங்கிய குடும்பத்தினரை இழந்தது, வறுமை, இளம் வயதில் கணவனை இழந்த விதவை வாழ்க்கை போன்ற கடுமையான துயரங்களை ராமாபாய் சந்தித்தார். பெண்களின் கல்வியையும் வாய்ப்புகளையும் கட்டுப்படுத்திய சமூக மனப்பான்மைகளுக்கும் அவரது பணி சவாலாக அமைந்தது. மேற்கோள் காட்டப்பட்ட ஆதாரங்களில் உறுதிப்படுத்தப்படாத பரபரப்பான துன்புறுத்தல் கதைகள் இங்கு சேர்க்கப்படவில்லை.",
+    "body_en": "Ramabai wanted women who were often excluded from education to encounter the Bible in language they could understand. Her translation work was not a solitary achievement: women at Mukti took part in the work and in the production of the printed Bible. It is an important reminder that Bible translation and Christian service can include the gifts and leadership of women.",
+    "body_ta": "கல்வி வாய்ப்புகள் மறுக்கப்பட்ட பெண்களும் தங்களுக்குப் புரியும் மொழியில் வேதாகமத்தை அறிய வேண்டும் என்பதே ராமாபாயின் விருப்பமாக இருந்தது. அவரது மொழிபெயர்ப்புப் பணி தனிநபரின் சாதனை மட்டுமல்ல; முக்தியில் இருந்த பெண்களும் மொழிபெயர்ப்பிலும் அச்சிடப்பட்ட வேதாகமத்தின் தயாரிப்பிலும் பங்காற்றினர். வேதாகம மொழிபெயர்ப்பிலும் கிறிஸ்தவ ஊழியத்திலும் பெண்களின் திறமையும் தலைமைத்துவமும் முக்கியமானவை என்பதை இது நினைவூட்டுகிறது.",
+    "lesson_en": "Help others encounter God's Word in a language and form they can understand. Use the gifts God has given you to serve people with dignity and compassion.",
+    "lesson_ta": "மற்றவர்கள் தேவனுடைய வார்த்தையைத் தங்களுக்குப் புரியும் மொழியிலும் முறையிலும் அறிந்துகொள்ள உதவுங்கள். தேவன் உங்களுக்குக் கொடுத்துள்ள திறமைகளை மனித மாண்பையும் இரக்கத்தையும் காக்கும் சேவைக்குப் பயன்படுத்துங்கள்.",
+    "verse_reference": "Proverbs 31:8–9",
+    "sources": [
+      {
+        "title": "Oxford Dictionary of National Biography – Pandita Ramabai (1858–1922)",
+        "url": "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article-abstract/581825796"
+      },
+      {
+        "title": "Boston University, History of Missiology – Pandita Ramabai",
+        "url": "https://www.bu.edu/missiology/ramabai-dongre-medhavi/"
+      },
+      {
+        "title": "Boston University School of Theology Library – Holy Bible in Marathi",
+        "url": "https://www.bu.edu/sthlibrary/2018/07/03/from-our-research-collection-holy-bible-in-marathi-india/"
+      },
+      {
+        "title": "Robert Eric Frykenberg – The Legacy of Pandita Ramabai: Mahatma of Mukti",
+        "url": "https://journals.sagepub.com/doi/10.1177/2396939315625977"
+      },
+      {
+        "title": "Deepra Dandekar – The Bible Tongue: Pandita Ramabai’s Marathi Bible (Oxford Handbook, 2026)",
+        "url": "https://doi.org/10.1093/oxfordhb/9780197661659.013.0011"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "23 April 1858",
+        "event_en": "Born at Gangamul near Mangalore, in a family that valued Sanskrit learning for women.",
+        "event_ta": "மங்களூருக்கு அருகிலுள்ள கங்காமூலில், பெண்களின் சமஸ்கிருதக் கல்விக்கு மதிப்பளித்த குடும்பத்தில் பிறந்தார்."
+      },
+      {
+        "date": "1878",
+        "event_en": "Recognised in Calcutta for her learning and given the titles Pandita and Sarasvati.",
+        "event_ta": "கல்கத்தாவில் அவரது புலமை அங்கீகரிக்கப்பட்டு பண்டிதா, சரஸ்வதி என்ற பட்டங்கள் வழங்கப்பட்டன."
+      },
+      {
+        "date": "1883",
+        "event_en": "Baptized in England during her visit for study and spiritual exploration.",
+        "event_ta": "கல்வி மற்றும் ஆன்மிகத் தேடலுக்காக இங்கிலாந்தில் இருந்தபோது ஞானஸ்நானம் பெற்றார்."
+      },
+      {
+        "date": "1889",
+        "event_en": "Founded Sharada Sadan in Bombay to provide education for young widows.",
+        "event_ta": "இளம் விதவைகளுக்குக் கல்வி அளிக்க பம்பாயில் ஷாரதா சதனை நிறுவினார்."
+      },
+      {
+        "date": "1898",
+        "event_en": "Established the Mukti Mission at Kedgaon, which became a refuge and community for women and children.",
+        "event_ta": "பெண்களுக்கும் குழந்தைகளுக்கும் அடைக்கலமும் ஆதரவும் அளித்த கேட்காவ்ன் முக்தி மிஷனை நிறுவினார்."
+      },
+      {
+        "date": "1900s–1922",
+        "event_en": "Led work on a simple Marathi Bible translation with the participation of women at Mukti; she completed final checking shortly before her death.",
+        "event_ta": "முக்தியில் இருந்த பெண்களின் பங்கேற்புடன் எளிய மராத்தி வேதாகம மொழிபெயர்ப்புப் பணியை வழிநடத்தினார்; மரணத்திற்கு சற்று முன் இறுதிச் சரிபார்ப்பை முடித்தார்."
+      },
+      {
+        "date": "5 April 1922",
+        "event_en": "Died at Kedgaon, Maharashtra.",
+        "event_ta": "மகாராஷ்டிராவின் கேட்காவ்னில் மரணமடைந்தார்."
+      },
+      {
+        "date": "1924",
+        "event_en": "The Marathi Bible translation was published after her death.",
+        "event_ta": "அவரது மரணத்திற்குப் பிறகு மராத்தி வேதாகம மொழிபெயர்ப்பு வெளியிடப்பட்டது."
+      }
+    ]
   }
 ];
