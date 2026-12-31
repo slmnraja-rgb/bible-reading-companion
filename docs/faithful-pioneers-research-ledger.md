@@ -59,7 +59,7 @@ These are first drafts, not final approved translations. Their source links and 
 ### Tamil Christian history: local agency and suffering
 - Cambridge's *World Christianities* account identifies Rasa Clarinda and Savarimuthu Pillai's prayer-school work at Palayamkottai, Sathyanathan Pillai's pastoral role, and David Sundaranandam's evangelism among his own people. It also documents violence against some wider Tirunelveli Christian communities, including destruction of chapel-schools and displacement. Attribute that violence to the affected communities unless a source documents an individual episode.
 - D. Dennis Hudson's *Protestant Origins in India: Tamil Evangelical Christians 1706–1835* is a major scholarly reference for indigenous Tamil Christian life and Vedanayagam Sastriar. Avoid presenting local Christians as passive recipients of European missionary work.
-- Sources: Cambridge Histories extract (https://www.bethanyipcmm.org/wp-content/uploads/2020/10/Volume-5-World-Christianities-C.1815-C.1914-Sheridan-Gilley-Brian-Stanley.pdf#page=500); Routledge book record (https://www.routledge.com/protestant-origins-in-india-tamil-evangelical-christians-1706-1835/hudson/p/book/9781315028163); MDPI academic article (https://www.mdpi.com/2077-1444/12/3/180).
+- Sources: Cambridge Histories extract (https://www.bethanyipcmm.org/wp-content/uploads/2020/10/Volume-5-World-Christianities-C.1815-C.1914-Sheridan-Gilley-Brian-Stanley.pdf#page=500); Routledge book record (https://www.routledge.com/Protestant-Origins-in-India-Tamil-Evangelical-Christians-1706-1835/Hudson/p/book/9780700712441); MDPI academic article (https://www.mdpi.com/2077-1444/12/3/180).
 
 ### Tamil Bible translation: recognize Tamil collaborators
 - Tamil Virtual University's account records Ziegenbalg's New Testament translation and 1715 printing, Schultze's continuation and Psalms printing in 1724, the whole Bible printing by 1728, and the later contributions of Philip-de-Melho, Fabricius and Rhenius.
@@ -189,3 +189,11 @@ Every entry must move from historical fact to thoughtful reflection without forc
 - Distinguish catechisms, devotional works, New Testament translation, complete Bible printing and later revisions. These are different historical achievements and should not be collapsed into one vague “first Tamil Bible” claim.
 - Tamil-language collaborators must be named when sources identify them. Where individual biographies are thin, use a clearly labelled translation-history entry rather than inventing personal details.
 - These are research candidates only. Do not assign permanent day numbers until the complete candidate list is deduplicated and the 365-day calendar is audited.
+
+
+### Research update — bibliographic correction and build verification (31 December 2026)
+
+- Corrected the Routledge link for D. Dennis Hudson's *Protestant Origins in India: Tamil Evangelical Christians, 1706–1835*. The previously recorded URL resolved to an unrelated book. The corrected publisher record identifies Hudson's book and describes its study of Tamil Evangelical communities and the early career of Vedanayagam Sastri. A digitised publisher preview confirms the original 2000 publication details and later Routledge reissue. This correction matters because the book is a key scholarly source for indigenous Tamil Christian history.
+- Bibliographic cross-check: the publisher record and Google Books catalogue agree on the title, author and subject; the 2000 Eerdmans edition is separately catalogued. Use the publisher record as the primary bibliographic link, not the previously incorrect URL.
+- Engineering verification: GitHub Actions completed successfully for both “Validate Faithful Pioneers feature” and “Validate application” on feature-branch head 9595cf9f4ce0c0eff59d5a91212e9b5d2459420e. This establishes that the configured automated build checks passed for that commit. It does not replace manual browser, accessibility, database/RLS or production migration testing.
+- Safety boundary unchanged: PR #83 remains draft and unmerged; production site and Supabase migration remain untouched.
