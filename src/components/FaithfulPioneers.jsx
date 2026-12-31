@@ -50,7 +50,7 @@ export default function FaithfulPioneers({ supabase, session, language = 'en', i
   }, [supabase, session, refreshKey]);
 
   const visibleStories = useMemo(() => stories.filter(story => {
-    const text = [story.title_en, story.title_ta, story.body_en, story.body_ta].join(' ').toLowerCase();
+    const text = [story.title_en, story.title_ta, story.life_en, story.life_ta, story.suffering_en, story.suffering_ta, story.body_en, story.body_ta, story.lesson_en, story.lesson_ta, story.verse_reference].join(' ').toLowerCase();
     return (category === 'all' || story.category === category) && (!search.trim() || text.includes(search.trim().toLowerCase()));
   }), [stories, category, search]);
 
@@ -82,7 +82,7 @@ export default function FaithfulPioneers({ supabase, session, language = 'en', i
         <h2>{tamil ? 'விசுவாச முன்னோடிகள் – 365 கதைகள்' : 'Faithful Pioneers – 365 Stories of Faith'}</h2>
         <p className="muted">{tamil ? 'கிறிஸ்துவுக்காக உறுதியாக நின்றவர்களின் வரலாறும் ஆவிக்குரிய பாடங்களும்.' : 'Historical accounts and spiritual lessons from people who stood steadfast in faith.'}</p>
       </div>
-      <div className="faithful-progress"><strong>{completed.length}/{stories.length}</strong><span>{tamil ? 'படித்த கதைகள்' : 'Stories read'}</span></div>
+      <div className="faithful-progress"><strong>{stories.filter(story => completed.includes(story.day_number)).length}/{stories.length}</strong><span>{tamil ? 'படித்த கதைகள்' : 'Stories read'}</span></div>
     </div>
     {message && <p className="auth-message" role="status">{message}</p>}
     {selected ? <article className="faithful-story">
