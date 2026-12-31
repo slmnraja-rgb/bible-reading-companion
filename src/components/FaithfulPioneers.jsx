@@ -1,6 +1,5 @@
 import { useEffect, useMemo, useState } from 'react';
 import { BookOpen, CheckCircle2, Clock3, Search } from 'lucide-react';
-import FaithfulPioneersAdmin from './FaithfulPioneersAdmin';
 
 // Story content is fetched on demand from Supabase. Images are not preloaded.
 const categories = [
@@ -76,7 +75,6 @@ export default function FaithfulPioneers({ supabase, session, language = 'en', i
   const selectedDone = selected && completed.includes(selected.day_number);
 
   return <div className="data-panel faithful-pioneers">
-    {isAdmin && <FaithfulPioneersAdmin supabase={supabase} language={language} onSaved={() => setRefreshKey(value => value + 1)} />}
     <div className="faithful-heading">
       <div><p className="eyebrow">{tamil ? 'விசுவாசத்தின் சாட்சிகள்' : 'WITNESSES OF FAITH'}</p>
         <h2>{tamil ? 'விசுவாச முன்னோடிகள் – 365 கதைகள்' : 'Faithful Pioneers – 365 Stories of Faith'}</h2>
