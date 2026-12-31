@@ -59,8 +59,8 @@ alter table public.faithful_pioneers_stories enable row level security;
 alter table public.faithful_pioneers_progress enable row level security;
 
 -- Do not rely on project-wide default grants: explicitly limit API access.
-revoke all on table public.faithful_pioneers_stories from anon, authenticated;
-revoke all on table public.faithful_pioneers_progress from anon, authenticated;
+revoke all on table public.faithful_pioneers_stories from public, anon, authenticated;
+revoke all on table public.faithful_pioneers_progress from public, anon, authenticated;
 grant select, insert, update, delete on table public.faithful_pioneers_stories to authenticated;
 grant select, insert, update, delete on table public.faithful_pioneers_progress to authenticated;
 
