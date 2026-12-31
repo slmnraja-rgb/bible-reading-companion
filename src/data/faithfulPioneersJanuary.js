@@ -466,7 +466,7 @@ export const januaryPioneerStories = [
         "event_ta": "மரணமடைந்தார்; தமிழ் கிறிஸ்தவ அறிஞர் வரலாற்றில் அவரது பணி முக்கிய இடம் பெற்றுள்ளது."
       }
     ]
-  }
+  },
   {
     "id": 10,
     "category": "biography",
@@ -537,5 +537,71 @@ export const januaryPioneerStories = [
         "event_ta": "மரணமடைந்தார்; இந்திய கிறிஸ்தவ அமைப்புகள் மற்றும் திருச்சபைத் தலைமைத்துவத்தின் வழியாக அவரது தாக்கம் தொடர்ந்தது."
       }
     ]
+  }  ,
+  {
+    "id": 11,
+    "category": "biography",
+    "title_en": "Anna Satthianadhan: A pioneer of women's education in South India",
+    "title_ta": "அன்னா சத்தியநாதன்: தென்னிந்தியப் பெண்கள் கல்வியின் முன்னோடி",
+    "life_en": "Anna Arokium Satthianadhan was an Indian Christian educator who worked in the Madras and Tirunelveli regions. She began teaching girls in Srivilliputhur and later established a small school for girls in Madras. Her work expanded into zenana education: she visited women in their homes and trained Indian Bible women to teach and serve other women. A contemporary missionary conference report recorded that by 1879 she supervised six girls' schools with about 400 pupils and a zenana programme reaching 132 women in 74 homes. In 1878 she was honoured in England for her work educating Indian women. Her story places an Indian woman educator at the centre of the history of Christian education in South India.",
+    "life_ta": "அன்னா ஆரோக்கியம் சத்தியநாதன் சென்னை மற்றும் திருநெல்வேலி பகுதிகளில் பணியாற்றிய இந்தியக் கிறிஸ்தவக் கல்வியாளர். ஸ்ரீவில்லிபுத்தூரில் சிறுமிகளுக்குக் கல்வி கற்பிக்கத் தொடங்கிய அவர், பின்னர் சென்னையில் சிறுமிகளுக்கான பள்ளியை நிறுவினார். இதனுடன் ஜெனானா கல்விப் பணியிலும் ஈடுபட்டார். பெண்களின் வீடுகளுக்குச் சென்று அவர்களுக்குக் கல்வி கற்பித்ததுடன், பிற பெண்களுக்குச் சேவை செய்யவும் வேதாகமத்தைப் போதிக்கவும் இந்திய வேதாகமப் பெண்களுக்குப் பயிற்சி அளித்தார். 1879-ஆம் ஆண்டின் மிஷனரி மாநாட்டு அறிக்கை, சுமார் 400 மாணவிகளைக் கொண்ட ஆறு பள்ளிகளையும், 74 வீடுகளில் 132 பெண்களைச் சென்றடைந்த ஜெனானா பணியையும் அவர் மேற்பார்வையிட்டதாகப் பதிவு செய்கிறது. 1878-ஆம் ஆண்டு இந்தியப் பெண்கள் கல்விக்காக ஆற்றிய பணிக்காக இங்கிலாந்தில் அவர் கௌரவிக்கப்பட்டார். தென்னிந்திய கிறிஸ்தவக் கல்வி வரலாற்றில் இந்தியப் பெண் கல்வியாளரின் முக்கியப் பங்களிப்பை அவரது வாழ்க்கை வெளிப்படுத்துகிறது.",
+    "suffering_en": "The historical accounts consulted document the social barriers to women's education and the practical challenges of entering secluded households. They do not provide a securely verified personal persecution episode involving Anna, so none is invented.",
+    "suffering_ta": "ஆய்வு செய்யப்பட்ட வரலாற்றுக் குறிப்புகள் பெண்கள் கல்வி பெறுவதில் இருந்த சமூகத் தடைகளையும், பெண்களின் தனியிட வீடுகளுக்குச் சென்று கல்வி கற்பிப்பதில் இருந்த நடைமுறைச் சவால்களையும் பதிவு செய்கின்றன. அன்னா தனிப்பட்ட முறையில் சந்தித்த குறிப்பிட்ட துன்புறுத்தல் நிகழ்வை அவை உறுதியாகக் காட்டாததால், ஆதாரமற்ற நிகழ்வு சேர்க்கப்படவில்லை.",
+    "body_en": "Anna's work was not simply assistance to a European mission. She was an Indian Christian educator who organised schools, entered women's homes, wrote educational material and trained local women for ministry.",
+    "body_ta": "அன்னாவின் பணி ஐரோப்பிய மிஷனரிகளுக்கு உதவியளிப்பதோடு மட்டும் நின்றுவிடவில்லை. பள்ளிகளை ஒழுங்குபடுத்தியதும், பெண்களின் வீடுகளுக்குச் சென்றதும், கல்வி நூல்களை எழுதியதும், உள்ளூர் பெண்களை ஊழியத்திற்குப் பயிற்றுவித்ததும் அவரது தனித்துவமான இந்தியக் கிறிஸ்தவப் பங்களிப்புகளாகும்.",
+    "lesson_en": "Faith can be expressed through teaching, encouragement and opening opportunities for others to learn.",
+    "lesson_ta": "கற்பித்தல், ஊக்கப்படுத்துதல், பிறர் கல்வி கற்க வாய்ப்புகளை உருவாக்குதல் ஆகியவற்றின் வழியாகவும் விசுவாசத்தை வெளிப்படுத்தலாம்.",
+    "verse_reference": "Proverbs 31:26",
+    "sources": [
+      {
+        "title": "The Missionary Conference: South India and Ceylon, 1879 – contemporary report",
+        "url": "https://noolaham.net/project/919/91843/91843.pdf#page=16"
+      },
+      {
+        "title": "Christian History Institute – Satthianadhan: India's Women Can Teach and Learn",
+        "url": "https://christianhistoryinstitute.org/dailystory/permalink/satthianadhan-indias-women-can-teach-and-learn"
+      },
+      {
+        "title": "Landscapes of Christianity in Colonial South India – scholarly study",
+        "url": "https://hasp.ub.uni-heidelberg.de/catalog/view/539/834/86181"
+      },
+      {
+        "title": "Collective Biographies of Women – Anna Satthianadhan",
+        "url": "https://cbw.iath.virginia.edu/women_display.php?id=22350"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "1832",
+        "event_en": "Born in India; the biographical record identifies her as the daughter of Rev. Devasagayam John.",
+        "event_ta": "இந்தியாவில் பிறந்தார்; ரெவரெண்ட் தேவசகாயம் ஜானின் மகளாக வாழ்க்கை வரலாற்றுக் குறிப்பு அவரை அடையாளப்படுத்துகிறது."
+      },
+      {
+        "date": "1849",
+        "event_en": "Married William Thomas Satthianadhan.",
+        "event_ta": "வில்லியம் தாமஸ் சத்தியநாதனைத் திருமணம் செய்தார்."
+      },
+      {
+        "date": "1859",
+        "event_en": "Began organising and teaching in a girls' school at Srivilliputhur.",
+        "event_ta": "ஸ்ரீவில்லிபுத்தூரில் சிறுமிகளுக்கான பள்ளியை ஏற்படுத்தி கற்பிக்கும் பணியில் ஈடுபட்டார்."
+      },
+      {
+        "date": "1863–1864",
+        "event_en": "Moved to Madras with her husband and began a girls' school there; the 1879 conference report dates the opening to 1864.",
+        "event_ta": "கணவருடன் சென்னைக்குச் சென்று அங்கு சிறுமிகளுக்கான பள்ளியைத் தொடங்கினார்; 1879 மாநாட்டு அறிக்கை அதன் தொடக்கத்தை 1864 எனக் குறிப்பிடுகிறது."
+      },
+      {
+        "date": "1878",
+        "event_en": "Honoured in England for her work in educating Indian women.",
+        "event_ta": "இந்தியப் பெண்களுக்குக் கல்வி அளித்த பணிக்காக இங்கிலாந்தில் கௌரவிக்கப்பட்டார்."
+      },
+      {
+        "date": "1879",
+        "event_en": "A contemporary report recorded six schools with about 400 girls and zenana teaching reaching 132 women in 74 homes under her supervision.",
+        "event_ta": "அவரது மேற்பார்வையில் சுமார் 400 மாணவிகளைக் கொண்ட ஆறு பள்ளிகளும், 74 வீடுகளில் 132 பெண்களைச் சென்றடைந்த ஜெனானா கல்விப் பணியும் இருந்ததாக அக்கால அறிக்கை பதிவு செய்தது."
+      }
+    ]
   }
+
 ];
