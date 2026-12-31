@@ -23,6 +23,23 @@ export const januaryPioneerStories = [
         "title": "Cambridge History of Christianity, Tamil Christian history extract",
         "url": "https://www.bethanyipcmm.org/wp-content/uploads/2020/10/Volume-5-World-Christianities-C.1815-C.1914-Sheridan-Gilley-Brian-Stanley.pdf#page=500"
       }
+    ],
+    "timeline": [
+      {
+        "date": "1769",
+        "event_en": "A Tamil Christian soldier in Palayamkottai wrote to C. F. Schwartz requesting pastoral help for the small congregation.",
+        "event_ta": "பாளையங்கோட்டையிலிருந்த தமிழ் கிறிஸ்தவச் சிப்பாய் ஒருவர் சிறிய சபைக்குப் போதகர் உதவி வேண்டி சி. எப். ஸ்வார்ட்ஸுக்கு கடிதம் எழுதினார்."
+      },
+      {
+        "date": "1778",
+        "event_en": "Schwartz visited Palayamkottai, baptised Clarinda and entrusted her with a leadership role in the congregation.",
+        "event_ta": "ஸ்வார்ட்ஸ் பாளையங்கோட்டைக்கு வந்து கிளாரிந்தாவுக்கு ஞானஸ்நானம் கொடுத்து, சபையில் பொறுப்பையும் வழங்கினார்."
+      },
+      {
+        "date": "1783",
+        "event_en": "Clarinda travelled to Thanjavur to seek a permanent pastor-teacher for the congregation.",
+        "event_ta": "சபைக்கான நிரந்தர போதகர்-ஆசிரியரைப் பெற கிளாரிந்தா தஞ்சாவூருக்குப் பயணம் செய்தார்."
+      }
     ]
   },
   {
@@ -51,6 +68,23 @@ export const januaryPioneerStories = [
       {
         "title": "Dalit Theology and Indian Christian History in Dialogue",
         "url": "https://www.mdpi.com/2077-1444/12/3/180"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "Before 1783",
+        "event_en": "Served as a pastor-teacher in Thanjavur, including its city congregation and a suburban prayer hall.",
+        "event_ta": "தஞ்சாவூரில் நகரச் சபையிலும் புறநகர ஜெபக்கூடத்திலும் போதகர்-ஆசிரியராகப் பணியாற்றினார்."
+      },
+      {
+        "date": "1783",
+        "event_en": "First came to the Tirunelveli region, according to the historical account.",
+        "event_ta": "வரலாற்றுக் குறிப்பின்படி முதன்முறையாகத் திருநெல்வேலி பகுதிக்கு வந்தார்."
+      },
+      {
+        "date": "From 1790",
+        "event_en": "Ordained as the first Tamil evangelical missionary and led a growing local Christian movement.",
+        "event_ta": "முதல் தமிழ் சுவிசேஷ ஊழியராகத் திருநிலைப்படுத்தப்பட்டு வளர்ந்து வந்த உள்ளூர் கிறிஸ்தவ இயக்கத்தை வழிநடத்தினார்."
       }
     ]
   },
@@ -81,6 +115,13 @@ export const januaryPioneerStories = [
         "title": "Dalit Theology and Indian Christian History in Dialogue",
         "url": "https://www.mdpi.com/2077-1444/12/3/180"
       }
+    ],
+    "timeline": [
+      {
+        "date": "Late 18th century",
+        "event_en": "Known as an Indian Christian evangelist associated with the spread of Christianity in Tirunelveli; exact personal dates are not securely established in the sources used.",
+        "event_ta": "திருநெல்வேலியில் கிறிஸ்தவம் பரவிய வரலாற்றுடன் தொடர்புடைய இந்திய நற்செய்தியாளராக அறியப்பட்டார்; பயன்படுத்திய ஆதாரங்களில் அவரது தனிப்பட்ட காலக்குறிப்புகள் உறுதியாகக் கிடைக்கவில்லை."
+      }
     ]
   },
   {
@@ -110,6 +151,28 @@ export const januaryPioneerStories = [
         "title": "German History Intersections – Tamil Bible Translation by Ziegenbalg (1715)",
         "url": "https://germanhistory-intersections.org/en/migration/ghis%3Aimage-174.pdf"
       }
+    ],
+    "timeline": [
+      {
+        "date": "1708",
+        "event_en": "Ziegenbalg began translating the New Testament into Tamil.",
+        "event_ta": "சீகன்பால்க் புதிய ஏற்பாட்டைத் தமிழில் மொழிபெயர்க்கத் தொடங்கினார்."
+      },
+      {
+        "date": "March 1711",
+        "event_en": "Completed the Tamil New Testament translation.",
+        "event_ta": "தமிழ் புதிய ஏற்பாட்டு மொழிபெயர்ப்பை நிறைவு செய்தார்."
+      },
+      {
+        "date": "1714",
+        "event_en": "The Gospels and Acts were printed at the Tranquebar mission press.",
+        "event_ta": "சுவிசேஷங்களும் அப்போஸ்தலர் நடபடிகளும் தரங்கம்பாடி மிஷன் அச்சகத்தில் அச்சிடப்பட்டன."
+      },
+      {
+        "date": "1715",
+        "event_en": "The remaining New Testament books were printed, completing the first printed Tamil New Testament.",
+        "event_ta": "மீதமிருந்த புதிய ஏற்பாட்டு நூல்கள் அச்சிடப்பட்டு முதல் அச்சுத் தமிழ் புதிய ஏற்பாடு நிறைவடைந்தது."
+      }
     ]
   },
   {
@@ -135,6 +198,33 @@ export const januaryPioneerStories = [
         "title": "Digital Bible Society – Tamil (1860) Bible historical overview",
         "url": "https://scripture.dbs.org/books/Tamil-1860-Bible/"
       }
+    ],
+    "timeline": [
+      {
+        "date": "1713",
+        "event_en": "Ziegenbalg began translating the Old Testament into Tamil; he reached the Book of Ruth.",
+        "event_ta": "சீகன்பால்க் பழைய ஏற்பாட்டைத் தமிழில் மொழிபெயர்க்கத் தொடங்கி ரூத் புத்தகம் வரை பணியாற்றினார்."
+      },
+      {
+        "date": "1719",
+        "event_en": "Ziegenbalg died; the Old Testament translation remained incomplete.",
+        "event_ta": "சீகன்பால்க் மரணமடைந்தார்; பழைய ஏற்பாட்டு மொழிபெயர்ப்பு நிறைவடையாமல் இருந்தது."
+      },
+      {
+        "date": "1723",
+        "event_en": "Benjamin Schultze took up the unfinished Old Testament work.",
+        "event_ta": "பெஞ்சமின் ஷுல்ட்சே நிறைவுபெறாத பழைய ஏற்பாட்டுப் பணியைத் தொடர்ந்தார்."
+      },
+      {
+        "date": "1724",
+        "event_en": "Schultze's Tamil Psalms were printed.",
+        "event_ta": "ஷுல்ட்சே மொழிபெயர்த்த தமிழ் சங்கீதங்கள் அச்சிடப்பட்டன."
+      },
+      {
+        "date": "1728",
+        "event_en": "The complete Tamil Bible was printed after the work of successive translators and local helpers.",
+        "event_ta": "தொடர்ந்து பணியாற்றிய மொழிபெயர்ப்பாளர்களும் உள்ளூர் உதவியாளர்களும் இணைந்த முயற்சியால் முழுத் தமிழ் வேதாகமம் அச்சிடப்பட்டது."
+      }
     ]
   },
   {
@@ -152,9 +242,50 @@ export const januaryPioneerStories = [
     "lesson_ta": "பிறருக்குச் சேவை செய்வது அவர்களுக்குச் செவிகொடுத்து, அவர்களுடைய மொழியைக் கற்று, அவர்களுடைய அறிவை மதிப்பதிலிருந்து தொடங்குகிறது.",
     "verse_reference": "1 Corinthians 9:22",
     "sources": [
-      { "title": "Boston University – History of Missiology: Ziegenbalg", "url": "https://www.bu.edu/missiology/missionary-biography/w-x-y-z/ziegenbalg-bartholomaus-1682-1719/" },
-      { "title": "Tamil Virtual University – Contribution of European Scholars", "url": "https://tamilvu.org/slet/l4330/l4330pd1.jsp?bookid=266&pno=292" },
-      { "title": "German History Intersections – Tamil Bible Translation by Ziegenbalg (1715)", "url": "https://germanhistory-intersections.org/en/migration/ghis:image-174" }
+      {
+        "title": "Boston University – History of Missiology: Ziegenbalg",
+        "url": "https://www.bu.edu/missiology/missionary-biography/w-x-y-z/ziegenbalg-bartholomaus-1682-1719/"
+      },
+      {
+        "title": "Tamil Virtual University – Contribution of European Scholars",
+        "url": "https://tamilvu.org/slet/l4330/l4330pd1.jsp?bookid=266&pno=292"
+      },
+      {
+        "title": "German History Intersections – Tamil Bible Translation by Ziegenbalg (1715)",
+        "url": "https://germanhistory-intersections.org/en/migration/ghis:image-174"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "9 July 1706",
+        "event_en": "Arrived at Tranquebar with Heinrich Plütschau and began the Danish-Halle mission.",
+        "event_ta": "ஹெய்ன்ரிக் ப்ளூட்சாவுடன் தரங்கம்பாடி வந்து டேனிஷ்-ஹாலே மிஷன் பணியைத் தொடங்கினார்."
+      },
+      {
+        "date": "1708",
+        "event_en": "Began translating the New Testament into Tamil; worked with local Tamil helpers.",
+        "event_ta": "தமிழ் புதிய ஏற்பாட்டை மொழிபெயர்க்கத் தொடங்கி உள்ளூர் தமிழ் உதவியாளர்களுடன் பணியாற்றினார்."
+      },
+      {
+        "date": "March 1711",
+        "event_en": "Completed the New Testament translation.",
+        "event_ta": "புதிய ஏற்பாட்டு மொழிபெயர்ப்பை நிறைவு செய்தார்."
+      },
+      {
+        "date": "1714–1715",
+        "event_en": "The Tamil New Testament was printed in stages at Tranquebar.",
+        "event_ta": "தமிழ் புதிய ஏற்பாடு தரங்கம்பாடியில் பகுதிகளாக அச்சிடப்பட்டது."
+      },
+      {
+        "date": "1716",
+        "event_en": "His Tamil grammar was published.",
+        "event_ta": "அவர் தயாரித்த தமிழ் இலக்கண நூல் வெளியிடப்பட்டது."
+      },
+      {
+        "date": "1719",
+        "event_en": "Died at Tranquebar; his Old Testament translation had reached Ruth.",
+        "event_ta": "தரங்கம்பாடியில் மரணமடைந்தார்; பழைய ஏற்பாட்டு மொழிபெயர்ப்பு ரூத் புத்தகம் வரை வந்திருந்தது."
+      }
     ]
   },
   {
@@ -172,9 +303,55 @@ export const januaryPioneerStories = [
     "lesson_ta": "பொறுமையுடன் கற்றலும் உண்மையுடன் மேற்கொள்ளும் ஆய்வும் பல தலைமுறை வாசகர்களுக்குப் பயனளிக்க முடியும்.",
     "verse_reference": "Proverbs 4:7",
     "sources": [
-      { "title": "Deutsche Biographie – Johann Philipp Fabricius", "url": "https://www.deutsche-biographie.de/gnd116370920.html" },
-      { "title": "SOAS – Protestant Translations of the Bible (1714–1995)", "url": "https://eprints.soas.ac.uk/28992/1/10673236.pdf#page=55" },
-      { "title": "Museum of the Bible – The New Testament in Tamil", "url": "https://collections.museumofthebible.org/artifacts/56383-the-new-testament-in-tamil" }
+      {
+        "title": "Deutsche Biographie – Johann Philipp Fabricius",
+        "url": "https://www.deutsche-biographie.de/gnd116370920.html"
+      },
+      {
+        "title": "SOAS – Protestant Translations of the Bible (1714–1995)",
+        "url": "https://eprints.soas.ac.uk/28992/1/10673236.pdf#page=55"
+      },
+      {
+        "title": "Museum of the Bible – The New Testament in Tamil",
+        "url": "https://collections.museumofthebible.org/artifacts/56383-the-new-testament-in-tamil"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "28 August 1740",
+        "event_en": "Arrived in Cuddalore as a missionary of the Danish-Halle Mission.",
+        "event_ta": "டேனிஷ்-ஹாலே மிஷனரியாகக் கடலூருக்கு வந்தார்."
+      },
+      {
+        "date": "1742",
+        "event_en": "Moved to Madras and served there while deepening his Tamil studies.",
+        "event_ta": "சென்னைக்குச் சென்று ஊழியம் செய்தபடியே தமிழ் ஆய்வை ஆழப்படுத்தினார்."
+      },
+      {
+        "date": "1772",
+        "event_en": "Revised Ziegenbalg's Tamil New Testament translation.",
+        "event_ta": "சீகன்பால்கின் தமிழ் புதிய ஏற்பாட்டு மொழிபெயர்ப்பைத் திருத்தினார்."
+      },
+      {
+        "date": "1774",
+        "event_en": "A Tamil hymnbook associated with his work was published.",
+        "event_ta": "அவரது பணியுடன் தொடர்புடைய தமிழ் கீர்த்தனை நூல் வெளியிடப்பட்டது."
+      },
+      {
+        "date": "1777",
+        "event_en": "Revised the Tamil Old Testament text.",
+        "event_ta": "தமிழ் பழைய ஏற்பாட்டு உரையைத் திருத்தினார்."
+      },
+      {
+        "date": "1779",
+        "event_en": "Published the Malabar and English Dictionary with about 9,000 Tamil words.",
+        "event_ta": "சுமார் 9,000 தமிழ் சொற்களைக் கொண்ட மலபார்-ஆங்கில அகராதியை வெளியிட்டார்."
+      },
+      {
+        "date": "23 January 1791",
+        "event_en": "Died in Madras.",
+        "event_ta": "சென்னையில் மரணமடைந்தார்."
+      }
     ]
   },
   {
@@ -192,9 +369,50 @@ export const januaryPioneerStories = [
     "lesson_ta": "உண்மையான ஊழியம் என்பது பிறருடன் இணைந்து பணியாற்றுவதையும், சேவை செய்கிற மக்களிடம் உறுதியுடன் இருப்பதையும் உள்ளடக்குகிறது.",
     "verse_reference": "Philippians 1:5",
     "sources": [
-      { "title": "Boston University – History of Missiology: Rhenius", "url": "https://www.bu.edu/missiology/missionary-biography/r-s/rhenius-carl-theophilus-ewald-1790-1838/" },
-      { "title": "Harvard Divinity School Library – Tamil Bible editions", "url": "https://library.hds.harvard.edu/exhibits/incomparable-treasure/translations/tamil" },
-      { "title": "Tamil Virtual University – Contribution of European Scholars", "url": "https://tamilvu.org/slet/l4330/l4330pd1.jsp?bookid=266&pno=292" }
+      {
+        "title": "Boston University – History of Missiology: Rhenius",
+        "url": "https://www.bu.edu/missiology/missionary-biography/r-s/rhenius-carl-theophilus-ewald-1790-1838/"
+      },
+      {
+        "title": "Harvard Divinity School Library – Tamil Bible editions",
+        "url": "https://library.hds.harvard.edu/exhibits/incomparable-treasure/translations/tamil"
+      },
+      {
+        "title": "Tamil Virtual University – Contribution of European Scholars",
+        "url": "https://tamilvu.org/slet/l4330/l4330pd1.jsp?bookid=266&pno=292"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "1814",
+        "event_en": "Arrived in Madras under the Church Missionary Society and studied Tamil.",
+        "event_ta": "சர்ச் மிஷனரி சொசைட்டியின் பணியாளராகச் சென்னைக்கு வந்து தமிழ் கற்றார்."
+      },
+      {
+        "date": "1820",
+        "event_en": "Moved to Palayamkottai in the Tirunelveli region and worked with local evangelists and congregations.",
+        "event_ta": "திருநெல்வேலி பகுதியில் உள்ள பாளையங்கோட்டைக்குச் சென்று உள்ளூர் நற்செய்தியாளர்களுடனும் சபைகளுடனும் பணியாற்றினார்."
+      },
+      {
+        "date": "1825",
+        "event_en": "Published his Tamil Gospel of Matthew; the first large print run was reported to sell out by 1827.",
+        "event_ta": "தமிழ் மத்தேயு சுவிசேஷத்தை வெளியிட்டார்; முதல் பெரிய அச்சுப் பதிப்பு 1827-க்குள் விற்றுத் தீர்ந்ததாகப் பதிவு உள்ளது."
+      },
+      {
+        "date": "1831",
+        "event_en": "Published his Tamil Old and New Testament translation.",
+        "event_ta": "தமிழ் பழைய ஏற்பாடு மற்றும் புதிய ஏற்பாட்டு மொழிபெயர்ப்புகளை வெளியிட்டார்."
+      },
+      {
+        "date": "1835",
+        "event_en": "His formal relationship with the Church Missionary Society ended; he continued with local colleagues and congregations.",
+        "event_ta": "சர்ச் மிஷனரி சொசைட்டியுடனான அவரது அதிகாரப்பூர்வத் தொடர்பு முடிவுற்றது; உள்ளூர் சக ஊழியர்களுடனும் சபைகளுடனும் பணியைத் தொடர்ந்தார்."
+      },
+      {
+        "date": "1838",
+        "event_en": "Died; later Tamil Bible editions continued to use his New Testament translation.",
+        "event_ta": "மரணமடைந்தார்; பின்னர் வெளிவந்த தமிழ் வேதாகமப் பதிப்புகளிலும் அவரது புதிய ஏற்பாட்டு மொழிபெயர்ப்பு பயன்படுத்தப்பட்டது."
+      }
     ]
   },
   {
@@ -212,8 +430,41 @@ export const januaryPioneerStories = [
     "lesson_ta": "தாங்கள் பெற்றுள்ள திறமைகளையும் கல்வியையும் பிறருக்குச் சேவை செய்யப் பயன்படுத்தும்போது தேவனுடைய பணி வலுப்பெறுகிறது.",
     "verse_reference": "1 Peter 4:10",
     "sources": [
-      { "title": "SOAS – Protestant Translations of the Bible (1714–1995)", "url": "https://eprints.soas.ac.uk/28992/1/10673236.pdf#page=56" },
-      { "title": "Tamil Virtual University – Contribution of European Scholars", "url": "https://tamilvu.org/slet/l4330/l4330pd1.jsp?bookid=266&pno=292" }
+      {
+        "title": "SOAS – Protestant Translations of the Bible (1714–1995)",
+        "url": "https://eprints.soas.ac.uk/28992/1/10673236.pdf#page=56"
+      },
+      {
+        "title": "Tamil Virtual University – Contribution of European Scholars",
+        "url": "https://tamilvu.org/slet/l4330/l4330pd1.jsp?bookid=266&pno=292"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "1723",
+        "event_en": "Born in Ceylon into a Tamil Christian context.",
+        "event_ta": "இலங்கையில் தமிழ் கிறிஸ்தவச் சூழலில் பிறந்தார்."
+      },
+      {
+        "date": "1746",
+        "event_en": "Began revising the Tamil New Testament, according to the scholarly history of Protestant translations in South Asia.",
+        "event_ta": "தெற்காசிய புராட்டஸ்டன்ட் மொழிபெயர்ப்பு வரலாற்று ஆய்வின்படி தமிழ் புதிய ஏற்பாட்டைத் திருத்தத் தொடங்கினார்."
+      },
+      {
+        "date": "1748",
+        "event_en": "The first Ceylon-printed Tamil New Testament edition under his supervision appeared.",
+        "event_ta": "அவரது மேற்பார்வையில் இலங்கையில் அச்சிடப்பட்ட முதல் தமிழ் புதிய ஏற்பாட்டுப் பதிப்பு வெளிவந்தது."
+      },
+      {
+        "date": "1759",
+        "event_en": "A second edition of the Tamil New Testament was printed in Ceylon under his supervision.",
+        "event_ta": "அவரது மேற்பார்வையில் தமிழ் புதிய ஏற்பாட்டின் இரண்டாம் பதிப்பு இலங்கையில் அச்சிடப்பட்டது."
+      },
+      {
+        "date": "1790",
+        "event_en": "Died; his work remains part of the history of Tamil Christian scholarship.",
+        "event_ta": "மரணமடைந்தார்; தமிழ் கிறிஸ்தவ அறிஞர் வரலாற்றில் அவரது பணி முக்கிய இடம் பெற்றுள்ளது."
+      }
     ]
   }
 ];
