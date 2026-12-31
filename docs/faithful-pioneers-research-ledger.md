@@ -44,8 +44,10 @@ These are first drafts, not final approved translations. Their source links and 
 - Feature branch: feature/faithful-pioneers-365
 - The main branch and live website have not been changed.
 - SQL migration is a separate file and has not been run against the live Supabase project.
-- Reader currently fetches published content only; a complete administrator story editor/publishing interface still needs implementation and test.
-- A non-deploying GitHub Actions build workflow has been added. A successful run has not yet been observed, so build status remains unverified.
+- Reader fetches published content only; the admin story editor supports draft creation, editing, publishing, and draft deletion.
+- The reader supports English/Tamil display, category filtering, text search, source links, lazy-loaded HTTPS images, and per-user reading progress.
+- Automated GitHub Actions build checks passed on commit 44fceef2d48a82c4e73b46fccaa7edf3781bc6f7. A structural validator for the starter draft JSON has since been added to CI; its latest run is pending.
+- Automated build success does not replace manual browser, database/RLS, or member/admin end-to-end testing.
 
 ## Research update — 30 December 2026
 
@@ -245,3 +247,4 @@ Primary research reference: Daniel Jeyaraj, *Embodying Memories: Early Bible Tra
 - Entry D: Waldensian expulsion, 1686 — **Community History**.
 - Entry E: Henri Arnaud and the Glorious Return, 1689 — **Biography / Historical Episode**, with military leadership treated critically and the 1690/1694 legal developments distinguished.
 - These may form separate daily entries only if the complete calendar has room and each provides a distinct, meaningful story. Avoid fragmenting one episode into repetitive entries merely to increase the count. All remain research candidates, not publishable drafts.
+\n\n## Engineering update — 31 December 2026\n\n- Added `scripts/validate-faithful-pioneers.mjs` to check starter draft JSON shape, required English/Tamil fields, supported categories, unique day numbers, source URL format, and unpublished status. It explicitly does not claim to validate historical truth or Tamil language quality.\n- Updated the Faithful Pioneers CI workflow to run the structural validator before the application build.\n- Improved reader search to include biographies, documented opposition, spiritual lessons and Bible references, not only titles and story bodies.\n- Adjusted the progress indicator to count only completed stories currently visible as published, preventing old progress rows from making the displayed total exceed the published story count.\n- The five initial records remain unpublished drafts; they are not a completed 365-day calendar and must not be presented as such.\n
