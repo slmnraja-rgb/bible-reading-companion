@@ -8,6 +8,7 @@ import DailyBibleQuiz from './components/DailyBibleQuiz';
 import DailyBibleQuizAdmin from './components/DailyBibleQuizAdmin';
 import ProgressReports from './components/ProgressReports';
 import FaithfulPioneersJanuary from './components/FaithfulPioneersJanuary';
+import './faithful-pioneers.css';
 
 const sections = [
   { id:'reminder', en:'Daily Reminder', ta:'தினசரி நினைவூட்டல்', icon:Bell },
