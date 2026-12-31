@@ -136,5 +136,84 @@ export const januaryPioneerStories = [
         "url": "https://scripture.dbs.org/books/Tamil-1860-Bible/"
       }
     ]
+  },
+  {
+    "id": 6,
+    "category": "biography",
+    "title_en": "Bartholomaeus Ziegenbalg: Learning Tamil to share Scripture",
+    "title_ta": "பர்த்தலோமியூஸ் சீகன்பால்க்: வேதாகமத்தைப் பகிரத் தமிழ் கற்றவர்",
+    "life_en": "Bartholomaeus Ziegenbalg (1682–1719) arrived at Tranquebar in 1706 as a Lutheran missionary. He devoted himself to learning Tamil and worked with local Tamil speakers who helped him understand the language and communicate with the people. He prepared Tamil-language works, collected manuscripts and helped establish Tamil printing. His New Testament translation was completed in 1711 and printed in stages, with the complete New Testament appearing in 1715. His work depended on local linguistic knowledge and the wider team around the Tranquebar mission.",
+    "life_ta": "பர்த்தலோமியூஸ் சீகன்பால்க் (1682–1719) 1706-ஆம் ஆண்டில் லூத்தரன் மிஷனரியாகத் தரங்கம்பாடிக்கு வந்தார். தமிழ் மொழியைக் கற்றுக்கொள்வதில் அவர் அதிக முயற்சி எடுத்தார். மொழியைப் புரிந்துகொள்ளவும் மக்களுடன் தொடர்புகொள்ளவும் உள்ளூர் தமிழ் அறிஞர்களும் மொழியறிவு கொண்டவர்களும் அவருக்கு உதவினர். தமிழில் நூல்களைத் தயாரித்தார்; கையெழுத்துப் பிரதிகளைச் சேகரித்தார்; தமிழ் அச்சுப் பணியின் வளர்ச்சிக்கும் பங்களித்தார். புதிய ஏற்பாட்டின் மொழிபெயர்ப்பை 1711-ஆம் ஆண்டில் முடித்தார்; பகுதிகளாக அச்சிடப்பட்டு முழுப் புதிய ஏற்பாடும் 1715-ஆம் ஆண்டில் வெளிவந்தது. இந்தப் பணி உள்ளூர் மொழியறிவையும் தரங்கம்பாடி ஊழியக் குழுவின் ஒத்துழைப்பையும் சார்ந்திருந்தது.",
+    "suffering_en": "This reading focuses on language learning and translation. It does not add an unverified persecution story.",
+    "suffering_ta": "இந்த வாசிப்பு மொழி கற்றல் மற்றும் மொழிபெயர்ப்புப் பணியை மையமாகக் கொண்டது. உறுதிப்படுத்தப்படாத துன்புறுத்தல் கதைகள் இதில் சேர்க்கப்படவில்லை.",
+    "body_en": "Ziegenbalg's story is best remembered as a collaborative history: Tamil speakers and helpers were essential to the work, even when surviving accounts give the missionary the most visible place.",
+    "body_ta": "சீகன்பால்கின் வரலாற்றை ஒத்துழைப்பின் வரலாறாகவே நினைவுகூர வேண்டும். கிடைக்கும் பதிவுகளில் மிஷனரிக்கு அதிக முக்கியத்துவம் கொடுக்கப்பட்டிருந்தாலும், தமிழ் மொழியறிவு கொண்ட உள்ளூர் உதவியாளர்கள் இப்பணிக்கு இன்றியமையாதவர்களாக இருந்தனர்.",
+    "lesson_en": "Serving others begins with listening, learning their language and respecting their knowledge.",
+    "lesson_ta": "பிறருக்குச் சேவை செய்வது அவர்களுக்குச் செவிகொடுத்து, அவர்களுடைய மொழியைக் கற்று, அவர்களுடைய அறிவை மதிப்பதிலிருந்து தொடங்குகிறது.",
+    "verse_reference": "1 Corinthians 9:22",
+    "sources": [
+      { "title": "Boston University – History of Missiology: Ziegenbalg", "url": "https://www.bu.edu/missiology/missionary-biography/w-x-y-z/ziegenbalg-bartholomaus-1682-1719/" },
+      { "title": "Tamil Virtual University – Contribution of European Scholars", "url": "https://tamilvu.org/slet/l4330/l4330pd1.jsp?bookid=266&pno=292" },
+      { "title": "German History Intersections – Tamil Bible Translation by Ziegenbalg (1715)", "url": "https://germanhistory-intersections.org/en/migration/ghis:image-174" }
+    ]
+  },
+  {
+    "id": 7,
+    "category": "biography",
+    "title_en": "Johann Philipp Fabricius: A lifelong student of Tamil",
+    "title_ta": "யோஹான் பிலிப் ஃபேப்ரிசியஸ்: வாழ்நாள் முழுவதும் தமிழைக் கற்றவர்",
+    "life_en": "Johann Philipp Fabricius (1711–1791) arrived in South India in 1740 and moved to Madras in 1742, where he served and studied Tamil. His work was shaped by collaboration with Tamil scholars; he specifically acknowledged learning from a Tamil teacher named Muttu. Fabricius became known for his command of Tamil, his grammar and dictionary work, Tamil hymns, and his revision and translation of Scripture. His dictionary, published in 1779 with a collaborator, recorded thousands of Tamil words and expressions.",
+    "life_ta": "யோஹான் பிலிப் ஃபேப்ரிசியஸ் (1711–1791) 1740-ஆம் ஆண்டில் தென்னிந்தியாவுக்கு வந்தார். 1742-ஆம் ஆண்டில் சென்னைக்குச் சென்று அங்கு ஊழியம் செய்தபடியே தமிழ் மொழியையும் ஆழமாகக் கற்றார். தமிழ் அறிஞர்களின் ஒத்துழைப்பு அவரது பணியில் முக்கியமானது; முத்து என்ற தமிழ் ஆசிரியரிடமிருந்து மொழியைக் கற்றதாக அவர் குறிப்பிட்டுள்ளார். தமிழ் மொழியில் பெற்ற புலமை, இலக்கண மற்றும் அகராதிப் பணிகள், தமிழ் கீர்த்தனைகள், வேதாகம மொழிபெயர்ப்பு மற்றும் திருத்தப்பணிகள் ஆகியவற்றால் அவர் அறியப்பட்டார். துணை ஆசிரியருடன் இணைந்து 1779-ஆம் ஆண்டில் வெளியிட்ட அவரது அகராதியில் ஆயிரக்கணக்கான தமிழ் சொற்களும் சொற்றொடர்களும் இடம்பெற்றன.",
+    "suffering_en": "Historical biographies record that war and financial difficulties affected Fabricius, including periods of imprisonment over debts he had guaranteed. These hardships should not be confused with religious persecution.",
+    "suffering_ta": "போர் மற்றும் பொருளாதாரச் சிக்கல்கள் ஃபேப்ரிசியஸின் வாழ்க்கையைப் பாதித்ததாக வரலாற்று வாழ்க்கைக் குறிப்புகள் தெரிவிக்கின்றன. அவர் உத்தரவாதம் அளித்த கடன்கள் தொடர்பாகச் சிறையில் இருந்த காலங்களும் பதிவாகியுள்ளன. இத்தகைய துன்பங்களை மதத் துன்புறுத்தலாகக் கருதக்கூடாது.",
+    "body_en": "His language work reminds us that Bible translation requires deep study and partnership with people who know the language from within.",
+    "body_ta": "வேதாகம மொழிபெயர்ப்புக்கு ஆழமான மொழியாய்வும், அந்த மொழியைத் தாய்மொழியாக அறிந்தவர்களுடன் இணைந்து பணியாற்றுவதும் அவசியம் என்பதை அவரது பணி நினைவூட்டுகிறது.",
+    "lesson_en": "Patient learning and faithful scholarship can serve generations of readers.",
+    "lesson_ta": "பொறுமையுடன் கற்றலும் உண்மையுடன் மேற்கொள்ளும் ஆய்வும் பல தலைமுறை வாசகர்களுக்குப் பயனளிக்க முடியும்.",
+    "verse_reference": "Proverbs 4:7",
+    "sources": [
+      { "title": "Deutsche Biographie – Johann Philipp Fabricius", "url": "https://www.deutsche-biographie.de/gnd116370920.html" },
+      { "title": "SOAS – Protestant Translations of the Bible (1714–1995)", "url": "https://eprints.soas.ac.uk/28992/1/10673236.pdf#page=55" },
+      { "title": "Museum of the Bible – The New Testament in Tamil", "url": "https://collections.museumofthebible.org/artifacts/56383-the-new-testament-in-tamil" }
+    ]
+  },
+  {
+    "id": 8,
+    "category": "biography",
+    "title_en": "C. T. E. Rhenius: A Tamil Bible translator in Tirunelveli",
+    "title_ta": "சி. டி. இ. ரேனியஸ்: திருநெல்வேலியில் தமிழ் வேதாகம மொழிபெயர்ப்பாளர்",
+    "life_en": "Charles Theophilus Ewald Rhenius (1790–1838) came to Madras in 1814 and studied Tamil. In 1820 he moved to Palayamkottai in the Tirunelveli region, where he worked with local evangelists and congregations. He became known for his Tamil writing and Bible translation. He translated the Gospel of Matthew, and later worked on a Tamil Bible version. His ministry also involved disagreements with the Church Missionary Society; after the relationship ended in 1835, he continued independently with colleagues and local congregations. Harvard's historical catalogue records that the first complete one-volume Tamil Bible edition in 1840 used the Old Testament translation of Fabricius and the New Testament translation prepared by Rhenius.",
+    "life_ta": "சார்ல்ஸ் தியோபிலஸ் எவால்ட் ரேனியஸ் (1790–1838) 1814-ஆம் ஆண்டில் சென்னைக்கு வந்து தமிழ் மொழியைக் கற்றார். 1820-ஆம் ஆண்டில் திருநெல்வேலி மாவட்டத்திலுள்ள பாளையங்கோட்டைக்குச் சென்று, உள்ளூர் நற்செய்தியாளர்களுடனும் சபைகளுடனும் இணைந்து பணியாற்றினார். தமிழ் எழுத்துப்பணி மற்றும் வேதாகம மொழிபெயர்ப்புக்காக அவர் அறியப்பட்டார். மத்தேயு சுவிசேஷத்தைத் தமிழில் மொழிபெயர்த்ததுடன், பின்னர் தமிழ் வேதாகமப் பதிப்புப் பணியிலும் ஈடுபட்டார். சர்ச் மிஷனரி சொசைட்டியுடன் ஏற்பட்ட கருத்து வேறுபாடுகளுக்குப் பிறகு 1835-ஆம் ஆண்டில் அந்தத் தொடர்பு முடிவுற்றது; பின்னர் சக ஊழியர்களுடனும் உள்ளூர் சபைகளுடனும் சுயமாகப் பணியைத் தொடர்ந்தார். 1840-ஆம் ஆண்டில் வெளிவந்த முழுமையான ஒரே தொகுதி தமிழ் வேதாகமப் பதிப்பில், பழைய ஏற்பாட்டிற்கு ஃபேப்ரிசியஸின் மொழிபெயர்ப்பும் புதிய ஏற்பாட்டிற்கு ரேனியஸ் தயாரித்த மொழிபெயர்ப்பும் பயன்படுத்தப்பட்டதாக ஹார்வர்டின் வரலாற்றுப் பட்டியல் குறிப்பிடுகிறது.",
+    "suffering_en": "Rhenius's story includes institutional disagreement and separation from the CMS. This should be described accurately as a church and mission dispute, not simplified into persecution.",
+    "suffering_ta": "ரேனியஸின் வரலாற்றில் அமைப்பு சார்ந்த கருத்து வேறுபாடும் சர்ச் மிஷனரி சொசைட்டியிலிருந்து பிரிவும் இடம்பெறுகின்றன. இதை மதத் துன்புறுத்தலாக எளிமைப்படுத்தாமல், திருச்சபை மற்றும் ஊழிய அமைப்பு சார்ந்த விவாதமாகவே விளக்க வேண்டும்.",
+    "body_en": "His story also points to the important role of Tamil evangelists and congregations. They were partners in the growth of the church, not merely an audience for a foreign preacher.",
+    "body_ta": "தமிழ் நற்செய்தியாளர்களும் சபைகளும் வகித்த முக்கிய பங்கையும் அவரது வரலாறு எடுத்துக்காட்டுகிறது. அவர்கள் வெளிநாட்டு போதகரின் செய்தியைக் கேட்பவர்களாக மட்டுமல்ல; சபையின் வளர்ச்சியில் பங்காளிகளாகவும் இருந்தனர்.",
+    "lesson_en": "Faithful service includes working with others and remaining committed to the people one serves.",
+    "lesson_ta": "உண்மையான ஊழியம் என்பது பிறருடன் இணைந்து பணியாற்றுவதையும், சேவை செய்கிற மக்களிடம் உறுதியுடன் இருப்பதையும் உள்ளடக்குகிறது.",
+    "verse_reference": "Philippians 1:5",
+    "sources": [
+      { "title": "Boston University – History of Missiology: Rhenius", "url": "https://www.bu.edu/missiology/missionary-biography/r-s/rhenius-carl-theophilus-ewald-1790-1838/" },
+      { "title": "Harvard Divinity School Library – Tamil Bible editions", "url": "https://library.hds.harvard.edu/exhibits/incomparable-treasure/translations/tamil" },
+      { "title": "Tamil Virtual University – Contribution of European Scholars", "url": "https://tamilvu.org/slet/l4330/l4330pd1.jsp?bookid=266&pno=292" }
+    ]
+  },
+  {
+    "id": 9,
+    "category": "biography",
+    "title_en": "Philip De Melho: A Tamil Christian scholar in Ceylon",
+    "title_ta": "பிலிப் டி மெல்ஹோ: இலங்கையைச் சேர்ந்த தமிழ் கிறிஸ்தவ அறிஞர்",
+    "life_en": "Philip De Melho (1723–1790) was a Tamil Protestant Christian in Ceylon who studied several languages, including Hebrew, Greek, Latin, Portuguese and Tamil. A scholarly study of Protestant Bible translations in South Asia records that he began revising the Tamil New Testament in 1746. The Tamil Virtual University account identifies him as the principal translator for two Tamil New Testament editions printed in Ceylon, in 1748 and 1759. His story is an important reminder that Tamil Christians themselves made substantial contributions to Bible translation and scholarship.",
+    "life_ta": "பிலிப் டி மெல்ஹோ (1723–1790) இலங்கையைச் சேர்ந்த தமிழ் புராட்டஸ்டன்ட் கிறிஸ்தவர். எபிரெயம், கிரேக்கம், இலத்தீன், போர்த்துகீசியம், தமிழ் உள்ளிட்ட பல மொழிகளைக் கற்றறிந்தார். தெற்காசிய புராட்டஸ்டன்ட் வேதாகம மொழிபெயர்ப்புகள் குறித்த ஆய்வின்படி, 1746-ஆம் ஆண்டில் தமிழ் புதிய ஏற்பாட்டைத் திருத்தும் பணியைத் தொடங்கினார். இலங்கையில் 1748 மற்றும் 1759-ஆம் ஆண்டுகளில் அச்சிடப்பட்ட தமிழ் புதிய ஏற்பாட்டுப் பதிப்புகளுக்கு அவர் முதன்மை மொழிபெயர்ப்பாளராக இருந்ததாக தமிழ் இணையக் கல்விக்கழகம் குறிப்பிடுகிறது. வேதாகம மொழிபெயர்ப்பு மற்றும் ஆய்வில் தமிழ் கிறிஸ்தவர்களே முக்கிய பங்களிப்புகளைச் செய்தார்கள் என்பதை அவரது வரலாறு நினைவூட்டுகிறது.",
+    "suffering_en": "The sources used for this entry document his scholarship and translation work. They do not establish a specific personal persecution episode.",
+    "suffering_ta": "இந்தப் பதிவுக்குப் பயன்படுத்திய ஆதாரங்கள் அவரது கல்வி மற்றும் மொழிபெயர்ப்புப் பணிகளைப் பதிவு செய்கின்றன. அவர் தனிப்பட்ட முறையில் சந்தித்த குறிப்பிட்ட துன்புறுத்தல் நிகழ்வை அவை உறுதிப்படுத்தவில்லை.",
+    "body_en": "De Melho deserves recognition as a local Tamil Christian scholar, not merely as a supporting figure in a European missionary story.",
+    "body_ta": "ஐரோப்பிய மிஷனரிகளின் வரலாற்றில் துணை நபராக மட்டுமல்லாமல், தனித்துவமான பங்களிப்புச் செய்த உள்ளூர் தமிழ் கிறிஸ்தவ அறிஞராக டி மெல்ஹோ நினைவுகூரப்பட வேண்டும்.",
+    "lesson_en": "God's work is strengthened when people use the gifts and learning they have developed to serve others.",
+    "lesson_ta": "தாங்கள் பெற்றுள்ள திறமைகளையும் கல்வியையும் பிறருக்குச் சேவை செய்யப் பயன்படுத்தும்போது தேவனுடைய பணி வலுப்பெறுகிறது.",
+    "verse_reference": "1 Peter 4:10",
+    "sources": [
+      { "title": "SOAS – Protestant Translations of the Bible (1714–1995)", "url": "https://eprints.soas.ac.uk/28992/1/10673236.pdf#page=56" },
+      { "title": "Tamil Virtual University – Contribution of European Scholars", "url": "https://tamilvu.org/slet/l4330/l4330pd1.jsp?bookid=266&pno=292" }
+    ]
   }
 ];
