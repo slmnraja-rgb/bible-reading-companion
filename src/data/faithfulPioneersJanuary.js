@@ -812,5 +812,80 @@ export const januaryPioneerStories = [
         "event_ta": "அவரது மரணத்திற்குப் பிறகு மராத்தி வேதாகம மொழிபெயர்ப்பு வெளியிடப்பட்டது."
       }
     ]
+  },
+  {
+    "id": 15,
+    "category": "biography",
+    "title_en": "Ida Sophia Scudder: A medical ministry for women in Vellore",
+    "title_ta": "இடா சோபியா ஸ்கடர்: வேலூரில் பெண்களுக்கான மருத்துவ ஊழியம்",
+    "life_en": "Dr. Ida Sophia Scudder (1870–1960) was born in Ranipet, in present-day Tamil Nadu, into an American medical-missionary family. Although she initially did not want to follow her family's missionary path, an experience in South India changed her direction. In 1890, three families sought help for women in difficult childbirth. The husbands would not accept treatment from a male doctor, and Ida, who had no medical training then, could not help. The three women died. Ida decided to study medicine so that women in India could receive care from women doctors. She studied in the United States and graduated from Cornell University Medical College in 1899. Returning to India in 1900, she began a one-bed clinic in Vellore. This grew into the Mary Taber Schell Memorial Hospital in 1902. She developed care beyond the hospital through roadside clinics and helped train nurses and women medical practitioners. In 1918, a medical school for women opened in Vellore. The institution later developed into Christian Medical College, Vellore. Her story is presented here as the work of an American-born missionary who was born in Tamil Nadu and served the people of South India; she should not be mistaken for an Indian-born Tamil reformer.",
+    "life_ta": "டாக்டர் இடா சோபியா ஸ்கடர் (1870–1960), இன்றைய தமிழ்நாட்டின் இராணிப்பேட்டையில் அமெரிக்க மருத்துவ மிஷனரி குடும்பத்தில் பிறந்தார். குடும்பத்தின் மிஷனரி வழியைத் தொடர முதலில் அவர் விரும்பவில்லை. ஆனால் தென்னிந்தியாவில் நடந்த ஒரு அனுபவம் அவரது வாழ்க்கைப் பாதையை மாற்றியது. 1890-ஆம் ஆண்டு, பிரசவத்தில் சிரமப்பட்ட பெண்களுக்கு உதவி கோரி மூன்று குடும்பத்தினர் வந்தனர். ஆண் மருத்துவரிடம் சிகிச்சை பெற அவர்களது கணவர்கள் மறுத்தனர். அப்போது மருத்துவப் பயிற்சி பெறாத இடாவால் உதவ முடியவில்லை; அந்த மூன்று பெண்களும் மரணமடைந்தனர். இந்தியப் பெண்களுக்கு பெண் மருத்துவர்களின் மூலம் சிகிச்சை கிடைக்க வேண்டும் என்பதற்காக மருத்துவம் படிக்க அவர் தீர்மானித்தார். அமெரிக்காவில் கல்வி கற்று, 1899-ஆம் ஆண்டு கார்னெல் பல்கலைக்கழக மருத்துவக் கல்லூரியில் பட்டம் பெற்றார். 1900-ஆம் ஆண்டு இந்தியா திரும்பி வேலூரில் ஒரு படுக்கையுடன் சிறிய மருத்துவமனையைத் தொடங்கினார். அது 1902-ஆம் ஆண்டு மேரி டேபர் ஷெல் நினைவு மருத்துவமனையாக வளர்ந்தது. மருத்துவமனைக்கு வர இயலாத மக்களுக்காகச் சாலையோர மருத்துவ சேவைகளை உருவாக்கினார்; செவிலியர்களையும் பெண்கள் மருத்துவப் பணியாளர்களையும் பயிற்றுவிக்க உதவினார். 1918-ஆம் ஆண்டு வேலூரில் பெண்களுக்கான மருத்துவப் பள்ளி தொடங்கப்பட்டது. அந்த நிறுவனம் பின்னர் வேலூர் கிறிஸ்தவ மருத்துவக் கல்லூரியாக வளர்ந்தது. அவர் தமிழ்நாட்டில் பிறந்து தென்னிந்திய மக்களுக்குச் சேவை செய்த அமெரிக்க மிஷனரி என்பதை இங்கு தெளிவுபடுத்துகிறோம்; அவரை இந்தியாவில் பிறந்த தமிழ் சமூகச் சீர்திருத்தவாதி என்று தவறாகக் கருதக்கூடாது.",
+    "suffering_en": "The deaths of the three women deeply affected Ida, especially because she had no medical training at the time and could not provide the help requested. Later, she faced the practical challenges of building a medical institution, gaining trust, raising funds and training women in a field where opportunities were limited. The story does not add unsupported claims of imprisonment or physical persecution.",
+    "suffering_ta": "அந்த மூன்று பெண்களுக்கும் உதவ முடியாத நிலை, குறிப்பாக அப்போது மருத்துவப் பயிற்சி இல்லாததால் ஏற்பட்ட இயலாமை, இடாவை ஆழமாகப் பாதித்தது. பின்னர் மருத்துவ நிறுவனத்தை உருவாக்குதல், மக்களின் நம்பிக்கையைப் பெறுதல், நிதி திரட்டுதல், வாய்ப்புகள் குறைந்திருந்த சூழலில் பெண்களுக்குப் பயிற்சி அளித்தல் போன்ற சவால்களைச் சந்தித்தார். ஆதாரமற்ற சிறைத் தண்டனை அல்லது உடல் துன்புறுத்தல் கதைகள் இதில் சேர்க்கப்படவில்லை.",
+    "body_en": "Ida's work helped expand access to medical care for women and children in South India. She also understood that one doctor could not meet every need, so she invested in training nurses and women medical workers. Her story highlights compassionate service, education and the value of preparing others to serve.",
+    "body_ta": "இடாவின் பணி தென்னிந்தியாவில் பெண்களுக்கும் குழந்தைகளுக்கும் மருத்துவச் சேவை கிடைக்கும் வாய்ப்பை விரிவுபடுத்த உதவியது. ஒரே மருத்துவரால் எல்லாத் தேவைகளையும் நிறைவேற்ற முடியாது என்பதை உணர்ந்து, செவிலியர்களுக்கும் பெண்கள் மருத்துவப் பணியாளர்களுக்கும் பயிற்சி அளிப்பதில் கவனம் செலுத்தினார். இரக்கத்துடன் சேவை செய்தல், கல்வி அளித்தல், பிறரையும் சேவைக்குத் தயார்படுத்துதல் ஆகியவற்றின் முக்கியத்துவத்தை அவரது வாழ்க்கை எடுத்துக்காட்டுகிறது.",
+    "lesson_en": "When you see a need, ask God how you can prepare yourself to help. Compassion becomes lasting service when we also equip others.",
+    "lesson_ta": "ஒரு தேவையைக் காணும்போது, அதற்கு உதவ உங்களை எவ்வாறு ஆயத்தப்படுத்திக்கொள்ளலாம் என்று தேவனிடம் கேளுங்கள். பிறரையும் ஆயத்தப்படுத்தும்போது இரக்கம் நிலையான சேவையாக மாறுகிறது.",
+    "verse_reference": "Matthew 9:36",
+    "sources": [
+      {
+        "title": "Christian Medical College Vellore – Aunt Ida",
+        "url": "https://www.cmch-vellore.edu/aunt-ida/"
+      },
+      {
+        "title": "U.S. National Library of Medicine – Biography: Dr. Ida Sophia Scudder",
+        "url": "https://www.nlm.nih.gov/exhibition/changing-the-face-of-medicine/physicians/biography_ida_scudder.html"
+      },
+      {
+        "title": "Christian Medical College Vellore – How it all began",
+        "url": "https://www.cmch-vellore.ac.in/how-it-all-began/"
+      },
+      {
+        "title": "American National Biography – Ida Sophia Scudder",
+        "url": "https://academic.oup.com/american-national-biography/reference/63042/reference-article-abstract/570549827"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "9 December 1870",
+        "event_en": "Born in Ranipet, in present-day Tamil Nadu, to an American medical-missionary family.",
+        "event_ta": "இன்றைய தமிழ்நாட்டின் இராணிப்பேட்டையில் அமெரிக்க மருத்துவ மிஷனரி குடும்பத்தில் பிறந்தார்."
+      },
+      {
+        "date": "1890",
+        "event_en": "An encounter with three women who died in childbirth after their families refused male medical help led her to pursue medical training.",
+        "event_ta": "ஆண் மருத்துவரின் உதவியை குடும்பத்தினர் மறுத்ததால் பிரசவத்தில் மரணமடைந்த மூன்று பெண்களின் சம்பவம் மருத்துவம் படிக்க அவரைத் தூண்டியது."
+      },
+      {
+        "date": "1895–1899",
+        "event_en": "Studied medicine in the United States and graduated from Cornell University Medical College in 1899.",
+        "event_ta": "அமெரிக்காவில் மருத்துவம் பயின்று 1899-ஆம் ஆண்டு கார்னெல் பல்கலைக்கழக மருத்துவக் கல்லூரியில் பட்டம் பெற்றார்."
+      },
+      {
+        "date": "1900",
+        "event_en": "Returned to India and began a one-bed clinic in Vellore.",
+        "event_ta": "இந்தியா திரும்பி வேலூரில் ஒரு படுக்கையுடன் மருத்துவச் சேவையைத் தொடங்கினார்."
+      },
+      {
+        "date": "1902",
+        "event_en": "Opened the Mary Taber Schell Memorial Hospital in Vellore.",
+        "event_ta": "வேலூரில் மேரி டேபர் ஷெல் நினைவு மருத்துவமனையைத் திறந்தார்."
+      },
+      {
+        "date": "1909",
+        "event_en": "A nursing school developed as part of the expanding medical work.",
+        "event_ta": "வளர்ந்து வந்த மருத்துவப் பணியின் ஒரு பகுதியாக செவிலியர் பயிற்சிப் பள்ளி தொடங்கப்பட்டது."
+      },
+      {
+        "date": "1918",
+        "event_en": "A medical school for women opened in Vellore, expanding opportunities for women in medical education.",
+        "event_ta": "பெண்களுக்கான மருத்துவக் கல்வி வாய்ப்புகளை விரிவுபடுத்த வேலூரில் மருத்துவப் பள்ளி தொடங்கப்பட்டது."
+      },
+      {
+        "date": "24 May 1960",
+        "event_en": "Died in Kodaikanal, Tamil Nadu.",
+        "event_ta": "தமிழ்நாட்டின் கொடைக்கானலில் மரணமடைந்தார்."
+      }
+    ]
   }
 ];
