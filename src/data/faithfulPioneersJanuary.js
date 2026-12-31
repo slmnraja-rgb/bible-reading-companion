@@ -1,4 +1,4 @@
- // January Faithful Pioneers collection. Read-only content; no Supabase dependency.
+// January Faithful Pioneers collection. Read-only content; no Supabase dependency.
 export const januaryPioneerStories = [
   {
     "id": 1,
@@ -1061,29 +1061,24 @@ export const januaryPioneerStories = [
         "event_ta": "திருநெல்வேலி பகுதியில் உள்ள காரையிருப்பில் பிறந்தார்."
       },
       {
-        "date": "1853",
-        "event_en": "Moved to Sawyerpuram and worked as a Tamil teacher at its Christian seminary.",
-        "event_ta": "சாயர்புரத்திற்குச் சென்று அங்கிருந்த கிறிஸ்தவக் குருத்துவப் பயிற்சி நிலையத்தில் தமிழ் ஆசிரியராகப் பணியாற்றினார்."
+        "date": "Mid-19th century",
+        "event_en": "Worked as a Tamil teacher at the Christian seminary in Sawyerpuram, where he encountered Christian teaching.",
+        "event_ta": "சாயர்புரம் கிறிஸ்தவக் குருத்துவப் பயிற்சி நிலையத்தில் தமிழ் ஆசிரியராகப் பணியாற்றியபோது கிறிஸ்தவப் போதனைகளை அறிந்தார்."
       },
       {
-        "date": "After arriving at Sawyerpuram",
-        "event_en": "Encountered Christian teaching and later became a Christian; the exact baptism date is not stated here because sources differ.",
-        "event_ta": "அங்கு கிறிஸ்தவப் போதனைகளை அறிந்து பின்னர் கிறிஸ்தவரானார்; ஆதாரங்களில் வேறுபாடு இருப்பதால் ஞானஸ்நானத் திகதி இங்கு குறிப்பிடப்படவில்லை."
+        "date": "Later 19th century",
+        "event_en": "Continued as a Tamil scholar, teacher and Christian writer, drawing on classical Tamil literary forms.",
+        "event_ta": "செம்மொழித் தமிழ் இலக்கிய வடிவங்களைப் பயன்படுத்தி தமிழ் அறிஞராகவும் ஆசிரியராகவும் கிறிஸ்தவ எழுத்தாளராகவும் தொடர்ந்து பணியாற்றினார்."
       },
       {
-        "date": "1875",
-        "event_en": "Appointed Tamil pundit at the Church Missionary Society institution in Tirunelveli.",
-        "event_ta": "திருநெல்வேலியில் சர்ச் மிஷனரி சொசைட்டி நிறுவனத்தில் தமிழ் பண்டிதராக நியமிக்கப்பட்டார்."
-      },
-      {
-        "date": "1878 onward",
-        "event_en": "Began developing the work that became Rakshanya Yatrikam.",
-        "event_ta": "'இரட்சணிய யாத்திரிகம்' என உருவான படைப்புப் பணியைத் தொடங்கினார்."
+        "date": "1878–1894",
+        "event_en": "Developed Rakshanya Yatrikam over many years, adapting the theme of Pilgrim's Progress into a major Tamil Christian epic.",
+        "event_ta": "'Pilgrim’s Progress' நூலின் கருப்பொருளைத் தமிழில் கிறிஸ்தவக் காப்பியமாகப் படைத்து 'இரட்சணிய யாத்திரிகம்' நூலைப் பல ஆண்டுகள் உழைத்து உருவாக்கினார்."
       },
       {
         "date": "1894",
-        "event_en": "Rakshanya Yatrikam was sent to print and published.",
-        "event_ta": "'இரட்சணிய யாத்திரிகம்' அச்சுக்குச் சென்று வெளியிடப்பட்டது."
+        "event_en": "Rakshanya Yatrikam was published.",
+        "event_ta": "'இரட்சணிய யாத்திரிகம்' வெளியிடப்பட்டது."
       },
       {
         "date": "1900",
