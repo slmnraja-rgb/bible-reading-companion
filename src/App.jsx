@@ -69,7 +69,22 @@ export default function App() {
   const selected=sections.find(s=>s.id===active); const title=tamil?selected.ta:selected.en; const selectedDay=dayNumberForDate(selectedDate); const dailyPromiseDay=dayNumberForDate(indiaTodayString()); const selectedYear=Number(selectedDate.slice(0,4)); const selectedReadings=readingsForDay(selectedDay); const selectedDateLabel=new Date(selectedDate+'T12:00:00').toLocaleDateString(tamil?'ta-IN':'en-IN',{weekday:'long',day:'numeric',month:'long',year:'numeric'}); const selectedDayContent=content.filter(item=>item.content_date===selectedDate); const selectedDevotionals=selectedDayContent.filter(item=>item.content_type==='devotional'||item.content_type==='promise'); const selectedLessons=selectedDayContent.filter(item=>item.content_type==='sabbath_school');
 
   useEffect(()=>{if(!supabaseConfigured)return;supabase.auth.getSession().then(({data})=>setSession(data.session));const {data:{subscription}}=supabase.auth.onAuthStateChange((event,s)=>{setSession(s);if(event==='PASSWORD_RECOVERY')setRecoveryMode(true)});return()=>subscription.unsubscribe()},[]);
-  useEffect(()=>{if(!session||!supabase)return;supabase.from('profiles').select('*').eq('id',session.user.id).maybeSingle().then(({data})=>setProfile(data||{role:'member'}));loadContent();loadPrayers()},[session]);
+  useEffect(()=>{
+    let active = true;
+    // Clear the previous account's role immediately so an admin menu cannot
+    // remain visible while a different account's profile is being checked.
+    setProfile(null);
+    if(!session||!supabase) return ()=>{active=false};
+    supabase.from('profiles').select('*').eq('id',session.user.id).maybeSingle()
+      .then(({data,error})=>{
+        if(!active) return;
+        // Missing or unreadable profiles must never inherit admin access.
+        setProfile(!error && data ? data : {role:'member'});
+      });
+    loadContent();
+    loadPrayers();
+    return ()=>{active=false};
+  },[session]);
   useEffect(()=>{if(!session||!supabase)return;loadProgress()},[session,selectedYear]);
   useEffect(()=>{if(!session||!supabase)return;loadReminderSettings()},[session]);
   useEffect(()=>{if(!session||!supabase)return;loadDailyPromise()},[session,dailyPromiseDay]);
