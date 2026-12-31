@@ -86,7 +86,14 @@ drop policy if exists "Members manage own pioneers progress" on public.faithful_
 create policy "Members manage own pioneers progress" on public.faithful_pioneers_progress
   for all to authenticated
   using ((select auth.uid()) = user_id)
-  with check ((select auth.uid()) = user_id);
+  with check (
+    (select auth.uid()) = user_id
+    and exists (
+      select 1 from public.faithful_pioneers_stories s
+      where s.day_number = faithful_pioneers_progress.day_number
+        and s.published = true
+    )
+  );
 
 -- Progress rows are deliberately preserved: deleting a story with existing
 -- reading progress is blocked instead of silently erasing members' history.
