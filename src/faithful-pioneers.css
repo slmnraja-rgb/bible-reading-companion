@@ -1,0 +1,24 @@
+
+/* Faithful Pioneers */
+.faithful-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:18px;margin-bottom:22px}
+.faithful-heading h2{margin:4px 0 8px}
+.faithful-progress{display:flex;flex-direction:column;align-items:center;min-width:92px;padding:12px;border-radius:14px;background:var(--surface-soft,#f3f5f4)}
+.faithful-progress strong{font-size:1.35rem}.faithful-progress span{font-size:.75rem;color:var(--muted,#667085)}
+.faithful-filters{display:flex;gap:12px;margin:18px 0;flex-wrap:wrap}
+.faithful-search{display:flex;align-items:center;gap:8px;flex:1;min-width:200px;padding:0 12px;border:1px solid var(--border,#ddd);border-radius:10px}
+.faithful-search input{border:0!important;outline:0;flex:1;min-width:0}
+.faithful-filters select{min-width:190px;padding:10px;border:1px solid var(--border,#ddd);border-radius:10px;background:transparent}
+.faithful-empty{text-align:center;padding:42px 18px;color:var(--muted,#667085)}
+.faithful-empty h3{color:var(--text,#202124)}
+.faithful-empty small{display:inline-flex;align-items:center;gap:6px}
+.faithful-story-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px}
+.faithful-story-card{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:9px;text-align:left;padding:16px;border:1px solid var(--border,#ddd);border-radius:12px;background:var(--card,#fff);color:inherit;cursor:pointer;min-height:112px}
+.faithful-story-card:hover{border-color:var(--primary,#66856e);transform:translateY(-1px)}
+.faithful-story-card span,.faithful-story-card small,.faithful-story>small{font-size:.76rem;color:var(--muted,#667085)}
+.faithful-story-card strong{line-height:1.35}.faithful-done{position:absolute;right:12px;top:12px;color:#23834b}
+.faithful-story{max-width:850px;margin:auto;line-height:1.75}
+.faithful-story h2{margin:14px 0 18px}
+.faithful-story-image{display:block;width:100%;max-height:380px;object-fit:cover;border-radius:14px;margin:18px 0}
+.faithful-suffering,.faithful-lesson{padding:14px 16px;border-left:3px solid var(--primary,#66856e);background:var(--surface-soft,#f5f6f5);border-radius:8px;margin:18px 0}
+.faithful-suffering p,.faithful-lesson p{margin:6px 0 0}
+@media(max-width:600px){.faithful-heading{flex-direction:column}.faithful-progress{flex-direction:row;gap:8px;align-items:baseline}.faithful-filters{flex-direction:column}.faithful-filters select{width:100%}}

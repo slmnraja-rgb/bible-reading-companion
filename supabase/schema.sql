@@ -55,7 +55,7 @@ alter table public.reading_progress enable row level security;
 alter table public.prayer_entries enable row level security;
 
 create policy "Profiles readable by owner" on public.profiles for select using (auth.uid() = id);
-create policy "Profiles insert own row" on public.profiles for insert with check (auth.uid() = id);
+create policy "Profiles insert own member row" on public.profiles for insert with check (auth.uid() = id and role = 'member');
 -- Profile role is not user-editable; administrators are promoted manually in SQL.
 
 create policy "Published content readable by everyone" on public.content_items for select using (published = true or exists (select 1 from public.profiles p where p.id = auth.uid() and p.role = 'admin'));
