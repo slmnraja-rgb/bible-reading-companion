@@ -1086,5 +1086,735 @@ export const januaryPioneerStories = [
         "event_ta": "தமிழ் கிறிஸ்தவக் கவிதை மற்றும் இலக்கியத்திற்குப் பங்களித்த பின் மரணமடைந்தார்."
       }
     ]
+  },
+  {
+    "id": 19,
+    "category": "biography",
+    "title_en": "Bede the Venerable: A monk who studied and explained Scripture",
+    "title_ta": "பீட்: வேதாகமத்தை ஆராய்ந்து விளக்கிய துறவி",
+    "life_en": "Bede (c. 673–735) was an English monk, teacher and scholar who lived at the monasteries of Wearmouth and Jarrow in Northumbria. He wrote on Scripture, theology, history, grammar and timekeeping. His best-known work, Ecclesiastical History of the English People, is a major source for early English Christian history. He also wrote biblical commentaries that helped generations of readers understand Scripture. Bede’s own account says he spent his life in the monastery, studying, teaching and writing. His example shows the value of patient Bible study and careful learning.",
+    "life_ta": "பீட் (சுமார் கி.பி. 673–735) நார்தம்பிரியாவின் வீர்மவுத் மற்றும் ஜாரோ மடங்களில் வாழ்ந்த ஆங்கிலத் துறவியும் ஆசிரியரும் அறிஞரும் ஆவார். வேதாகமம், இறையியல், வரலாறு, இலக்கணம், காலக்கணிப்பு ஆகிய துறைகளில் நூல்கள் எழுதினார். அவரது புகழ்பெற்ற 'ஆங்கில மக்களின் திருச்சபை வரலாறு' ஆரம்பகால ஆங்கில கிறிஸ்தவ வரலாற்றுக்கான முக்கிய ஆதாரமாகும். வேதாகமத்தைப் புரிந்துகொள்ள உதவும் விளக்கவுரைகளையும் எழுதினார். தமது சொந்த வாழ்க்கைக் குறிப்பில் படித்தல், கற்பித்தல், எழுதுதல் ஆகியவற்றில் வாழ்நாளைக் கழித்ததாகக் கூறுகிறார். பொறுமையான வேதாகமப் படிப்பும் கவனமான கல்வியும் எவ்வளவு மதிப்புடையவை என்பதை அவரது வாழ்க்கை எடுத்துக்காட்டுகிறது.",
+    "suffering_en": "The surviving evidence chiefly records his scholarship and monastic life. It does not justify adding a dramatic persecution story to his biography.",
+    "suffering_ta": "கிடைக்கின்ற வரலாற்றுச் சான்றுகள் பெரும்பாலும் அவரது கல்விப் பணியையும் மட வாழ்க்கையையும் பதிவு செய்கின்றன. அவரது வாழ்க்கையில் நிகழ்ந்ததாக ஆதாரமற்ற துன்புறுத்தல் கதையைச் சேர்க்க முடியாது.",
+    "body_en": "Give time to Scripture, careful study and teaching others with patience.",
+    "body_ta": "வேதவசனத்திற்கும் கவனமான படிப்பிற்கும் பிறருக்குப் பொறுமையுடன் கற்பிப்பதற்கும் நேரம் ஒதுக்குங்கள்.",
+    "lesson_en": "Give time to Scripture, careful study and teaching others with patience.",
+    "lesson_ta": "வேதவசனத்திற்கும் கவனமான படிப்பிற்கும் பிறருக்குப் பொறுமையுடன் கற்பிப்பதற்கும் நேரம் ஒதுக்குங்கள்.",
+    "verse_reference": "2 Timothy 2:15",
+    "sources": [
+      {
+        "title": "Natural History Museum – Bede (c.672–735)",
+        "url": "https://www.nhm.ac.uk/CalmView/Record.aspx?id=PX5655&src=CalmView.Persons"
+      },
+      {
+        "title": "Newcastle University – Venerable Bede",
+        "url": "https://co-curate.ncl.ac.uk/venerable-bede/"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "c. 673",
+        "event_en": "Born in Northumbria; the exact year is uncertain.",
+        "event_ta": "நார்தம்பிரியாவில் பிறந்தார்; துல்லியமான ஆண்டு உறுதியில்லை."
+      },
+      {
+        "date": "c. 680",
+        "event_en": "Placed in the monastery at Wearmouth as a child.",
+        "event_ta": "சிறுவயதில் வீர்மவுத் மடத்தில் ஒப்படைக்கப்பட்டார்."
+      },
+      {
+        "date": "c. 692",
+        "event_en": "Became a deacon, according to his own account.",
+        "event_ta": "தமது சொந்தக் குறிப்பின்படி உதவிக்குருவானார்."
+      },
+      {
+        "date": "c. 702",
+        "event_en": "Ordained priest and continued teaching and writing.",
+        "event_ta": "குருவாக நியமிக்கப்பட்டு கற்பித்தலும் எழுதுதலும் தொடர்ந்தார்."
+      },
+      {
+        "date": "731",
+        "event_en": "Completed his Ecclesiastical History of the English People.",
+        "event_ta": "'ஆங்கில மக்களின் திருச்சபை வரலாறு' நூலை நிறைவு செய்தார்."
+      },
+      {
+        "date": "735",
+        "event_en": "Died at Jarrow.",
+        "event_ta": "ஜாரோவில் மரணமடைந்தார்."
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "category": "biography",
+    "title_en": "Boniface: Missionary and church organiser in German lands",
+    "title_ta": "போனிபேஸ்: ஜெர்மானியப் பகுதிகளில் மிஷனரியும் சபை அமைப்பாளரும்",
+    "life_en": "Boniface (c. 675–754), born Wynfrith in England, became a monk and teacher before travelling as a missionary to Frisia and the German-speaking regions. With support from church leaders, he helped organise Christian communities, establish monasteries and train local clergy in areas including Hesse, Thuringia and Bavaria. He worked with local rulers and church networks, so his mission was part of the political as well as religious world of his time. In his later years he returned to missionary work in Frisia, where he and companions were killed in 754. His life should be understood in its historical setting, not as a simple modern model of mission.",
+    "life_ta": "போனிபேஸ் (சுமார் கி.பி. 675–754) இங்கிலாந்தில் வின்ஃப்ரித் என்ற பெயரில் பிறந்தார். துறவியாகவும் ஆசிரியராகவும் பணியாற்றிய பின்னர் ஃபிரீசியா மற்றும் ஜெர்மானிய மொழிப் பகுதிகளுக்கு மிஷனரியாகச் சென்றார். திருச்சபைத் தலைவர்களின் ஆதரவுடன் ஹெஸ்ஸே, துரிங்கியா, பவேரியா போன்ற இடங்களில் கிறிஸ்தவக் கூட்டங்களை ஒழுங்குபடுத்தவும் மடங்களை நிறுவவும் உள்ளூர் குருமார்களைப் பயிற்றுவிக்கவும் உதவினார். அக்கால அரசியல் தலைவர்களுடனும் திருச்சபை வலையமைப்புகளுடனும் இணைந்து பணியாற்றினார்; எனவே அவரது ஊழியம் அக்கால அரசியல் சூழலுடனும் தொடர்புடையது. இறுதிக் காலத்தில் ஃபிரீசியாவுக்குத் திரும்பியபோது, 754-ஆம் ஆண்டு அவரும் உடன் சென்றவர்களும் கொல்லப்பட்டனர். அவரது வாழ்க்கையை அக்கால வரலாற்றுச் சூழலில் புரிந்துகொள்ள வேண்டும்.",
+    "suffering_en": "Boniface was killed during his later mission in Frisia in 754. Accounts differ in detail; this entry does not embellish the circumstances.",
+    "suffering_ta": "754-ஆம் ஆண்டு ஃபிரீசியாவில் மேற்கொண்ட இறுதிக்காலப் பணியின்போது போனிபேஸ் கொல்லப்பட்டார். சம்பவத்தின் விவரங்களில் ஆதாரங்கள் மாறுபடுவதால் இங்கு மிகைப்படுத்தப்படவில்லை.",
+    "body_en": "Serve faithfully while recognising that Christian work takes place within complex societies and cultures.",
+    "body_ta": "சிக்கலான சமூகங்களிலும் பண்பாடுகளிலும் கிறிஸ்தவ ஊழியம் நடைபெறுகிறது என்பதை உணர்ந்து உண்மையுடன் சேவை செய்யுங்கள்.",
+    "lesson_en": "Serve faithfully while recognising that Christian work takes place within complex societies and cultures.",
+    "lesson_ta": "சிக்கலான சமூகங்களிலும் பண்பாடுகளிலும் கிறிஸ்தவ ஊழியம் நடைபெறுகிறது என்பதை உணர்ந்து உண்மையுடன் சேவை செய்யுங்கள்.",
+    "verse_reference": "1 Corinthians 15:58",
+    "sources": [
+      {
+        "title": "The Episcopal Church – Boniface, Archbishop of Mainz",
+        "url": "https://www.episcopalchurch.org/wp-content/uploads/2021/01/lm_great_cloud_of_witnesses.pdf"
+      },
+      {
+        "title": "Encyclopaedia Britannica (1911) – Boniface",
+        "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Boniface,_Saint"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "c. 675",
+        "event_en": "Born in England as Wynfrith; exact birth year is uncertain.",
+        "event_ta": "இங்கிலாந்தில் வின்ஃப்ரித் என்ற பெயரில் பிறந்தார்; துல்லியமான ஆண்டு உறுதியில்லை."
+      },
+      {
+        "date": "716",
+        "event_en": "Undertook an early missionary journey to Frisia.",
+        "event_ta": "ஃபிரீசியாவுக்கு ஆரம்பகால மிஷனரி பயணம் மேற்கொண்டார்."
+      },
+      {
+        "date": "719",
+        "event_en": "Received a commission in Rome for missionary work in German lands.",
+        "event_ta": "ஜெர்மானியப் பகுதிகளில் ஊழியம் செய்ய ரோமில் பணிப்பொறுப்பு பெற்றார்."
+      },
+      {
+        "date": "722",
+        "event_en": "Consecrated bishop.",
+        "event_ta": "ஆயராக நியமிக்கப்பட்டார்."
+      },
+      {
+        "date": "744",
+        "event_en": "Founded the monastery at Fulda through his mission network.",
+        "event_ta": "தமது ஊழிய வலையமைப்பின் மூலம் ஃபுல்டா மடத்தை நிறுவினார்."
+      },
+      {
+        "date": "754",
+        "event_en": "Killed while on mission in Frisia.",
+        "event_ta": "ஃபிரீசியாவில் ஊழியம் செய்தபோது கொல்லப்பட்டார்."
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "category": "biography",
+    "title_en": "Cyril and Methodius: Translating Christian Scripture for Slavic peoples",
+    "title_ta": "சிரிலும் மெத்தோடியும்: ஸ்லாவிய மக்களுக்காக வேதாகமத்தை மொழிபெயர்த்த சகோதரர்கள்",
+    "life_en": "Cyril (c. 827–869) and Methodius (c. 815–885) were brothers from Thessalonica who became missionaries among Slavic-speaking peoples in Central Europe. Beginning their mission in Great Moravia in 863, they used the local Slavic language in worship and helped translate biblical and liturgical texts into what is known as Old Church Slavonic. Cyril is associated with the creation of the Glagolitic alphabet; the later Cyrillic alphabet developed in the work of their followers and should not simply be credited to Cyril himself. Their work helped shape Slavic Christian literature and worship.",
+    "life_ta": "சிரில் (சுமார் கி.பி. 827–869), மெத்தோடியஸ் (சுமார் கி.பி. 815–885) ஆகியோர் தெசலோனிக்காவைச் சேர்ந்த சகோதரர்கள். மத்திய ஐரோப்பாவின் ஸ்லாவிய மொழி பேசும் மக்களிடையே மிஷனரிகளாகப் பணியாற்றினர். 863-ஆம் ஆண்டு மொராவியாவில் தங்கள் பணியைத் தொடங்கி, உள்ளூர் ஸ்லாவிய மொழியில் வழிபாட்டை நடத்தி, வேதாகம மற்றும் வழிபாட்டு நூல்களைப் பழைய திருச்சபை ஸ்லாவிய மொழியில் மொழிபெயர்க்க உதவினர். கிளகோலித்திக் எழுத்துமுறையுடன் சிரில் தொடர்புபடுத்தப்படுகிறார்; பின்னர் அவர்களது சீடர்களின் பணியில் சிரிலிக் எழுத்துமுறை வளர்ந்தது. எனவே சிரில் ஒருவரே சிரிலிக் எழுத்துமுறையை உருவாக்கினார் என்று கூறுவது சரியல்ல. அவர்களின் பணி ஸ்லாவிய கிறிஸ்தவ இலக்கியத்தையும் வழிபாட்டையும் வடிவமைக்க உதவியது.",
+    "suffering_en": "Their use of Slavic in worship brought disputes with clergy who insisted on Latin or Greek. Methodius was imprisoned by opponents for a period, but later returned to his mission. The historical record is more complex than a simple story of universal opposition to translation.",
+    "suffering_ta": "வழிபாட்டில் ஸ்லாவிய மொழியைப் பயன்படுத்தியதால் லத்தீன் அல்லது கிரேக்க மொழியை வலியுறுத்திய சில குருமார்களுடன் கருத்து வேறுபாடுகள் ஏற்பட்டன. மெத்தோடியஸ் எதிர்ப்பாளர்களால் ஒரு காலம் சிறையில் அடைக்கப்பட்டார்; பின்னர் மீண்டும் தமது பணிக்குத் திரும்பினார். மொழிபெயர்ப்புக்கு அனைவரும் எதிர்த்தார்கள் என்ற எளிய கதையைவிட வரலாறு சிக்கலானது.",
+    "body_en": "Help people encounter God's Word in a language they understand.",
+    "body_ta": "மக்கள் புரிந்துகொள்ளும் மொழியில் தேவனுடைய வார்த்தையை அறிய உதவுங்கள்.",
+    "lesson_en": "Help people encounter God's Word in a language they understand.",
+    "lesson_ta": "மக்கள் புரிந்துகொள்ளும் மொழியில் தேவனுடைய வார்த்தையை அறிய உதவுங்கள்.",
+    "verse_reference": "Acts 2:6",
+    "sources": [
+      {
+        "title": "Encyclopaedia Britannica – Saints Cyril and Methodius",
+        "url": "https://www.britannica.com/biography/Saints-Cyril-and-Methodius"
+      },
+      {
+        "title": "Oxford research – Medieval vernacular Bibles",
+        "url": "https://www.english.ox.ac.uk/spotlight-research-medieval-vernacular-bibles-unity-diversity-and-conflict"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "c. 815",
+        "event_en": "Methodius born in Thessalonica; date approximate.",
+        "event_ta": "மெத்தோடியஸ் தெசலோனிக்காவில் பிறந்தார்; ஆண்டு தோராயமானது."
+      },
+      {
+        "date": "c. 827",
+        "event_en": "Cyril born in Thessalonica; date approximate.",
+        "event_ta": "சிரில் தெசலோனிக்காவில் பிறந்தார்; ஆண்டு தோராயமானது."
+      },
+      {
+        "date": "863",
+        "event_en": "Brothers began their mission in Great Moravia.",
+        "event_ta": "சகோதரர்கள் பெரிய மொராவியாவில் ஊழியத்தைத் தொடங்கினர்."
+      },
+      {
+        "date": "867–868",
+        "event_en": "Travelled to Rome; Slavic worship received papal approval.",
+        "event_ta": "ரோமுக்குப் பயணம் செய்தனர்; ஸ்லாவிய வழிபாட்டிற்கு போப்பின் அனுமதி கிடைத்தது."
+      },
+      {
+        "date": "869",
+        "event_en": "Cyril died in Rome.",
+        "event_ta": "சிரில் ரோமில் மரணமடைந்தார்."
+      },
+      {
+        "date": "885",
+        "event_en": "Methodius died after continuing the Slavic mission.",
+        "event_ta": "ஸ்லாவிய ஊழியத்தைத் தொடர்ந்து மெத்தோடியஸ் மரணமடைந்தார்."
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "category": "biography",
+    "title_en": "John of Damascus: A theologian and hymn writer",
+    "title_ta": "தமஸ்குவின் யோவான்: இறையியலாளரும் பாடலாசிரியரும்",
+    "life_en": "John of Damascus (c. 675–749) was a Christian theologian, writer and hymn composer who lived under early Islamic rule in the region of Damascus and later became a monk near Jerusalem. Before entering monastic life, he is traditionally understood to have served in an administrative role. His writings explained and defended Christian teaching, including the use of religious images during the eighth-century controversy over icons. He also composed hymns that became part of Eastern Christian worship. His work is an example of Christian scholarship in a period when the eastern Mediterranean was politically and religiously diverse.",
+    "life_ta": "தமஸ்குவின் யோவான் (சுமார் கி.பி. 675–749) கிறிஸ்தவ இறையியலாளரும் எழுத்தாளரும் பாடலாசிரியரும் ஆவார். தமஸ்கு பகுதியில் ஆரம்பகால இஸ்லாமிய ஆட்சிக்காலத்தில் வாழ்ந்த அவர், பின்னர் எருசலேமுக்கு அருகிலுள்ள மடத்தில் துறவியாக வாழ்ந்தார். துறவற வாழ்க்கைக்கு முன்பு நிர்வாகப் பொறுப்பில் இருந்ததாக மரபுச் செய்திகள் கூறுகின்றன. எட்டாம் நூற்றாண்டில் திருச்சபை உருவங்களைப் பயன்படுத்துவது குறித்த விவாதத்தின் போது கிறிஸ்தவ போதனைகளை விளக்கியும் பாதுகாத்தும் எழுதினார். கிழக்கத்திய கிறிஸ்தவ வழிபாட்டில் இடம்பிடித்த பாடல்களையும் இயற்றினார். அரசியல் மற்றும் சமயப் பன்மை நிலவிய காலத்தில் கிறிஸ்தவ அறிஞர்கள் ஆற்றிய பங்களிப்புக்கு அவரது பணி எடுத்துக்காட்டாகும்.",
+    "suffering_en": "His writings opposed imperial iconoclasm and were controversial. Details of personal punishment or persecution are not securely established, so none is asserted here.",
+    "suffering_ta": "அரசின் உருவப்பட எதிர்ப்புக் கொள்கைக்கு மாறாக அவர் எழுதியதால் அவரது கருத்துகள் சர்ச்சைக்குரியவையாக இருந்தன. அவருக்கு நேர்ந்த தனிப்பட்ட தண்டனை அல்லது துன்புறுத்தல் பற்றிய விவரங்கள் உறுதியாக நிறுவப்படவில்லை; எனவே அவை இங்கு கூறப்படவில்லை.",
+    "body_en": "Study Christian teaching carefully and express faith through both clear thought and worship.",
+    "body_ta": "கிறிஸ்தவப் போதனைகளை கவனமாக ஆராய்ந்து தெளிவான சிந்தனையாலும் ஆராதனையாலும் விசுவாசத்தை வெளிப்படுத்துங்கள்.",
+    "lesson_en": "Study Christian teaching carefully and express faith through both clear thought and worship.",
+    "lesson_ta": "கிறிஸ்தவப் போதனைகளை கவனமாக ஆராய்ந்து தெளிவான சிந்தனையாலும் ஆராதனையாலும் விசுவாசத்தை வெளிப்படுத்துங்கள்.",
+    "verse_reference": "Colossians 3:16",
+    "sources": [
+      {
+        "title": "New Dictionary of Theology – John of Damascus",
+        "url": "https://www.thetbs.org/study-materials/wp-content/uploads/2023/03/New-Dictionary-of-Theology-Historical-and-Systematic-by-Martin-Davie-et-al.-z-lib.org_.pdf"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "c. 675",
+        "event_en": "Born in Damascus; exact date uncertain.",
+        "event_ta": "தமஸ்குவில் பிறந்தார்; துல்லியமான தேதி உறுதியில்லை."
+      },
+      {
+        "date": "Early 8th century",
+        "event_en": "Served in public administration before entering monastic life, according to traditional accounts.",
+        "event_ta": "மரபுச் செய்திகளின்படி துறவற வாழ்க்கைக்கு முன்பு அரச நிர்வாகத்தில் பணியாற்றினார்."
+      },
+      {
+        "date": "c. 726 onward",
+        "event_en": "Wrote in defence of the Christian use of icons during the controversy.",
+        "event_ta": "உருவங்களைப் பயன்படுத்துவது குறித்த விவாதத்தில் கிறிஸ்தவ நிலைப்பாட்டை ஆதரித்து எழுதினார்."
+      },
+      {
+        "date": "Later life",
+        "event_en": "Lived as a monk near Jerusalem and composed theological works and hymns.",
+        "event_ta": "எருசலேமுக்கு அருகில் துறவியாக வாழ்ந்து இறையியல் நூல்களையும் பாடல்களையும் இயற்றினார்."
+      },
+      {
+        "date": "c. 749",
+        "event_en": "Died; the exact year is approximate.",
+        "event_ta": "மரணமடைந்தார்; ஆண்டு தோராயமானது."
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "category": "biography",
+    "title_en": "Ansgar: Missionary journeys in Scandinavia",
+    "title_ta": "அன்ஸ்கார்: ஸ்காண்டினேவியாவில் மிஷனரி பயணங்கள்",
+    "life_en": "Ansgar (801–865) was a monk and missionary associated with the church centre of Hamburg-Bremen. He travelled to Denmark and Sweden in the ninth century, preaching, establishing contacts and supporting small Christian communities. He also worked as a bishop and diplomat among rulers whose political decisions affected the missions. His journeys were difficult and the early communities remained fragile; Christianity did not become firmly established throughout Scandinavia in his lifetime. The Danish National Museum cautions that later accounts of his achievements may exaggerate some details. His story illustrates both the perseverance and the limits of early medieval mission.",
+    "life_ta": "அன்ஸ்கார் (கி.பி. 801–865) ஹாம்பர்க்–பிரெமன் திருச்சபை மையத்துடன் தொடர்புடைய துறவியும் மிஷனரியும் ஆவார். ஒன்பதாம் நூற்றாண்டில் டென்மார்க் மற்றும் ஸ்வீடனுக்குப் பயணம் செய்து நற்செய்தியை அறிவித்தார்; உள்ளூர் தொடர்புகளை ஏற்படுத்தி சிறிய கிறிஸ்தவக் கூட்டங்களுக்கு ஆதரவளித்தார். ஆயராகவும், மிஷனரிப் பணியைப் பாதித்த அரசியல் தலைவர்களிடையே தூதரகப் பணியிலும் ஈடுபட்டார். அவரது பயணங்கள் கடினமானவை; ஆரம்பகால கிறிஸ்தவக் கூட்டங்கள் நிலைத்தன்மையற்றவையாக இருந்தன. அவரது வாழ்நாளில் ஸ்காண்டினேவியா முழுவதும் கிறிஸ்தவம் உறுதியாக நிலைபெறவில்லை. அவரது சாதனைகள் குறித்த பிற்கால வாழ்க்கை வரலாற்றுக் குறிப்புகளில் சில மிகைப்படுத்தல்கள் இருக்கலாம் என டென்மார்க் தேசிய அருங்காட்சியகம் எச்சரிக்கிறது. ஆரம்பகால மிஷனரிப் பணியின் விடாமுயற்சியையும் வரம்புகளையும் அவரது வாழ்க்கை காட்டுகிறது.",
+    "suffering_en": "The missions faced political reversals, destruction of church centres and the loss of support. It is more accurate to describe these documented setbacks than to invent a single dramatic persecution episode.",
+    "suffering_ta": "அரசியல் மாற்றங்கள், சபை மையங்களின் அழிவு, ஆதரவு இழப்பு போன்ற பின்னடைவுகளை மிஷனரிப் பணிகள் சந்தித்தன. ஆதாரமற்ற ஒரே துன்புறுத்தல் கதையை உருவாக்குவதற்குப் பதிலாக இவ்வாறு பதிவான தடைகளைச் சொல்வதே சரியானது.",
+    "body_en": "Faithful service may require repeated beginnings when circumstances change.",
+    "body_ta": "சூழ்நிலைகள் மாறும்போது மீண்டும் தொடங்க வேண்டியிருந்தாலும் உண்மையுடன் சேவை செய்யுங்கள்.",
+    "lesson_en": "Faithful service may require repeated beginnings when circumstances change.",
+    "lesson_ta": "சூழ்நிலைகள் மாறும்போது மீண்டும் தொடங்க வேண்டியிருந்தாலும் உண்மையுடன் சேவை செய்யுங்கள்.",
+    "verse_reference": "Galatians 6:9",
+    "sources": [
+      {
+        "title": "National Museum of Denmark – The transition to Christianity",
+        "url": "https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/religion-magic-death-and-rituals/the-transition-to-christianity/"
+      },
+      {
+        "title": "Viking Ship Museum – Ansgar",
+        "url": "https://www.vikingeskibsmuseet.dk/en/professions/education/viking-age-people/historical-characters/ansgar"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "801",
+        "event_en": "Born near Corbie in the Frankish realm.",
+        "event_ta": "பிராங்கியப் பேரரசுப் பகுதியில் உள்ள கோர்பிக்கு அருகில் பிறந்தார்."
+      },
+      {
+        "date": "826",
+        "event_en": "Travelled on a mission to Denmark.",
+        "event_ta": "டென்மார்க்கிற்கு மிஷனரிப் பயணம் மேற்கொண்டார்."
+      },
+      {
+        "date": "c. 830",
+        "event_en": "Travelled to the trading centre of Birka in Sweden.",
+        "event_ta": "ஸ்வீடனிலுள்ள பிர்கா வணிக மையத்திற்குப் பயணம் செய்தார்."
+      },
+      {
+        "date": "831–832",
+        "event_en": "Became bishop of Hamburg and organised northern mission work.",
+        "event_ta": "ஹாம்பர்க் ஆயராகி வடபகுதி மிஷனரிப் பணியை ஒழுங்குபடுத்தினார்."
+      },
+      {
+        "date": "845",
+        "event_en": "Hamburg was attacked and the mission suffered a serious setback.",
+        "event_ta": "ஹாம்பர்க் தாக்கப்பட்டதால் மிஷனரிப் பணி பெரும் பின்னடைவைச் சந்தித்தது."
+      },
+      {
+        "date": "847",
+        "event_en": "Became bishop of Bremen and continued the mission.",
+        "event_ta": "பிரெமன் ஆயராகி ஊழியத்தைத் தொடர்ந்தார்."
+      },
+      {
+        "date": "865",
+        "event_en": "Died in Bremen.",
+        "event_ta": "பிரெமனில் மரணமடைந்தார்."
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "category": "biography",
+    "title_en": "Hildegard of Bingen: A medieval woman of learning and music",
+    "title_ta": "பிங்கனின் ஹில்டெகார்ட்: இடைக்காலப் பெண் அறிஞரும் இசையமைப்பாளரும்",
+    "life_en": "Hildegard of Bingen (1098–1179) was a Benedictine abbess, writer, composer and correspondent with influential church and political leaders. She wrote theological and visionary works, composed liturgical music and established a new convent community at Rupertsberg around 1150. Her surviving correspondence shows that people from different levels of society sought her counsel. Her work is important evidence of women's intellectual and spiritual contributions in medieval Europe. Her visions should be described as claims recorded in her writings, not as independently verifiable events.",
+    "life_ta": "பிங்கனின் ஹில்டெகார்ட் (1098–1179) பெனடிக்டின் மடத் தலைவியும் எழுத்தாளரும் இசையமைப்பாளரும் ஆவார். செல்வாக்கு மிக்க திருச்சபை மற்றும் அரசியல் தலைவர்களுடன் கடிதத் தொடர்பு கொண்டிருந்தார். இறையியல் மற்றும் தரிசன அனுபவங்கள் குறித்த நூல்களை எழுதியதுடன் வழிபாட்டு இசையையும் இயற்றினார். சுமார் 1150-ஆம் ஆண்டு ரூப்பர்ட்ஸ்பெர்கில் புதிய கன்னியர் மடக் கூட்டத்தை நிறுவினார். பல்வேறு சமூக நிலைகளில் இருந்தவர்கள் அவருடைய ஆலோசனையை நாடியதை அவரது கடிதங்கள் காட்டுகின்றன. இடைக்கால ஐரோப்பாவில் பெண்களின் அறிவாற்றல் மற்றும் ஆன்மிகப் பங்களிப்புகளுக்கான முக்கிய வரலாற்றுச் சான்றாக அவரது படைப்புகள் விளங்குகின்றன. அவரது தரிசனங்களை அவர் எழுத்துகளில் பதிவு செய்த அனுபவங்களாகவே குறிப்பிட வேண்டும்; தனியாகச் சரிபார்க்கக்கூடிய நிகழ்வுகளாகக் கூறக்கூடாது.",
+    "suffering_en": "Hildegard described periods of ill health and faced resistance when seeking independence for her community. The dates and nature of individual illnesses are not always clear in the sources.",
+    "suffering_ta": "உடல்நலக் குறைவு ஏற்பட்ட காலங்களை ஹில்டெகார்ட் குறிப்பிட்டுள்ளார். தமது மடக் கூட்டத்திற்கு சுயாட்சி பெற முயன்றபோது எதிர்ப்பையும் சந்தித்தார். தனிப்பட்ட நோய்களின் காலமும் தன்மையும் எல்லா ஆதாரங்களிலும் தெளிவாக இல்லை.",
+    "body_en": "Use learning, creativity and leadership to strengthen the faith and service of others.",
+    "body_ta": "கல்வி, படைப்பாற்றல், தலைமைத்துவம் ஆகியவற்றைப் பிறருடைய விசுவாசத்தையும் சேவையையும் வலுப்படுத்தப் பயன்படுத்துங்கள்.",
+    "lesson_en": "Use learning, creativity and leadership to strengthen the faith and service of others.",
+    "lesson_ta": "கல்வி, படைப்பாற்றல், தலைமைத்துவம் ஆகியவற்றைப் பிறருடைய விசுவாசத்தையும் சேவையையும் வலுப்படுத்தப் பயன்படுத்துங்கள்.",
+    "verse_reference": "Exodus 35:35",
+    "sources": [
+      {
+        "title": "Fordham University – The Life and Works of Hildegard von Bingen",
+        "url": "https://sourcebooks.fordham.edu/med/hildegarde.asp"
+      },
+      {
+        "title": "St Hildegard Abbey – Chronology",
+        "url": "https://abtei-st-hildegard.de/hildegard-of-bingen-a-chronology-of-her-life-and-the-history-of-her-canonization/"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "1098",
+        "event_en": "Born in the Rhineland region of present-day Germany.",
+        "event_ta": "இன்றைய ஜெர்மனியின் ரைன்லாந்து பகுதியில் பிறந்தார்."
+      },
+      {
+        "date": "c. 1106",
+        "event_en": "Entrusted to the care and education of Jutta of Sponheim.",
+        "event_ta": "யூட்டா வான் ஸ்போன்ஹைமின் பராமரிப்பு மற்றும் கல்விக்காக ஒப்படைக்கப்பட்டார்."
+      },
+      {
+        "date": "1136",
+        "event_en": "Chosen to lead the women's religious community after Jutta's death.",
+        "event_ta": "யூட்டாவின் மரணத்திற்குப் பின் பெண்கள் மடக் கூட்டத்தின் தலைவராகத் தேர்ந்தெடுக்கப்பட்டார்."
+      },
+      {
+        "date": "1141–1151",
+        "event_en": "Wrote Scivias and composed songs and a musical morality play.",
+        "event_ta": "'ஸ்கிவியாஸ்' நூலை எழுதி பாடல்களையும் இசை நாடகத்தையும் இயற்றினார்."
+      },
+      {
+        "date": "c. 1150",
+        "event_en": "Founded the Rupertsberg convent.",
+        "event_ta": "ரூப்பர்ட்ஸ்பெர்க் மடத்தை நிறுவினார்."
+      },
+      {
+        "date": "1158–1170",
+        "event_en": "Preached publicly in several German cities.",
+        "event_ta": "ஜெர்மனியின் பல நகரங்களில் பொதுவாகப் போதித்தார்."
+      },
+      {
+        "date": "1179",
+        "event_en": "Died at Rupertsberg.",
+        "event_ta": "ரூப்பர்ட்ஸ்பெர்கில் மரணமடைந்தார்."
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "category": "biography",
+    "title_en": "Francis of Assisi: Serving the poor and preaching peace",
+    "title_ta": "அசிசியின் பிரான்சிஸ்: ஏழைகளுக்குச் சேவை செய்து சமாதானத்தைப் போதித்தவர்",
+    "life_en": "Francis of Assisi (1181/82–1226) was born into a merchant family and became known in his youth for enjoying the life of a prosperous town. After illness and experiences that changed his outlook, he embraced a life of poverty and service. He gathered companions who sought to live simply, care for the poor and preach the Gospel. The group developed into the Franciscan movement. Francis also travelled to Egypt in 1219 and met Sultan al-Kamil during the Fifth Crusade; the meeting is documented, though later retellings sometimes embellish it. His Canticle of the Creatures expresses praise for God through the created world.",
+    "life_ta": "அசிசியின் பிரான்சிஸ் (1181/82–1226) வணிகக் குடும்பத்தில் பிறந்தார். இளமையில் செழிப்பான நகர வாழ்க்கையை விரும்பியவராக அறியப்பட்டார். நோயும் வாழ்க்கையை மாற்றிய அனுபவங்களும் ஏற்பட்ட பின்னர் எளிமையான வறுமை வாழ்க்கையையும் சேவையையும் தேர்ந்தெடுத்தார். ஏழைகளைக் கவனித்து நற்செய்தியை அறிவிக்க விரும்பிய தோழர்களைச் சேர்த்தார்; அந்தக் குழு பின்னர் பிரான்சிஸ்கன் இயக்கமாக வளர்ந்தது. ஐந்தாம் சிலுவைப் போரின் காலத்தில் 1219-ஆம் ஆண்டு எகிப்துக்குச் சென்று சுல்தான் அல்-காமிலைச் சந்தித்தார். அந்தச் சந்திப்பு வரலாற்றில் பதிவாகியுள்ளது; ஆனால் பிற்காலக் கதைகளில் சில விவரங்கள் மிகைப்படுத்தப்பட்டுள்ளன. படைக்கப்பட்ட உலகின் வழியாக தேவனைப் போற்றும் அவரது 'படைப்புகளின் கீதம்' புகழ்பெற்றது.",
+    "suffering_en": "Francis experienced imprisonment during the conflict between Assisi and Perugia and later endured serious illness. Accounts of his final years describe physical suffering, but devotional details should be distinguished from verifiable chronology.",
+    "suffering_ta": "அசிசி மற்றும் பெரூஜியா இடையிலான போரின்போது பிரான்சிஸ் சிறையில் அடைக்கப்பட்டார்; பின்னர் கடுமையான நோயையும் அனுபவித்தார். இறுதிக்காலத்தில் உடல் வேதனைகள் இருந்ததாகக் குறிப்புகள் கூறுகின்றன; பக்தி மரபில் உள்ள விவரங்களையும் உறுதிப்படுத்தப்பட்ட காலவரிசையையும் வேறுபடுத்திப் பார்க்க வேண்டும்.",
+    "body_en": "Let compassion move you to serve people who are poor, sick or excluded.",
+    "body_ta": "ஏழைகள், நோயாளிகள், ஒதுக்கப்பட்டவர்கள் ஆகியோருக்குச் சேவை செய்ய இரக்கம் உங்களைத் தூண்டட்டும்.",
+    "lesson_en": "Let compassion move you to serve people who are poor, sick or excluded.",
+    "lesson_ta": "ஏழைகள், நோயாளிகள், ஒதுக்கப்பட்டவர்கள் ஆகியோருக்குச் சேவை செய்ய இரக்கம் உங்களைத் தூண்டட்டும்.",
+    "verse_reference": "Matthew 25:40",
+    "sources": [
+      {
+        "title": "Encyclopaedia Britannica – Francis of Assisi",
+        "url": "https://www.britannica.com/biography/Saint-Francis-of-Assisi"
+      },
+      {
+        "title": "Franciscan Sources – Chronology of Francis and Clare",
+        "url": "https://www.capdox.capuchin.org.au/francescanea/chronology-of-francis-clare-and-sources/"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "1181/82",
+        "event_en": "Born in Assisi; the exact year is uncertain.",
+        "event_ta": "அசிசியில் பிறந்தார்; துல்லியமான ஆண்டு உறுதியில்லை."
+      },
+      {
+        "date": "1202–1203",
+        "event_en": "Taken prisoner during the conflict between Assisi and Perugia.",
+        "event_ta": "அசிசி–பெரூஜியா மோதலில் சிறைபிடிக்கப்பட்டார்."
+      },
+      {
+        "date": "1205–1206",
+        "event_en": "Turned toward prayer and a life of service after a period of illness and reflection.",
+        "event_ta": "நோய் மற்றும் சிந்தனைக்காலத்திற்குப் பின் ஜெபத்தையும் சேவை வாழ்க்கையையும் நோக்கித் திரும்பினார்."
+      },
+      {
+        "date": "1209–1210",
+        "event_en": "His first community received initial approval for its way of life.",
+        "event_ta": "அவரது முதல் கூட்டத்தின் வாழ்க்கை முறைக்கு ஆரம்பகட்ட அங்கீகாரம் கிடைத்தது."
+      },
+      {
+        "date": "1219",
+        "event_en": "Travelled to Egypt and met Sultan al-Kamil.",
+        "event_ta": "எகிப்துக்குச் சென்று சுல்தான் அல்-காமிலைச் சந்தித்தார்."
+      },
+      {
+        "date": "1223",
+        "event_en": "The Franciscan Rule received formal papal approval.",
+        "event_ta": "பிரான்சிஸ்கன் ஒழுங்கு விதிக்கு போப்பின் முறையான அங்கீகாரம் கிடைத்தது."
+      },
+      {
+        "date": "1226",
+        "event_en": "Died near Assisi.",
+        "event_ta": "அசிசிக்கு அருகில் மரணமடைந்தார்."
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "category": "biography",
+    "title_en": "Clare of Assisi: A woman who led a community of service",
+    "title_ta": "அசிசியின் கிளாரா: சேவைச் சமூகத்தை வழிநடத்திய பெண்",
+    "life_en": "Clare of Assisi (1193/94–1253) was born into a noble family in Assisi. After hearing Francis preach, she chose a life of poverty and religious service. With other women she formed a community at San Damiano, which became associated with the Poor Ladies and later the Poor Clares. Clare served as its leader for many years and worked to preserve the community's commitment to a simple life. Her surviving writings, including a rule for her community and letters to Agnes of Prague, provide evidence of her leadership and spiritual thought. She was not simply a follower in someone else's story; she was an organiser and leader in her own right.",
+    "life_ta": "அசிசியின் கிளாரா (1193/94–1253) அசிசியில் உயர்குடிக் குடும்பத்தில் பிறந்தார். பிரான்சிஸ் போதித்ததைக் கேட்ட பின்னர் வறுமை மற்றும் சமயச் சேவை நிறைந்த வாழ்க்கையைத் தேர்ந்தெடுத்தார். பிற பெண்களுடன் சேர்ந்து சான் டாமியானோவில் ஒரு சமூகத்தை உருவாக்கினார்; அது பின்னர் 'பூர் கிளேர்ஸ்' என அறியப்பட்ட பெண்கள் மட இயக்கத்துடன் தொடர்புடையது. பல ஆண்டுகள் அந்தச் சமூகத்தை வழிநடத்தி, எளிய வாழ்க்கைக்கான அதன் அர்ப்பணிப்பைப் பாதுகாக்க உழைத்தார். தமது சமூகத்திற்காக எழுதிய ஒழுங்கு விதியும் பிராகின் ஆக்னஸுக்கு எழுதிய கடிதங்களும் அவரது தலைமைத்துவத்தையும் ஆன்மிகச் சிந்தனையையும் காட்டுகின்றன. அவர் மற்றொருவரின் கதையில் பின்தொடர்பவராக மட்டும் இல்லாமல், தனித்த தலைவராகவும் அமைப்பாளராகவும் விளங்கினார்.",
+    "suffering_en": "Clare's family opposed her decision to leave the expected noble life. Her later years included illness, but the sources do not support adding sensational details.",
+    "suffering_ta": "குடும்பம் எதிர்பார்த்த உயர்குடி வாழ்க்கையை விட்டு விலகிய அவரது முடிவுக்கு குடும்பத்தினர் எதிர்ப்பு தெரிவித்தனர். இறுதிக்காலத்தில் நோயுற்றிருந்தார்; ஆனால் பரபரப்பான ஆதாரமற்ற விவரங்களைச் சேர்க்க வரலாற்றுச் சான்றுகள் ஆதரிக்கவில்லை.",
+    "body_en": "Women can exercise courageous leadership and build communities of faith and service.",
+    "body_ta": "பெண்களும் துணிச்சலான தலைமைத்துவத்தை ஏற்று விசுவாசமும் சேவையும் நிறைந்த சமூகங்களை உருவாக்க முடியும்.",
+    "lesson_en": "Women can exercise courageous leadership and build communities of faith and service.",
+    "lesson_ta": "பெண்களும் துணிச்சலான தலைமைத்துவத்தை ஏற்று விசுவாசமும் சேவையும் நிறைந்த சமூகங்களை உருவாக்க முடியும்.",
+    "verse_reference": "Romans 16:1–2",
+    "sources": [
+      {
+        "title": "Columbia University – Clare of Assisi, Epistolae",
+        "url": "https://epistolae.ctl.columbia.edu/woman/75.html"
+      },
+      {
+        "title": "Franciscan Sources – Chronology of Francis and Clare",
+        "url": "https://www.capdox.capuchin.org.au/francescanea/chronology-of-francis-clare-and-sources/"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "1193/94",
+        "event_en": "Born in Assisi; the exact year is uncertain.",
+        "event_ta": "அசிசியில் பிறந்தார்; துல்லியமான ஆண்டு உறுதியில்லை."
+      },
+      {
+        "date": "1211/12",
+        "event_en": "Left her family home and began a religious life inspired by Francis.",
+        "event_ta": "குடும்ப வீட்டை விட்டு வெளியேறி பிரான்சிஸின் ஊக்கத்தால் சமய வாழ்க்கையைத் தொடங்கினார்."
+      },
+      {
+        "date": "1212 onward",
+        "event_en": "Led the women's community at San Damiano.",
+        "event_ta": "சான் டாமியானோவில் பெண்கள் சமூகத்தை வழிநடத்தினார்."
+      },
+      {
+        "date": "1240s",
+        "event_en": "Worked to secure a written rule for her community.",
+        "event_ta": "தமது சமூகத்திற்கான எழுத்துப்பூர்வ ஒழுங்கு விதியைப் பெற உழைத்தார்."
+      },
+      {
+        "date": "1253",
+        "event_en": "Her rule was approved shortly before her death; she died in August.",
+        "event_ta": "மரணத்திற்கு சற்றுமுன் அவரது ஒழுங்கு விதி அங்கீகரிக்கப்பட்டது; ஆகஸ்டில் மரணமடைந்தார்."
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "category": "biography",
+    "title_en": "Thomas Aquinas: A scholar who shaped medieval theology",
+    "title_ta": "தாமஸ் அக்வினாஸ்: இடைக்கால இறையியலை வடிவமைத்த அறிஞர்",
+    "life_en": "Thomas Aquinas (c. 1225–1274) was an Italian Dominican friar, theologian and philosopher. He studied at the University of Naples and later taught and wrote in several European centres. His major works include Summa Theologiae and Summa contra Gentiles, in which he sought to explain Christian theology through careful reasoning and engagement with philosophy. He also wrote biblical commentaries and composed hymns used in Western Christian worship. His influence on medieval and later Catholic theology was profound, though Christians have not all agreed with every conclusion he reached.",
+    "life_ta": "தாமஸ் அக்வினாஸ் (சுமார் கி.பி. 1225–1274) இத்தாலிய டொமினிக்கன் துறவியும் இறையியலாளரும் தத்துவ அறிஞரும் ஆவார். நேபிள்ஸ் பல்கலைக்கழகத்தில் கல்வி கற்று பின்னர் ஐரோப்பாவின் பல கல்வி மையங்களில் கற்பித்தும் எழுதியும் பணியாற்றினார். 'சும்மா தியோலோஜியே' மற்றும் 'சும்மா கொண்ட்ரா ஜென்டீல்ஸ்' ஆகியவை அவரது முக்கிய நூல்கள். தத்துவச் சிந்தனையுடன் உரையாடி கிறிஸ்தவ இறையியலைக் கவனமான பகுத்தறிவின் மூலம் விளக்க முயன்றார். வேதாகம விளக்கவுரைகளையும் மேற்கத்திய கிறிஸ்தவ வழிபாட்டில் பயன்படுத்தப்பட்ட பாடல்களையும் இயற்றினார். இடைக்காலத்திலும் பிற்காலத்திலும் கத்தோலிக்க இறையியலில் அவரது தாக்கம் ஆழமானது; ஆனால் அவர் கூறிய ஒவ்வொரு முடிவையும் எல்லா கிறிஸ்தவர்களும் ஏற்றுக்கொண்டனர் என்று கூற முடியாது.",
+    "suffering_en": "His family strongly opposed his decision to join the Dominican order and confined him for a period. This family conflict is well attested in historical biographies, though some dramatic details come from later accounts.",
+    "suffering_ta": "டொமினிக்கன் துறவற இயக்கத்தில் சேர அவர் எடுத்த முடிவுக்கு குடும்பத்தினர் கடுமையாக எதிர்த்தனர்; ஒரு காலம் அவரை வீட்டிலேயே கட்டுப்படுத்தி வைத்தனர். இந்தக் குடும்ப மோதல் வரலாற்று வாழ்க்கை வரலாறுகளில் பதிவாகியுள்ளது; ஆனால் சில பரபரப்பான விவரங்கள் பிற்காலக் குறிப்புகளிலிருந்து வந்தவை.",
+    "body_en": "Use reason and learning humbly in the pursuit of truth.",
+    "body_ta": "உண்மையைத் தேடும்போது பகுத்தறிவையும் கல்வியையும் தாழ்மையுடன் பயன்படுத்துங்கள்.",
+    "lesson_en": "Use reason and learning humbly in the pursuit of truth.",
+    "lesson_ta": "உண்மையைத் தேடும்போது பகுத்தறிவையும் கல்வியையும் தாழ்மையுடன் பயன்படுத்துங்கள்.",
+    "verse_reference": "Proverbs 2:3–5",
+    "sources": [
+      {
+        "title": "Encyclopaedia Britannica – Thomas Aquinas",
+        "url": "https://www.britannica.com/biography/Saint-Thomas-Aquinas"
+      },
+      {
+        "title": "Library of Congress archive – Thomas Aquinas overview",
+        "url": "https://webarchive-beta.loc.gov/playback-services/general/20240224010919mp_/https:/www.britannica.com/biography/Saint-Thomas-Aquinas"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "c. 1225",
+        "event_en": "Born at Roccasecca in the Kingdom of Sicily.",
+        "event_ta": "சிசிலி இராச்சியத்தின் ரொக்காசெக்காவில் பிறந்தார்."
+      },
+      {
+        "date": "c. 1230s",
+        "event_en": "Educated at Monte Cassino and later at the University of Naples.",
+        "event_ta": "மொன்டே காசினோவிலும் பின்னர் நேபிள்ஸ் பல்கலைக்கழகத்திலும் கல்வி பயின்றார்."
+      },
+      {
+        "date": "c. 1244",
+        "event_en": "Joined the Dominican order, despite family opposition.",
+        "event_ta": "குடும்ப எதிர்ப்பையும் மீறி டொமினிக்கன் இயக்கத்தில் சேர்ந்தார்."
+      },
+      {
+        "date": "1250s–1260s",
+        "event_en": "Taught theology and wrote major theological works.",
+        "event_ta": "இறையியலைக் கற்பித்து முக்கிய இறையியல் நூல்களை எழுதினார்."
+      },
+      {
+        "date": "1265–1273",
+        "event_en": "Worked on Summa Theologiae, which remained unfinished at his death.",
+        "event_ta": "மரணத்தின் போது நிறைவடையாமல் இருந்த 'சும்மா தியோலோஜியே' நூலில் பணியாற்றினார்."
+      },
+      {
+        "date": "1274",
+        "event_en": "Died while travelling to the Council of Lyon.",
+        "event_ta": "லியோன் பேரவைக்குச் செல்லும் வழியில் மரணமடைந்தார்."
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "category": "biography",
+    "title_en": "Waldo of Lyon: Preaching the Gospel in the people's language",
+    "title_ta": "லியோனின் வால்டோ: மக்களின் மொழியில் நற்செய்தியைப் போதித்தவர்",
+    "life_en": "Waldo (also called Valdes or Vaudès; the later name Peter is uncertain) was a wealthy merchant in Lyon who, around the late 1170s, gave up much of his wealth and supported a movement of voluntary poverty and preaching. He and his followers, later called Waldensians, wanted to live by the Gospel and make biblical teaching available in the language ordinary people understood. Waldo commissioned vernacular translations of portions of Scripture and related Christian texts. The movement's later history was diverse and changed over time; it should not be reduced to a single label or imagined as identical to later Protestant churches.",
+    "life_ta": "லியோன் நகரைச் சேர்ந்த வால்டோ (வால்தேஸ் அல்லது வோதேஸ் என்றும் அழைக்கப்படுகிறார்; 'பீட்டர்' என்ற பெயர் பின்னர் சேர்க்கப்பட்டதாகவும் அது உறுதியற்றதாகவும் கருதப்படுகிறது) செல்வந்த வணிகர். 1170-களின் இறுதியில் தமது செல்வத்தின் பெரும்பகுதியை விட்டுக்கொடுத்து, தன்னார்வ வறுமை மற்றும் நற்செய்திப் பிரசங்கத்தை மையமாகக் கொண்ட இயக்கத்தை ஆதரித்தார். அவரும் அவரைப் பின்பற்றியவர்களும் பின்னர் 'வால்டென்சியர்கள்' என அழைக்கப்பட்டனர். நற்செய்தியின்படி வாழவும், சாதாரண மக்கள் புரிந்துகொள்ளும் மொழியில் வேதாகமப் போதனைகளை வழங்கவும் விரும்பினர். வேதாகமத்தின் சில பகுதிகளையும் தொடர்புடைய கிறிஸ்தவ நூல்களையும் மக்களின் மொழியில் மொழிபெயர்க்க ஏற்பாடு செய்தார். இந்த இயக்கத்தின் பிற்கால வரலாறு பல்வேறு மாற்றங்களைச் சந்தித்தது; அதை ஒரே அடையாளமாகவோ பின்னாளைய புராட்டஸ்டண்ட் சபைகளுக்கு முற்றிலும் ஒத்ததாகவோ சுருக்கக் கூடாது.",
+    "suffering_en": "Waldo's followers faced condemnation and exclusion from official church structures, and some communities were forced to move or worship discreetly. The movement's experiences varied by region and period.",
+    "suffering_ta": "வால்டோவைப் பின்பற்றியவர்கள் அதிகாரப்பூர்வ திருச்சபை அமைப்புகளிடமிருந்து கண்டனத்தையும் விலக்கலையும் எதிர்கொண்டனர். சில சமூகங்கள் இடம்பெயரவும் மறைவாக ஆராதிக்கவும் வேண்டியிருந்தது. அவர்களின் அனுபவங்கள் இடத்திற்கும் காலத்திற்கும் ஏற்ப மாறுபட்டன.",
+    "body_en": "Make Scripture understandable and live out the Gospel through simplicity and care for others.",
+    "body_ta": "வேதாகமத்தைப் புரிந்துகொள்ளக்கூடியதாகப் பகிர்ந்து எளிமையிலும் பிறர்மீதான அக்கறையிலும் நற்செய்தியின்படி வாழுங்கள்.",
+    "lesson_en": "Make Scripture understandable and live out the Gospel through simplicity and care for others.",
+    "lesson_ta": "வேதாகமத்தைப் புரிந்துகொள்ளக்கூடியதாகப் பகிர்ந்து எளிமையிலும் பிறர்மீதான அக்கறையிலும் நற்செய்தியின்படி வாழுங்கள்.",
+    "verse_reference": "Matthew 19:21",
+    "sources": [
+      {
+        "title": "Wiley – Peter Waldo, Encyclopedia of Christianity",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1002/9780470670606.wbecc1449"
+      },
+      {
+        "title": "Cambridge University Press – The Waldensian Dissent",
+        "url": "https://www.cambridge.org/core/books/waldensian-dissent/43EF7E69BA573B254BFB03432E57BF8F"
+      },
+      {
+        "title": "Cambridge University Press – Women in a Medieval Heretical Sect",
+        "url": "https://www.cambridge.org/core/books/women-in-a-medieval-heretical-sect/82AB9C080DC423CCB6E601CB3E7D3947"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "Late 1170s",
+        "event_en": "Waldo's religious conversion and the beginnings of the Poor of Lyon.",
+        "event_ta": "வால்டோவின் சமய மாற்றமும் லியோனின் ஏழைகள் இயக்கத்தின் தொடக்கமும்."
+      },
+      {
+        "date": "c. 1170s–1180s",
+        "event_en": "Supported vernacular biblical translation and itinerant preaching.",
+        "event_ta": "மக்களின் மொழியில் வேதாகம மொழிபெயர்ப்பையும் சுற்றுப்பயணப் பிரசங்கத்தையும் ஆதரித்தார்."
+      },
+      {
+        "date": "1180s",
+        "event_en": "The movement faced ecclesiastical condemnation and developed outside official structures.",
+        "event_ta": "இயக்கம் திருச்சபை கண்டனத்தை எதிர்கொண்டு அதிகாரப்பூர்வ அமைப்புகளுக்கு வெளியே வளர்ந்தது."
+      },
+      {
+        "date": "c. 1205–1217",
+        "event_en": "Waldo's death is placed in this broad period; exact date uncertain.",
+        "event_ta": "வால்டோவின் மரணம் இந்த விரிந்த காலப்பகுதியில் நிகழ்ந்ததாகக் கருதப்படுகிறது; துல்லியமான தேதி உறுதியில்லை."
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "category": "biography",
+    "title_en": "Marguerite Porete: A medieval woman writer of spiritual literature",
+    "title_ta": "மார்கரீட் போரேத்: ஆன்மிக இலக்கியம் எழுதிய இடைக்காலப் பெண்",
+    "life_en": "Marguerite Porete was a late thirteenth- and early fourteenth-century French-speaking religious writer, best known for The Mirror of Simple Souls. The work explores the soul's relationship with God through a dialogue using literary and mystical language. Her authorship was established by modern scholarship; the book circulated anonymously for centuries. Church authorities condemned the work, and Marguerite was executed in Paris in 1310 after refusing to retract it. Her story is a difficult part of medieval religious history and should be presented carefully, without implying that every medieval Christian or church authority held the same views.",
+    "life_ta": "மார்கரீட் போரேத் பதின்மூன்றாம் நூற்றாண்டின் இறுதியிலும் பதினான்காம் நூற்றாண்டின் தொடக்கத்திலும் வாழ்ந்த பிரெஞ்சு மொழி ஆன்மிக எழுத்தாளர். 'எளிய ஆன்மாக்களின் கண்ணாடி' (The Mirror of Simple Souls) என்ற நூலால் அறியப்படுகிறார். இலக்கிய மற்றும் மறைஞான மொழியில் உரையாடல் வடிவில் ஆன்மாவுக்கும் தேவனுக்கும் இடையிலான உறவை அந்த நூல் ஆராய்கிறது. பல நூற்றாண்டுகள் பெயரில்லாமல் பரவிய அந்த நூலின் ஆசிரியர் மார்கரீட் என்பதைக் நவீன ஆய்வுகள் நிறுவின. திருச்சபை அதிகாரிகள் அந்த நூலைக் கண்டித்தனர்; அதைத் திரும்பப் பெற மறுத்ததையடுத்து 1310-ஆம் ஆண்டு பாரிசில் அவர் கொல்லப்பட்டார். இடைக்கால சமய வரலாற்றின் கடினமான ஓர் அத்தியாயம் இது; எல்லா இடைக்கால கிறிஸ்தவர்களும் அல்லது திருச்சபைத் தலைவர்களும் ஒரே கருத்தைக் கொண்டிருந்தனர் என்று பொதுமைப்படுத்தக் கூடாது.",
+    "suffering_en": "She was imprisoned and executed in Paris on 1 June 1310 after a church trial. The surviving records and modern scholarship should guide the account; avoid invented dialogue or imagined thoughts.",
+    "suffering_ta": "திருச்சபை விசாரணைக்குப் பின்னர் சிறையில் வைக்கப்பட்ட அவர் 1310 ஜூன் 1 அன்று பாரிசில் கொல்லப்பட்டார். கிடைக்கின்ற ஆவணங்களும் நவீன ஆய்வுகளுமே இந்த விவரிப்புக்கு அடிப்படையாக இருக்க வேண்டும்; கற்பனையான உரையாடல்களையோ எண்ணங்களையோ சேர்க்கக் கூடாது.",
+    "body_en": "Read historical witnesses carefully and value the courage to seek and express spiritual truth.",
+    "body_ta": "வரலாற்றுச் சாட்சிகளை கவனமாக வாசித்து ஆன்மிக உண்மையைத் தேடி வெளிப்படுத்தும் துணிச்சலை மதியுங்கள்.",
+    "lesson_en": "Read historical witnesses carefully and value the courage to seek and express spiritual truth.",
+    "lesson_ta": "வரலாற்றுச் சாட்சிகளை கவனமாக வாசித்து ஆன்மிக உண்மையைத் தேடி வெளிப்படுத்தும் துணிச்சலை மதியுங்கள்.",
+    "verse_reference": "John 8:32",
+    "sources": [
+      {
+        "title": "University of Notre Dame Press – The Mirror of Simple Souls",
+        "url": "https://undpress.nd.edu/9780268161507/the-mirror-of-simple-souls/"
+      },
+      {
+        "title": "Online Medieval Sources Bibliography – Marguerite Porete",
+        "url": "https://www.medievalsourcesbibliography.org/sources.php?id=1102696265"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "Late 13th century",
+        "event_en": "Composed The Mirror of Simple Souls; exact composition date debated.",
+        "event_ta": "'எளிய ஆன்மாக்களின் கண்ணாடி' நூலை இயற்றினார்; துல்லியமான காலம் விவாதத்திற்குரியது."
+      },
+      {
+        "date": "Early 14th century",
+        "event_en": "The work circulated in manuscript copies.",
+        "event_ta": "அந்த நூல் கையெழுத்துப் பிரதிகளாகப் பரவியது."
+      },
+      {
+        "date": "1310",
+        "event_en": "Tried and executed in Paris on 1 June.",
+        "event_ta": "1310 ஜூன் 1 அன்று பாரிசில் விசாரிக்கப்பட்டு கொல்லப்பட்டார்."
+      },
+      {
+        "date": "1946",
+        "event_en": "Scholar Romana Guarnieri identified her as the author of the work.",
+        "event_ta": "அந்த நூலின் ஆசிரியர் இவரே என ஆய்வாளர் ரொமானா குவார்னியேரி அடையாளம் கண்டார்."
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "category": "biography",
+    "title_en": "Birgitta of Sweden: A writer who addressed rulers and founded a religious order",
+    "title_ta": "ஸ்வீடனின் பிரிஜிட்டா: ஆட்சியாளர்களுக்கு அறிவுரை கூறி மட இயக்கத்தை நிறுவிய எழுத்தாளர்",
+    "life_en": "Birgitta Birgersdotter (1303–1373), known in English as Bridget of Sweden, was born into a noble Swedish family. She married Ulf Gudmarsson and had a family before devoting herself more fully to religious life after his death. She recorded spiritual revelations in Swedish; her confessors translated them into Latin. She founded the Order of the Most Holy Saviour, later known as the Birgittines, and wrote to popes, rulers and other influential people. Her life shows how a medieval woman could exercise religious and public influence through writing, counsel and institution-building.",
+    "life_ta": "பிரிஜிட்டா பிர்கெர்ஸ்டோட்டர் (1303–1373), ஆங்கிலத்தில் ஸ்வீடனின் பிரிஜிட் என அறியப்படுபவர்; ஸ்வீடனின் உயர்குடிக் குடும்பத்தில் பிறந்தார். உல்ஃப் குட்மார்சனைத் திருமணம் செய்து குடும்ப வாழ்க்கை வாழ்ந்தார். கணவர் மரணமடைந்த பின்னர் சமய வாழ்க்கையில் அதிகமாக ஈடுபட்டார். தமக்குக் கிடைத்த ஆன்மிக வெளிப்பாடுகளை ஸ்வீடிஷ் மொழியில் பதிவு செய்தார்; அவரது ஆன்மிக ஆலோசகர்கள் அவற்றை லத்தீன் மொழிக்கு மொழிபெயர்த்தனர். பின்னர் 'பிரிஜிட்டைன்' என அழைக்கப்பட்ட 'மிகப் பரிசுத்த இரட்சகரின் சபை' என்ற மட இயக்கத்தை நிறுவினார். போப்புகள், அரசர்கள் மற்றும் செல்வாக்கு மிக்கவர்களுக்கு கடிதங்களையும் எழுதினார். எழுத்து, ஆலோசனை, அமைப்பு உருவாக்கம் ஆகியவற்றின் மூலம் இடைக்காலப் பெண் ஒருவர் சமய மற்றும் பொதுவாழ்வில் எவ்வாறு தாக்கம் செலுத்த முடிந்தது என்பதை அவரது வாழ்க்கை காட்டுகிறது.",
+    "suffering_en": "After her husband's death she undertook demanding pilgrimages and travelled to Rome and Jerusalem. The journeys involved hardship, but accounts should not add unverified episodes.",
+    "suffering_ta": "கணவரின் மரணத்திற்குப் பின்னர் கடினமான யாத்திரைகளை மேற்கொண்டு ரோம் மற்றும் எருசலேமுக்குப் பயணம் செய்தார். அந்தப் பயணங்களில் சிரமங்கள் இருந்தன; ஆனால் உறுதிப்படுத்தப்படாத சம்பவங்களைச் சேர்க்கக் கூடாது.",
+    "body_en": "Use your voice, wisdom and opportunities to encourage spiritual renewal and serve others.",
+    "body_ta": "ஆன்மிகப் புதுப்பிப்பை ஊக்குவிக்கவும் பிறருக்குச் சேவை செய்யவும் உங்கள் குரல், ஞானம், வாய்ப்புகளைப் பயன்படுத்துங்கள்.",
+    "lesson_en": "Use your voice, wisdom and opportunities to encourage spiritual renewal and serve others.",
+    "lesson_ta": "ஆன்மிகப் புதுப்பிப்பை ஊக்குவிக்கவும் பிறருக்குச் சேவை செய்யவும் உங்கள் குரல், ஞானம், வாய்ப்புகளைப் பயன்படுத்துங்கள்.",
+    "verse_reference": "Proverbs 31:26",
+    "sources": [
+      {
+        "title": "University of Oslo – Legacy of Birgitta",
+        "url": "https://birgitta.hf.uio.no/persons/22"
+      },
+      {
+        "title": "Oxford Bibliographies – Birgitta of Sweden and the Birgittine Order",
+        "url": "https://academic.oup.com/reference/62384/reference-article-abstract/555059660"
+      },
+      {
+        "title": "Library of Congress – Revelations of Saint Bridget",
+        "url": "https://www.loc.gov/item/2021668045/"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "1303",
+        "event_en": "Born in Uppland, Sweden.",
+        "event_ta": "ஸ்வீடனின் உப்லாந்தில் பிறந்தார்."
+      },
+      {
+        "date": "c. 1316",
+        "event_en": "Married Ulf Gudmarsson at about thirteen years of age.",
+        "event_ta": "சுமார் பதின்மூன்று வயதில் உல்ஃப் குட்மார்சனைத் திருமணம் செய்தார்."
+      },
+      {
+        "date": "1344",
+        "event_en": "Her first recorded revelation dates from this year.",
+        "event_ta": "அவரது முதல் பதிவு செய்யப்பட்ட வெளிப்பாடு இந்த ஆண்டைச் சேர்ந்தது."
+      },
+      {
+        "date": "1346",
+        "event_en": "After her husband's death, she pursued a more dedicated religious life.",
+        "event_ta": "கணவரின் மரணத்திற்குப் பின் அதிக அர்ப்பணிப்புள்ள சமய வாழ்க்கையைத் தேர்ந்தெடுத்தார்."
+      },
+      {
+        "date": "1349",
+        "event_en": "Travelled to Rome, where she continued her religious and reform work.",
+        "event_ta": "ரோம் நகருக்குச் சென்று சமய மற்றும் சீர்திருத்தப் பணிகளைத் தொடர்ந்தார்."
+      },
+      {
+        "date": "1373",
+        "event_en": "Died in Rome on 23 July.",
+        "event_ta": "ஜூலை 23 அன்று ரோமில் மரணமடைந்தார்."
+      },
+      {
+        "date": "1391",
+        "event_en": "Canonised by the Roman Catholic Church.",
+        "event_ta": "ரோமன் கத்தோலிக்க திருச்சபையால் புனிதராக அறிவிக்கப்பட்டார்."
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "category": "biography",
+    "title_en": "Catherine of Siena: A writer and spiritual reformer",
+    "title_ta": "சியேனாவின் கேத்தரின்: எழுத்தாளரும் ஆன்மிகச் சீர்திருத்தவாதியும்",
+    "life_en": "Catherine of Siena (1347–1380) was an Italian lay religious woman, writer and spiritual adviser. Born into a family of cloth dyers, she became associated with a Dominican community of women and gathered a wide circle of followers, including men and women from different social backgrounds. She wrote hundreds of letters to political and religious leaders and composed The Dialogue, a major work of medieval spiritual literature. She became involved in efforts to address conflict in Italy and urged church leaders to reform. Her public role was unusual for a woman of her time, and her writings remain important historical sources.",
+    "life_ta": "சியேனாவின் கேத்தரின் (1347–1380) இத்தாலிய சமயப் பெண்ணும் எழுத்தாளரும் ஆன்மிக ஆலோசகரும் ஆவார். துணி வண்ணமிடும் தொழிலில் ஈடுபட்ட குடும்பத்தில் பிறந்த அவர், டொமினிக்கன் பெண்கள் சமூகத்துடன் தொடர்புடையவரானார். பல்வேறு சமூகப் பின்னணியிலிருந்த ஆண்களையும் பெண்களையும் கொண்ட பரந்த ஆதரவாளர் வட்டத்தை உருவாக்கினார். அரசியல் மற்றும் சமயத் தலைவர்களுக்கு நூற்றுக்கணக்கான கடிதங்களை எழுதினார்; இடைக்கால ஆன்மிக இலக்கியத்தின் முக்கிய நூலான 'உரையாடல்' (The Dialogue) என்பதையும் இயற்றினார். இத்தாலியில் நிலவிய மோதல்களைத் தீர்க்கும் முயற்சிகளில் ஈடுபட்டு திருச்சபைத் தலைவர்கள் சீர்திருத்தம் செய்ய வேண்டும் என வலியுறுத்தினார். அக்காலப் பெண்ணுக்கு அரிதான பொதுவாழ்வுப் பங்கை வகித்தார்; அவரது எழுத்துகள் இன்றும் முக்கிய வரலாற்று ஆதாரங்களாக உள்ளன.",
+    "suffering_en": "Catherine practised severe fasting and experienced periods of illness. Modern accounts should avoid romanticising harmful bodily practices or presenting them as a model for imitation.",
+    "suffering_ta": "கேத்தரின் கடுமையான உபவாசங்களை மேற்கொண்டதாகவும் உடல்நலக் குறைவு ஏற்பட்டதாகவும் பதிவுகள் கூறுகின்றன. உடலுக்குத் தீங்கு விளைவிக்கக்கூடிய நடைமுறைகளைப் புகழ்ந்து காட்டவோ பின்பற்ற வேண்டிய முன்மாதிரியாகக் கூறவோ கூடாது.",
+    "body_en": "Speak with courage and humility for peace, truth and the well-being of the community.",
+    "body_ta": "சமாதானம், உண்மை, சமூக நலன் ஆகியவற்றுக்காகத் துணிவுடனும் தாழ்மையுடனும் பேசுங்கள்.",
+    "lesson_en": "Speak with courage and humility for peace, truth and the well-being of the community.",
+    "lesson_ta": "சமாதானம், உண்மை, சமூக நலன் ஆகியவற்றுக்காகத் துணிவுடனும் தாழ்மையுடனும் பேசுங்கள்.",
+    "verse_reference": "Matthew 5:9",
+    "sources": [
+      {
+        "title": "Oxford Bibliographies – Catherine of Siena",
+        "url": "https://academic.oup.com/reference/62416/reference-article-abstract/555937367"
+      },
+      {
+        "title": "Cambridge / Oxford academic reference overview",
+        "url": "https://academic.oup.com/reference/62416/reference-article-abstract/555937367"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "1347",
+        "event_en": "Born in Siena, Italy.",
+        "event_ta": "இத்தாலியின் சியேனாவில் பிறந்தார்."
+      },
+      {
+        "date": "1360s",
+        "event_en": "Joined the Dominican-associated community of lay religious women.",
+        "event_ta": "டொமினிக்கன் இயக்கத்துடன் தொடர்புடைய சமயப் பெண்கள் சமூகத்தில் இணைந்தார்."
+      },
+      {
+        "date": "1374",
+        "event_en": "Became more publicly involved in church and political affairs.",
+        "event_ta": "திருச்சபை மற்றும் அரசியல் விவகாரங்களில் பொதுவாக அதிகம் ஈடுபட்டார்."
+      },
+      {
+        "date": "1377",
+        "event_en": "Continued writing and urging peace and reform among church leaders.",
+        "event_ta": "திருச்சபைத் தலைவர்களிடையே சமாதானத்தையும் சீர்திருத்தத்தையும் வலியுறுத்தி எழுதினார்."
+      },
+      {
+        "date": "1380",
+        "event_en": "Died in Rome on 29 April.",
+        "event_ta": "ஏப்ரல் 29 அன்று ரோமில் மரணமடைந்தார்."
+      }
+    ]
   }
 ];
