@@ -1,4 +1,4 @@
-// January Faithful Pioneers collection. Read-only content; no Supabase dependency.
+ // January Faithful Pioneers collection. Read-only content; no Supabase dependency.
 export const januaryPioneerStories = [
   {
     "id": 1,
@@ -954,6 +954,141 @@ export const januaryPioneerStories = [
         "date": "1894",
         "event_en": "Kamala: A Story of Hindu Life appeared in serial form; Krupabai died in Madras on 8 August.",
         "event_ta": "'கமலா: ஒரு இந்து வாழ்க்கையின் கதை' தொடராக வெளியானது; ஆகஸ்ட் 8-ஆம் தேதி சென்னையில் கிருபாபாய் மரணமடைந்தார்."
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "category": "biography",
+    "title_en": "Vedanayagam Sastriar: The Tamil Christian poet of Thanjavur",
+    "title_ta": "வேதநாயகம் சாஸ்திரியார்: தஞ்சையின் தமிழ் கிறிஸ்தவக் கவிஞர்",
+    "life_en": "Vedanayagam Sastriar (1774–1864) was a Tamil Christian poet, hymn writer and teacher whose songs became part of worship in churches across South India. Born in Tirunelveli, he came under the care and influence of the missionary Christian Friedrich Schwartz during his youth and received further education in Thanjavur and at the Lutheran seminary in Tranquebar. He later taught and served in villages around Thanjavur, composed Christian poetry and devotional works in classical Tamil, and became court poet to Serfoji II, the Maratha ruler of Thanjavur and his former fellow student. His writings used Tamil literary forms and familiar musical styles to express Christian faith. His legacy reminds us that Tamil Christians were not only recipients of Christian teaching; they also shaped its expression through their own language, music and literature.",
+    "life_ta": "வேதநாயகம் சாஸ்திரியார் (1774–1864) தென்னிந்தியத் திருச்சபைகளின் வழிபாட்டுப் பாடல்களில் இன்றும் இடம்பிடித்துள்ள பாடல்களை இயற்றிய தமிழ் கிறிஸ்தவக் கவிஞரும் ஆசிரியரும் ஆவார். திருநெல்வேலியில் பிறந்த அவர், இளமையில் கிறிஸ்தவப் பணியாளர் கிறிஸ்தியன் பிரெடெரிக் ஸ்வார்ட்ஸின் பராமரிப்பிலும் வழிகாட்டுதலிலும் வளர்ந்து, தஞ்சாவூரிலும் தரங்கம்பாடி லுத்தரன் குருத்துவப் பயிற்சி நிலையத்திலும் கல்வி பயின்றார். பின்னர் தஞ்சாவூரைச் சுற்றிய கிராமங்களில் கற்பித்தும் பணியாற்றியும், செந்தமிழில் கிறிஸ்தவக் கவிதைகளையும் பக்திப் பாடல்களையும் இயற்றினார். தம்முடன் இளமையில் கல்வி பயின்ற தஞ்சாவூர் மராட்டிய மன்னர் இரண்டாம் சரபோஜியின் அரசவைக் கவிஞராகவும் விளங்கினார். தமிழ் இலக்கிய வடிவங்களையும் மக்களுக்குப் பரிச்சயமான இசைமுறைகளையும் பயன்படுத்தி கிறிஸ்தவ விசுவாசத்தை வெளிப்படுத்தினார். தமிழ் கிறிஸ்தவர்கள் கிறிஸ்தவப் போதனைகளைப் பெற்றுக்கொண்டவர்கள் மட்டுமல்ல; தங்கள் மொழி, இசை, இலக்கியம் ஆகியவற்றின் மூலம் அவற்றின் வெளிப்பாட்டையும் செழுமைப்படுத்தியவர்கள் என்பதை அவரது வாழ்க்கை நினைவூட்டுகிறது.",
+    "suffering_en": "Accounts describe the early loss of his mother and later the death of his father in 1799. Historical scholarship also notes that he retained caste customs and faced criticism from younger European missionaries over them. These tensions should be described carefully rather than turned into an unsupported story of imprisonment or physical persecution.",
+    "suffering_ta": "இளமையிலேயே தாயை இழந்ததும், 1799-ஆம் ஆண்டு தந்தை மரணமடைந்ததும் அவரது வாழ்க்கையில் துயரமான அனுபவங்களாகும். சாதி வழக்கங்களை அவர் தொடர்ந்து கடைப்பிடித்ததால் இளம் ஐரோப்பிய மிஷனரிகளிடமிருந்து விமர்சனங்களையும் எதிர்கொண்டதாக வரலாற்று ஆய்வு குறிப்பிடுகிறது. இதனை ஆதாரமற்ற சிறைத் தண்டனை அல்லது உடல் துன்புறுத்தல் கதையாக மாற்றாமல் கவனமாகப் புரிந்துகொள்ள வேண்டும்.",
+    "body_en": "His hymns show how the Christian message took root in Tamil literary and musical culture. His example encourages us to use the language and gifts God has given us to praise Him and serve others.",
+    "body_ta": "அவரது பாடல்கள் கிறிஸ்தவச் செய்தி தமிழ் இலக்கியத்திலும் இசைப் பண்பாட்டிலும் எவ்வாறு வேரூன்றியது என்பதை எடுத்துக்காட்டுகின்றன. தேவன் நமக்குத் தந்த மொழியையும் திறமைகளையும் அவரைப் போற்றவும் பிறருக்குச் சேவை செய்யவும் பயன்படுத்தலாம் என்பதை அவரது வாழ்க்கை ஊக்குவிக்கிறது.",
+    "lesson_en": "Use the gifts of language, music and creativity to make the message of Christ understandable and meaningful to others.",
+    "lesson_ta": "மொழி, இசை, படைப்பாற்றல் ஆகிய வரங்களைப் பயன்படுத்தி கிறிஸ்துவின் செய்தியைப் பிறருக்குப் புரியும்படியும் அர்த்தமுள்ளதாகவும் பகிருங்கள்.",
+    "verse_reference": "Psalm 96:1",
+    "sources": [
+      {
+        "title": "Vedanayagam Sastriar – Biography and works",
+        "url": "https://www.sastriar.org/"
+      },
+      {
+        "title": "Oxford University Press – Converting Women: Gender and Protestant Christianity in Colonial South India (historical context)",
+        "url": "https://academic.oup.com/book/2068"
+      },
+      {
+        "title": "Cambridge History of Christianity – Tamil Christian leaders and literature",
+        "url": "https://www.bethanyipcmm.org/wp-content/uploads/2020/10/Volume-5-World-Christianities-C.1815-C.1914-Sheridan-Gilley-Brian-Stanley.pdf"
+      },
+      {
+        "title": "Tamil Digital Library – D. W. Devanesen, A Brief History of Vedanayagam Sastriar (1947)",
+        "url": "https://tamildigitallibrary.in/book-details/T1RBNU5nPT1BdG9aYXRvejB0bzk-/TkE9PUF0b1phdG96MHRvOQ--/TWpBPUF0b1phdG96MHRvOQ--"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "7 September 1774",
+        "event_en": "Born in Tirunelveli.",
+        "event_ta": "திருநெல்வேலியில் பிறந்தார்."
+      },
+      {
+        "date": "Mid-1780s",
+        "event_en": "Came under the mentorship of Christian Friedrich Schwartz and continued his education in Thanjavur.",
+        "event_ta": "கிறிஸ்தியன் பிரெடெரிக் ஸ்வார்ட்ஸின் வழிகாட்டுதலின் கீழ் வந்து தஞ்சாவூரில் கல்வியைத் தொடர்ந்தார்."
+      },
+      {
+        "date": "Later youth",
+        "event_en": "Studied theology at the Lutheran seminary in Tranquebar.",
+        "event_ta": "தரங்கம்பாடி லுத்தரன் குருத்துவப் பயிற்சி நிலையத்தில் இறையியல் பயின்றார்."
+      },
+      {
+        "date": "Early 19th century",
+        "event_en": "Taught and served in villages around Thanjavur and began producing Tamil Christian poetry and hymns.",
+        "event_ta": "தஞ்சாவூரைச் சுற்றிய கிராமங்களில் கற்பித்து ஊழியம் செய்ததுடன் தமிழ் கிறிஸ்தவக் கவிதைகளையும் பாடல்களையும் இயற்றத் தொடங்கினார்."
+      },
+      {
+        "date": "During Serfoji II's reign",
+        "event_en": "Served as court poet to the Thanjavur ruler, Serfoji II.",
+        "event_ta": "தஞ்சாவூர் மன்னர் இரண்டாம் சரபோஜியின் அரசவைக் கவிஞராகப் பணியாற்றினார்."
+      },
+      {
+        "date": "1864",
+        "event_en": "Died after a lifetime of Tamil Christian literary and musical work.",
+        "event_ta": "தமிழ் கிறிஸ்தவ இலக்கியம் மற்றும் இசைப் பணியில் வாழ்நாளைச் செலவிட்ட பின் மரணமடைந்தார்."
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "category": "biography",
+    "title_en": "H. A. Krishna Pillai: The Tamil Christian poet known as the Christian Kamban",
+    "title_ta": "எச். ஏ. கிருஷ்ண பிள்ளை: கிறிஸ்தவக் கம்பன் எனப் போற்றப்பட்ட தமிழ் கவிஞர்",
+    "life_en": "H. A. Krishna Pillai (1827–1900), also known as Henry Alfred Krishna Pillai, was a Tamil scholar, teacher and Christian poet from the Tirunelveli region. Born into a Vaishnavite Hindu family, he received a strong grounding in Tamil literature and later worked as a Tamil teacher at the seminary in Sawyerpuram. There he encountered Christian teaching and eventually embraced Christianity. He drew on the depth and forms of classical Tamil literature to communicate Christian faith. His best-known work, Rakshanya Yatrikam (The Journey of Salvation), is a major Tamil Christian epic shaped by John Bunyan's Pilgrim's Progress but recreated in Tamil literary idiom rather than translated word for word. It became an important work in the history of Tamil Christian literature.",
+    "life_ta": "எச். ஏ. கிருஷ்ண பிள்ளை (1827–1900), ஹென்றி ஆல்ஃபிரட் கிருஷ்ண பிள்ளை என்றும் அறியப்பட்டவர்; திருநெல்வேலிப் பகுதியைச் சேர்ந்த தமிழ் அறிஞரும் ஆசிரியரும் கிறிஸ்தவக் கவிஞரும் ஆவார். வைணவ இந்துக் குடும்பத்தில் பிறந்த அவர், தமிழ் இலக்கியத்தில் ஆழ்ந்த அடிப்படைக் கல்வி பெற்றார். பின்னர் சாயர்புரம் குருத்துவப் பயிற்சி நிலையத்தில் தமிழ் ஆசிரியராகப் பணியாற்றினார். அங்கு கிறிஸ்தவப் போதனைகளை அறிந்து, காலப்போக்கில் கிறிஸ்தவ விசுவாசத்தை ஏற்றுக்கொண்டார். செம்மொழித் தமிழ் இலக்கியத்தின் செறிவையும் வடிவங்களையும் பயன்படுத்தி கிறிஸ்தவ விசுவாசத்தை வெளிப்படுத்தினார். அவரது புகழ்பெற்ற படைப்பான 'இரட்சணிய யாத்திரிகம்', ஜான் பனியனின் 'Pilgrim’s Progress' நூலை அடிப்படையாகக் கொண்டிருந்தாலும், சொல்லுக்குச் சொல் மொழிபெயர்ப்பாக இல்லாமல் தமிழ் இலக்கிய மரபில் புதிதாகப் படைக்கப்பட்ட முக்கியமான கிறிஸ்தவக் காப்பியமாகும். தமிழ் கிறிஸ்தவ இலக்கிய வரலாற்றில் அது சிறப்பிடம் பெற்றுள்ளது.",
+    "suffering_en": "Historical accounts describe the difficult personal and family consequences of his conversion, including separation from aspects of his former social and religious life. A contemporary family reminiscence records these struggles, but the details should be read as a personal account rather than treated as a complete independent biography.",
+    "suffering_ta": "கிறிஸ்தவ விசுவாசத்தை ஏற்றுக்கொண்டபோது, முந்தைய சமூக மற்றும் சமய வாழ்க்கையின் சில உறவுகளிலிருந்து விலக வேண்டிய கடினமான தனிப்பட்ட மற்றும் குடும்பச் சூழல்களை அவர் எதிர்கொண்டதாக வரலாற்றுக் குறிப்புகள் தெரிவிக்கின்றன. குடும்ப நினைவுக் குறிப்பில் இத்தகைய போராட்டங்கள் பதிவு செய்யப்பட்டுள்ளன; அவற்றை முழுமையான தனித்த வரலாற்று ஆய்வாக அல்ல, தனிப்பட்ட சாட்சியமாகக் கவனத்துடன் வாசிக்க வேண்டும்.",
+    "body_en": "Krishna Pillai demonstrated that Christian faith could be expressed with literary excellence in Tamil. His work did not merely copy an English book; it reimagined a Christian pilgrimage through Tamil poetic language and cultural forms.",
+    "body_ta": "கிறிஸ்தவ விசுவாசத்தைத் தமிழில் இலக்கியச் சிறப்புடன் வெளிப்படுத்த முடியும் என்பதை கிருஷ்ண பிள்ளை எடுத்துக்காட்டினார். அவர் ஓர் ஆங்கில நூலை அப்படியே நகலெடுக்கவில்லை; தமிழ் கவிதைமொழியிலும் பண்பாட்டு வடிவங்களிலும் கிறிஸ்தவப் பயணத்தைப் புதிதாகப் படைத்தார்.",
+    "lesson_en": "The message of Scripture can be communicated faithfully and beautifully through the language and literary gifts of every people.",
+    "lesson_ta": "ஒவ்வொரு மக்களுக்கும் உரிய மொழி மற்றும் இலக்கியத் திறமைகள் வழியாக வேதாகமச் செய்தியை உண்மையுடனும் அழகுடனும் பகிர முடியும்.",
+    "verse_reference": "Psalm 45:1",
+    "sources": [
+      {
+        "title": "Tamil Virtual University – Rakshanya Yatrikam and H. A. Krishna Pillai",
+        "url": "https://www.tamilvu.org/courses/degree/a011/a0113/html/a01131en.htm"
+      },
+      {
+        "title": "A. J. Appasamy – Tamil Christian Poet: The Life and Writings of H. A. Krishna Pillai (Google Books record)",
+        "url": "https://books.google.com/books?id=S8E_AAAAIAAJ"
+      },
+      {
+        "title": "Cambridge History of Christianity – Tamil Christian literature and Krishna Pillai",
+        "url": "https://www.bethanyipcmm.org/wp-content/uploads/2020/10/Volume-5-World-Christianities-C.1815-C.1914-Sheridan-Gilley-Brian-Stanley.pdf"
+      },
+      {
+        "title": "The Pilgrim – Family reminiscences of H. A. Krishna Pillai",
+        "url": "https://jesusbhaktiinhinducommunities.com/pilgrim/pilgrim-4-1.html"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "23 April 1827",
+        "event_en": "Born in Karaiyiruppu in the Tirunelveli region.",
+        "event_ta": "திருநெல்வேலி பகுதியில் உள்ள காரையிருப்பில் பிறந்தார்."
+      },
+      {
+        "date": "1853",
+        "event_en": "Moved to Sawyerpuram and worked as a Tamil teacher at its Christian seminary.",
+        "event_ta": "சாயர்புரத்திற்குச் சென்று அங்கிருந்த கிறிஸ்தவக் குருத்துவப் பயிற்சி நிலையத்தில் தமிழ் ஆசிரியராகப் பணியாற்றினார்."
+      },
+      {
+        "date": "After arriving at Sawyerpuram",
+        "event_en": "Encountered Christian teaching and later became a Christian; the exact baptism date is not stated here because sources differ.",
+        "event_ta": "அங்கு கிறிஸ்தவப் போதனைகளை அறிந்து பின்னர் கிறிஸ்தவரானார்; ஆதாரங்களில் வேறுபாடு இருப்பதால் ஞானஸ்நானத் திகதி இங்கு குறிப்பிடப்படவில்லை."
+      },
+      {
+        "date": "1875",
+        "event_en": "Appointed Tamil pundit at the Church Missionary Society institution in Tirunelveli.",
+        "event_ta": "திருநெல்வேலியில் சர்ச் மிஷனரி சொசைட்டி நிறுவனத்தில் தமிழ் பண்டிதராக நியமிக்கப்பட்டார்."
+      },
+      {
+        "date": "1878 onward",
+        "event_en": "Began developing the work that became Rakshanya Yatrikam.",
+        "event_ta": "'இரட்சணிய யாத்திரிகம்' என உருவான படைப்புப் பணியைத் தொடங்கினார்."
+      },
+      {
+        "date": "1894",
+        "event_en": "Rakshanya Yatrikam was sent to print and published.",
+        "event_ta": "'இரட்சணிய யாத்திரிகம்' அச்சுக்குச் சென்று வெளியிடப்பட்டது."
+      },
+      {
+        "date": "1900",
+        "event_en": "Died after contributing to Tamil Christian poetry and literature.",
+        "event_ta": "தமிழ் கிறிஸ்தவக் கவிதை மற்றும் இலக்கியத்திற்குப் பங்களித்த பின் மரணமடைந்தார்."
       }
     ]
   }
