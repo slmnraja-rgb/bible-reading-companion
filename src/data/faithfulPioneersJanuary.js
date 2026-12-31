@@ -467,4 +467,75 @@ export const januaryPioneerStories = [
       }
     ]
   }
+  {
+    "id": 10,
+    "category": "biography",
+    "title_en": "V. S. Azariah: An Indian leader in Christian mission",
+    "title_ta": "வி. எஸ். ஆசாரியா: இந்திய கிறிஸ்தவ ஊழியத்தின் தலைவர்களில் ஒருவர்",
+    "life_en": "Vedanayagam Samuel Azariah was born on 17 August 1874 at Vellalanvilai in the Tirunelveli region of present-day Tamil Nadu. After studying at Madras Christian College, he became active in YMCA evangelistic work and served rural communities in the Madurai and Tirunelveli districts. He helped establish the Indian Missionary Society in 1903 and the National Missionary Society in 1905. In 1909 he left YMCA work to serve as an ordained missionary in Dornakal, and in 1912 became the first Indian bishop of an Anglican diocese. His life highlights Indian initiative and leadership in Christian mission.",
+    "life_ta": "வேதநாயகம் சாமுவேல் ஆசாரியா 1874 ஆகஸ்ட் 17 அன்று இன்றைய தமிழ்நாட்டின் திருநெல்வேலி பகுதியில் உள்ள வெள்ளாளன்விளையில் பிறந்தார். சென்னை கிறிஸ்தவக் கல்லூரியில் பயின்ற பின்னர், YMCA நற்செய்திப் பணியில் ஈடுபட்டு மதுரை மற்றும் திருநெல்வேலி மாவட்டங்களின் கிராமப்புற மக்களிடையே ஊழியம் செய்தார். 1903-ஆம் ஆண்டு இந்திய மிஷனரி சொசைட்டியும், 1905-ஆம் ஆண்டு நேஷனல் மிஷனரி சொசைட்டியும் உருவாக உதவினார். 1909-ஆம் ஆண்டு YMCA பணியை விட்டு தோர்னக்கலில் திருநிலைப்படுத்தப்பட்ட மிஷனரியாகப் பணியாற்றச் சென்றார். 1912-ஆம் ஆண்டு ஆங்கிலிக்கன் திருச்சபை மறைமாவட்டத்தின் முதல் இந்திய ஆயராக ஆனார். கிறிஸ்தவ ஊழியத்தில் இந்தியர்களின் முன்முயற்சியையும் தலைமைத்துவத்தையும் அவரது வாழ்க்கை எடுத்துக்காட்டுகிறது.",
+    "suffering_en": "The biographical sources used for this reading focus on his education, evangelistic leadership and church work. They do not establish a specific personal persecution episode, so none is added here.",
+    "suffering_ta": "இந்த வாசிப்புக்குப் பயன்படுத்திய வாழ்க்கை வரலாற்று ஆதாரங்கள் அவரது கல்வி, நற்செய்திப் பணி மற்றும் திருச்சபைத் தலைமைத்துவத்தைப் பற்றிக் கூறுகின்றன. அவர் தனிப்பட்ட முறையில் சந்தித்த குறிப்பிட்ட துன்புறுத்தல் நிகழ்வை அவை உறுதிப்படுத்தாததால், அத்தகைய கதை சேர்க்கப்படவில்லை.",
+    "body_en": "Azariah's work reminds us that Indian Christians were not only recipients of mission work; they also organised, led and strengthened Christian service in India.",
+    "body_ta": "இந்திய கிறிஸ்தவர்கள் மிஷனரி ஊழியத்தைப் பெற்றவர்களாக மட்டுமல்ல; இந்தியாவில் கிறிஸ்தவப் பணியை ஒழுங்குபடுத்தி, வழிநடத்தி, வலுப்படுத்தியவர்களாகவும் இருந்தார்கள் என்பதை ஆசாரியாவின் பணி நினைவூட்டுகிறது.",
+    "lesson_en": "Use your education, gifts and opportunities to serve people and strengthen the work of God.",
+    "lesson_ta": "உங்கள் கல்வி, திறமைகள், வாய்ப்புகள் ஆகியவற்றைப் பிறருக்குச் சேவை செய்யவும் தேவனுடைய பணியை வலுப்படுத்தவும் பயன்படுத்துங்கள்.",
+    "verse_reference": "1 Corinthians 3:9",
+    "sources": [
+      {
+        "title": "Oxford Dictionary of National Biography – V. S. Azariah",
+        "url": "https://doi.org/10.1093/ref:odnb/30511"
+      },
+      {
+        "title": "Boston University – History of Missiology: V. S. Azariah",
+        "url": "https://www.bu.edu/missiology/missionary-biography/a-c/azariah-vedanayagam-samuel-1874-1945/"
+      },
+      {
+        "title": "Christian History Institute – V. S. Azariah",
+        "url": "https://christianhistoryinstitute.org/dailystory/permalink/v-s-azariah-indias-amazing-home-grown-apostle"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "17 August 1874",
+        "event_en": "Born at Vellalanvilai in the Tirunelveli region of South India.",
+        "event_ta": "தென்னிந்தியாவின் திருநெல்வேலி பகுதியில் உள்ள வெள்ளாளன்விளையில் பிறந்தார்."
+      },
+      {
+        "date": "1893–1896",
+        "event_en": "Studied mathematics at Madras Christian College and became involved in YMCA evangelistic activities.",
+        "event_ta": "சென்னை கிறிஸ்தவக் கல்லூரியில் கணிதம் பயின்று YMCA நற்செய்திப் பணிகளில் ஈடுபட்டார்."
+      },
+      {
+        "date": "1896",
+        "event_en": "Began full-time YMCA service, first in the Madurai and then the Tirunelveli districts.",
+        "event_ta": "முதலில் மதுரை மாவட்டத்திலும் பின்னர் திருநெல்வேலி மாவட்டத்திலும் முழுநேர YMCA ஊழியத்தைத் தொடங்கினார்."
+      },
+      {
+        "date": "1903",
+        "event_en": "Helped establish the Indian Missionary Society.",
+        "event_ta": "இந்திய மிஷனரி சொசைட்டி உருவாக உதவினார்."
+      },
+      {
+        "date": "1905",
+        "event_en": "Helped establish the National Missionary Society.",
+        "event_ta": "நேஷனல் மிஷனரி சொசைட்டி உருவாக உதவினார்."
+      },
+      {
+        "date": "1909",
+        "event_en": "Left YMCA service and went to Dornakal as an ordained missionary of the Indian Missionary Society.",
+        "event_ta": "YMCA பணியை விட்டு இந்திய மிஷனரி சொசைட்டியின் திருநிலைப்படுத்தப்பட்ட மிஷனரியாக தோர்னக்கலுக்குச் சென்றார்."
+      },
+      {
+        "date": "1912",
+        "event_en": "Became the first Indian bishop of an Anglican diocese, in Dornakal.",
+        "event_ta": "தோர்னக்கல் ஆங்கிலிக்கன் மறைமாவட்டத்தின் முதல் இந்திய ஆயராக ஆனார்."
+      },
+      {
+        "date": "17 December 1945",
+        "event_en": "Died; his influence continued through Indian Christian organisations and church leadership.",
+        "event_ta": "மரணமடைந்தார்; இந்திய கிறிஸ்தவ அமைப்புகள் மற்றும் திருச்சபைத் தலைமைத்துவத்தின் வழியாக அவரது தாக்கம் தொடர்ந்தது."
+      }
+    ]
+  }
 ];
