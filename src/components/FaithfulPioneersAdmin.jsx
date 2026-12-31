@@ -79,6 +79,10 @@ export default function FaithfulPioneersAdmin({ supabase, language = 'en', onSav
     if (!form.title_en.trim() || !form.title_ta.trim()) {
       setMessage('Please enter both English and Tamil titles.'); return;
     }
+    if (form.published && !shouldPublish) {
+      const confirmed = window.confirm('Save this published story as a draft? Members will no longer see it, but their reading progress will be preserved.');
+      if (!confirmed) return;
+    }
     if (shouldPublish) {
       const required = ['body_en', 'body_ta', 'lesson_en', 'lesson_ta'];
       if (required.some(field => !String(form[field] || '').trim())) {
