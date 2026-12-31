@@ -18,3 +18,11 @@
 .faithful-suffering p,.faithful-lesson p{margin:6px 0 0}
 .faithful-footnote{display:flex;align-items:flex-start;gap:8px;margin-top:22px;font-size:.9rem}
 @media(max-width:600px){.faithful-pioneers .faithful-heading{flex-direction:column}.faithful-count{flex-direction:row;gap:8px;align-items:baseline}.faithful-filters{flex-direction:column}.faithful-filters select{width:100%}}
+
+.faithful-timeline{margin:22px 0 26px;padding:16px 18px;border:1px solid var(--border,#ddd);border-radius:12px;background:var(--surface-soft,#f7f8f7)}
+.faithful-timeline h3{margin:0 0 14px;font-size:1.08rem}
+.faithful-timeline ol{margin:0;padding-left:22px}
+.faithful-timeline li{padding:0 0 13px 5px}
+.faithful-timeline li:last-child{padding-bottom:0}
+.faithful-timeline li strong{display:block;color:var(--primary,#496b53)}
+.faithful-timeline li p{margin:3px 0 0;line-height:1.6}
