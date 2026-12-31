@@ -887,5 +887,74 @@ export const januaryPioneerStories = [
         "event_ta": "தமிழ்நாட்டின் கொடைக்கானலில் மரணமடைந்தார்."
       }
     ]
+  },
+  {
+    "id": 16,
+    "category": "biography",
+    "title_en": "Krupabai Satthianadhan: A pioneering Indian Christian writer and educator",
+    "title_ta": "கிருபாபாய் சத்தியநாதன்: முன்னோடி இந்திய கிறிஸ்தவ எழுத்தாளரும் கல்வியாளரும்",
+    "life_en": "Krupabai Satthianadhan (1862–1894) was an Indian Christian writer and educator from a Marathi-speaking family whose parents had converted to Christianity. She showed exceptional ability in learning and, in 1878, became the first woman to enroll at Madras Medical College. Although illness prevented her from completing medical studies, she continued serving through education and writing. After marrying Samuel Satthianadhan in 1881, she taught girls and helped establish a school for Muslim girls in Ootacamund (Ooty). Her semi-autobiographical novel Saguna: A Story of Native Christian Life appeared in the Madras Christian College Magazine in 1887–1888. Her novel Kamala: A Story of Hindu Life was serialized in 1894. Her writing explored women's education, social expectations, religious identity and the inner lives of Indian women. She died in Madras on 8 August 1894, aged 32.",
+    "life_ta": "கிருபாபாய் சத்தியநாதன் (1862–1894) மராத்தி மொழி பேசும் கிறிஸ்தவக் குடும்பத்தைச் சேர்ந்த இந்திய எழுத்தாளரும் கல்வியாளரும் ஆவார். அவரது பெற்றோர் கிறிஸ்தவத்தை ஏற்றுக்கொண்டவர்கள். கல்வியில் சிறந்து விளங்கிய அவர், 1878-ஆம் ஆண்டு சென்னை மருத்துவக் கல்லூரியில் சேர்ந்த முதல் பெண் மாணவியாக அறியப்படுகிறார். உடல்நலக் குறைவால் மருத்துவப் படிப்பை முடிக்க முடியவில்லை. இருப்பினும் கல்விப் பணியிலும் எழுத்துப் பணியிலும் தொடர்ந்து ஈடுபட்டார். 1881-ஆம் ஆண்டு சாமுவேல் சத்தியநாதனைத் திருமணம் செய்தபின், பெண்களுக்குக் கற்பித்ததுடன் உதகமண்டலத்தில் முஸ்லிம் சிறுமிகளுக்கான பள்ளி ஒன்றையும் தொடங்கினார். அவரது அரைத் தன்னசரிதைத் தன்மை கொண்ட 'சகுணா: ஒரு உள்ளூர் கிறிஸ்தவ வாழ்க்கையின் கதை' என்ற நாவல் 1887–1888-ஆம் ஆண்டுகளில் சென்னை கிறிஸ்தவக் கல்லூரி இதழில் தொடராக வெளிவந்தது. 'கமலா: ஒரு இந்து வாழ்க்கையின் கதை' என்ற நாவல் 1894-ஆம் ஆண்டு தொடராக வெளியிடப்பட்டது. பெண்களின் கல்வி, சமூக எதிர்பார்ப்புகள், சமய அடையாளம், இந்தியப் பெண்களின் உள்ளுணர்வுகள் ஆகியவற்றை அவரது எழுத்துகள் ஆராய்ந்தன. 1894-ஆம் ஆண்டு ஆகஸ்ட் 8-ஆம் தேதி சென்னையில், 32 வயதில் மரணமடைந்தார்.",
+    "suffering_en": "Krupabai faced serious illness that forced her to leave medical college despite her strong academic performance. She also experienced the loss of a young child and declining health near the end of her life. These hardships are documented; this entry does not invent a persecution story.",
+    "suffering_ta": "கல்வியில் சிறந்து விளங்கியபோதும் கடுமையான உடல்நலக் குறைவால் மருத்துவக் கல்லூரிப் படிப்பைத் தொடர முடியாமல் போனது கிருபாபாய்க்குப் பெரிய சவாலாக இருந்தது. இளம் குழந்தையை இழந்த துயரத்தையும் வாழ்க்கையின் இறுதிக்காலத்தில் மோசமடைந்த உடல்நிலையையும் அவர் சந்தித்தார். இவ்வாறான ஆவணப்படுத்தப்பட்ட துயரங்களையே இங்கு குறிப்பிடுகிறோம்; ஆதாரமற்ற துன்புறுத்தல் கதையைச் சேர்க்கவில்லை.",
+    "body_en": "Krupabai used education and literature to give expression to the experiences and aspirations of Indian women. Her work is an important part of the history of Indian Christian voices in literature, and her novels remain valuable records of nineteenth-century social life.",
+    "body_ta": "இந்தியப் பெண்களின் அனுபவங்களுக்கும் விருப்பங்களுக்கும் குரல் கொடுக்க கிருபாபாய் கல்வியையும் இலக்கியத்தையும் பயன்படுத்தினார். இந்திய கிறிஸ்தவர்களின் இலக்கிய வரலாற்றில் அவரது பணி முக்கியமானது. பத்தொன்பதாம் நூற்றாண்டின் சமூக வாழ்க்கையைப் புரிந்துகொள்ளவும் அவரது நாவல்கள் மதிப்புமிக்க வரலாற்றுப் பதிவுகளாக உள்ளன.",
+    "lesson_en": "A gift for learning or writing can become a way to encourage others, especially those whose voices are often overlooked.",
+    "lesson_ta": "கல்வி அல்லது எழுத்துத் திறமை போன்ற வரங்களை, குறிப்பாகப் பலரால் கவனிக்கப்படாதவர்களை ஊக்குவிக்கும் சேவைக்குப் பயன்படுத்தலாம்.",
+    "verse_reference": "Proverbs 31:8–9",
+    "sources": [
+      {
+        "title": "Texas A&M University – Krupabai Satthianadhan and Kamala",
+        "url": "https://manifold.artsci.tamu.edu/read/surface-and-subtext-literature-research-writing/section/b725c12a-87b1-43d7-890f-028a25a8287b"
+      },
+      {
+        "title": "Sahapedia – How Krupabai Satthianadhan Pioneered Indian Feminist Writing in English",
+        "url": "https://www.sahapedia.org/how-krupabai-satthianadhan-pioneered-indian-feminist-writing-english"
+      },
+      {
+        "title": "South Asian Britain – Samuel Satthianadhan biography and Krupabai's work",
+        "url": "https://southasianbritain.org/people/samuel-satthianadhan/"
+      },
+      {
+        "title": "Lehigh University – Saguna: A Story of Native Christian Life (text and publication history)",
+        "url": "https://scalar.lehigh.edu/literature-of-colonial-south-asia/krupabai-satthianadhan-saguna-a-story-of-native-christian-life-1895-full-text"
+      },
+      {
+        "title": "FIBIS – Dictionary of Indian Biography entry for Krupabai",
+        "url": "https://search.fibis.org/bin/aps_detail.php?id=990470"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "14 February 1862",
+        "event_en": "Born in Ahmednagar into a Christian family of Marathi background.",
+        "event_ta": "மராத்தியப் பின்னணியைக் கொண்ட கிறிஸ்தவக் குடும்பத்தில் அகமத்நகரில் பிறந்தார்."
+      },
+      {
+        "date": "1878",
+        "event_en": "Became the first woman to enroll at Madras Medical College.",
+        "event_ta": "சென்னை மருத்துவக் கல்லூரியில் சேர்ந்த முதல் பெண் மாணவியாக ஆனார்."
+      },
+      {
+        "date": "1881",
+        "event_en": "Married Samuel Satthianadhan and continued her educational and literary interests.",
+        "event_ta": "சாமுவேல் சத்தியநாதனைத் திருமணம் செய்து கல்வி மற்றும் இலக்கியப் பணிகளில் தொடர்ந்து ஈடுபட்டார்."
+      },
+      {
+        "date": "1880s",
+        "event_en": "Taught girls and helped establish a school for Muslim girls in Ootacamund.",
+        "event_ta": "பெண்களுக்குக் கற்பித்ததுடன் உதகமண்டலத்தில் முஸ்லிம் சிறுமிகளுக்கான பள்ளி ஒன்றைத் தொடங்க உதவினார்."
+      },
+      {
+        "date": "1887–1888",
+        "event_en": "Saguna: A Story of Native Christian Life was serialized in the Madras Christian College Magazine.",
+        "event_ta": "'சகுணா: ஒரு உள்ளூர் கிறிஸ்தவ வாழ்க்கையின் கதை' சென்னை கிறிஸ்தவக் கல்லூரி இதழில் தொடராக வெளியானது."
+      },
+      {
+        "date": "1894",
+        "event_en": "Kamala: A Story of Hindu Life appeared in serial form; Krupabai died in Madras on 8 August.",
+        "event_ta": "'கமலா: ஒரு இந்து வாழ்க்கையின் கதை' தொடராக வெளியானது; ஆகஸ்ட் 8-ஆம் தேதி சென்னையில் கிருபாபாய் மரணமடைந்தார்."
+      }
+    ]
   }
 ];
