@@ -26,6 +26,8 @@ jobs:
           node-version: 22
       - name: Install dependencies and generate lockfile
         run: npm install
+      - name: Validate Faithful Pioneers draft structure
+        run: node scripts/validate-faithful-pioneers.mjs
       - name: Build without deploying
         run: npm run build
         env:
