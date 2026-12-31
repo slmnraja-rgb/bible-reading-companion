@@ -32,6 +32,7 @@ export default function FaithfulPioneersJanuary({ language = 'en' }) {
       <small>{categories.find(item => item.value === selected.category)?.[tamil ? 'ta' : 'en'] || selected.category}</small>
       <h2>{text(selected.title_en, selected.title_ta)}</h2>
       {(selected.life_en || selected.life_ta) && <p>{text(selected.life_en, selected.life_ta)}</p>}
+      {Array.isArray(selected.timeline) && selected.timeline.length > 0 && <section className="faithful-timeline"><h3>{tamil ? 'பணி வரலாற்றுக் காலவரிசை' : 'Timeline of Ministry and Work'}</h3><ol>{selected.timeline.map((item, index) => <li key={index}><strong>{item.date}</strong><p>{text(item.event_en, item.event_ta)}</p></li>)}</ol></section>}
       {(selected.suffering_en || selected.suffering_ta) && <div className="faithful-suffering"><b>{tamil ? 'வரலாற்றுக் குறிப்பு' : 'Historical note'}</b><p>{text(selected.suffering_en, selected.suffering_ta)}</p></div>}
       {(selected.body_en || selected.body_ta) && <p>{text(selected.body_en, selected.body_ta)}</p>}
       {(selected.lesson_en || selected.lesson_ta) && <div className="faithful-lesson"><b>{tamil ? 'ஆவிக்குரிய பாடம்' : 'Spiritual lesson'}</b><p>{text(selected.lesson_en, selected.lesson_ta)}</p></div>}
