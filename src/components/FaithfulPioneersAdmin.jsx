@@ -89,7 +89,7 @@ export default function FaithfulPioneersAdmin({ supabase, language = 'en', onSav
         setMessage('Before publishing, complete the story and spiritual lesson in both English and Tamil.');
         return;
       }
-      if (!sources.some(source => source.title?.trim() && source.url?.trim())) {
+      if (!sources.some(source => typeof source.title === 'string' && source.title.trim() && typeof source.url === 'string' && source.url.trim())) {
         setMessage('Before publishing, add at least one titled historical source with a URL.');
         return;
       }
