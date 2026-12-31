@@ -532,7 +532,7 @@ export const januaryPioneerStories = [
         "event_ta": "தோர்னக்கல் ஆங்கிலிக்கன் மறைமாவட்டத்தின் முதல் இந்திய ஆயராக ஆனார்."
       },
       {
-        "date": "17 December 1945",
+        "date": "1945",
         "event_en": "Died; his influence continued through Indian Christian organisations and church leadership.",
         "event_ta": "மரணமடைந்தார்; இந்திய கிறிஸ்தவ அமைப்புகள் மற்றும் திருச்சபைத் தலைமைத்துவத்தின் வழியாக அவரது தாக்கம் தொடர்ந்தது."
       }
