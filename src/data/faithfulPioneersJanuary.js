@@ -602,6 +602,136 @@ export const januaryPioneerStories = [
         "event_ta": "அவரது மேற்பார்வையில் சுமார் 400 மாணவிகளைக் கொண்ட ஆறு பள்ளிகளும், 74 வீடுகளில் 132 பெண்களைச் சென்றடைந்த ஜெனானா கல்விப் பணியும் இருந்ததாக அக்கால அறிக்கை பதிவு செய்தது."
       }
     ]
+  },
+  {
+    "id": 12,
+    "category": "biography",
+    "title_en": "John Wycliffe: The Morning Star of the Reformation",
+    "title_ta": "ஜான் விக்ளிஃப்: சீர்திருத்தத்தின் விடிவெள்ளி",
+    "life_en": "John Wycliffe was an English theologian and Oxford scholar in the fourteenth century. He insisted that the Bible, rather than the authority or traditions of church leaders, must guide Christian belief and life. He supported making Scripture available in the language ordinary people understood. The Middle English Bible translations associated with his movement were produced by a circle of scholars and followers; it would be inaccurate to say that Wycliffe alone translated the whole Bible. His followers, later called Lollards, carried his call to return to Scripture beyond his lifetime. He is widely remembered as the “Morning Star of the Reformation” because his work anticipated themes that became central to the later Reformation.",
+    "life_ta": "ஜான் விக்ளிஃப் பதினான்காம் நூற்றாண்டில் வாழ்ந்த ஆங்கில இறையியலாளரும் ஆக்ஸ்போர்டு அறிஞரும் ஆவார். திருச்சபைத் தலைவர்களின் அதிகாரத்தையோ மரபுகளையோ விட, கிறிஸ்தவ நம்பிக்கைக்கும் வாழ்க்கைக்கும் வேதாகமமே வழிகாட்டியாக இருக்க வேண்டும் என்று அவர் வலியுறுத்தினார். சாதாரண மக்கள் புரிந்துகொள்ளும் மொழியில் வேதாகமம் கிடைக்க வேண்டும் என்பதற்கும் அவர் ஆதரவளித்தார். அவருடைய இயக்கத்துடன் தொடர்புடைய மத்தியகால ஆங்கில வேதாகம மொழிபெயர்ப்புகள் அறிஞர்கள் மற்றும் அவரைப் பின்பற்றியவர்களின் குழுவால் உருவாக்கப்பட்டன; முழு வேதாகமத்தையும் விக்ளிஃப் தனியாக மொழிபெயர்த்தார் என்று கூறுவது துல்லியமல்ல. பின்னர் லொல்லார்டுகள் என அழைக்கப்பட்ட அவருடைய ஆதரவாளர்கள், வேதாகமத்திற்குத் திரும்ப வேண்டும் என்ற அழைப்பை அவர் வாழ்ந்த காலத்திற்குப் பின்னரும் எடுத்துச் சென்றனர். பிற்கால சீர்திருத்தத்தின் முக்கியக் கருத்துகளை முன்கூட்டியே வலியுறுத்தியதால் அவர் “சீர்திருத்தத்தின் விடிவெள்ளி” என்று பரவலாக நினைவுகூரப்படுகிறார்.",
+    "suffering_en": "Wycliffe faced formal opposition and condemnation for some of his teachings. The sources used here do not establish a reliable account of a specific personal torture episode, so none is added. His remains were exhumed and burned decades after his death, following a later church order; this was posthumous punishment, not something he personally experienced while alive.",
+    "suffering_ta": "விக்ளிஃப் போதித்த சில கருத்துகளுக்காக அதிகாரபூர்வ எதிர்ப்பையும் கண்டனத்தையும் சந்தித்தார். அவர் உயிரோடு இருந்தபோது தனிப்பட்ட முறையில் சித்திரவதை செய்யப்பட்டதாக உறுதிப்படுத்தும் நம்பகமான தகவல் இங்கு பயன்படுத்திய ஆதாரங்களில் இல்லை; எனவே அத்தகைய நிகழ்வு சேர்க்கப்படவில்லை. அவரது மரணத்திற்குப் பல ஆண்டுகளுக்குப் பிறகு திருச்சபை ஆணையின் பேரில் அவரது உடல் தோண்டியெடுக்கப்பட்டு எரிக்கப்பட்டது. அது அவர் உயிரோடு இருந்தபோது அனுபவித்த தண்டனை அல்ல; மரணத்திற்குப் பிந்தைய நடவடிக்கையாகும்.",
+    "body_en": "Wycliffe's story is a reminder that access to Scripture matters. The Bible should be read, understood and allowed to shape the faith and conduct of every believer.",
+    "body_ta": "வேதாகமத்தை அணுகும் வாய்ப்பு எவ்வளவு முக்கியமானது என்பதை விக்ளிஃப்பின் வாழ்க்கை நினைவூட்டுகிறது. ஒவ்வொரு விசுவாசியும் வேதாகமத்தை வாசித்து, புரிந்துகொண்டு, தமது நம்பிக்கையையும் நடத்தையையும் அதன்படி அமைத்துக்கொள்ள வேண்டும்.",
+    "lesson_en": "Make God's Word the lamp for your path. Read it carefully and let it guide your decisions.",
+    "lesson_ta": "தேவனுடைய வார்த்தையை உங்கள் பாதைக்குத் தீபமாகக் கொள்ளுங்கள். அதை கவனமாக வாசித்து, உங்கள் தீர்மானங்களுக்கு வழிகாட்ட அனுமதியுங்கள்.",
+    "verse_reference": "Psalm 119:105",
+    "sources": [
+      {
+        "title": "Ligonier Ministries – The Morning Star of the Reformation",
+        "url": "https://learn.ligonier.org/articles/morning-star-reformation"
+      },
+      {
+        "title": "Cambridge University Press – John Wyclif, History of Western Philosophy of Religion",
+        "url": "https://www.cambridge.org/core/books/abs/history-of-western-philosophy-of-religion/john-wyclif/575C8FC5DA70FD33AAA4446AEAE9534F"
+      },
+      {
+        "title": "C. S. Lewis Institute – John Wycliffe: The Morning Star of the Reformation",
+        "url": "https://www.cslewisinstitute.org/resources/john-wycliffe-the-morning-star-of-the-reformation/"
+      },
+      {
+        "title": "Andrews University – A Catalyst of Reform",
+        "url": "https://www.andrews.edu/library/car/cardigital/Periodicals/Liberty/2017/2017_01_02.pdf#page=22"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "c. 1330",
+        "event_en": "Born in England; the exact year is uncertain.",
+        "event_ta": "இங்கிலாந்தில் பிறந்தார்; பிறந்த ஆண்டு துல்லியமாக உறுதிப்படுத்தப்படவில்லை."
+      },
+      {
+        "date": "1340s",
+        "event_en": "Studied at Oxford and later became a prominent scholar and teacher there.",
+        "event_ta": "ஆக்ஸ்போர்டில் கல்வி பயின்று பின்னர் அங்கு குறிப்பிடத்தக்க அறிஞராகவும் ஆசிரியராகவும் விளங்கினார்."
+      },
+      {
+        "date": "1372",
+        "event_en": "Received the doctorate in theology at Oxford, according to commonly cited biographical accounts.",
+        "event_ta": "பொதுவாக மேற்கோள் காட்டப்படும் வாழ்க்கை வரலாற்றுக் குறிப்புகளின்படி, ஆக்ஸ்போர்டில் இறையியலில் முனைவர் பட்டம் பெற்றார்."
+      },
+      {
+        "date": "1382",
+        "event_en": "His teachings were formally challenged by church authorities in England.",
+        "event_ta": "இங்கிலாந்தின் திருச்சபை அதிகாரிகள் அவரது போதனைகளை அதிகாரபூர்வமாக எதிர்த்தனர்."
+      },
+      {
+        "date": "30 December 1384",
+        "event_en": "Died at Lutterworth, England.",
+        "event_ta": "இங்கிலாந்தின் லட்டர்வொர்த்தில் மரணமடைந்தார்."
+      },
+      {
+        "date": "1415",
+        "event_en": "The Council of Constance condemned a number of his teachings after his death.",
+        "event_ta": "அவரது மரணத்திற்குப் பிறகு கான்ஸ்டன்ஸ் பேரவை அவரது சில போதனைகளைக் கண்டித்தது."
+      },
+      {
+        "date": "1428",
+        "event_en": "His remains were exhumed and burned under a later order; the ashes were cast into a nearby stream.",
+        "event_ta": "பின்னர் பிறப்பிக்கப்பட்ட ஆணையின் பேரில் அவரது உடல் தோண்டியெடுக்கப்பட்டு எரிக்கப்பட்டது; சாம்பல் அருகிலிருந்த ஓடையில் வீசப்பட்டது."
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "category": "biography",
+    "title_en": "Jan Hus: A witness who called the church back to Scripture",
+    "title_ta": "யான் ஹுஸ்: திருச்சபையை வேதாகமத்திற்குத் திரும்ப அழைத்த சாட்சி",
+    "life_en": "Jan Hus was a Czech preacher, university teacher and church reformer in Bohemia. As rector and preacher in Prague, especially at Bethlehem Chapel, he taught in the Czech language so ordinary people could understand. Influenced by the writings of John Wycliffe and earlier Bohemian reformers, Hus criticised abuses among clergy and insisted that Christ is the true head of the church and that Christian teaching must be tested by Scripture. He was summoned to the Council of Constance in 1414 and was promised safe conduct, but the council condemned him. He was executed on 6 July 1415. His courage and the reform movement that followed him helped keep alive calls for biblical renewal in Central Europe.",
+    "life_ta": "யான் ஹுஸ் போஹீமியாவில் வாழ்ந்த செக் நாட்டுப் பிரசங்கியரும் பல்கலைக்கழக ஆசிரியரும் திருச்சபைச் சீர்திருத்தவாதியும் ஆவார். பிராக் நகரில் பல்கலைக்கழகத் தலைவராகவும், குறிப்பாக பெத்லகேம் ஜெபாலயத்தில் பிரசங்கியராகவும் பணியாற்றியபோது, சாதாரண மக்களும் புரிந்துகொள்ளும்படி செக் மொழியில் போதித்தார். ஜான் விக்ளிஃப்பின் எழுத்துகளாலும், அதற்கு முந்தைய போஹீமிய சீர்திருத்தவாதிகளாலும் தாக்கம் பெற்ற ஹுஸ், மதகுருமார்களிடையே காணப்பட்ட தவறான செயல்களை விமர்சித்தார். கிறிஸ்துவே திருச்சபையின் உண்மையான தலைவரென்றும், கிறிஸ்தவப் போதனைகள் வேதாகமத்தின் அடிப்படையில் ஆராயப்பட வேண்டும் என்றும் வலியுறுத்தினார். 1414-ஆம் ஆண்டு கான்ஸ்டன்ஸ் பேரவைக்கு அழைக்கப்பட்டார்; பாதுகாப்பாக வரலாம் என்ற உறுதி அளிக்கப்பட்டிருந்தபோதிலும், பேரவை அவரைக் கண்டித்தது. 1415 ஜூலை 6 அன்று அவர் கொல்லப்பட்டார். அவரது தைரியமும் அவருக்குப் பின் தொடர்ந்த சீர்திருத்த இயக்கமும் மத்திய ஐரோப்பாவில் வேதாகமத்தை மையமாகக் கொண்ட புதுப்பிப்புக்கான அழைப்பை உயிரோடு வைத்தன.",
+    "suffering_en": "Hus was imprisoned during the Council of Constance, condemned and executed by burning on 6 July 1415. This is a documented part of his history. Accounts differ in details about the safe-conduct promise and its legal interpretation, so the reading states only that he had been promised safe conduct before he was detained and condemned.",
+    "suffering_ta": "கான்ஸ்டன்ஸ் பேரவையின் காலத்தில் ஹுஸ் சிறையில் அடைக்கப்பட்டு, கண்டிக்கப்பட்டு, 1415 ஜூலை 6 அன்று தீயிட்டு கொல்லப்பட்டார். இது அவரது வரலாற்றில் ஆவணப்படுத்தப்பட்ட நிகழ்வாகும். பாதுகாப்பாக வரலாம் என்ற உறுதியின் விவரங்களிலும் அதன் சட்ட விளக்கத்திலும் ஆதாரங்கள் வேறுபடுவதால், அவர் வருவதற்கு முன் பாதுகாப்பு உறுதி அளிக்கப்பட்டது என்பதையே இங்கு குறிப்பிடுகிறோம்.",
+    "body_en": "Hus's life reminds us that Christian teaching must be measured by Scripture and that faithfulness may require courage when conscience is tested.",
+    "body_ta": "கிறிஸ்தவப் போதனைகள் வேதாகமத்தின் அடிப்படையில் மதிப்பிடப்பட வேண்டும் என்பதையும், மனச்சாட்சி சோதிக்கப்படும் நேரங்களில் உண்மையுடன் நிலைத்திருக்கத் தைரியம் தேவைப்படலாம் என்பதையும் ஹுஸின் வாழ்க்கை நினைவூட்டுகிறது.",
+    "lesson_en": "Stand by the truth with humility and courage, while keeping Christ—not human power—at the centre of faith.",
+    "lesson_ta": "தாழ்மையுடனும் தைரியத்துடனும் சத்தியத்தில் நிலைத்திருங்கள்; மனித அதிகாரத்தை அல்ல, கிறிஸ்துவையே விசுவாசத்தின் மையமாகக் கொள்ளுங்கள்.",
+    "verse_reference": "Acts 5:29",
+    "sources": [
+      {
+        "title": "Wycliffe College – Jan Hus (c.1372–1415)",
+        "url": "https://www.wycliffecollege.ca/reformation500/reformationbiographies"
+      },
+      {
+        "title": "Encyclopedia.com – Jan Hus",
+        "url": "https://www.encyclopedia.com/people/literature-and-arts/german-literature-biographies/jan-hus"
+      },
+      {
+        "title": "Andrews University – A Catalyst of Reform",
+        "url": "https://www.andrews.edu/library/car/cardigital/Periodicals/Liberty/2017/2017_01_02.pdf#page=22"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "c. 1372",
+        "event_en": "Born in Husinec in Bohemia; sources give slightly different birth years.",
+        "event_ta": "போஹீமியாவின் ஹுசினெக் என்னும் ஊரில் பிறந்தார்; பிறந்த ஆண்டைப் பற்றி ஆதாரங்களில் சிறிய வேறுபாடுகள் உள்ளன."
+      },
+      {
+        "date": "1396",
+        "event_en": "Completed a master's degree at the University of Prague.",
+        "event_ta": "பிராக் பல்கலைக்கழகத்தில் முதுகலைப் பட்டம் பெற்றார்."
+      },
+      {
+        "date": "1402",
+        "event_en": "Became preacher at Bethlehem Chapel in Prague, where sermons were delivered in Czech.",
+        "event_ta": "பிராக் நகரிலுள்ள பெத்லகேம் ஜெபாலயத்தில் பிரசங்கியரானார்; அங்கு செக் மொழியில் பிரசங்கங்கள் நடைபெற்றன."
+      },
+      {
+        "date": "1412",
+        "event_en": "Publicly opposed the sale of indulgences and criticised abuses connected with them.",
+        "event_ta": "பாவமன்னிப்பு சீட்டுகள் விற்பனைக்கு எதிராகவும் அதனுடன் தொடர்புடைய தவறான செயல்களுக்கு எதிராகவும் வெளிப்படையாகப் பேசினார்."
+      },
+      {
+        "date": "1414",
+        "event_en": "Travelled to the Council of Constance after receiving a promise of safe conduct; he was detained.",
+        "event_ta": "பாதுகாப்பாக வரலாம் என்ற உறுதியைப் பெற்று கான்ஸ்டன்ஸ் பேரவைக்குச் சென்றார்; அங்கு சிறையில் அடைக்கப்பட்டார்."
+      },
+      {
+        "date": "6 July 1415",
+        "event_en": "Was condemned and executed by burning at Constance.",
+        "event_ta": "கான்ஸ்டன்ஸில் கண்டிக்கப்பட்டு தீயிட்டு கொல்லப்பட்டார்."
+      }
+    ]
   }
-
 ];
