@@ -18,5 +18,7 @@ jobs:
         with:
           node-version: 22
       - run: npm install
+      - name: Validate Bible plan and published January content
+        run: npm run validate
       - name: Build application
         run: npm run build
