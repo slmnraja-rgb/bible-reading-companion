@@ -1,6 +1,6 @@
 # Offline Bible text sources
 
-This document records the approved text editions for the planned offline Bible reader. It is source metadata only; it does not mean either Bible text has been bundled into the app.
+This document records the text editions used by the optional offline Bible reader. The build generates compressed reader packages from the source USFM archives after checking their SHA-256 hashes and validating the complete book/chapter/verse structure.
 
 ## English: King James Version (KJV)
 
