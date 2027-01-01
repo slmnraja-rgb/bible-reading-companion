@@ -87,7 +87,7 @@ function parseBook(filePath, language, index) {
 function prepare(directory, language, metadata) {
   const files = fs.readdirSync(directory)
     .filter(name => name.toLowerCase().endsWith('.usfm'))
-    .sort((a, b) => Number(a.match(/^\\d+/)?.[0] || 0) - Number(b.match(/^\\d+/)?.[0] || 0));
+    .sort((a, b) => Number(a.match(/^\d+/)?.[0] || 0) - Number(b.match(/^\d+/)?.[0] || 0));
 
   if (files.length !== 66) throw new Error(language + ': expected 66 USFM files, found ' + files.length);
 
