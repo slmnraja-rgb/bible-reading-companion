@@ -25,7 +25,12 @@ The app shell and its built JavaScript/CSS assets are cached by the service work
 
 **The app is not yet a complete offline Bible reader.** Bible chapter links currently open an external Bible website. Account data and features that load or save information through Supabase—including reading progress, prayer entries, shared content and published resources—require an internet connection. Do not enter or edit data while offline and assume it has synced.
 
-Offline Bible chapter reading is a planned improvement. The Tamil text must use the user's preferred **Tamil Bible Old Version 1957 USFM collection**. That source collection has not yet been added to the app. An English offline Bible edition also needs its translation/version to be confirmed before it is included.
+Offline Bible chapter reading is a planned improvement. The confirmed editions are:
+
+- **Tamil:** the user's preferred **Tamil Bible Old Version 1957 USFM collection**. The user will provide this source collection before implementation.
+- **English:** **King James Version (KJV), 1769-standardised text, 66-book Protestant canon**, sourced from [eBible.org](https://ebible.org/details.php?id=engkjv). The provider identifies this edition as public domain outside the United Kingdom and supplies a [USFM download](https://ebible.org/Scriptures/eng-kjv2006_usfm.zip).
+
+The Bible text files have not yet been added to the app. The offline reader must preserve the source wording and attribution, and must not silently substitute another translation.
 
 ## Technology
 
