@@ -1,6 +1,6 @@
 # Offline Bible text sources
 
-This document records the approved text editions for the planned offline Bible reader. It is source metadata only; it does not mean either Bible text has been bundled into the app.
+This document records the text editions used by the optional offline Bible reader. The build generates compressed reader packages from the source USFM archives after checking their SHA-256 hashes and validating the complete book/chapter/verse structure.
 
 ## English: King James Version (KJV)
 
@@ -16,16 +16,24 @@ The eBible.org package description says the 1769-standardised text has Strong's 
 
 ## Tamil
 
-- Edition: Tamil Bible Old Version 1957.
-- Source format expected: the user's own USFM collection.
-- Status: awaiting the user-provided source files.
-- Requirement: preserve complete verse wording and punctuation. Do not substitute another Tamil translation.
+- Edition: Tamil Bible Old Version 1957 (Sathiyavedam), printed by the Bible Society of India and Ceylon in 1957.
+- Source: TFBF's `Bible-Tamil-Sathiyavedam-1957` repository: https://github.com/tfbf/Bible-Tamil-Sathiyavedam-1957
+- Source archive SHA-256 (the archive supplied by the user): `02e5880945a15b59a6d32de1b01e2f5423a5d7919225cf588aade2f8c53f183c`.
+- The source README identifies the 1957 text as public domain in India and says TFBF volunteers digitized it from scans. The repository includes an MIT licence for its transcription/software materials; retain attribution and re-check the source terms before redistribution outside India.
+- The user's supplied archive was inspected: 66 USFM books, 1,189 chapters and 31,102 verse markers. The parser checks sequential chapter and verse numbering and rejects empty or unparsed verses.
 
-## Implementation requirements
+## Verified package and build details
 
-1. Keep the Bible text as a separate, versioned content dataset, not mixed into reading-plan schedule logic.
-2. Keep the initial app shell small; make Bible datasets an optional, downloadable offline resource where practical.
-3. Verify all 66 English books, chapter counts, verse references, and source parsing before release.
-4. Keep English and Tamil downloads independent so a user can install only the language needed.
-5. Never replace or clear existing reading progress, prayer entries, or account data while adding Bible text.
-6. The app must clearly distinguish content available offline from content requiring an internet connection.
+- KJV archive SHA-256 (the archive supplied by the user): `66d1480f2ce891547d0006cde812eafca759876d74d928b161770475a1e2e56e`.
+- Both source archives were inspected and contain 66 USFM books, 1,189 chapters and 31,102 verse markers.
+- The build parser checks the archive hashes before parsing, checks the reading-plan chapter count for every book, requires sequential verse numbers, rejects verse bridges pending manual review, and checks that no verse is empty or still contains Strong's metadata.
+- The generated JSON packages are gzip-compressed. Approximate sizes measured from the supplied archives: Tamil 1.75 MB; English 1.31 MB.
+- The browser stores the compressed package in IndexedDB on the current device. Each language can be downloaded or removed independently.
+
+## Implementation safeguards
+
+1. Keep Bible text as a separate, versioned content dataset, not mixed into reading-plan schedule logic.
+2. Keep the initial JavaScript bundle and app-shell cache independent of Bible text downloads.
+3. Never replace or clear existing reading progress, prayer entries, or account data while adding Bible text.
+4. Do not claim that Supabase-backed progress, prayers, accounts or shared content work offline.
+5. Keep clear source/version attribution with the reader.

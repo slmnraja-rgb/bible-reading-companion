@@ -52,6 +52,8 @@ self.addEventListener('fetch', event => {
   if (event.request.method !== 'GET') return;
   const url = new URL(event.request.url);
   if (url.origin !== self.location.origin) return;
+  // Bible packages are stored explicitly in IndexedDB by the reader. Avoid a second copy in Cache Storage.
+  if (url.pathname.includes('/bibles/')) return;
 
   // Network-first keeps deployed fixes fresh; the cached HTML and assets
   // provide a fallback when the device has no connection.
