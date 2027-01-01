@@ -39,4 +39,5 @@ Database dumps do not contain the actual files stored through Supabase Storage. 
 - Use only the Supabase anon/publishable key in the browser app. Never expose a service-role key.
 - Keep Row Level Security enabled on every table exposed through the Supabase API.
 - Keep private prayer entries private by default.
+- Restrict profile self-inserts to the `member` role; administrator promotion should remain a deliberate, trusted SQL action. The companion hardening script is `supabase/profile_role_hardening.sql`.
 - Review GitHub Dependabot alerts and Supabase Security Advisor findings regularly.
