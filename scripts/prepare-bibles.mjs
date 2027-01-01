@@ -55,7 +55,7 @@ function parseBook(filePath, language, index) {
         throw new Error(path.basename(filePath) + ' ' + chapterNumber + ': unexpected verse sequence at ' + verseNumber);
       }
       const text = cleanVerseText(match[3]);
-      if (!text || /strong\\s*=|\\|/.test(text)) {
+      if (!text || /strong\s*=|\|/.test(text)) {
         throw new Error(path.basename(filePath) + ' ' + chapterNumber + ':' + verseNumber + ': unparsed USFM markup');
       }
       current.verses.push({ number: verseNumber, text });
