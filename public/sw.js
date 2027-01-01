@@ -1,9 +1,43 @@
-const CACHE = 'bible-companion-v6';
+const CACHE = 'bible-companion-v7';
 const BASE = self.registration.scope;
-const CORE = [BASE, BASE + 'manifest.webmanifest', BASE + 'icon-192.png', BASE + 'icon-512.png'];
+const CORE = [BASE + 'manifest.webmanifest', BASE + 'icon-192.png', BASE + 'icon-512.png'];
+
+async function cacheAppShell(cache) {
+  // Cache the built HTML and the JavaScript/CSS files it references.
+  // The first visit often happens before the service worker controls the page,
+  // so runtime caching alone may leave the app bundle unavailable offline.
+  const response = await fetch(BASE, { cache: 'reload' });
+  if (!response.ok) throw new Error('Could not fetch the app shell for offline caching.');
+  await cache.put(BASE, response.clone());
+
+  const html = await response.text();
+  const assets = new Set(CORE);
+  const references = html.matchAll(/\b(?:src|href)=["']([^"']+)["']/g);
+  for (const match of references) {
+    try {
+      const assetUrl = new URL(match[1], BASE);
+      if (assetUrl.origin === self.location.origin && assetUrl.href.startsWith(BASE)) {
+        assets.add(assetUrl.href);
+      }
+    } catch {
+      // Ignore malformed or non-URL references.
+    }
+  }
+
+  // A missing optional icon must not prevent the essential app shell from
+  // being installed. The HTML itself is cached above and is required.
+  await Promise.allSettled([...assets].map(async asset => {
+    const assetResponse = await fetch(asset, { cache: 'reload' });
+    if (assetResponse.ok) await cache.put(asset, assetResponse);
+  }));
+}
 
 self.addEventListener('install', event => {
-  event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(CORE)).then(() => self.skipWaiting()));
+  event.waitUntil((async () => {
+    const cache = await caches.open(CACHE);
+    await cacheAppShell(cache);
+    await self.skipWaiting();
+  })());
 });
 
 self.addEventListener('activate', event => {
@@ -19,8 +53,8 @@ self.addEventListener('fetch', event => {
   const url = new URL(event.request.url);
   if (url.origin !== self.location.origin) return;
 
-  // Network-first for every same-origin request: never let an old cached app
-  // bundle or prepared quiz file hide a newly deployed fix.
+  // Network-first keeps deployed fixes fresh; the cached HTML and assets
+  // provide a fallback when the device has no connection.
   event.respondWith((async () => {
     const cache = await caches.open(CACHE);
     try {
