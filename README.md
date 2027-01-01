@@ -23,14 +23,14 @@ A bilingual (Tamil and English) Bible reading companion for daily personal Bible
 
 The app shell and its built JavaScript/CSS assets are cached by the service worker after a successful online installation/update. The reading-plan schedule can therefore be displayed offline once the app shell has been cached.
 
-**The app is not yet a complete offline Bible reader.** Bible chapter links currently open an external Bible website. Account data and features that load or save information through Supabase—including reading progress, prayer entries, shared content and published resources—require an internet connection. Do not enter or edit data while offline and assume it has synced.
+The Bible Reader provides **separate optional downloads** for:
 
-Offline Bible chapter reading is a planned improvement. The confirmed editions are:
+- **Tamil:** Tamil Bible Old Version 1957 (Sathiyavedam), from the user's supplied TFBF USFM archive.
+- **English:** King James (Authorized) Version, standardized text of 1769, 66-book Protestant canon (`eng-kjv2006`).
 
-- **Tamil:** the user's preferred **Tamil Bible Old Version 1957 USFM collection**. The user will provide this source collection before implementation.
-- **English:** **King James Version (KJV), 1769-standardised text, 66-book Protestant canon**, sourced from [eBible.org](https://ebible.org/details.php?id=engkjv). The provider identifies this edition as public domain outside the United Kingdom and supplies a [USFM download](https://ebible.org/Scriptures/eng-kjv2006_usfm.zip).
+Download the language you want while online. The selected Bible text is saved in this browser on this device and can then be read offline. The compressed packages are approximately 1.75 MB for Tamil and 1.31 MB for English. Bible text is not precached with the app shell, and the two languages are stored independently.
 
-The Bible text files have not yet been added to the app. The offline reader must preserve the source wording and attribution, and must not silently substitute another translation.
+**Offline reading does not make the whole app offline.** Account data and features that load or save information through Supabase—including reading progress, prayer entries, shared content and published resources—still require an internet connection. Do not enter or edit data while offline and assume it has synced. The reader displays a reminder about this limitation.
 
 ## Technology
 
