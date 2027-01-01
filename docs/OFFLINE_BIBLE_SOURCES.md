@@ -16,10 +16,11 @@ The eBible.org package description says the 1769-standardised text has Strong's 
 
 ## Tamil
 
-- Edition: Tamil Bible Old Version 1957.
-- Source format expected: the user's own USFM collection.
-- Status: awaiting the user-provided source files.
-- Requirement: preserve complete verse wording and punctuation. Do not substitute another Tamil translation.
+- Edition: Tamil Bible Old Version 1957 (Sathiyavedam), printed by the Bible Society of India and Ceylon in 1957.
+- Source: TFBF's `Bible-Tamil-Sathiyavedam-1957` repository: https://github.com/tfbf/Bible-Tamil-Sathiyavedam-1957
+- Source archive SHA-256 (the archive supplied by the user): `02e5880945a15b59a6d32de1b01e2f5423a5d7919225cf588aade2f8c53f183c`.
+- The source README identifies the 1957 text as public domain in India and says TFBF volunteers digitized it from scans. The repository includes an MIT licence for its transcription/software materials; retain attribution and re-check the source terms before redistribution outside India.
+- The user's supplied archive was inspected: 66 USFM books, 1,189 chapters and 31,102 verse markers. The parser checks sequential chapter and verse numbering and rejects empty or unparsed verses.
 
 ## Implementation requirements
 
