@@ -12,7 +12,7 @@ async function cacheAppShell(cache) {
 
   const html = await response.text();
   const assets = new Set(CORE);
-  const references = html.matchAll(/\\b(?:src|href)=["']([^"']+)["']/g);
+  const references = html.matchAll(/\b(?:src|href)=["']([^"']+)["']/g);
   for (const match of references) {
     try {
       const assetUrl = new URL(match[1], BASE);
